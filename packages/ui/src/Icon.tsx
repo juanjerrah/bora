@@ -1,0 +1,95 @@
+import type { ColorValue } from 'react-native';
+import Svg, { Circle, Path } from 'react-native-svg';
+
+import { colors } from './tokens';
+
+/** Ícones de traço usados nas telas do design (24×24, traço arredondado). */
+const glyphs = {
+  compass: (
+    <>
+      <Circle cx="12" cy="12" r="9" />
+      <Path d="m15.5 8.5-2 5-5 2 2-5z" />
+    </>
+  ),
+  map: (
+    <>
+      <Path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z" />
+      <Path d="M9 4v14M15 6v14" />
+    </>
+  ),
+  user: (
+    <>
+      <Circle cx="12" cy="8" r="4" />
+      <Path d="M4 21a8 8 0 0 1 16 0" />
+    </>
+  ),
+  search: (
+    <>
+      <Circle cx="11" cy="11" r="7" />
+      <Path d="m20 20-3.5-3.5" />
+    </>
+  ),
+  pin: (
+    <>
+      <Path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z" />
+      <Circle cx="12" cy="10" r="2.5" />
+    </>
+  ),
+  navigation: <Path d="M3 11 21 3l-8 18-2-8z" />,
+  heart: <Path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" />,
+  close: <Path d="M6 6l12 12M18 6 6 18" />,
+  undo: (
+    <>
+      <Path d="M9 14 4 9l5-5" />
+      <Path d="M4 9h10a6 6 0 0 1 0 12h-3" />
+    </>
+  ),
+  clock: (
+    <>
+      <Circle cx="12" cy="12" r="9" />
+      <Path d="M12 7v5l3 2" />
+    </>
+  ),
+  sun: (
+    <>
+      <Circle cx="12" cy="12" r="4" />
+      <Path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+    </>
+  ),
+  info: (
+    <>
+      <Circle cx="12" cy="12" r="9" />
+      <Path d="M12 11v5M12 8h.01" />
+    </>
+  ),
+  check: <Path d="m5 12 5 5 9-10" />,
+  chevronRight: <Path d="m9 6 6 6-6 6" />,
+  arrowLeft: <Path d="M19 12H5M11 18l-6-6 6-6" />,
+} as const;
+
+export type IconName = keyof typeof glyphs;
+
+export type IconProps = {
+  name: IconName;
+  size?: number;
+  color?: ColorValue;
+  strokeWidth?: number;
+};
+
+export function Icon({ name, size = 24, color = colors.ink, strokeWidth = 2 }: IconProps) {
+  return (
+    <Svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke={color}
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      accessible={false}
+    >
+      {glyphs[name]}
+    </Svg>
+  );
+}

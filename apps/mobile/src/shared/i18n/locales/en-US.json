@@ -1,0 +1,36 @@
+{
+  "tabs": {
+    "explore": "Explore",
+    "itineraries": "Trips",
+    "profile": "Profile"
+  },
+  "explore": {
+    "greeting": "Hi, traveler",
+    "title": "Where to next?",
+    "searchPlaceholder": "Search a city or country",
+    "comingSoonTitle": "Destinations on the way",
+    "comingSoonMessage": "The catalog of cities and things to do arrives in the next phase."
+  },
+  "itinerary": {
+    "title": "Trips",
+    "emptyTitle": "No trips yet",
+    "emptyMessage": "Pick a destination and swipe right on the things you want to do.",
+    "emptyAction": "Explore destinations"
+  },
+  "profile": {
+    "title": "Profile",
+    "language": "Language",
+    "version": "App version",
+    "languageName": "English (US)"
+  },
+  "dev": {
+    "apiOnline": "API online",
+    "apiDegraded": "API up, dependencies down",
+    "apiOffline": "API offline",
+    "apiChecking": "Checking API…"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "action": "Back to start"
+  }
+}

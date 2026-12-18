@@ -1,0 +1,73 @@
+openapi: 3.1.0
+info:
+  title: Bora API
+  version: 0.1.0
+  description: |
+    API REST do Bora. Este arquivo é a fonte do cliente TypeScript
+    (packages/api-client). Cada módulo acrescenta as suas rotas sob /v1/<módulo>.
+servers:
+  - url: http://localhost:8080
+    description: Local (Docker Compose)
+tags:
+  - name: health
+paths:
+  /healthz:
+    get:
+      tags: [health]
+      operationId: getLiveness
+      summary: O processo está vivo
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Liveness" }
+  /readyz:
+    get:
+      tags: [health]
+      operationId: getReadiness
+      summary: As dependências (PostgreSQL, Redis, RabbitMQ) respondem
+      responses:
+        "200":
+          description: Tudo pronto
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Readiness" }
+        "503":
+          description: Alguma dependência fora
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Readiness" }
+components:
+  schemas:
+    Liveness:
+      type: object
+      required: [status, version, uptime]
+      properties:
+        status: { type: string, enum: [ok] }
+        version: { type: string, examples: ["dev"] }
+        uptime: { type: string, examples: ["1m30s"] }
+    Readiness:
+      type: object
+      required: [status, version, checks]
+      properties:
+        status: { type: string, enum: [ok, degraded] }
+        version: { type: string }
+        checks:
+          type: object
+          additionalProperties: { $ref: "#/components/schemas/CheckResult" }
+    CheckResult:
+      type: object
+      required: [status, latency_ms]
+      properties:
+        status: { type: string, enum: [ok, down] }
+        latency_ms: { type: integer, format: int64 }
+        error: { type: string }
+    Problem:
+      type: object
+      required: [type, title, status]
+      properties:
+        type: { type: string }
+        title: { type: string }
+        status: { type: integer }
+        detail: { type: string }

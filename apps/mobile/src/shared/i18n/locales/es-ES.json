@@ -1,0 +1,36 @@
+{
+  "tabs": {
+    "explore": "Explorar",
+    "itineraries": "Rutas",
+    "profile": "Perfil"
+  },
+  "explore": {
+    "greeting": "Hola, viajero",
+    "title": "¿A dónde vamos?",
+    "searchPlaceholder": "Busca una ciudad o un país",
+    "comingSoonTitle": "Destinos en camino",
+    "comingSoonMessage": "El catálogo de ciudades y actividades llega en la próxima fase."
+  },
+  "itinerary": {
+    "title": "Rutas",
+    "emptyTitle": "Aún no tienes rutas",
+    "emptyMessage": "Elige un destino y desliza a la derecha las actividades que quieres hacer.",
+    "emptyAction": "Explorar destinos"
+  },
+  "profile": {
+    "title": "Perfil",
+    "language": "Idioma",
+    "version": "Versión de la app",
+    "languageName": "Español (España)"
+  },
+  "dev": {
+    "apiOnline": "API en línea",
+    "apiDegraded": "API activa, dependencias caídas",
+    "apiOffline": "API fuera de línea",
+    "apiChecking": "Comprobando API…"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "action": "Volver al inicio"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bora.app/schemas/events/envelope.json",
+  "title": "Envelope de evento",
+  "description": "Formato publicado na exchange bora.events e gravado no outbox de cada módulo.",
+  "type": "object",
+  "required": ["id", "name", "source", "occurred_at", "payload"],
+  "properties": {
+    "id": { "type": "string", "format": "uuid" },
+    "name": {
+      "type": "string",
+      "description": "<módulo>.<fato_no_passado>.v<versão>, ex.: itinerary.item_added.v1",
+      "pattern": "^[a-z]+\\.[a-z_]+\\.v[0-9]+$"
+    },
+    "source": { "type": "string", "description": "Módulo que publicou" },
+    "occurred_at": { "type": "string", "format": "date-time" },
+    "payload": { "type": "object" }
+  },
+  "additionalProperties": false
+}

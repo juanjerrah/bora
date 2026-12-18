@@ -1,0 +1,6 @@
+{
+  "name": "@bora/events",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Contratos dos eventos entre módulos (JSON Schema). Fonte da verdade para Go e TypeScript."
+}

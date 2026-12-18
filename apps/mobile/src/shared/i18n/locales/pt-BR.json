@@ -1,0 +1,36 @@
+{
+  "tabs": {
+    "explore": "Explorar",
+    "itineraries": "Roteiros",
+    "profile": "Perfil"
+  },
+  "explore": {
+    "greeting": "Olá, viajante",
+    "title": "Para onde vamos?",
+    "searchPlaceholder": "Busque uma cidade ou país",
+    "comingSoonTitle": "Destinos a caminho",
+    "comingSoonMessage": "O catálogo de cidades e passeios chega na próxima fase."
+  },
+  "itinerary": {
+    "title": "Roteiros",
+    "emptyTitle": "Nenhum roteiro ainda",
+    "emptyMessage": "Escolha um destino e arraste para a direita os passeios que quer fazer.",
+    "emptyAction": "Explorar destinos"
+  },
+  "profile": {
+    "title": "Perfil",
+    "language": "Idioma",
+    "version": "Versão do app",
+    "languageName": "Português (Brasil)"
+  },
+  "dev": {
+    "apiOnline": "API online",
+    "apiDegraded": "API no ar, dependências fora",
+    "apiOffline": "API fora do ar",
+    "apiChecking": "Checando API…"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "action": "Voltar ao início"
+  }
+}
