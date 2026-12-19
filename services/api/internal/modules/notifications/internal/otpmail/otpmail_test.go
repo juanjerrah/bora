@@ -54,6 +54,17 @@ func TestHandle(t *testing.T) {
 			if !strings.Contains(body, "012345") || strings.Contains(body, "%!") {
 				t.Errorf("%s: corpo errado: %s", locale, body)
 			}
+			if sign := byLocale[locale]; sign.team != "" && (!strings.Contains(body, sign.team) || !strings.Contains(body, sign.tagline)) {
+				t.Errorf("%s: sem a assinatura da marca: %s", locale, body)
+			}
+		}
+		for _, img := range m.sent[0].Images {
+			if len(img.PNG) == 0 || !strings.Contains(m.sent[0].HTML, `src="cid:`+img.ID+`"`) {
+				t.Errorf("%s: imagem %s vazia ou fora do HTML", locale, img.ID)
+			}
+		}
+		if n := strings.Count(m.sent[0].HTML, "cid:"); n != 2 || len(m.sent[0].Images) != n {
+			t.Errorf("%s: o HTML cita %d imagens e a mensagem leva %d", locale, n, len(m.sent[0].Images))
 		}
 	}
 }
