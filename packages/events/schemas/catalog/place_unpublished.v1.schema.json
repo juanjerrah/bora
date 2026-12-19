@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bora.app/schemas/events/catalog/place_unpublished.v1.json",
+  "title": "catalog.place_unpublished.v1",
+  "description": "Um passeio saiu do ar.",
+  "type": "object",
+  "required": [
+    "place_id",
+    "destination_id"
+  ],
+  "properties": {
+    "place_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "destination_id": {
+      "type": "string",
+      "format": "uuid"
+    }
+  }
+}

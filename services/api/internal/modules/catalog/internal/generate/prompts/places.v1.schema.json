@@ -1,0 +1,267 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "places"
+  ],
+  "properties": {
+    "places": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "slug",
+          "name",
+          "kind",
+          "neighborhood",
+          "categories",
+          "description",
+          "about",
+          "tips",
+          "lat",
+          "lng",
+          "duration_min_minutes",
+          "duration_max_minutes",
+          "best_time",
+          "full_day",
+          "season_months",
+          "period_fit",
+          "alternatives",
+          "popularity",
+          "confidence"
+        ],
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "name": {
+            "$ref": "#/$defs/text"
+          },
+          "kind": {
+            "$ref": "#/$defs/text"
+          },
+          "neighborhood": {
+            "type": "string"
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "beaches",
+                "nature",
+                "museums",
+                "food",
+                "viewpoints",
+                "history",
+                "street_art",
+                "nightlife",
+                "adventure",
+                "shopping"
+              ]
+            }
+          },
+          "description": {
+            "$ref": "#/$defs/text"
+          },
+          "about": {
+            "$ref": "#/$defs/text"
+          },
+          "tips": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "pt-BR",
+              "en-US",
+              "es-ES"
+            ],
+            "properties": {
+              "pt-BR": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "en-US": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "es-ES": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "lat": {
+            "type": "number"
+          },
+          "lng": {
+            "type": "number"
+          },
+          "duration_min_minutes": {
+            "type": "integer"
+          },
+          "duration_max_minutes": {
+            "type": "integer"
+          },
+          "best_time": {
+            "type": "string",
+            "enum": [
+              "early_morning",
+              "morning",
+              "midday",
+              "afternoon",
+              "sunset",
+              "night",
+              "any"
+            ]
+          },
+          "full_day": {
+            "type": "boolean"
+          },
+          "season_months": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "enum": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            }
+          },
+          "period_fit": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "full_day",
+              "morning",
+              "afternoon",
+              "night"
+            ],
+            "properties": {
+              "full_day": {
+                "$ref": "#/$defs/fit"
+              },
+              "morning": {
+                "$ref": "#/$defs/fit"
+              },
+              "afternoon": {
+                "$ref": "#/$defs/fit"
+              },
+              "night": {
+                "$ref": "#/$defs/fit"
+              }
+            }
+          },
+          "alternatives": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "popularity": {
+            "type": "integer"
+          },
+          "confidence": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "geo",
+              "duration",
+              "best_time",
+              "season",
+              "period_fit",
+              "texts"
+            ],
+            "properties": {
+              "geo": {
+                "$ref": "#/$defs/confidence"
+              },
+              "duration": {
+                "$ref": "#/$defs/confidence"
+              },
+              "best_time": {
+                "$ref": "#/$defs/confidence"
+              },
+              "season": {
+                "$ref": "#/$defs/confidence"
+              },
+              "period_fit": {
+                "$ref": "#/$defs/confidence"
+              },
+              "texts": {
+                "$ref": "#/$defs/confidence"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pt-BR",
+        "en-US",
+        "es-ES"
+      ],
+      "properties": {
+        "pt-BR": {
+          "type": "string"
+        },
+        "en-US": {
+          "type": "string"
+        },
+        "es-ES": {
+          "type": "string"
+        }
+      }
+    },
+    "fit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reason"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "fits",
+            "adjust",
+            "no"
+          ]
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    }
+  }
+}

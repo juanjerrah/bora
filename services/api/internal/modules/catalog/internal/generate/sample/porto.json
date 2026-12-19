@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Vinho e Douro",
+  "en-US": "Wine and the Douro",
+  "es-ES": "Vino y Duero"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 5,
+   "temp_max_c": 14,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 6,
+   "temp_max_c": 15,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 8,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 9,
+   "temp_max_c": 18,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 11,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 14,
+   "temp_max_c": 23,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 16,
+   "temp_max_c": 25,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 16,
+   "temp_max_c": 25,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 14,
+   "temp_max_c": 24,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 12,
+   "temp_max_c": 21,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 8,
+   "temp_max_c": 17,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 7,
+   "temp_max_c": 14,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Livraria Lello",
+   "wikipedia_title": "Livraria Lello"
+  },
+  {
+   "name": "Ponte Dom Luís I",
+   "wikipedia_title": "Dom Luís I Bridge"
+  },
+  {
+   "name": "Torre dos Clérigos",
+   "wikipedia_title": "Clérigos Church"
+  },
+  {
+   "name": "Estação de São Bento",
+   "wikipedia_title": "São Bento railway station"
+  },
+  {
+   "name": "Caves de vinho do Porto em Gaia",
+   "wikipedia_title": "Vila Nova de Gaia"
+  }
+ ],
+ "details": [
+  {
+   "slug": "livraria-lello",
+   "name": {
+    "pt-BR": "Livraria Lello",
+    "en-US": "Livraria Lello",
+    "es-ES": "Librería Lello"
+   },
+   "kind": {
+    "pt-BR": "Livraria",
+    "en-US": "Bookstore",
+    "es-ES": "Librería"
+   },
+   "neighborhood": "Vitória",
+   "categories": [
+    "history",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "A escadaria vermelha e o vitral da livraria mais famosa do país.",
+    "en-US": "The red staircase and stained glass of the country's most famous bookshop.",
+    "es-ES": "La escalera roja y el vitral de la librería más famosa del país."
+   },
+   "about": {
+    "pt-BR": "A livraria abriu neste prédio em 1906, com fachada neogótica e madeira trabalhada. A entrada é paga e tem hora marcada, com o valor podendo ser abatido na compra de livros.",
+    "en-US": "The shop opened in this building in 1906, with a neo-Gothic facade and carved woodwork. Entry is ticketed and timed, and can usually be put toward a book.",
+    "es-ES": "La librería abrió en este edificio en 1906, con fachada neogótica y madera tallada. La entrada es de pago y con hora, y suele descontarse de la compra de libros."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pegue o primeiro horário do dia",
+     "Use o ingresso como crédito num livro"
+    ],
+    "en-US": [
+     "Take the first slot of the day",
+     "Use your ticket as credit for a book"
+    ],
+    "es-ES": [
+     "Toma el primer horario del día",
+     "Usa la entrada como crédito para un libro"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "torre-dos-clerigos"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "ponte-dom-luis-i",
+   "name": {
+    "pt-BR": "Ponte Dom Luís I",
+    "en-US": "Dom Luís I Bridge",
+    "es-ES": "Puente Don Luis I"
+   },
+   "kind": {
+    "pt-BR": "Ponte",
+    "en-US": "Bridge",
+    "es-ES": "Puente"
+   },
+   "neighborhood": "Ribeira",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A ponte de ferro de dois andares sobre o Douro.",
+    "en-US": "The double-deck iron bridge over the Douro.",
+    "es-ES": "El puente de hierro de dos pisos sobre el Duero."
+   },
+   "about": {
+    "pt-BR": "Inaugurada em 1886, foi projetada por Théophile Seyrig, que tinha sido sócio de Eiffel. Você atravessa a pé em cima, ao lado do metrô, ou embaixo, rente ao rio.",
+    "en-US": "Opened in 1886, it was designed by Théophile Seyrig, a former partner of Eiffel. Walk across on top, next to the metro, or below, close to the water.",
+    "es-ES": "Inaugurado en 1886, lo diseñó Théophile Seyrig, antiguo socio de Eiffel. Lo cruzas a pie por arriba, junto al metro, o por abajo, cerca del agua."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá por cima e volte por baixo",
+     "Veja o pôr do sol no Jardim do Morro"
+    ],
+    "en-US": [
+     "Cross on top and return below",
+     "Watch the sunset from Jardim do Morro"
+    ],
+    "es-ES": [
+     "Ve por arriba y vuelve por abajo",
+     "Mira el atardecer en el Jardim do Morro"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 75,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "caves-de-vinho-do-porto-em-gaia"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "torre-dos-clerigos",
+   "name": {
+    "pt-BR": "Torre dos Clérigos",
+    "en-US": "Clérigos Tower",
+    "es-ES": "Torre de los Clérigos"
+   },
+   "kind": {
+    "pt-BR": "Torre",
+    "en-US": "Tower",
+    "es-ES": "Torre"
+   },
+   "neighborhood": "Vitória",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Mais de 200 degraus até a vista de telhados e rio.",
+    "en-US": "More than 200 steps to a view of rooftops and river.",
+    "es-ES": "Más de 200 escalones hasta la vista de tejados y río."
+   },
+   "about": {
+    "pt-BR": "O arquiteto Nicolau Nasoni fez a igreja e a torre barrocas no século 18. São 75 metros de altura, e a torre serviu de referência para os barcos que chegavam.",
+    "en-US": "Architect Nicolau Nasoni built the Baroque church and tower in the 18th century. The tower stands 75 meters tall and guided ships coming in.",
+    "es-ES": "El arquitecto Nicolau Nasoni hizo la iglesia y la torre barrocas en el siglo XVIII. Mide 75 metros y sirvió de referencia a los barcos que llegaban."
+   },
+   "tips": {
+    "pt-BR": [
+     "A escada é estreita: vá sem mochila",
+     "A Livraria Lello fica a dois minutos"
+    ],
+    "en-US": [
+     "The stairway is narrow: leave the backpack",
+     "Livraria Lello is two minutes away"
+    ],
+    "es-ES": [
+     "La escalera es estrecha: ve sin mochila",
+     "La Librería Lello está a dos minutos"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "livraria-lello"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "estacao-de-sao-bento",
+   "name": {
+    "pt-BR": "Estação de São Bento",
+    "en-US": "São Bento Station",
+    "es-ES": "Estación de São Bento"
+   },
+   "kind": {
+    "pt-BR": "Estação de trem",
+    "en-US": "Train station",
+    "es-ES": "Estación de tren"
+   },
+   "neighborhood": "Baixa",
+   "categories": [
+    "history",
+    "street_art"
+   ],
+   "description": {
+    "pt-BR": "O saguão com 20 mil azulejos que contam a história de Portugal.",
+    "en-US": "A hall with 20,000 tiles telling the story of Portugal.",
+    "es-ES": "El vestíbulo con 20.000 azulejos que cuentan la historia de Portugal."
+   },
+   "about": {
+    "pt-BR": "Os painéis de Jorge Colaço mostram batalhas, reis e cenas do campo. É uma estação em uso, então dá para ver de passagem ou a caminho do vale do Douro.",
+    "en-US": "Jorge Colaço's panels show battles, kings and country life. It's a working station, so see it in passing or on your way to the Douro Valley.",
+    "es-ES": "Los paneles de Jorge Colaço muestran batallas, reyes y escenas del campo. Es una estación en uso, así que puedes verla de paso o camino al valle del Duero."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá fora da hora do rush",
+     "Daqui saem trens para o vale do Douro"
+    ],
+    "en-US": [
+     "Avoid rush hour",
+     "Trains to the Douro Valley leave from here"
+    ],
+    "es-ES": [
+     "Ve fuera de la hora punta",
+     "De aquí salen trenes al valle del Duero"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 20,
+   "duration_max_minutes": 40,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "torre-dos-clerigos"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "caves-de-vinho-do-porto-em-gaia",
+   "name": {
+    "pt-BR": "Caves de vinho do Porto em Gaia",
+    "en-US": "Port wine cellars in Gaia",
+    "es-ES": "Bodegas de vino de Oporto en Gaia"
+   },
+   "kind": {
+    "pt-BR": "Cidade vizinha",
+    "en-US": "Nearby town",
+    "es-ES": "Ciudad vecina"
+   },
+   "neighborhood": "Vila Nova de Gaia",
+   "categories": [
+    "food",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Adegas centenárias na outra margem, com prova de vinho do Porto.",
+    "en-US": "Century-old cellars across the river, with port tastings.",
+    "es-ES": "Bodegas centenarias en la otra orilla, con cata de vino de Oporto."
+   },
+   "about": {
+    "pt-BR": "O vinho descia o Douro em barcos rabelos e envelhecia aqui, onde o clima é mais fresco. As visitas explicam os tipos de Porto, e o cais tem a vista clássica da cidade.",
+    "en-US": "Wine came down the Douro on rabelo boats and aged here, where it's cooler. Tours explain the styles of port, and the quay has the classic view of the city.",
+    "es-ES": "El vino bajaba por el Duero en barcos rabelos y envejecía aquí, donde es más fresco. Las visitas explican los tipos de oporto, y el muelle tiene la vista clásica de la ciudad."
+   },
+   "tips": {
+    "pt-BR": [
+     "Escolha uma cave grande e uma pequena",
+     "Coma antes da prova"
+    ],
+    "en-US": [
+     "Pick one big cellar and one small one",
+     "Eat before the tasting"
+    ],
+    "es-ES": [
+     "Elige una bodega grande y una pequeña",
+     "Come antes de la cata"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [
+    "ponte-dom-luis-i"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

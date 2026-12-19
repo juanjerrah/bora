@@ -1,0 +1,703 @@
+{
+ "tagline": {
+  "pt-BR": "Museus e parques",
+  "en-US": "Museums and parks",
+  "es-ES": "Museos y parques"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 3,
+   "temp_max_c": 8,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 3,
+   "temp_max_c": 9,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 4,
+   "temp_max_c": 12,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 6,
+   "temp_max_c": 15,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 9,
+   "temp_max_c": 18,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 12,
+   "temp_max_c": 21,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 14,
+   "temp_max_c": 24,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 14,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 12,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 9,
+   "temp_max_c": 16,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 5,
+   "temp_max_c": 11,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 3,
+   "temp_max_c": 9,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Museu Britânico",
+   "wikipedia_title": "British Museum"
+  },
+  {
+   "name": "Torre de Londres",
+   "wikipedia_title": "Tower of London"
+  },
+  {
+   "name": "Abadia de Westminster",
+   "wikipedia_title": "Westminster Abbey"
+  },
+  {
+   "name": "Borough Market",
+   "wikipedia_title": "Borough Market"
+  },
+  {
+   "name": "Tate Modern",
+   "wikipedia_title": "Tate Modern"
+  }
+ ],
+ "details": [
+  {
+   "slug": "museu-britanico",
+   "name": {
+    "pt-BR": "Museu Britânico",
+    "en-US": "British Museum",
+    "es-ES": "Museo Británico"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Bloomsbury",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A Pedra de Roseta, múmias e dois milhões de anos de história.",
+    "en-US": "The Rosetta Stone, mummies and two million years of history.",
+    "es-ES": "La piedra de Rosetta, momias y dos millones de años de historia."
+   },
+   "about": {
+    "pt-BR": "Fundado em 1753, reúne peças de quase todas as civilizações, várias delas com devolução reivindicada por outros países. O pátio coberto de vidro é um bom ponto de encontro.",
+    "en-US": "Founded in 1753, it gathers objects from almost every civilization, several of them claimed back by other countries. The glass-roofed court is a good meeting point.",
+    "es-ES": "Fundado en 1753, reúne piezas de casi todas las civilizaciones, varias de ellas reclamadas por otros países. El patio con techo de vidrio es un buen punto de encuentro."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve o horário, mesmo sendo gratuito",
+     "Escolha três salas e deixe o resto para outra vez"
+    ],
+    "en-US": [
+     "Book a slot even though entry is free",
+     "Choose three rooms and save the rest"
+    ],
+    "es-ES": [
+     "Reserva hora aunque sea gratis",
+     "Elige tres salas y deja el resto para otra vez"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "tate-modern"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "torre-de-londres",
+   "name": {
+    "pt-BR": "Torre de Londres",
+    "en-US": "Tower of London",
+    "es-ES": "Torre de Londres"
+   },
+   "kind": {
+    "pt-BR": "Fortaleza",
+    "en-US": "Fortress",
+    "es-ES": "Fortaleza"
+   },
+   "neighborhood": "Tower Hill",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Fortaleza, prisão e cofre das joias da Coroa, à beira do Tâmisa.",
+    "en-US": "Fortress, prison and home of the Crown Jewels, by the Thames.",
+    "es-ES": "Fortaleza, prisión y hogar de las joyas de la Corona, junto al Támesis."
+   },
+   "about": {
+    "pt-BR": "Começou com Guilherme, o Conquistador, no século 11, e serviu de palácio e cadeia. Os guardas, os Beefeaters, contam as histórias de Ana Bolena e dos corvos que moram ali.",
+    "en-US": "It began with William the Conqueror in the 11th century and served as palace and jail. The Yeoman Warders tell the stories of Anne Boleyn and the resident ravens.",
+    "es-ES": "Empezó con Guillermo el Conquistador en el siglo XI y fue palacio y cárcel. Los guardias, los Beefeaters, cuentan las historias de Ana Bolena y de los cuervos que viven allí."
+   },
+   "tips": {
+    "pt-BR": [
+     "Veja as joias da Coroa logo na abertura",
+     "A visita com os Beefeaters vale o tempo"
+    ],
+    "en-US": [
+     "See the Crown Jewels right at opening",
+     "The Beefeater tour is worth the time"
+    ],
+    "es-ES": [
+     "Ve las joyas de la Corona nada más abrir",
+     "La visita con los Beefeaters merece la pena"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 210,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "abadia-de-westminster"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "abadia-de-westminster",
+   "name": {
+    "pt-BR": "Abadia de Westminster",
+    "en-US": "Westminster Abbey",
+    "es-ES": "Abadía de Westminster"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Westminster",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A igreja das coroações, com reis, cientistas e poetas enterrados.",
+    "en-US": "The coronation church, where monarchs, scientists and poets lie.",
+    "es-ES": "La iglesia de las coronaciones, con reyes, científicos y poetas enterrados."
+   },
+   "about": {
+    "pt-BR": "As coroações acontecem aqui desde 1066. Entre os túmulos estão os de Newton, Darwin e Dickens, e do lado de fora você já vê o Big Ben e o Parlamento.",
+    "en-US": "Coronations have been held here since 1066. The tombs include Newton, Darwin and Dickens, and Big Ben and Parliament are right outside.",
+    "es-ES": "Las coronaciones se celebran aquí desde 1066. Entre las tumbas están las de Newton, Darwin y Dickens, y al salir ya ves el Big Ben y el Parlamento."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre o ingresso antes pela internet",
+     "Aos domingos abre só para cultos"
+    ],
+    "en-US": [
+     "Buy your ticket online ahead",
+     "On Sundays it opens for worship only"
+    ],
+    "es-ES": [
+     "Compra la entrada antes por internet",
+     "Los domingos abre solo para el culto"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "torre-de-londres"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "borough-market",
+   "name": {
+    "pt-BR": "Borough Market",
+    "en-US": "Borough Market",
+    "es-ES": "Borough Market"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Southwark",
+   "categories": [
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Queijos, ostras e comida de rua sob os trilhos, perto da Torre.",
+    "en-US": "Cheese, oysters and street food under the railway arches.",
+    "es-ES": "Quesos, ostras y comida callejera bajo las vías del tren."
+   },
+   "about": {
+    "pt-BR": "Há comércio de comida nesta região há cerca de mil anos, e o mercado atual vive cheio. Prove um pouco de cada banca e coma olhando o rio.",
+    "en-US": "Food has been traded around here for about a thousand years, and today's market is always busy. Graze from stall to stall and eat by the river.",
+    "es-ES": "En esta zona se vende comida desde hace unos mil años, y el mercado actual siempre está lleno. Prueba un poco de cada puesto y come mirando el río."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue antes do meio-dia para evitar o aperto",
+     "Confira os dias em que abre completo"
+    ],
+    "en-US": [
+     "Arrive before noon to beat the crush",
+     "Check which days the full market runs"
+    ],
+    "es-ES": [
+     "Llega antes del mediodía para evitar el gentío",
+     "Mira qué días abre completo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "midday",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "tate-modern"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "tate-modern",
+   "name": {
+    "pt-BR": "Tate Modern",
+    "en-US": "Tate Modern",
+    "es-ES": "Tate Modern"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Bankside",
+   "categories": [
+    "museums",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Arte moderna numa antiga usina de energia à beira do rio.",
+    "en-US": "Modern art in a former power station by the river.",
+    "es-ES": "Arte moderno en una antigua central eléctrica junto al río."
+   },
+   "about": {
+    "pt-BR": "O museu abriu em 2000 no prédio da usina de Bankside. O vão das turbinas recebe obras gigantes, e a ponte do Milênio leva direto à catedral de São Paulo.",
+    "en-US": "The museum opened in 2000 in the old Bankside power station. The Turbine Hall hosts giant works, and the Millennium Bridge leads straight to St Paul's.",
+    "es-ES": "El museo abrió en 2000 en la antigua central de Bankside. La sala de turbinas acoge obras gigantes, y el puente del Milenio lleva directo a la catedral de San Pablo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Entre pelo salão das turbinas",
+     "Cruze a ponte do Milênio na saída"
+    ],
+    "en-US": [
+     "Enter through the Turbine Hall",
+     "Cross the Millennium Bridge on your way out"
+    ],
+    "es-ES": [
+     "Entra por la sala de turbinas",
+     "Cruza el puente del Milenio al salir"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-britanico"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

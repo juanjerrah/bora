@@ -1,0 +1,708 @@
+{
+ "tagline": {
+  "pt-BR": "Praia e art déco",
+  "en-US": "Beach and Art Deco",
+  "es-ES": "Playa y art déco"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 16,
+   "temp_max_c": 24,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 17,
+   "temp_max_c": 25,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 18,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 20,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 24,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 25,
+   "temp_max_c": 33,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Muito calor e pancadas fortes; deixe a tarde flexível",
+    "en-US": "Very hot and heavy showers; keep afternoons flexible",
+    "es-ES": "Mucho calor y chubascos fuertes; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 25,
+   "temp_max_c": 33,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Muito calor e pancadas fortes; deixe a tarde flexível",
+    "en-US": "Very hot and heavy showers; keep afternoons flexible",
+    "es-ES": "Mucho calor y chubascos fuertes; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor, chuva e temporada de furacões; viaje com seguro",
+    "en-US": "Hot, rainy hurricane season; travel with insurance",
+    "es-ES": "Calor, lluvia y temporada de huracanes; viaja con seguro"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor, chuva e temporada de furacões; viaje com seguro",
+    "en-US": "Hot, rainy hurricane season; travel with insurance",
+    "es-ES": "Calor, lluvia y temporada de huracanes; viaja con seguro"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 20,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 17,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "South Beach",
+   "wikipedia_title": "South Beach"
+  },
+  {
+   "name": "Wynwood",
+   "wikipedia_title": "Wynwood"
+  },
+  {
+   "name": "Little Havana",
+   "wikipedia_title": "Little Havana"
+  },
+  {
+   "name": "Everglades",
+   "wikipedia_title": "Everglades National Park"
+  },
+  {
+   "name": "Museu e Jardins Vizcaya",
+   "wikipedia_title": "Vizcaya Museum and Gardens"
+  }
+ ],
+ "details": [
+  {
+   "slug": "south-beach",
+   "name": {
+    "pt-BR": "South Beach",
+    "en-US": "South Beach",
+    "es-ES": "South Beach"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Miami Beach",
+   "categories": [
+    "beaches",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Areia larga, mar morno e Ocean Drive acesa à noite.",
+    "en-US": "Wide sand, warm sea and Ocean Drive lit up at night.",
+    "es-ES": "Arena ancha, mar tibio y Ocean Drive encendida de noche."
+   },
+   "about": {
+    "pt-BR": "A ponta sul de Miami Beach junta a praia das casinhas coloridas de salva-vidas e os hotéis art déco. De dia é banho de mar; à noite, bares e gente na calçada.",
+    "en-US": "The south end of Miami Beach has the beach with painted lifeguard huts and the Art Deco hotels. Days are for swimming; nights are for bars and people-watching.",
+    "es-ES": "El extremo sur de Miami Beach reúne la playa de las casetas de colores y los hoteles art déco. De día, baño de mar; de noche, bares y gente en la acera."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá cedo para achar vaga e sombra",
+     "Confira a taxa de serviço na conta"
+    ],
+    "en-US": [
+     "Go early for parking and shade",
+     "Check the bill for an added service charge"
+    ],
+    "es-ES": [
+     "Ve temprano para hallar estacionamiento y sombra",
+     "Revisa el cargo por servicio en la cuenta"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "museu-e-jardins-vizcaya"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "wynwood",
+   "name": {
+    "pt-BR": "Wynwood",
+    "en-US": "Wynwood",
+    "es-ES": "Wynwood"
+   },
+   "kind": {
+    "pt-BR": "Arte urbana",
+    "en-US": "Street art",
+    "es-ES": "Arte urbano"
+   },
+   "neighborhood": "Wynwood",
+   "categories": [
+    "street_art",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Galpões cobertos de murais, galerias e cervejarias.",
+    "en-US": "Warehouses covered in murals, galleries and breweries.",
+    "es-ES": "Almacenes cubiertos de murales, galerías y cervecerías."
+   },
+   "about": {
+    "pt-BR": "O antigo bairro industrial virou galeria a céu aberto, com obras que mudam sempre. O Wynwood Walls é o ponto mais conhecido e cobra entrada; os murais da rua são de graça.",
+    "en-US": "The old industrial district became an open-air gallery with art that keeps changing. Wynwood Walls is the best-known spot and charges entry; the street murals are free.",
+    "es-ES": "El antiguo barrio industrial se volvió galería al aire libre, con obras que cambian siempre. Wynwood Walls es lo más conocido y cobra entrada; los murales de la calle son gratis."
+   },
+   "tips": {
+    "pt-BR": [
+     "Caminhe pelas ruas laterais também",
+     "Fique para jantar no bairro"
+    ],
+    "en-US": [
+     "Walk the side streets too",
+     "Stay in the neighborhood for dinner"
+    ],
+    "es-ES": [
+     "Camina también por las calles laterales",
+     "Quédate a cenar en el barrio"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "little-havana"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "little-havana",
+   "name": {
+    "pt-BR": "Little Havana",
+    "en-US": "Little Havana",
+    "es-ES": "La Pequeña Habana"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Calle Ocho",
+   "categories": [
+    "food",
+    "history",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Café cubano, dominó no parque e salsa na Calle Ocho.",
+    "en-US": "Cuban coffee, dominoes in the park and salsa on Calle Ocho.",
+    "es-ES": "Café cubano, dominó en el parque y salsa en la Calle Ocho."
+   },
+   "about": {
+    "pt-BR": "O bairro cresceu com os exilados cubanos a partir dos anos 1960. No Domino Park os mais velhos jogam a tarde toda, e os bares em volta têm música ao vivo.",
+    "en-US": "The neighborhood grew with Cuban exiles from the 1960s on. At Domino Park the old-timers play all afternoon, and the bars around have live music.",
+    "es-ES": "El barrio creció con los exiliados cubanos desde los años sesenta. En el Domino Park los mayores juegan toda la tarde, y los bares de alrededor tienen música en vivo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Peça um cafecito na janela",
+     "Prove o sanduíche cubano"
+    ],
+    "en-US": [
+     "Order a cafecito from a walk-up window",
+     "Try a Cuban sandwich"
+    ],
+    "es-ES": [
+     "Pide un cafecito en la ventanita",
+     "Prueba el sándwich cubano"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "wynwood"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "everglades",
+   "name": {
+    "pt-BR": "Everglades",
+    "en-US": "Everglades National Park",
+    "es-ES": "Everglades"
+   },
+   "kind": {
+    "pt-BR": "Parque natural",
+    "en-US": "Nature park",
+    "es-ES": "Parque natural"
+   },
+   "neighborhood": "Homestead",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Pântano sem fim, jacarés e aves a uma hora da cidade.",
+    "en-US": "Endless wetland, alligators and birds an hour from the city.",
+    "es-ES": "Un pantano sin fin, caimanes y aves a una hora de la ciudad."
+   },
+   "about": {
+    "pt-BR": "O parque protege a maior área selvagem subtropical dos Estados Unidos. Dá para ver bicho nas trilhas curtas, de bicicleta em Shark Valley ou nos passeios de aerobarco da borda.",
+    "en-US": "The park protects the largest subtropical wilderness in the United States. See wildlife on short trails, by bike at Shark Valley or on airboat tours along the edge.",
+    "es-ES": "El parque protege la mayor zona silvestre subtropical de Estados Unidos. Verás animales en senderos cortos, en bici en Shark Valley o en hidrodeslizadores en los bordes."
+   },
+   "tips": {
+    "pt-BR": [
+     "De dezembro a abril há menos mosquito e mais bicho",
+     "Mantenha distância dos jacarés"
+    ],
+    "en-US": [
+     "December to April means fewer bugs, more wildlife",
+     "Keep your distance from alligators"
+    ],
+    "es-ES": [
+     "De diciembre a abril hay menos mosquitos y más animales",
+     "Mantén distancia de los caimanes"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-e-jardins-vizcaya"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museu-e-jardins-vizcaya",
+   "name": {
+    "pt-BR": "Museu e Jardins Vizcaya",
+    "en-US": "Vizcaya Museum and Gardens",
+    "es-ES": "Museo y Jardines Vizcaya"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Coconut Grove",
+   "categories": [
+    "museums",
+    "history",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Uma villa italiana com jardins à beira da baía.",
+    "en-US": "An Italian-style villa with gardens on the bay.",
+    "es-ES": "Una villa de estilo italiano con jardines junto a la bahía."
+   },
+   "about": {
+    "pt-BR": "O industrial James Deering construiu a casa de inverno nos anos 1910, com móveis trazidos da Europa. Os jardins formais e a barcaça de pedra na água são os mais fotografados.",
+    "en-US": "Industrialist James Deering built this winter home in the 1910s with furnishings brought from Europe. The formal gardens and the stone barge in the water are most photographed.",
+    "es-ES": "El industrial James Deering construyó esta casa de invierno en la década de 1910, con muebles traídos de Europa. Los jardines formales y la barcaza de piedra son lo más fotografiado."
+   },
+   "tips": {
+    "pt-BR": [
+     "Comece pelos jardins, antes do calor",
+     "Confira o dia de fechamento na semana"
+    ],
+    "en-US": [
+     "Start with the gardens, before the heat",
+     "Check the weekly closing day"
+    ],
+    "es-ES": [
+     "Empieza por los jardines, antes del calor",
+     "Mira qué día cierra en la semana"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "wynwood"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

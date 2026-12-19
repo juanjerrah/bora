@@ -14,22 +14,26 @@ import (
 	"bora/services/api/internal/modules/refine"
 	"bora/services/api/internal/modules/reviews"
 	"bora/services/api/internal/modules/rewards"
+	"bora/services/api/internal/platform/authn"
+	"bora/services/api/internal/platform/config"
 	"bora/services/api/internal/platform/module"
 )
 
-// Modules cria todos os módulos, na ordem em que as rotas são registradas.
-func Modules(deps module.Deps) []module.Module {
+// Modules cria todos os módulos, na ordem em que as rotas são registradas, e devolve
+// também quem confere os tokens de acesso.
+func Modules(deps module.Deps, cfg config.Config) ([]module.Module, authn.Verifier) {
+	id := identity.New(deps, cfg.Auth)
 	return []module.Module{
-		identity.New(deps),
-		catalog.New(deps),
+		id,
+		catalog.New(deps, cfg.Catalog),
 		discover.New(deps),
 		itinerary.New(deps),
 		refine.New(deps),
 		reviews.New(deps),
 		rewards.New(deps),
 		media.New(deps),
-		notifications.New(deps),
-	}
+		notifications.New(deps, cfg.SMTP),
+	}, id.Verifier()
 }
 
 // Routes registra as rotas de todos os módulos.

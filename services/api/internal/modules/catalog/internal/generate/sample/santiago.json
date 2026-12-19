@@ -1,0 +1,706 @@
+{
+ "tagline": {
+  "pt-BR": "Andes e vinho",
+  "en-US": "Andes and wine",
+  "es-ES": "Andes y vino"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 13,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 13,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 11,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 8,
+   "temp_max_c": 23,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 6,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 4,
+   "temp_max_c": 15,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 3,
+   "temp_max_c": 15,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio, e neve boa para esqui na cordilheira",
+    "en-US": "Cold, with good ski snow up in the mountains",
+    "es-ES": "Frío, y buena nieve para esquiar en la cordillera"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 4,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio, e neve boa para esqui na cordilheira",
+    "en-US": "Cold, with good ski snow up in the mountains",
+    "es-ES": "Frío, y buena nieve para esquiar en la cordillera"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 6,
+   "temp_max_c": 19,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 8,
+   "temp_max_c": 22,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 10,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 12,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Cerro San Cristóbal",
+   "wikipedia_title": "San Cristóbal Hill"
+  },
+  {
+   "name": "Cerro Santa Lucía",
+   "wikipedia_title": "Santa Lucía Hill"
+  },
+  {
+   "name": "Museu Chileno de Arte Pré-Colombiana",
+   "wikipedia_title": "Museo Chileno de Arte Precolombino"
+  },
+  {
+   "name": "Sky Costanera",
+   "wikipedia_title": "Gran Torre Santiago"
+  },
+  {
+   "name": "Valparaíso",
+   "wikipedia_title": "Valparaíso"
+  }
+ ],
+ "details": [
+  {
+   "slug": "cerro-san-cristobal",
+   "name": {
+    "pt-BR": "Cerro San Cristóbal",
+    "en-US": "San Cristóbal Hill",
+    "es-ES": "Cerro San Cristóbal"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Bellavista",
+   "categories": [
+    "viewpoints",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Funicular até o alto, com a cidade e os Andes atrás.",
+    "en-US": "A funicular to the top, with the city and the Andes behind.",
+    "es-ES": "Funicular hasta la cima, con la ciudad y los Andes detrás."
+   },
+   "about": {
+    "pt-BR": "O morro é parte do Parque Metropolitano e tem no topo uma estátua da Virgem Maria. Dá para subir de funicular e descer de teleférico, ou fazer tudo a pé ou de bicicleta.",
+    "en-US": "The hill is part of the Metropolitan Park and has a statue of the Virgin Mary on top. Ride the funicular up and the cable car down, or do it all on foot or by bike.",
+    "es-ES": "El cerro es parte del Parque Metropolitano y tiene en la cima una estatua de la Virgen María. Puedes subir en funicular y bajar en teleférico, o hacerlo todo a pie o en bici."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá depois da chuva: o ar fica mais limpo",
+     "Prove o mote con huesillo lá em cima"
+    ],
+    "en-US": [
+     "Go after rain, when the air is clearer",
+     "Try a mote con huesillo at the top"
+    ],
+    "es-ES": [
+     "Ve después de la lluvia: el aire está más limpio",
+     "Prueba el mote con huesillo arriba"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cerro-santa-lucia"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "cerro-santa-lucia",
+   "name": {
+    "pt-BR": "Cerro Santa Lucía",
+    "en-US": "Santa Lucía Hill",
+    "es-ES": "Cerro Santa Lucía"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Um morro de jardins, escadarias e mirante no meio do centro.",
+    "en-US": "A hill of gardens, stairways and a lookout in the middle of downtown.",
+    "es-ES": "Un cerro de jardines, escalinatas y mirador en medio del centro."
+   },
+   "about": {
+    "pt-BR": "Foi aqui que Pedro de Valdivia fundou a cidade, em 1541. Hoje é um parque pequeno, com fontes e terraços, bom para uma pausa entre museus.",
+    "en-US": "This is where Pedro de Valdivia founded the city in 1541. Today it's a small park with fountains and terraces, good for a break between museums.",
+    "es-ES": "Aquí fundó Pedro de Valdivia la ciudad en 1541. Hoy es un parque pequeño, con fuentes y terrazas, bueno para una pausa entre museos."
+   },
+   "tips": {
+    "pt-BR": [
+     "O último trecho é de escada estreita",
+     "Depois, almoce no bairro Lastarria"
+    ],
+    "en-US": [
+     "The last stretch is a narrow stairway",
+     "Have lunch in nearby Lastarria afterwards"
+    ],
+    "es-ES": [
+     "El último tramo es una escalera estrecha",
+     "Después, almuerza en el barrio Lastarria"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cerro-san-cristobal"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museu-chileno-de-arte-pre-colombiana",
+   "name": {
+    "pt-BR": "Museu Chileno de Arte Pré-Colombiana",
+    "en-US": "Chilean Museum of Pre-Columbian Art",
+    "es-ES": "Museo Chileno de Arte Precolombino"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Cerâmicas, tecidos e múmias de povos de toda a América antiga.",
+    "en-US": "Ceramics, textiles and mummies from across the ancient Americas.",
+    "es-ES": "Cerámicas, textiles y momias de pueblos de toda la América antigua."
+   },
+   "about": {
+    "pt-BR": "O museu fica num prédio colonial a um quarteirão da Plaza de Armas. A coleção passa por México, Andes e Chile, com peças da cultura chinchorro, que fazia múmias antes do Egito.",
+    "en-US": "The museum is in a colonial building a block from Plaza de Armas. It covers Mexico, the Andes and Chile, including the Chinchorro, who made mummies before Egypt did.",
+    "es-ES": "El museo está en un edificio colonial a una cuadra de la Plaza de Armas. Recorre México, los Andes y Chile, con piezas de la cultura chinchorro, que hacía momias antes que Egipto."
+   },
+   "tips": {
+    "pt-BR": [
+     "Comece pela sala do Chile, no subsolo",
+     "Junte com a Plaza de Armas e La Moneda"
+    ],
+    "en-US": [
+     "Start with the Chile room downstairs",
+     "Pair it with Plaza de Armas and La Moneda"
+    ],
+    "es-ES": [
+     "Empieza por la sala de Chile, en el subsuelo",
+     "Combínalo con la Plaza de Armas y La Moneda"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cerro-santa-lucia"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "sky-costanera",
+   "name": {
+    "pt-BR": "Sky Costanera",
+    "en-US": "Sky Costanera",
+    "es-ES": "Sky Costanera"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Providencia",
+   "categories": [
+    "viewpoints",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Mirante de 360 graus no topo do prédio mais alto do Chile.",
+    "en-US": "A 360-degree deck atop Chile's tallest building.",
+    "es-ES": "Mirador de 360 grados en lo alto del edificio más alto de Chile."
+   },
+   "about": {
+    "pt-BR": "A torre tem cerca de 300 metros e fica em cima de um shopping. Do alto, a cordilheira parece logo ali, e o fim de tarde pinta a neve de rosa no inverno.",
+    "en-US": "The tower is about 300 meters tall and sits on top of a mall. From up there the mountains look close, and winter sunsets turn the snow pink.",
+    "es-ES": "La torre mide unos 300 metros y está sobre un centro comercial. Desde arriba la cordillera parece muy cerca, y en invierno el atardecer tiñe la nieve de rosa."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba uma hora antes do pôr do sol",
+     "Evite dias de muita poluição no ar"
+    ],
+    "en-US": [
+     "Go up an hour before sunset",
+     "Skip days with heavy smog"
+    ],
+    "es-ES": [
+     "Sube una hora antes del atardecer",
+     "Evita los días con mucho esmog"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "cerro-san-cristobal"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "valparaiso",
+   "name": {
+    "pt-BR": "Valparaíso",
+    "en-US": "Valparaíso",
+    "es-ES": "Valparaíso"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Valparaíso",
+   "categories": [
+    "street_art",
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Porto de morros coloridos, murais e elevadores centenários.",
+    "en-US": "A port of colorful hills, murals and century-old funiculars.",
+    "es-ES": "Puerto de cerros de colores, murales y ascensores centenarios."
+   },
+   "about": {
+    "pt-BR": "A cidade portuária é Patrimônio Mundial da Unesco. O melhor é se perder nos cerros Alegre e Concepción, subir de ascensor e, se der, visitar a casa de Pablo Neruda, La Sebastiana.",
+    "en-US": "The port city is a UNESCO World Heritage Site. Get lost on the Alegre and Concepción hills, ride an old funicular and, if you can, visit La Sebastiana, Pablo Neruda's house.",
+    "es-ES": "La ciudad portuaria es Patrimonio Mundial de la Unesco. Lo mejor es perderse por los cerros Alegre y Concepción, subir en ascensor y, si puedes, visitar La Sebastiana, la casa de Pablo Neruda."
+   },
+   "tips": {
+    "pt-BR": [
+     "Cuide do celular no centro e no porto",
+     "Viña del Mar fica ao lado, dá para juntar"
+    ],
+    "en-US": [
+     "Watch your phone downtown and by the port",
+     "Viña del Mar is next door and easy to add"
+    ],
+    "es-ES": [
+     "Cuida el celular en el centro y el puerto",
+     "Viña del Mar está al lado y se puede sumar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 540,
+   "duration_max_minutes": 660,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "sky-costanera"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

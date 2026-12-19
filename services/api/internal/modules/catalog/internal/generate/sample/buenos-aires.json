@@ -1,0 +1,706 @@
+{
+ "tagline": {
+  "pt-BR": "Tango e cafés",
+  "en-US": "Tango and cafés",
+  "es-ES": "Tango y cafés"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 20,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 19,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 14,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 11,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 8,
+   "temp_max_c": 16,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 7,
+   "temp_max_c": 15,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 9,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 10,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 13,
+   "temp_max_c": 22,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 16,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 18,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Caminito",
+   "wikipedia_title": "Caminito"
+  },
+  {
+   "name": "Cemitério da Recoleta",
+   "wikipedia_title": "Recoleta Cemetery"
+  },
+  {
+   "name": "Teatro Colón",
+   "wikipedia_title": "Teatro Colón"
+  },
+  {
+   "name": "San Telmo",
+   "wikipedia_title": "San Telmo, Buenos Aires"
+  },
+  {
+   "name": "Palermo",
+   "wikipedia_title": "Palermo, Buenos Aires"
+  }
+ ],
+ "details": [
+  {
+   "slug": "caminito",
+   "name": {
+    "pt-BR": "Caminito",
+    "en-US": "Caminito",
+    "es-ES": "Caminito"
+   },
+   "kind": {
+    "pt-BR": "Rua",
+    "en-US": "Street",
+    "es-ES": "Calle"
+   },
+   "neighborhood": "La Boca",
+   "categories": [
+    "street_art",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A rua de casas coloridas e tango na calçada, no bairro de La Boca.",
+    "en-US": "The street of colorful houses and sidewalk tango in La Boca.",
+    "es-ES": "La calle de casas de colores y tango en la vereda, en La Boca."
+   },
+   "about": {
+    "pt-BR": "O pintor Benito Quinquela Martín ajudou a transformar um trecho de trilho abandonado em rua-museu. As casas de chapa pintada lembram os cortiços dos imigrantes do porto.",
+    "en-US": "Painter Benito Quinquela Martín helped turn an abandoned stretch of railway into a street museum. The painted metal houses recall the tenements of the port's immigrants.",
+    "es-ES": "El pintor Benito Quinquela Martín ayudó a convertir un tramo de vía abandonada en calle museo. Las casas de chapa pintada recuerdan los conventillos de los inmigrantes del puerto."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de dia e fique nas ruas turísticas",
+     "Combine com o estádio La Bombonera, ali perto"
+    ],
+    "en-US": [
+     "Go in daylight and stay on the tourist streets",
+     "Pair it with the nearby La Bombonera stadium"
+    ],
+    "es-ES": [
+     "Ve de día y quédate en las calles turísticas",
+     "Combínalo con La Bombonera, muy cerca"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "san-telmo"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "cemiterio-da-recoleta",
+   "name": {
+    "pt-BR": "Cemitério da Recoleta",
+    "en-US": "Recoleta Cemetery",
+    "es-ES": "Cementerio de la Recoleta"
+   },
+   "kind": {
+    "pt-BR": "Cemitério",
+    "en-US": "Cemetery",
+    "es-ES": "Cementerio"
+   },
+   "neighborhood": "Recoleta",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Ruas de mausoléus, anjos de mármore e o túmulo de Evita.",
+    "en-US": "Streets of mausoleums, marble angels and Evita's tomb.",
+    "es-ES": "Calles de mausoleos, ángeles de mármol y la tumba de Evita."
+   },
+   "about": {
+    "pt-BR": "Parece uma pequena cidade de pedra, com mausoléus lado a lado. Ali estão presidentes, escritores e Eva Perón, cujo túmulo é discreto e sempre tem flores.",
+    "en-US": "It feels like a small stone city, with mausoleums side by side. Presidents and writers rest here, along with Eva Perón, whose modest tomb always has flowers.",
+    "es-ES": "Parece una pequeña ciudad de piedra, con mausoleos uno junto a otro. Aquí descansan presidentes, escritores y Eva Perón, cuya tumba es discreta y siempre tiene flores."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pegue um mapa: as ruas confundem",
+     "Nos fins de semana há feira na praça ao lado"
+    ],
+    "en-US": [
+     "Grab a map: the lanes are confusing",
+     "There's a weekend market in the square next door"
+    ],
+    "es-ES": [
+     "Consigue un mapa: las calles confunden",
+     "Los fines de semana hay feria en la plaza de al lado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "teatro-colon"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "teatro-colon",
+   "name": {
+    "pt-BR": "Teatro Colón",
+    "en-US": "Teatro Colón",
+    "es-ES": "Teatro Colón"
+   },
+   "kind": {
+    "pt-BR": "Teatro",
+    "en-US": "Theater",
+    "es-ES": "Teatro"
+   },
+   "neighborhood": "San Nicolás",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Uma das grandes casas de ópera do mundo, em visita guiada ou espetáculo.",
+    "en-US": "One of the world's great opera houses, on a tour or for a show.",
+    "es-ES": "Una de las grandes óperas del mundo, en visita guiada o función."
+   },
+   "about": {
+    "pt-BR": "O prédio atual abriu em 1908 e é famoso pela acústica. A visita passa pelos salões e pela sala principal; à noite, há ópera, balé e concertos.",
+    "en-US": "The current building opened in 1908 and is famous for its acoustics. Tours cover the halls and main auditorium; at night there's opera, ballet and concerts.",
+    "es-ES": "El edificio actual abrió en 1908 y es famoso por su acústica. La visita recorre los salones y la sala principal; de noche hay ópera, ballet y conciertos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve a visita guiada antes",
+     "Para espetáculos, veja também os lugares mais altos"
+    ],
+    "en-US": [
+     "Book the guided tour ahead",
+     "For shows, check the upper-level seats too"
+    ],
+    "es-ES": [
+     "Reserva la visita guiada antes",
+     "Para funciones, mira también las localidades altas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "cemiterio-da-recoleta"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "san-telmo",
+   "name": {
+    "pt-BR": "San Telmo",
+    "en-US": "San Telmo",
+    "es-ES": "San Telmo"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "San Telmo",
+   "categories": [
+    "history",
+    "shopping",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Paralelepípedo, antiquários e a feira de domingo.",
+    "en-US": "Cobblestones, antique shops and the Sunday fair.",
+    "es-ES": "Adoquines, anticuarios y la feria del domingo."
+   },
+   "about": {
+    "pt-BR": "É um dos bairros mais antigos da cidade, com casarões, bares e tango. Aos domingos, a feira ocupa a rua Defensa; nos outros dias, o mercado coberto segura o almoço.",
+    "en-US": "One of the city's oldest neighborhoods has grand old houses, bars and tango. On Sundays the fair fills Defensa street; other days, the covered market takes care of lunch.",
+    "es-ES": "Es uno de los barrios más antiguos, con casonas, bares y tango. Los domingos la feria ocupa la calle Defensa; los demás días, el mercado cubierto resuelve el almuerzo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Prefira o domingo, se quiser ver a feira",
+     "Almoce no Mercado de San Telmo"
+    ],
+    "en-US": [
+     "Come on Sunday for the fair",
+     "Have lunch at Mercado de San Telmo"
+    ],
+    "es-ES": [
+     "Ve el domingo si quieres la feria",
+     "Almuerza en el Mercado de San Telmo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "caminito"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "palermo",
+   "name": {
+    "pt-BR": "Palermo",
+    "en-US": "Palermo",
+    "es-ES": "Palermo"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Palermo",
+   "categories": [
+    "food",
+    "nightlife",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Parques e lagos de dia, restaurantes e bares à noite.",
+    "en-US": "Parks and lakes by day, restaurants and bars by night.",
+    "es-ES": "Parques y lagos de día, restaurantes y bares de noche."
+   },
+   "about": {
+    "pt-BR": "O maior bairro da cidade reúne os Bosques de Palermo, o Rosedal e o museu Malba. Em Palermo Soho e Hollywood estão lojas pequenas, murais e boa parte dos restaurantes.",
+    "en-US": "The city's largest neighborhood has the Palermo woods, the rose garden and the Malba museum. Palermo Soho and Hollywood bring small shops, murals and many of the restaurants.",
+    "es-ES": "El barrio más grande de la ciudad reúne los Bosques de Palermo, el Rosedal y el museo Malba. En Palermo Soho y Hollywood hay tiendas pequeñas, murales y muchos restaurantes."
+   },
+   "tips": {
+    "pt-BR": [
+     "Comece pelos parques e termine nos bares",
+     "Para jantar cedo, é mais fácil achar mesa"
+    ],
+    "en-US": [
+     "Start in the parks and end in the bars",
+     "Eat early for an easier table"
+    ],
+    "es-ES": [
+     "Empieza en los parques y termina en los bares",
+     "Si cenas temprano, es más fácil hallar mesa"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "san-telmo"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

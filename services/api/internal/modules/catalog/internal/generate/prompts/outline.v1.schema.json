@@ -1,0 +1,105 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "tagline",
+    "climate",
+    "places"
+  ],
+  "properties": {
+    "tagline": {
+      "$ref": "#/$defs/text"
+    },
+    "climate": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "month",
+          "temp_min_c",
+          "temp_max_c",
+          "rain",
+          "text"
+        ],
+        "properties": {
+          "month": {
+            "type": "integer",
+            "enum": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          "temp_min_c": {
+            "type": "integer"
+          },
+          "temp_max_c": {
+            "type": "integer"
+          },
+          "rain": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          },
+          "text": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      }
+    },
+    "places": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "wikipedia_title"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "wikipedia_title": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pt-BR",
+        "en-US",
+        "es-ES"
+      ],
+      "properties": {
+        "pt-BR": {
+          "type": "string"
+        },
+        "en-US": {
+          "type": "string"
+        },
+        "es-ES": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Ceviche e Pacífico",
+  "en-US": "Ceviche and the Pacific",
+  "es-ES": "Ceviche y Pacífico"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 20,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 18,
+   "temp_max_c": 24,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 17,
+   "temp_max_c": 21,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 16,
+   "temp_max_c": 19,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Céu cinza e garoa fina; leve um casaco leve",
+    "en-US": "Gray skies and light drizzle; bring a light jacket",
+    "es-ES": "Cielo gris y garúa; lleva una chaqueta ligera"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 15,
+   "temp_max_c": 18,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Céu cinza e garoa fina; leve um casaco leve",
+    "en-US": "Gray skies and light drizzle; bring a light jacket",
+    "es-ES": "Cielo gris y garúa; lleva una chaqueta ligera"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 15,
+   "temp_max_c": 18,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Céu cinza e garoa fina; leve um casaco leve",
+    "en-US": "Gray skies and light drizzle; bring a light jacket",
+    "es-ES": "Cielo gris y garúa; lleva una chaqueta ligera"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 15,
+   "temp_max_c": 19,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Céu cinza e garoa fina; leve um casaco leve",
+    "en-US": "Gray skies and light drizzle; bring a light jacket",
+    "es-ES": "Cielo gris y garúa; lleva una chaqueta ligera"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 16,
+   "temp_max_c": 20,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 17,
+   "temp_max_c": 22,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 19,
+   "temp_max_c": 24,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Museu Larco",
+   "wikipedia_title": "Larco Museum"
+  },
+  {
+   "name": "Miraflores",
+   "wikipedia_title": "Miraflores District, Lima"
+  },
+  {
+   "name": "Barranco",
+   "wikipedia_title": "Barranco District"
+  },
+  {
+   "name": "Huaca Pucllana",
+   "wikipedia_title": "Huaca Pucllana"
+  },
+  {
+   "name": "Centro histórico de Lima",
+   "wikipedia_title": "Plaza Mayor, Lima"
+  }
+ ],
+ "details": [
+  {
+   "slug": "museu-larco",
+   "name": {
+    "pt-BR": "Museu Larco",
+    "en-US": "Larco Museum",
+    "es-ES": "Museo Larco"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Pueblo Libre",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Ouro, cerâmicas e um depósito aberto com milhares de vasos.",
+    "en-US": "Gold, ceramics and an open storeroom with thousands of vessels.",
+    "es-ES": "Oro, cerámica y un depósito abierto con miles de vasijas."
+   },
+   "about": {
+    "pt-BR": "O museu fica num casarão do século 18 cheio de flores e cobre cinco mil anos de Peru antigo. A coleção de cerâmica erótica é famosa, e o restaurante do jardim vale ficar.",
+    "en-US": "Set in a flower-filled 18th-century mansion, it covers five thousand years of ancient Peru. The erotic pottery is famous, and the garden restaurant is worth staying for.",
+    "es-ES": "Está en una casona del siglo XVIII llena de flores y recorre cinco mil años del Perú antiguo. La cerámica erótica es famosa, y el restaurante del jardín merece quedarse."
+   },
+   "tips": {
+    "pt-BR": [
+     "Não pule o depósito visitável",
+     "Vá de táxi ou aplicativo"
+    ],
+    "en-US": [
+     "Don't skip the open storeroom",
+     "Take a taxi or ride app"
+    ],
+    "es-ES": [
+     "No te saltes el depósito visitable",
+     "Ve en taxi o aplicación"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "barranco"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "miraflores",
+   "name": {
+    "pt-BR": "Miraflores",
+    "en-US": "Miraflores",
+    "es-ES": "Miraflores"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Miraflores",
+   "categories": [
+    "viewpoints",
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Parques no alto da falésia, com parapentes sobre o Pacífico.",
+    "en-US": "Clifftop parks, with paragliders over the Pacific.",
+    "es-ES": "Parques en lo alto del acantilado, con parapentes sobre el Pacífico."
+   },
+   "about": {
+    "pt-BR": "O Malecón liga parques à beira do precipício, do Faro ao Parque do Amor. É o bairro mais fácil para caminhar, comer ceviche e ver o sol cair no mar.",
+    "en-US": "The Malecón links parks along the cliff edge, from the lighthouse to Parque del Amor. It's the easiest area for walking, eating ceviche and watching the sun set.",
+    "es-ES": "El Malecón une parques al borde del acantilado, del Faro al Parque del Amor. Es el barrio más fácil para caminar, comer ceviche y ver caer el sol en el mar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Caminhe ou pedale pelo Malecón inteiro",
+     "Coma ceviche no almoço, como os limenhos"
+    ],
+    "en-US": [
+     "Walk or bike the whole Malecón",
+     "Eat ceviche at lunch, as locals do"
+    ],
+    "es-ES": [
+     "Camina o pedalea todo el Malecón",
+     "Come ceviche en el almuerzo, como los limeños"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "barranco"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "barranco",
+   "name": {
+    "pt-BR": "Barranco",
+    "en-US": "Barranco",
+    "es-ES": "Barranco"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Barranco",
+   "categories": [
+    "street_art",
+    "nightlife",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Casarões, murais e bares no bairro boêmio da cidade.",
+    "en-US": "Old mansions, murals and bars in the city's bohemian quarter.",
+    "es-ES": "Casonas, murales y bares en el barrio bohemio de la ciudad."
+   },
+   "about": {
+    "pt-BR": "Era o balneário da elite e virou reduto de artistas e músicos. A Ponte dos Suspiros e a descida até o mar são o miolo do passeio, com galerias e cafés em volta.",
+    "en-US": "Once the elite's seaside resort, it became home to artists and musicians. The Bridge of Sighs and the path down to the sea are its core, with galleries and cafés around.",
+    "es-ES": "Era el balneario de la élite y se volvió refugio de artistas y músicos. El Puente de los Suspiros y la bajada al mar son el corazón del paseo, con galerías y cafés alrededor."
+   },
+   "tips": {
+    "pt-BR": [
+     "Cruze a ponte sem respirar e faça um pedido",
+     "Vá à tarde e fique para a noite"
+    ],
+    "en-US": [
+     "Hold your breath across the bridge and make a wish",
+     "Come in the afternoon and stay for the night"
+    ],
+    "es-ES": [
+     "Cruza el puente sin respirar y pide un deseo",
+     "Ve por la tarde y quédate a la noche"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "miraflores"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "huaca-pucllana",
+   "name": {
+    "pt-BR": "Huaca Pucllana",
+    "en-US": "Huaca Pucllana",
+    "es-ES": "Huaca Pucllana"
+   },
+   "kind": {
+    "pt-BR": "Sítio arqueológico",
+    "en-US": "Archaeological site",
+    "es-ES": "Sitio arqueológico"
+   },
+   "neighborhood": "Miraflores",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Uma pirâmide de tijolos de barro no meio dos prédios de Miraflores.",
+    "en-US": "A mud-brick pyramid among the apartment blocks of Miraflores.",
+    "es-ES": "Una pirámide de adobe entre los edificios de Miraflores."
+   },
+   "about": {
+    "pt-BR": "Foi centro cerimonial da cultura Lima, muito antes dos incas. Os tijolos ficam em pé como livros na estante, o que ajuda a absorver tremores; a visita é guiada.",
+    "en-US": "It was a ceremonial center of the Lima culture, long before the Incas. The bricks stand like books on a shelf, which helps absorb tremors; visits are guided.",
+    "es-ES": "Fue centro ceremonial de la cultura Lima, mucho antes de los incas. Los adobes están de pie como libros en un estante, lo que ayuda a absorber temblores; la visita es guiada."
+   },
+   "tips": {
+    "pt-BR": [
+     "Veja os dias de visita noturna",
+     "Leve chapéu: não há sombra"
+    ],
+    "en-US": [
+     "Check which days have night tours",
+     "Bring a hat: there's no shade"
+    ],
+    "es-ES": [
+     "Mira qué días hay visita nocturna",
+     "Lleva sombrero: no hay sombra"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "museu-larco"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "centro-historico-de-lima",
+   "name": {
+    "pt-BR": "Centro histórico de Lima",
+    "en-US": "Historic center of Lima",
+    "es-ES": "Centro histórico de Lima"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Cercado de Lima",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A Plaza Mayor, varandas de madeira e catacumbas.",
+    "en-US": "The Plaza Mayor, wooden balconies and catacombs.",
+    "es-ES": "La Plaza Mayor, balcones de madera y catacumbas."
+   },
+   "about": {
+    "pt-BR": "Pizarro fundou a cidade aqui em 1535, e o centro é Patrimônio Mundial da Unesco. Em volta da praça estão a catedral e o palácio do governo; perto dali, o convento de São Francisco guarda as catacumbas.",
+    "en-US": "Pizarro founded the city here in 1535, and the center is a UNESCO World Heritage Site. The cathedral and government palace face the square; nearby, the San Francisco convent has catacombs.",
+    "es-ES": "Pizarro fundó la ciudad aquí en 1535, y el centro es Patrimonio Mundial de la Unesco. En la plaza están la catedral y el palacio de gobierno; cerca, el convento de San Francisco guarda las catacumbas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de manhã e cuide dos pertences",
+     "Inclua as catacumbas de São Francisco"
+    ],
+    "en-US": [
+     "Go in the morning and watch your belongings",
+     "Include the San Francisco catacombs"
+    ],
+    "es-ES": [
+     "Ve por la mañana y cuida tus cosas",
+     "Incluye las catacumbas de San Francisco"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-larco"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

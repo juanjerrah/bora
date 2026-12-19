@@ -12,7 +12,7 @@ linters:
     - sqlclosecheck
   settings:
     misspell:
-      ignore-rules: [criacao, conexao, descricao]
+      ignore-rules: [autor, comando, conexao, criacao, descricao, eles, validade]
 formatters:
   enable:
     - gofmt

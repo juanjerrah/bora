@@ -1,0 +1,706 @@
+{
+ "tagline": {
+  "pt-BR": "Neblina e colinas",
+  "en-US": "Fog and hills",
+  "es-ES": "Niebla y colinas"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 8,
+   "temp_max_c": 14,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 9,
+   "temp_max_c": 16,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 9,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 10,
+   "temp_max_c": 18,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 11,
+   "temp_max_c": 19,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 12,
+   "temp_max_c": 20,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Verão de neblina e vento; leve um casaco",
+    "en-US": "Foggy, windy summer; bring a jacket",
+    "es-ES": "Verano de niebla y viento; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 13,
+   "temp_max_c": 20,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Verão de neblina e vento; leve um casaco",
+    "en-US": "Foggy, windy summer; bring a jacket",
+    "es-ES": "Verano de niebla y viento; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 13,
+   "temp_max_c": 21,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Verão de neblina e vento; leve um casaco",
+    "en-US": "Foggy, windy summer; bring a jacket",
+    "es-ES": "Verano de niebla y viento; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 13,
+   "temp_max_c": 22,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 12,
+   "temp_max_c": 21,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 10,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 8,
+   "temp_max_c": 14,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Ponte Golden Gate",
+   "wikipedia_title": "Golden Gate Bridge"
+  },
+  {
+   "name": "Ilha de Alcatraz",
+   "wikipedia_title": "Alcatraz Island"
+  },
+  {
+   "name": "Golden Gate Park",
+   "wikipedia_title": "Golden Gate Park"
+  },
+  {
+   "name": "Fisherman's Wharf",
+   "wikipedia_title": "Fisherman's Wharf, San Francisco"
+  },
+  {
+   "name": "Mission District",
+   "wikipedia_title": "Mission District, San Francisco"
+  }
+ ],
+ "details": [
+  {
+   "slug": "ponte-golden-gate",
+   "name": {
+    "pt-BR": "Ponte Golden Gate",
+    "en-US": "Golden Gate Bridge",
+    "es-ES": "Puente Golden Gate"
+   },
+   "kind": {
+    "pt-BR": "Ponte",
+    "en-US": "Bridge",
+    "es-ES": "Puente"
+   },
+   "neighborhood": "Presidio",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A ponte laranja que some e aparece na neblina.",
+    "en-US": "The orange bridge that comes and goes in the fog.",
+    "es-ES": "El puente naranja que aparece y desaparece en la niebla."
+   },
+   "about": {
+    "pt-BR": "Inaugurada em 1937, foi por anos a ponte pênsil mais longa do mundo. Dá para atravessar a pé ou de bicicleta até Sausalito e voltar de balsa.",
+    "en-US": "Opened in 1937, it was for years the world's longest suspension bridge. Cross on foot, or bike to Sausalito and return by ferry.",
+    "es-ES": "Inaugurado en 1937, fue durante años el puente colgante más largo del mundo. Crúzalo a pie o en bici hasta Sausalito y vuelve en ferry."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve casaco, mesmo no verão",
+     "A vista do alto é em Battery Spencer"
+    ],
+    "en-US": [
+     "Bring a jacket, even in summer",
+     "For the view from above, go to Battery Spencer"
+    ],
+    "es-ES": [
+     "Lleva chaqueta, incluso en verano",
+     "La vista desde arriba está en Battery Spencer"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ver a cidade acesa, mas a paisagem some",
+      "en-US": "You'll see the city lights, but not the landscape",
+      "es-ES": "Se ve la ciudad iluminada, pero no el paisaje"
+     }
+    }
+   },
+   "alternatives": [
+    "golden-gate-park"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "ilha-de-alcatraz",
+   "name": {
+    "pt-BR": "Ilha de Alcatraz",
+    "en-US": "Alcatraz Island",
+    "es-ES": "Isla de Alcatraz"
+   },
+   "kind": {
+    "pt-BR": "Ilha",
+    "en-US": "Island",
+    "es-ES": "Isla"
+   },
+   "neighborhood": "Baía de São Francisco",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "A prisão de Al Capone, com áudio contado por ex-detentos e guardas.",
+    "en-US": "Al Capone's prison, with audio by former inmates and guards.",
+    "es-ES": "La prisión de Al Capone, con audio de exreclusos y guardias."
+   },
+   "about": {
+    "pt-BR": "Foi penitenciária federal de 1934 a 1963 e depois ocupada por ativistas indígenas. O barco sai do píer 33, e o audioguia nas celas é o que faz a visita.",
+    "en-US": "It was a federal penitentiary from 1934 to 1963, later occupied by Native American activists. Boats leave from Pier 33, and the cellhouse audio tour makes the visit.",
+    "es-ES": "Fue penitenciaría federal de 1934 a 1963 y luego la ocuparon activistas indígenas. El barco sale del muelle 33, y la audioguía en las celdas hace la visita."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve semanas antes: esgota",
+     "A visita noturna é mais vazia e sombria"
+    ],
+    "en-US": [
+     "Book weeks ahead: it sells out",
+     "The night tour is quieter and eerier"
+    ],
+    "es-ES": [
+     "Reserva semanas antes: se agota",
+     "La visita nocturna es más tranquila y sombría"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 210,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "ponte-golden-gate"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "golden-gate-park",
+   "name": {
+    "pt-BR": "Golden Gate Park",
+    "en-US": "Golden Gate Park",
+    "es-ES": "Golden Gate Park"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Richmond e Sunset",
+   "categories": [
+    "nature",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Jardim japonês, museus e até bisões, do bairro ao mar.",
+    "en-US": "A Japanese garden, museums and even bison, from the city to the sea.",
+    "es-ES": "Jardín japonés, museos y hasta bisontes, del barrio al mar."
+   },
+   "about": {
+    "pt-BR": "É maior que o Central Park e vai até o oceano. Reúne o de Young, a Academia de Ciências e o Japanese Tea Garden, então escolha um museu e deixe o resto para caminhar.",
+    "en-US": "Larger than Central Park, it runs all the way to the ocean. It has the de Young, the Academy of Sciences and the Japanese Tea Garden, so pick one museum and walk the rest.",
+    "es-ES": "Es más grande que el Central Park y llega hasta el océano. Reúne el de Young, la Academia de Ciencias y el Japanese Tea Garden: elige un museo y camina el resto."
+   },
+   "tips": {
+    "pt-BR": [
+     "Alugue bicicleta: o parque é comprido",
+     "Parte das vias é só para pedestres e ciclistas"
+    ],
+    "en-US": [
+     "Rent a bike: the park is long",
+     "Some roads are closed to cars"
+    ],
+    "es-ES": [
+     "Alquila una bici: el parque es largo",
+     "Algunas vías son solo para peatones y ciclistas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 300,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "ponte-golden-gate"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "fisherman-s-wharf",
+   "name": {
+    "pt-BR": "Fisherman's Wharf",
+    "en-US": "Fisherman's Wharf",
+    "es-ES": "Fisherman's Wharf"
+   },
+   "kind": {
+    "pt-BR": "Passeio a pé",
+    "en-US": "Walk",
+    "es-ES": "Paseo a pie"
+   },
+   "neighborhood": "Fisherman's Wharf",
+   "categories": [
+    "food",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Leões-marinhos no píer 39 e sopa de mariscos no pão.",
+    "en-US": "Sea lions at Pier 39 and clam chowder in a bread bowl.",
+    "es-ES": "Leones marinos en el muelle 39 y sopa de almejas en pan."
+   },
+   "about": {
+    "pt-BR": "A área do porto é bem turística, mas os leões-marinhos apareceram por conta própria em 1989 e ficaram. Dali saem barcos pela baía e o bondinho que sobe as colinas.",
+    "en-US": "The waterfront is very touristy, but the sea lions showed up on their own in 1989 and stayed. Bay cruises and the cable car up the hills leave from here.",
+    "es-ES": "La zona del puerto es muy turística, pero los leones marinos llegaron solos en 1989 y se quedaron. De ahí salen barcos por la bahía y el tranvía que sube las colinas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pegue o bondinho fora do horário de pico",
+     "Para doces, vá à Ghirardelli Square"
+    ],
+    "en-US": [
+     "Ride the cable car outside peak hours",
+     "For sweets, go to Ghirardelli Square"
+    ],
+    "es-ES": [
+     "Toma el tranvía fuera de la hora punta",
+     "Para dulces, ve a Ghirardelli Square"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "ilha-de-alcatraz"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "mission-district",
+   "name": {
+    "pt-BR": "Mission District",
+    "en-US": "Mission District",
+    "es-ES": "Mission District"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Mission",
+   "categories": [
+    "street_art",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Murais, burritos e o gramado do Dolores Park.",
+    "en-US": "Murals, burritos and the lawn at Dolores Park.",
+    "es-ES": "Murales, burritos y el césped de Dolores Park."
+   },
+   "about": {
+    "pt-BR": "O bairro de raiz latina guarda a missão de 1776, a construção mais antiga da cidade. Clarion Alley e Balmy Alley são os becos dos murais, e o sol aparece mais aqui.",
+    "en-US": "The historically Latino neighborhood is home to the mission founded in 1776, with the city's oldest building. Clarion and Balmy Alleys have the murals, and the sun shows up more here.",
+    "es-ES": "El barrio de raíz latina guarda la misión fundada en 1776, con el edificio más antiguo de la ciudad. Clarion Alley y Balmy Alley tienen los murales, y aquí sale más el sol."
+   },
+   "tips": {
+    "pt-BR": [
+     "Coma um burrito e leve ao Dolores Park",
+     "Veja os murais de dia"
+    ],
+    "en-US": [
+     "Take a burrito to Dolores Park",
+     "See the murals in daylight"
+    ],
+    "es-ES": [
+     "Lleva un burrito a Dolores Park",
+     "Mira los murales de día"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "fisherman-s-wharf"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

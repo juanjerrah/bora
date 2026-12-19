@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Ladeiras e fado",
+  "en-US": "Hills and fado",
+  "es-ES": "Cuestas y fado"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 8,
+   "temp_max_c": 15,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 9,
+   "temp_max_c": 16,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 11,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 12,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 14,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 17,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 18,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 19,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 18,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 15,
+   "temp_max_c": 23,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 12,
+   "temp_max_c": 18,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 9,
+   "temp_max_c": 15,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Torre de Belém",
+   "wikipedia_title": "Belém Tower"
+  },
+  {
+   "name": "Mosteiro dos Jerónimos",
+   "wikipedia_title": "Jerónimos Monastery"
+  },
+  {
+   "name": "Castelo de São Jorge",
+   "wikipedia_title": "São Jorge Castle"
+  },
+  {
+   "name": "Alfama",
+   "wikipedia_title": "Alfama"
+  },
+  {
+   "name": "Sintra",
+   "wikipedia_title": "Sintra"
+  }
+ ],
+ "details": [
+  {
+   "slug": "torre-de-belem",
+   "name": {
+    "pt-BR": "Torre de Belém",
+    "en-US": "Belém Tower",
+    "es-ES": "Torre de Belém"
+   },
+   "kind": {
+    "pt-BR": "Torre",
+    "en-US": "Tower",
+    "es-ES": "Torre"
+   },
+   "neighborhood": "Belém",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A fortaleza manuelina à beira do Tejo, de onde saíam as naus.",
+    "en-US": "The Manueline fortress on the Tagus, where the ships set out.",
+    "es-ES": "La fortaleza manuelina junto al Tajo, de donde zarpaban las naves."
+   },
+   "about": {
+    "pt-BR": "Construída no começo do século 16 para defender a entrada do porto, é Patrimônio Mundial da Unesco. Repare nas cordas esculpidas na pedra e no rinoceronte de uma das guaritas.",
+    "en-US": "Built in the early 16th century to defend the harbor entrance, it's a UNESCO World Heritage Site. Look for the carved stone ropes and the rhinoceros on one of the turrets.",
+    "es-ES": "Construida a principios del siglo XVI para defender la entrada del puerto, es Patrimonio Mundial de la Unesco. Fíjate en las cuerdas talladas en piedra y en el rinoceronte de una garita."
+   },
+   "tips": {
+    "pt-BR": [
+     "A vista de fora já vale se a fila for longa",
+     "Emende nos pastéis de Belém"
+    ],
+    "en-US": [
+     "The outside alone is worth it if lines are long",
+     "Follow it with a pastel de Belém"
+    ],
+    "es-ES": [
+     "Por fuera ya merece la pena si hay mucha fila",
+     "Sigue con los pastéis de Belém"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "mosteiro-dos-jeronimos"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "mosteiro-dos-jeronimos",
+   "name": {
+    "pt-BR": "Mosteiro dos Jerónimos",
+    "en-US": "Jerónimos Monastery",
+    "es-ES": "Monasterio de los Jerónimos"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Belém",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O claustro de pedra rendada e o túmulo de Vasco da Gama.",
+    "en-US": "A cloister of lace-like stone and Vasco da Gama's tomb.",
+    "es-ES": "El claustro de piedra calada y la tumba de Vasco da Gama."
+   },
+   "about": {
+    "pt-BR": "O mosteiro começou a ser construído por volta de 1501, pago com a riqueza das navegações. Na igreja estão Vasco da Gama e Camões; o claustro de dois andares é o ponto alto.",
+    "en-US": "Begun around 1501, the monastery was paid for with the riches of the voyages. Vasco da Gama and Camões lie in the church; the two-story cloister is the highlight.",
+    "es-ES": "Empezó a construirse hacia 1501, pagado con la riqueza de las navegaciones. En la iglesia están Vasco da Gama y Camões; el claustro de dos pisos es lo más destacado."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre o ingresso online para o claustro",
+     "Chegue antes da abertura"
+    ],
+    "en-US": [
+     "Buy the cloister ticket online",
+     "Arrive before opening"
+    ],
+    "es-ES": [
+     "Compra en línea la entrada al claustro",
+     "Llega antes de la apertura"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "torre-de-belem"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "castelo-de-sao-jorge",
+   "name": {
+    "pt-BR": "Castelo de São Jorge",
+    "en-US": "São Jorge Castle",
+    "es-ES": "Castillo de San Jorge"
+   },
+   "kind": {
+    "pt-BR": "Castelo",
+    "en-US": "Castle",
+    "es-ES": "Castillo"
+   },
+   "neighborhood": "Castelo",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Muralhas mouras e a melhor vista dos telhados e do Tejo.",
+    "en-US": "Moorish walls and a sweeping view of rooftops and the Tagus.",
+    "es-ES": "Murallas moras y una gran vista de los tejados y el Tajo."
+   },
+   "about": {
+    "pt-BR": "A fortaleza foi tomada dos mouros em 1147 por Afonso Henriques, o primeiro rei de Portugal. Hoje se anda pelas muralhas, entre pinheiros e pavões.",
+    "en-US": "Afonso Henriques, Portugal's first king, took the fortress from the Moors in 1147. Today you walk the ramparts among pines and peacocks.",
+    "es-ES": "Afonso Henriques, primer rey de Portugal, tomó la fortaleza a los moros en 1147. Hoy se camina por las murallas entre pinos y pavos reales."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba de elétrico ou tuk-tuk e desça a pé",
+     "Vá no fim da tarde pela luz"
+    ],
+    "en-US": [
+     "Ride the tram up and walk down",
+     "Go late afternoon for the light"
+    ],
+    "es-ES": [
+     "Sube en tranvía y baja a pie",
+     "Ve al final de la tarde por la luz"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "alfama"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "alfama",
+   "name": {
+    "pt-BR": "Alfama",
+    "en-US": "Alfama",
+    "es-ES": "Alfama"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Alfama",
+   "categories": [
+    "history",
+    "nightlife",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Becos, roupas na janela e fado na hora do jantar.",
+    "en-US": "Narrow alleys, laundry in the windows and fado at dinner.",
+    "es-ES": "Callejones, ropa en las ventanas y fado a la hora de cenar."
+   },
+   "about": {
+    "pt-BR": "O bairro sobreviveu ao terremoto de 1755 e mantém o traçado mouro. Passe pela Sé, pare nos miradouros de Santa Luzia e Portas do Sol e deixe a noite para uma casa de fado.",
+    "en-US": "The quarter survived the 1755 earthquake and keeps its Moorish layout. Pass the cathedral, stop at the Santa Luzia and Portas do Sol viewpoints and save the evening for fado.",
+    "es-ES": "El barrio sobrevivió al terremoto de 1755 y conserva su trazado moro. Pasa por la catedral, para en los miradores de Santa Luzia y Portas do Sol y deja la noche para el fado."
+   },
+   "tips": {
+    "pt-BR": [
+     "Use sapato que não escorregue na calçada",
+     "Às terças e sábados há a Feira da Ladra"
+    ],
+    "en-US": [
+     "Wear shoes that grip on the cobbles",
+     "The Feira da Ladra flea market runs Tuesdays and Saturdays"
+    ],
+    "es-ES": [
+     "Usa calzado que no resbale en el empedrado",
+     "Martes y sábados hay mercadillo, la Feira da Ladra"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "castelo-de-sao-jorge"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "sintra",
+   "name": {
+    "pt-BR": "Sintra",
+    "en-US": "Sintra",
+    "es-ES": "Sintra"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Sintra",
+   "categories": [
+    "history",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Palácios coloridos na serra, a 40 minutos de trem.",
+    "en-US": "Colorful palaces in the hills, 40 minutes away by train.",
+    "es-ES": "Palacios de colores en la sierra, a 40 minutos en tren."
+   },
+   "about": {
+    "pt-BR": "A vila foi refúgio da corte e é Patrimônio Mundial da Unesco. O Palácio da Pena e a Quinta da Regaleira, com seu poço em espiral, já enchem o dia.",
+    "en-US": "The town was a royal retreat and is a UNESCO World Heritage Site. Pena Palace and Quinta da Regaleira, with its spiral well, easily fill the day.",
+    "es-ES": "La villa fue refugio de la corte y es Patrimonio Mundial de la Unesco. El Palacio da Pena y la Quinta da Regaleira, con su pozo en espiral, llenan el día."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve o horário do Palácio da Pena",
+     "Vá de trem: estacionar é difícil"
+    ],
+    "en-US": [
+     "Book your Pena Palace time slot",
+     "Take the train: parking is hard"
+    ],
+    "es-ES": [
+     "Reserva la hora del Palacio da Pena",
+     "Ve en tren: aparcar es difícil"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 420,
+   "duration_max_minutes": 600,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "mosteiro-dos-jeronimos"
+   ],
+   "popularity": 95,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

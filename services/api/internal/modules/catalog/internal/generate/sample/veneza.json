@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Canais e palácios",
+  "en-US": "Canals and palaces",
+  "es-ES": "Canales y palacios"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 0,
+   "temp_max_c": 7,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 1,
+   "temp_max_c": 9,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 5,
+   "temp_max_c": 13,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 9,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 14,
+   "temp_max_c": 22,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 20,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 19,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 16,
+   "temp_max_c": 24,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 11,
+   "temp_max_c": 18,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e chance de acqua alta",
+    "en-US": "Mild to cool, with a chance of high water",
+    "es-ES": "Temperatura suave y posibilidad de acqua alta"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 6,
+   "temp_max_c": 12,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chance de acqua alta",
+    "en-US": "Mild to cool, with a chance of high water",
+    "es-ES": "Temperatura suave y posibilidad de acqua alta"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 1,
+   "temp_max_c": 8,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Basílica de São Marcos",
+   "wikipedia_title": "St Mark's Basilica"
+  },
+  {
+   "name": "Grande Canal",
+   "wikipedia_title": "Grand Canal (Venice)"
+  },
+  {
+   "name": "Palácio Ducal",
+   "wikipedia_title": "Doge's Palace"
+  },
+  {
+   "name": "Ponte de Rialto",
+   "wikipedia_title": "Rialto Bridge"
+  },
+  {
+   "name": "Burano",
+   "wikipedia_title": "Burano"
+  }
+ ],
+ "details": [
+  {
+   "slug": "basilica-de-sao-marcos",
+   "name": {
+    "pt-BR": "Basílica de São Marcos",
+    "en-US": "St Mark's Basilica",
+    "es-ES": "Basílica de San Marcos"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "San Marco",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Mosaicos de ouro e cúpulas bizantinas na praça mais famosa.",
+    "en-US": "Golden mosaics and Byzantine domes on the city's main square.",
+    "es-ES": "Mosaicos de oro y cúpulas bizantinas en la plaza más famosa."
+   },
+   "about": {
+    "pt-BR": "A igreja atual é do século 11 e guarda as relíquias de São Marcos, levadas de Alexandria. Suba ao terraço para ver os cavalos de bronze e a praça do alto.",
+    "en-US": "The present church dates to the 11th century and holds the relics of Saint Mark, taken from Alexandria. Go up to the terrace for the bronze horses and the square below.",
+    "es-ES": "La iglesia actual es del siglo XI y guarda las reliquias de san Marcos, traídas de Alejandría. Sube a la terraza para ver los caballos de bronce y la plaza."
+   },
+   "tips": {
+    "pt-BR": [
+     "Deixe mochila grande no guarda-volumes",
+     "Cubra ombros e joelhos"
+    ],
+    "en-US": [
+     "Leave large bags at the cloakroom",
+     "Cover shoulders and knees"
+    ],
+    "es-ES": [
+     "Deja la mochila grande en la consigna",
+     "Cubre hombros y rodillas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "palacio-ducal"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "grande-canal",
+   "name": {
+    "pt-BR": "Grande Canal",
+    "en-US": "Grand Canal",
+    "es-ES": "Gran Canal"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "Canal Grande",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A avenida de água, com palácios dos dois lados.",
+    "en-US": "The avenue of water, with palaces on both sides.",
+    "es-ES": "La avenida de agua, con palacios a ambos lados."
+   },
+   "about": {
+    "pt-BR": "O canal corta a cidade em forma de S ao longo de quase 4 km. A linha 1 do vaporetto para em quase todo ponto e mostra mais de uma centena de palácios sem pressa.",
+    "en-US": "The canal cuts through the city in an S almost 4 km long. Vaporetto line 1 stops nearly everywhere and shows you well over a hundred palaces at an easy pace.",
+    "es-ES": "El canal cruza la ciudad en forma de S a lo largo de casi 4 km. La línea 1 del vaporetto para casi en todas partes y muestra más de un centenar de palacios sin prisa."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pegue a linha 1 no ponto inicial e sente na frente",
+     "Vá no começo da noite, com as janelas acesas"
+    ],
+    "en-US": [
+     "Board line 1 at the first stop and sit up front",
+     "Go at dusk, when the windows light up"
+    ],
+    "es-ES": [
+     "Sube a la línea 1 en la primera parada y siéntate delante",
+     "Ve al anochecer, con las ventanas encendidas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "ponte-de-rialto"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "palacio-ducal",
+   "name": {
+    "pt-BR": "Palácio Ducal",
+    "en-US": "Doge's Palace",
+    "es-ES": "Palacio Ducal"
+   },
+   "kind": {
+    "pt-BR": "Palácio",
+    "en-US": "Palace",
+    "es-ES": "Palacio"
+   },
+   "neighborhood": "San Marco",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O centro do poder veneziano, com a Ponte dos Suspiros.",
+    "en-US": "The seat of Venetian power, with the Bridge of Sighs.",
+    "es-ES": "El centro del poder veneciano, con el Puente de los Suspiros."
+   },
+   "about": {
+    "pt-BR": "Daqui os doges governaram a república por séculos. A visita vai dos salões pintados por Tintoretto e Veronese até as celas, cruzando a Ponte dos Suspiros por dentro.",
+    "en-US": "From here the doges ruled the republic for centuries. Visits go from halls painted by Tintoretto and Veronese to the prison cells, crossing the Bridge of Sighs from inside.",
+    "es-ES": "Desde aquí los dogos gobernaron la república durante siglos. La visita va de los salones de Tintoretto y Veronese a las celdas, cruzando por dentro el Puente de los Suspiros."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve o roteiro secreto para ver salas fechadas",
+     "Entre cedo, antes dos grupos"
+    ],
+    "en-US": [
+     "Book the secret itineraries tour for closed rooms",
+     "Go early, before the groups"
+    ],
+    "es-ES": [
+     "Reserva el itinerario secreto para ver salas cerradas",
+     "Entra temprano, antes de los grupos"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "basilica-de-sao-marcos"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "ponte-de-rialto",
+   "name": {
+    "pt-BR": "Ponte de Rialto",
+    "en-US": "Rialto Bridge",
+    "es-ES": "Puente de Rialto"
+   },
+   "kind": {
+    "pt-BR": "Ponte",
+    "en-US": "Bridge",
+    "es-ES": "Puente"
+   },
+   "neighborhood": "Rialto",
+   "categories": [
+    "history",
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "A ponte mais antiga do Grande Canal e o mercado de peixe ao lado.",
+    "en-US": "The Grand Canal's oldest bridge, with the fish market beside it.",
+    "es-ES": "El puente más antiguo del Gran Canal y el mercado de pescado al lado."
+   },
+   "about": {
+    "pt-BR": "A ponte de pedra é do fim do século 16 e tem lojas nos dois lados. De manhã, o mercado vizinho vende peixe e verdura, e nos bares se come cicchetti de pé.",
+    "en-US": "The stone bridge dates to the late 16th century and has shops on both sides. In the morning the nearby market sells fish and vegetables, and the bars serve cicchetti standing up.",
+    "es-ES": "El puente de piedra es de finales del siglo XVI y tiene tiendas a ambos lados. Por la mañana el mercado vecino vende pescado y verdura, y en los bares se comen cicchetti de pie."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá cedo para pegar o mercado funcionando",
+     "Prove cicchetti nos bacari das vielas"
+    ],
+    "en-US": [
+     "Go early to catch the market",
+     "Try cicchetti in the bacari on the back lanes"
+    ],
+    "es-ES": [
+     "Ve temprano para ver el mercado abierto",
+     "Prueba cicchetti en los bacari de los callejones"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "grande-canal"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "burano",
+   "name": {
+    "pt-BR": "Burano",
+    "en-US": "Burano",
+    "es-ES": "Burano"
+   },
+   "kind": {
+    "pt-BR": "Ilha",
+    "en-US": "Island",
+    "es-ES": "Isla"
+   },
+   "neighborhood": "Laguna de Veneza",
+   "categories": [
+    "street_art",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Ilha de casinhas coloridas e renda, a 40 minutos de barco.",
+    "en-US": "An island of bright little houses and lace, 40 minutes by boat.",
+    "es-ES": "Isla de casitas de colores y encaje, a 40 minutos en barco."
+   },
+   "about": {
+    "pt-BR": "Os pescadores pintavam as casas de cores fortes, e o costume ficou. A ilha é conhecida pela renda feita à mão e combina bem com Murano, a do vidro, no mesmo dia.",
+    "en-US": "Fishermen painted their houses in strong colors, and the custom stuck. The island is known for handmade lace and goes well with Murano, the glass island, on the same day.",
+    "es-ES": "Los pescadores pintaban las casas de colores fuertes, y la costumbre quedó. La isla es conocida por el encaje hecho a mano y combina bien con Murano, la del vidrio, en el mismo día."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá primeiro a Burano e pare em Murano na volta",
+     "Respeite: tem gente morando nas casas"
+    ],
+    "en-US": [
+     "See Burano first and stop at Murano on the way back",
+     "Be considerate: people live in those houses"
+    ],
+    "es-ES": [
+     "Ve primero a Burano y para en Murano a la vuelta",
+     "Sé respetuoso: en esas casas vive gente"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 360,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "grande-canal"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

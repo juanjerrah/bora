@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Sol e jangadas",
+  "en-US": "Sun and sailing rafts",
+  "es-ES": "Sol y jangadas"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Praia de Iracema",
+   "wikipedia_title": "Praia de Iracema"
+  },
+  {
+   "name": "Centro Dragão do Mar",
+   "wikipedia_title": "Dragão do Mar Center of Art and Culture"
+  },
+  {
+   "name": "Theatro José de Alencar",
+   "wikipedia_title": "Theatro José de Alencar"
+  },
+  {
+   "name": "Cumbuco",
+   "wikipedia_title": "Cumbuco"
+  },
+  {
+   "name": "Canoa Quebrada",
+   "wikipedia_title": "Canoa Quebrada"
+  }
+ ],
+ "details": [
+  {
+   "slug": "praia-de-iracema",
+   "name": {
+    "pt-BR": "Praia de Iracema",
+    "en-US": "Praia de Iracema",
+    "es-ES": "Playa de Iracema"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Praia de Iracema",
+   "categories": [
+    "beaches",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Orla para ver o sol cair no mar e emendar num bar.",
+    "en-US": "A seafront for watching the sun sink, then moving on to a bar.",
+    "es-ES": "Un paseo marítimo para ver caer el sol y seguir en un bar."
+   },
+   "about": {
+    "pt-BR": "O bairro leva o nome da personagem de José de Alencar, que tem estátua na orla. É área de caminhada, calçadão e bares, mais do que de banho de mar.",
+    "en-US": "The neighborhood is named after José de Alencar's heroine, who has a statue on the seafront. It's better for strolling, the promenade and bars than for swimming.",
+    "es-ES": "El barrio lleva el nombre de la heroína de José de Alencar, que tiene estatua en la orilla. Es zona de caminata, paseo marítimo y bares, más que de baño."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue antes do pôr do sol para pegar lugar",
+     "À noite, fique nas áreas movimentadas"
+    ],
+    "en-US": [
+     "Arrive before sunset to get a spot",
+     "At night, stick to the busy areas"
+    ],
+    "es-ES": [
+     "Llega antes del atardecer para tener sitio",
+     "De noche, quédate en las zonas con gente"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "centro-dragao-do-mar"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "centro-dragao-do-mar",
+   "name": {
+    "pt-BR": "Centro Dragão do Mar",
+    "en-US": "Dragão do Mar Center",
+    "es-ES": "Centro Dragão do Mar"
+   },
+   "kind": {
+    "pt-BR": "Centro cultural",
+    "en-US": "Cultural center",
+    "es-ES": "Centro cultural"
+   },
+   "neighborhood": "Praia de Iracema",
+   "categories": [
+    "museums",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Museus, cinema e planetário, cercados de bares em casarões.",
+    "en-US": "Museums, a cinema and a planetarium, ringed by bars in old houses.",
+    "es-ES": "Museos, cine y planetario, rodeados de bares en casonas."
+   },
+   "about": {
+    "pt-BR": "O centro cultural junta exposições, teatro e cinema ligados por passarelas. O nome homenageia o jangadeiro que se recusou a transportar pessoas escravizadas.",
+    "en-US": "The cultural center links exhibitions, theater and cinema with walkways. Its name honors the raftsman who refused to transport enslaved people.",
+    "es-ES": "El centro cultural une exposiciones, teatro y cine con pasarelas. Su nombre honra al jangadero que se negó a transportar personas esclavizadas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confira a programação antes de ir",
+     "Vá no fim da tarde e fique para a noite"
+    ],
+    "en-US": [
+     "Check the program before you go",
+     "Go late afternoon and stay into the evening"
+    ],
+    "es-ES": [
+     "Mira la programación antes de ir",
+     "Ve al final de la tarde y quédate a la noche"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "theatro-jose-de-alencar"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "theatro-jose-de-alencar",
+   "name": {
+    "pt-BR": "Theatro José de Alencar",
+    "en-US": "Theatro José de Alencar",
+    "es-ES": "Theatro José de Alencar"
+   },
+   "kind": {
+    "pt-BR": "Teatro",
+    "en-US": "Theater",
+    "es-ES": "Teatro"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Teatro de ferro e vitrais do começo do século 20, com jardim ao lado.",
+    "en-US": "An early 20th-century theater of iron and stained glass, with a garden.",
+    "es-ES": "Teatro de hierro y vitrales de principios del siglo XX, con jardín."
+   },
+   "about": {
+    "pt-BR": "A estrutura metálica veio da Escócia e a inauguração foi em 1910. A visita mostra a sala, os detalhes art nouveau e o jardim, atribuído a Burle Marx.",
+    "en-US": "The iron structure came from Scotland and the theater opened in 1910. A visit covers the auditorium, Art Nouveau details and a garden credited to Burle Marx.",
+    "es-ES": "La estructura metálica vino de Escocia y se inauguró en 1910. La visita muestra la sala, los detalles art nouveau y el jardín, atribuido a Burle Marx."
+   },
+   "tips": {
+    "pt-BR": [
+     "Combine com o Mercado Central, no mesmo passeio",
+     "Veja se há espetáculo à noite"
+    ],
+    "en-US": [
+     "Pair it with the Mercado Central",
+     "Check for evening shows"
+    ],
+    "es-ES": [
+     "Combínalo con el Mercado Central",
+     "Mira si hay función por la noche"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "centro-dragao-do-mar"
+   ],
+   "popularity": 78,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "cumbuco",
+   "name": {
+    "pt-BR": "Cumbuco",
+    "en-US": "Cumbuco",
+    "es-ES": "Cumbuco"
+   },
+   "kind": {
+    "pt-BR": "Praia e vila",
+    "en-US": "Beach village",
+    "es-ES": "Playa y pueblo"
+   },
+   "neighborhood": "Caucaia",
+   "categories": [
+    "beaches",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Dunas, buggy e vento bom para kitesurf perto da capital.",
+    "en-US": "Dunes, buggies and steady kitesurfing wind near the city.",
+    "es-ES": "Dunas, buggies y buen viento para kitesurf cerca de la capital."
+   },
+   "about": {
+    "pt-BR": "A antiga vila de pescadores virou ponto de kitesurf conhecido no mundo todo. Quem não veleja vai de buggy pelas dunas e termina numa lagoa ou barraca de praia.",
+    "en-US": "The former fishing village is now known worldwide for kitesurfing. If you don't ride, take a buggy over the dunes and end at a lagoon or beach bar.",
+    "es-ES": "El antiguo pueblo de pescadores es hoy conocido en todo el mundo por el kitesurf. Si no navegas, recorre las dunas en buggy y termina en una laguna o chiringuito."
+   },
+   "tips": {
+    "pt-BR": [
+     "O vento é mais forte no segundo semestre",
+     "Combine o roteiro do buggy antes de sair"
+    ],
+    "en-US": [
+     "The wind is strongest from July to December",
+     "Agree on the buggy route before setting off"
+    ],
+    "es-ES": [
+     "El viento es más fuerte de julio a diciembre",
+     "Acuerda la ruta del buggy antes de salir"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "canoa-quebrada"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "canoa-quebrada",
+   "name": {
+    "pt-BR": "Canoa Quebrada",
+    "en-US": "Canoa Quebrada",
+    "es-ES": "Canoa Quebrada"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Aracati",
+   "categories": [
+    "beaches",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Falésias vermelhas, dunas e a lua com estrela gravada na pedra.",
+    "en-US": "Red cliffs, dunes and the moon and star carved in the rock.",
+    "es-ES": "Acantilados rojos, dunas y la luna con estrella grabada en la roca."
+   },
+   "about": {
+    "pt-BR": "A antiga vila de pescadores atraiu viajantes hippies e manteve o clima solto. Do alto das falésias se vê o mar, e a rua principal, apelidada de Broadway, concentra os bares.",
+    "en-US": "The old fishing village drew hippie travelers and kept its easygoing air. The clifftops overlook the sea, and the main street, nicknamed Broadway, has the bars.",
+    "es-ES": "El antiguo pueblo de pescadores atrajo a viajeros hippies y conserva su ambiente relajado. Desde los acantilados se ve el mar, y la calle principal, apodada Broadway, reúne los bares."
+   },
+   "tips": {
+    "pt-BR": [
+     "Saia cedo: são mais de duas horas de estrada",
+     "Se puder, durma uma noite lá"
+    ],
+    "en-US": [
+     "Leave early: it's over two hours by road",
+     "If you can, stay a night"
+    ],
+    "es-ES": [
+     "Sal temprano: son más de dos horas de carretera",
+     "Si puedes, quédate una noche"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 660,
+   "duration_max_minutes": 780,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "cumbuco"
+   ],
+   "popularity": 82,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

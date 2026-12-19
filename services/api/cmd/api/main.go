@@ -10,6 +10,7 @@ import (
 	"syscall"
 
 	"bora/services/api/cmd/api/wiring"
+	"bora/services/api/internal/platform/authn"
 	"bora/services/api/internal/platform/cache"
 	"bora/services/api/internal/platform/config"
 	"bora/services/api/internal/platform/health"
@@ -30,6 +31,9 @@ func main() {
 func run() error {
 	cfg, err := config.Load(":8080")
 	if err != nil {
+		return err
+	}
+	if err := cfg.ValidateAuth(); err != nil {
 		return err
 	}
 	log := logging.New(cfg.LogLevel, cfg.LogFormat, "api")
@@ -56,13 +60,14 @@ func run() error {
 
 	mux := http.NewServeMux()
 	reg.Register(mux)
-	mods := wiring.Modules(module.Deps{Log: log, DB: db, Cache: rdb})
+	mods, verifier := wiring.Modules(module.Deps{Log: log, DB: db, Cache: rdb}, cfg)
 	wiring.Routes(mux, mods)
 
 	handler := httpx.Chain(mux,
 		httpx.WithRequestID(),
 		httpx.WithRecover(log),
 		httpx.WithLogging(log),
+		authn.Middleware(verifier),
 	)
 	log.Info("api pronta", "env", cfg.Env, "version", cfg.Version, "modules", len(mods))
 	return httpx.Serve(ctx, cfg.HTTPAddr, handler, cfg.ShutdownTimeout, log)

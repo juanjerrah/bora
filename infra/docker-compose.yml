@@ -62,11 +62,23 @@ services:
       DATABASE_URL: postgres://bora:bora@postgres:5432/bora?sslmode=disable
       REDIS_URL: redis://redis:6379/0
       RABBITMQ_URL: amqp://bora:bora@rabbitmq:5672/
+      SMTP_ADDR: mailhog:1025
+      OTP_PER_IP_HOUR: "100" # no Docker local, todo mundo chega com o mesmo IP
+      GOOGLE_CLIENT_IDS: ${GOOGLE_CLIENT_IDS:-}
+      APPLE_CLIENT_IDS: ${APPLE_CLIENT_IDS:-}
+      ADMIN_EMAILS: ${ADMIN_EMAILS:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      CATALOG_MODEL: ${CATALOG_MODEL:-claude-opus-5-5}
+      CATALOG_EFFORT: ${CATALOG_EFFORT:-medium}
+      CATALOG_USER_AGENT: ${CATALOG_USER_AGENT:-bora-catalog/0.1}
+      UNSPLASH_ACCESS_KEY: ${UNSPLASH_ACCESS_KEY:-}
+      PEXELS_API_KEY: ${PEXELS_API_KEY:-}
     ports: ["8080:8080"]
     depends_on: &app-deps
       postgres: { condition: service_healthy }
       redis: { condition: service_healthy }
       rabbitmq: { condition: service_healthy }
+      mailhog: { condition: service_started }
 
   worker:
     profiles: ["app"]

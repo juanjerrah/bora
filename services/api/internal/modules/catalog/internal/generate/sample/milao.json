@@ -1,0 +1,704 @@
+{
+ "tagline": {
+  "pt-BR": "Moda e design",
+  "en-US": "Fashion and design",
+  "es-ES": "Moda y diseño"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": -1,
+   "temp_max_c": 7,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 1,
+   "temp_max_c": 10,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 5,
+   "temp_max_c": 15,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 8,
+   "temp_max_c": 18,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 13,
+   "temp_max_c": 23,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 17,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 19,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 19,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 15,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 10,
+   "temp_max_c": 18,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 5,
+   "temp_max_c": 12,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 0,
+   "temp_max_c": 7,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Catedral de Milão",
+   "wikipedia_title": "Milan Cathedral"
+  },
+  {
+   "name": "A Última Ceia",
+   "wikipedia_title": "The Last Supper (Leonardo)"
+  },
+  {
+   "name": "Galeria Vittorio Emanuele II",
+   "wikipedia_title": "Galleria Vittorio Emanuele II"
+  },
+  {
+   "name": "Navigli",
+   "wikipedia_title": "Navigli"
+  },
+  {
+   "name": "Pinacoteca de Brera",
+   "wikipedia_title": "Pinacoteca di Brera"
+  }
+ ],
+ "details": [
+  {
+   "slug": "catedral-de-milao",
+   "name": {
+    "pt-BR": "Catedral de Milão",
+    "en-US": "Milan Cathedral",
+    "es-ES": "Catedral de Milán"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Piazza del Duomo",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A catedral de mármore rosado, com passeio entre as agulhas do telhado.",
+    "en-US": "The pinkish marble cathedral, with a walk among the rooftop spires.",
+    "es-ES": "La catedral de mármol rosado, con paseo entre las agujas del tejado."
+   },
+   "about": {
+    "pt-BR": "As obras começaram em 1386 e levaram quase seis séculos. São milhares de estátuas, e no terraço você anda do lado delas, com os Alpes ao fundo em dia limpo.",
+    "en-US": "Work began in 1386 and took almost six centuries. There are thousands of statues, and on the terraces you walk right beside them, with the Alps beyond on a clear day.",
+    "es-ES": "Las obras empezaron en 1386 y duraron casi seis siglos. Hay miles de estatuas, y en las terrazas caminas a su lado, con los Alpes al fondo en días claros."
+   },
+   "tips": {
+    "pt-BR": [
+     "Inclua o terraço no ingresso",
+     "Cubra ombros e joelhos para entrar"
+    ],
+    "en-US": [
+     "Include the terraces in your ticket",
+     "Cover shoulders and knees to go in"
+    ],
+    "es-ES": [
+     "Incluye las terrazas en la entrada",
+     "Cubre hombros y rodillas para entrar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "galeria-vittorio-emanuele-ii"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "a-ultima-ceia",
+   "name": {
+    "pt-BR": "A Última Ceia",
+    "en-US": "The Last Supper",
+    "es-ES": "La última cena"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Santa Maria delle Grazie",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O mural de Leonardo, visto em grupos pequenos por 15 minutos.",
+    "en-US": "Leonardo's mural, seen in small groups for 15 minutes.",
+    "es-ES": "El mural de Leonardo, visto en grupos pequeños durante 15 minutos."
+   },
+   "about": {
+    "pt-BR": "Leonardo pintou a cena no fim do século 15 na parede do refeitório do convento. A técnica experimental se desfez cedo, e por isso o acesso é tão controlado.",
+    "en-US": "Leonardo painted the scene in the late 15th century on the convent's dining hall wall. His experimental technique began to flake early, which is why access is so controlled.",
+    "es-ES": "Leonardo pintó la escena a finales del siglo XV en la pared del refectorio del convento. Su técnica experimental se deterioró pronto, y por eso el acceso está tan controlado."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre assim que abrirem as vendas",
+     "Chegue antes: atraso perde o horário"
+    ],
+    "en-US": [
+     "Buy as soon as tickets are released",
+     "Arrive early: latecomers lose their slot"
+    ],
+    "es-ES": [
+     "Compra en cuanto salgan a la venta",
+     "Llega antes: con retraso pierdes el turno"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "pinacoteca-de-brera"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "galeria-vittorio-emanuele-ii",
+   "name": {
+    "pt-BR": "Galeria Vittorio Emanuele II",
+    "en-US": "Galleria Vittorio Emanuele II",
+    "es-ES": "Galería Vittorio Emanuele II"
+   },
+   "kind": {
+    "pt-BR": "Compras",
+    "en-US": "Shopping",
+    "es-ES": "Compras"
+   },
+   "neighborhood": "Piazza del Duomo",
+   "categories": [
+    "shopping",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Uma galeria de vidro e ferro do século 19 com cafés e grifes.",
+    "en-US": "A 19th-century glass-and-iron arcade of cafés and fashion houses.",
+    "es-ES": "Una galería de vidrio y hierro del siglo XIX con cafés y marcas."
+   },
+   "about": {
+    "pt-BR": "Ela liga a praça do Duomo ao teatro La Scala desde 1877, sob uma cúpula de vidro. No piso de mosaico, todo mundo gira o calcanhar sobre o touro para dar sorte.",
+    "en-US": "It has linked the Duomo square to La Scala since 1877, under a glass dome. On the mosaic floor, people spin a heel on the bull for luck.",
+    "es-ES": "Une la plaza del Duomo con La Scala desde 1877, bajo una cúpula de vidrio. En el suelo de mosaico, la gente gira el talón sobre el toro para tener suerte."
+   },
+   "tips": {
+    "pt-BR": [
+     "Olhe para cima e para o chão",
+     "Tome o café no balcão: custa menos que sentado"
+    ],
+    "en-US": [
+     "Look up, then down at the floor",
+     "Drink coffee standing at the bar: it costs less"
+    ],
+    "es-ES": [
+     "Mira hacia arriba y al suelo",
+     "Toma el café en la barra: cuesta menos que sentado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 75,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "catedral-de-milao"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "navigli",
+   "name": {
+    "pt-BR": "Navigli",
+    "en-US": "Navigli",
+    "es-ES": "Navigli"
+   },
+   "kind": {
+    "pt-BR": "Canal",
+    "en-US": "Canal",
+    "es-ES": "Canal"
+   },
+   "neighborhood": "Navigli",
+   "categories": [
+    "nightlife",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Canais com bares cheios na hora do aperitivo.",
+    "en-US": "Canals lined with bars that fill up at aperitivo hour.",
+    "es-ES": "Canales con bares llenos a la hora del aperitivo."
+   },
+   "about": {
+    "pt-BR": "Os canais levavam mercadorias, inclusive o mármore da catedral, e Leonardo trabalhou no sistema. Hoje são o lugar do fim de tarde, com mesas na margem e ateliês nas ruas de trás.",
+    "en-US": "The canals carried goods, including the cathedral's marble, and Leonardo worked on the system. Now they're the place for early evening, with waterside tables and studios behind.",
+    "es-ES": "Los canales llevaban mercancías, incluido el mármol de la catedral, y Leonardo trabajó en el sistema. Hoy son el lugar del atardecer, con mesas en la orilla y talleres detrás."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue por volta das seis para o aperitivo",
+     "No verão, passe repelente"
+    ],
+    "en-US": [
+     "Arrive around six for aperitivo",
+     "In summer, wear repellent"
+    ],
+    "es-ES": [
+     "Llega hacia las seis para el aperitivo",
+     "En verano, ponte repelente"
+    ]
+   },
+   "lat": 45.4503,
+   "lng": 9.1727,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "galeria-vittorio-emanuele-ii"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "high",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "pinacoteca-de-brera",
+   "name": {
+    "pt-BR": "Pinacoteca de Brera",
+    "en-US": "Pinacoteca di Brera",
+    "es-ES": "Pinacoteca de Brera"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Brera",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Mantegna, Rafael e Caravaggio num palácio de bairro boêmio.",
+    "en-US": "Mantegna, Raphael and Caravaggio in a palace in an arty district.",
+    "es-ES": "Mantegna, Rafael y Caravaggio en un palacio de barrio bohemio."
+   },
+   "about": {
+    "pt-BR": "O acervo cresceu na época de Napoleão, com obras vindas de igrejas e conventos. \"O beijo\", de Hayez, é o queridinho da casa, e o bairro em volta pede uma caminhada.",
+    "en-US": "The collection grew in Napoleon's time with works from churches and convents. Hayez's \"The Kiss\" is the house favorite, and the streets around it deserve a stroll.",
+    "es-ES": "La colección creció en época de Napoleón con obras de iglesias y conventos. \"El beso\", de Hayez, es el favorito de la casa, y el barrio pide un paseo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Passe pelo jardim botânico atrás do prédio",
+     "Emende num café em Brera"
+    ],
+    "en-US": [
+     "See the botanical garden behind the building",
+     "Follow it with a café in Brera"
+    ],
+    "es-ES": [
+     "Pasa por el jardín botánico detrás del edificio",
+     "Sigue con un café en Brera"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "a-ultima-ceia"
+   ],
+   "popularity": 82,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

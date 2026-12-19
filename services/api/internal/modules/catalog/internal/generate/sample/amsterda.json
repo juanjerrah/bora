@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Canais e bicicletas",
+  "en-US": "Canals and bikes",
+  "es-ES": "Canales y bicis"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 1,
+   "temp_max_c": 6,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 1,
+   "temp_max_c": 7,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 3,
+   "temp_max_c": 10,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 5,
+   "temp_max_c": 14,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temporada das tulipas e dias amenos",
+    "en-US": "Tulip season and mild days",
+    "es-ES": "Temporada de tulipanes y días suaves"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 9,
+   "temp_max_c": 18,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temporada das tulipas e dias amenos",
+    "en-US": "Tulip season and mild days",
+    "es-ES": "Temporada de tulipanes y días suaves"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 11,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 13,
+   "temp_max_c": 22,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 13,
+   "temp_max_c": 22,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 11,
+   "temp_max_c": 19,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 8,
+   "temp_max_c": 15,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 4,
+   "temp_max_c": 10,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 2,
+   "temp_max_c": 7,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Muito frio e bastante chuva ou neve; agasalhe-se bem",
+    "en-US": "Very cold with plenty of rain or snow; bundle up",
+    "es-ES": "Mucho frío y bastante lluvia o nieve; abrígate bien"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Rijksmuseum",
+   "wikipedia_title": "Rijksmuseum"
+  },
+  {
+   "name": "Casa de Anne Frank",
+   "wikipedia_title": "Anne Frank House"
+  },
+  {
+   "name": "Museu Van Gogh",
+   "wikipedia_title": "Van Gogh Museum"
+  },
+  {
+   "name": "Canais de Amsterdã",
+   "wikipedia_title": "Canals of Amsterdam"
+  },
+  {
+   "name": "Jordaan",
+   "wikipedia_title": "Jordaan"
+  }
+ ],
+ "details": [
+  {
+   "slug": "rijksmuseum",
+   "name": {
+    "pt-BR": "Rijksmuseum",
+    "en-US": "Rijksmuseum",
+    "es-ES": "Rijksmuseum"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Museumplein",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Rembrandt, Vermeer e oito séculos de história holandesa.",
+    "en-US": "Rembrandt, Vermeer and eight centuries of Dutch history.",
+    "es-ES": "Rembrandt, Vermeer y ocho siglos de historia neerlandesa."
+   },
+   "about": {
+    "pt-BR": "O museu nacional ocupa um prédio de 1885 com uma passagem de bicicletas por baixo. \"A ronda noturna\" e \"A leiteira\" ficam no segundo andar, na Galeria de Honra.",
+    "en-US": "The national museum fills an 1885 building with a bike path running through it. \"The Night Watch\" and \"The Milkmaid\" hang on the second floor, in the Gallery of Honour.",
+    "es-ES": "El museo nacional ocupa un edificio de 1885 con un paso de bicicletas por debajo. \"La ronda de noche\" y \"La lechera\" están en la segunda planta, en la Galería de Honor."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba direto para a Galeria de Honra",
+     "Não perca a biblioteca antiga"
+    ],
+    "en-US": [
+     "Go straight up to the Gallery of Honour",
+     "Don't miss the old library"
+    ],
+    "es-ES": [
+     "Sube directo a la Galería de Honor",
+     "No te pierdas la biblioteca antigua"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-van-gogh"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "casa-de-anne-frank",
+   "name": {
+    "pt-BR": "Casa de Anne Frank",
+    "en-US": "Anne Frank House",
+    "es-ES": "Casa de Ana Frank"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Jordaan",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "O esconderijo onde Anne Frank escreveu seu diário.",
+    "en-US": "The hiding place where Anne Frank wrote her diary.",
+    "es-ES": "El escondite donde Ana Frank escribió su diario."
+   },
+   "about": {
+    "pt-BR": "A família ficou escondida por dois anos atrás de uma estante, até ser presa em 1944. Os cômodos estão sem móveis, como o pai dela pediu, e o diário original está na exposição.",
+    "en-US": "The family hid for two years behind a bookcase until their arrest in 1944. The rooms are unfurnished, as her father asked, and the original diary is on display.",
+    "es-ES": "La familia se escondió dos años detrás de una estantería, hasta ser detenida en 1944. Las habitaciones están sin muebles, como pidió su padre, y el diario original está en la exposición."
+   },
+   "tips": {
+    "pt-BR": [
+     "Ingressos só online, e acabam rápido",
+     "As escadas são íngremes e estreitas"
+    ],
+    "en-US": [
+     "Tickets are online only and sell out fast",
+     "The stairs are steep and narrow"
+    ],
+    "es-ES": [
+     "Las entradas son solo en línea y se agotan rápido",
+     "Las escaleras son empinadas y estrechas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "rijksmuseum"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museu-van-gogh",
+   "name": {
+    "pt-BR": "Museu Van Gogh",
+    "en-US": "Van Gogh Museum",
+    "es-ES": "Museo Van Gogh"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Museumplein",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "A maior coleção de Van Gogh, da fase escura aos girassóis.",
+    "en-US": "The largest Van Gogh collection, from dark beginnings to sunflowers.",
+    "es-ES": "La mayor colección de Van Gogh, de la etapa oscura a los girasoles."
+   },
+   "about": {
+    "pt-BR": "As obras estão em ordem, então você acompanha a mudança de cor e de vida do pintor. As cartas ao irmão Theo ajudam a entender o que havia por trás dos quadros.",
+    "en-US": "The works run in order, so you follow the painter's changing colors and life. His letters to his brother Theo show what lay behind the paintings.",
+    "es-ES": "Las obras están en orden, así que sigues los cambios de color y de vida del pintor. Las cartas a su hermano Theo ayudan a entender qué había detrás de los cuadros."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve com hora marcada",
+     "Evite ver no mesmo período do Rijksmuseum"
+    ],
+    "en-US": [
+     "Book a timed ticket",
+     "Don't cram it in right after the Rijksmuseum"
+    ],
+    "es-ES": [
+     "Reserva con hora",
+     "No lo hagas seguido del Rijksmuseum"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "rijksmuseum"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "canais-de-amsterda",
+   "name": {
+    "pt-BR": "Canais de Amsterdã",
+    "en-US": "Amsterdam canals",
+    "es-ES": "Canales de Ámsterdam"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "Grachtengordel",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "O anel de canais do século 17, de barco ou a pé.",
+    "en-US": "The 17th-century canal ring, by boat or on foot.",
+    "es-ES": "El anillo de canales del siglo XVII, en barco o a pie."
+   },
+   "about": {
+    "pt-BR": "O cinturão de canais é Patrimônio Mundial da Unesco, com casas estreitas e barcos que servem de moradia. Um barco pequeno passa onde os grandes não cabem.",
+    "en-US": "The canal belt is a UNESCO World Heritage Site, with narrow houses and boats people live in. A small boat gets into places the big ones can't.",
+    "es-ES": "El cinturón de canales es Patrimonio Mundial de la Unesco, con casas estrechas y barcos habitados. Un barco pequeño pasa por donde los grandes no caben."
+   },
+   "tips": {
+    "pt-BR": [
+     "Prefira barcos pequenos e abertos",
+     "À noite as pontes ficam iluminadas"
+    ],
+    "en-US": [
+     "Choose a small open boat",
+     "The bridges are lit at night"
+    ],
+    "es-ES": [
+     "Elige barcos pequeños y abiertos",
+     "De noche los puentes se iluminan"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "jordaan"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "jordaan",
+   "name": {
+    "pt-BR": "Jordaan",
+    "en-US": "Jordaan",
+    "es-ES": "Jordaan"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Jordaan",
+   "categories": [
+    "food",
+    "shopping",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Ruas estreitas, cafés marrons e torta de maçã.",
+    "en-US": "Narrow streets, brown cafés and apple pie.",
+    "es-ES": "Calles estrechas, cafés tradicionales y tarta de manzana."
+   },
+   "about": {
+    "pt-BR": "O antigo bairro operário hoje tem galerias, lojas pequenas e pátios escondidos. Aos sábados há feira na Noordermarkt, e os cafés antigos pedem uma parada sem pressa.",
+    "en-US": "The former working-class district now has galleries, small shops and hidden courtyards. Noordermarkt holds a Saturday market, and the old cafés call for a slow stop.",
+    "es-ES": "El antiguo barrio obrero tiene hoy galerías, tiendas pequeñas y patios escondidos. Los sábados hay mercado en Noordermarkt, y los cafés antiguos piden una parada tranquila."
+   },
+   "tips": {
+    "pt-BR": [
+     "Olhe antes de pisar na ciclovia",
+     "Procure os hofjes, os pátios internos"
+    ],
+    "en-US": [
+     "Look before stepping onto a bike lane",
+     "Look for the hofjes, the inner courtyards"
+    ],
+    "es-ES": [
+     "Mira antes de pisar el carril bici",
+     "Busca los hofjes, los patios interiores"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "canais-de-amsterda"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Neon e tradição",
+  "en-US": "Neon and tradition",
+  "es-ES": "Neón y tradición"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 1,
+   "temp_max_c": 10,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Frio e tempo mais seco; vista camadas",
+    "en-US": "Cold and fairly dry; dress in layers",
+    "es-ES": "Frío y tiempo más seco; vístete por capas"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 2,
+   "temp_max_c": 11,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Frio e tempo mais seco; vista camadas",
+    "en-US": "Cold and fairly dry; dress in layers",
+    "es-ES": "Frío y tiempo más seco; vístete por capas"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 5,
+   "temp_max_c": 14,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 10,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Cerejeiras no começo do mês e dias amenos",
+    "en-US": "Cherry blossoms early in the month and mild days",
+    "es-ES": "Cerezos en flor a principios de mes y días suaves"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 15,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 19,
+   "temp_max_c": 26,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 15,
+   "temp_max_c": 22,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 9,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 4,
+   "temp_max_c": 12,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Frio e tempo mais seco; vista camadas",
+    "en-US": "Cold and fairly dry; dress in layers",
+    "es-ES": "Frío y tiempo más seco; vístete por capas"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Templo Senso-ji",
+   "wikipedia_title": "Sensō-ji"
+  },
+  {
+   "name": "Cruzamento de Shibuya",
+   "wikipedia_title": "Shibuya Crossing"
+  },
+  {
+   "name": "Santuário Meiji",
+   "wikipedia_title": "Meiji Shrine"
+  },
+  {
+   "name": "Tokyo Skytree",
+   "wikipedia_title": "Tokyo Skytree"
+  },
+  {
+   "name": "Mercado externo de Tsukiji",
+   "wikipedia_title": "Tsukiji"
+  }
+ ],
+ "details": [
+  {
+   "slug": "templo-senso-ji",
+   "name": {
+    "pt-BR": "Templo Senso-ji",
+    "en-US": "Senso-ji Temple",
+    "es-ES": "Templo Senso-ji"
+   },
+   "kind": {
+    "pt-BR": "Templo",
+    "en-US": "Temple",
+    "es-ES": "Templo"
+   },
+   "neighborhood": "Asakusa",
+   "categories": [
+    "history",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "O templo mais antigo da cidade, com a lanterna vermelha na entrada.",
+    "en-US": "The city's oldest temple, with the red lantern at the gate.",
+    "es-ES": "El templo más antiguo de la ciudad, con la linterna roja en la entrada."
+   },
+   "about": {
+    "pt-BR": "A tradição conta que foi fundado no século 7, quando pescadores acharam uma imagem de Kannon no rio. A rua Nakamise, com doces e lembranças, leva do portão ao salão.",
+    "en-US": "Tradition says it was founded in the 7th century after fishermen found a Kannon statue in the river. Nakamise street, with sweets and souvenirs, leads from the gate to the hall.",
+    "es-ES": "La tradición cuenta que se fundó en el siglo VII, cuando unos pescadores hallaron una imagen de Kannon en el río. La calle Nakamise, con dulces y recuerdos, lleva del portal a la sala."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá bem cedo ou à noite, quando esvazia",
+     "Tire a sorte no omikuji"
+    ],
+    "en-US": [
+     "Go very early or at night, when it empties",
+     "Draw an omikuji fortune slip"
+    ],
+    "es-ES": [
+     "Ve muy temprano o de noche, cuando se vacía",
+     "Saca tu suerte en el omikuji"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "mercado-externo-de-tsukiji"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "cruzamento-de-shibuya",
+   "name": {
+    "pt-BR": "Cruzamento de Shibuya",
+    "en-US": "Shibuya Crossing",
+    "es-ES": "Cruce de Shibuya"
+   },
+   "kind": {
+    "pt-BR": "Cruzamento",
+    "en-US": "Street crossing",
+    "es-ES": "Cruce"
+   },
+   "neighborhood": "Shibuya",
+   "categories": [
+    "nightlife",
+    "shopping",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "O cruzamento onde milhares de pessoas atravessam ao mesmo tempo.",
+    "en-US": "The crossing where thousands of people walk at once.",
+    "es-ES": "El cruce donde miles de personas pasan a la vez."
+   },
+   "about": {
+    "pt-BR": "Em frente à estação, os sinais fecham juntos e a multidão avança de todos os lados. A estátua do cachorro Hachiko fica ali, e os mirantes em volta mostram tudo do alto.",
+    "en-US": "Outside the station, all lights stop traffic at once and the crowd surges from every side. The statue of Hachiko the dog is here, and decks nearby show it from above.",
+    "es-ES": "Frente a la estación, los semáforos paran todo y la multitud avanza por todos lados. Allí está la estatua del perro Hachiko, y los miradores cercanos lo muestran desde arriba."
+   },
+   "tips": {
+    "pt-BR": [
+     "Atravesse uma vez e depois veja do alto",
+     "Vá no começo da noite, com os letreiros acesos"
+    ],
+    "en-US": [
+     "Cross once, then watch from above",
+     "Go at dusk, when the signs light up"
+    ],
+    "es-ES": [
+     "Cruza una vez y luego míralo desde arriba",
+     "Ve al anochecer, con los letreros encendidos"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 120,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "tokyo-skytree"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "santuario-meiji",
+   "name": {
+    "pt-BR": "Santuário Meiji",
+    "en-US": "Meiji Shrine",
+    "es-ES": "Santuario Meiji"
+   },
+   "kind": {
+    "pt-BR": "Templo",
+    "en-US": "Temple",
+    "es-ES": "Templo"
+   },
+   "neighborhood": "Harajuku",
+   "categories": [
+    "history",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Um bosque silencioso e um santuário ao lado da moda de Harajuku.",
+    "en-US": "A quiet forest and shrine next to the fashion of Harajuku.",
+    "es-ES": "Un bosque silencioso y un santuario junto a la moda de Harajuku."
+   },
+   "about": {
+    "pt-BR": "Foi dedicado em 1920 ao imperador Meiji e à imperatriz Shoken. A floresta em volta foi plantada com árvores doadas de todo o país, e o barulho da cidade some.",
+    "en-US": "Dedicated in 1920 to Emperor Meiji and Empress Shoken, it stands in a forest planted with trees donated from across the country. The city noise simply fades.",
+    "es-ES": "Se dedicó en 1920 al emperador Meiji y la emperatriz Shoken. El bosque se plantó con árboles donados de todo el país, y el ruido de la ciudad desaparece."
+   },
+   "tips": {
+    "pt-BR": [
+     "Lave as mãos na fonte antes de entrar",
+     "Depois, siga para Harajuku e Omotesando"
+    ],
+    "en-US": [
+     "Rinse your hands at the basin before entering",
+     "Head to Harajuku and Omotesando afterwards"
+    ],
+    "es-ES": [
+     "Lávate las manos en la fuente antes de entrar",
+     "Después, sigue a Harajuku y Omotesando"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "templo-senso-ji"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "tokyo-skytree",
+   "name": {
+    "pt-BR": "Tokyo Skytree",
+    "en-US": "Tokyo Skytree",
+    "es-ES": "Tokyo Skytree"
+   },
+   "kind": {
+    "pt-BR": "Torre",
+    "en-US": "Tower",
+    "es-ES": "Torre"
+   },
+   "neighborhood": "Sumida",
+   "categories": [
+    "viewpoints",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "A torre de 634 metros, com o Fuji no horizonte em dia claro.",
+    "en-US": "The 634-meter tower, with Mount Fuji on the horizon on clear days.",
+    "es-ES": "La torre de 634 metros, con el Fuji en el horizonte en días claros."
+   },
+   "about": {
+    "pt-BR": "Aberta em 2012, é a torre mais alta do Japão. São dois mirantes, e de lá se entende o tamanho da cidade, que não acaba para nenhum lado.",
+    "en-US": "Opened in 2012, it's Japan's tallest tower. From its two decks you grasp the size of the city, which runs on in every direction.",
+    "es-ES": "Abierta en 2012, es la torre más alta de Japón. Desde sus dos miradores se entiende el tamaño de la ciudad, que no acaba por ningún lado."
+   },
+   "tips": {
+    "pt-BR": [
+     "No inverno, o Fuji aparece com mais frequência",
+     "Combine com Asakusa, do outro lado do rio"
+    ],
+    "en-US": [
+     "Mount Fuji shows more often in winter",
+     "Pair it with Asakusa, across the river"
+    ],
+    "es-ES": [
+     "En invierno el Fuji se ve más a menudo",
+     "Combínala con Asakusa, al otro lado del río"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "cruzamento-de-shibuya"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "mercado-externo-de-tsukiji",
+   "name": {
+    "pt-BR": "Mercado externo de Tsukiji",
+    "en-US": "Tsukiji Outer Market",
+    "es-ES": "Mercado exterior de Tsukiji"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Tsukiji",
+   "categories": [
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Café da manhã de sushi, omelete doce e frutos do mar na rua.",
+    "en-US": "A breakfast of sushi, sweet omelet and seafood on the street.",
+    "es-ES": "Desayuno de sushi, tortilla dulce y mariscos en la calle."
+   },
+   "about": {
+    "pt-BR": "O leilão de atum mudou para Toyosu em 2018, mas as lojas e balcões de fora ficaram. São ruas estreitas com peixe fresco, facas e chá, boas para comer andando pouco.",
+    "en-US": "The tuna auction moved to Toyosu in 2018, but the outer shops and counters stayed. The narrow lanes have fresh fish, knives and tea, with a bite every few steps.",
+    "es-ES": "La subasta de atún se mudó a Toyosu en 2018, pero las tiendas y barras de fuera siguen. Son calles estrechas con pescado fresco, cuchillos y té, con algo que probar a cada paso."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue com fome, antes das nove",
+     "Muita coisa fecha no começo da tarde"
+    ],
+    "en-US": [
+     "Arrive hungry, before nine",
+     "Much of it closes by early afternoon"
+    ],
+    "es-ES": [
+     "Llega con hambre, antes de las nueve",
+     "Muchas cosas cierran a primera hora de la tarde"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "De tarde muita coisa já fechou",
+      "en-US": "Much of it has closed by the afternoon",
+      "es-ES": "Por la tarde mucho ya ha cerrado"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "templo-senso-ji"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

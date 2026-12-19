@@ -1,0 +1,702 @@
+{
+ "tagline": {
+  "pt-BR": "Incas e montanhas",
+  "en-US": "Incas and mountains",
+  "es-ES": "Incas y montañas"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 7,
+   "temp_max_c": 19,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 7,
+   "temp_max_c": 19,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 6,
+   "temp_max_c": 19,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 5,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 2,
+   "temp_max_c": 20,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 0,
+   "temp_max_c": 20,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Dias secos, noites geladas e a festa do Inti Raymi",
+    "en-US": "Dry days, freezing nights and the Inti Raymi festival",
+    "es-ES": "Días secos, noches heladas y la fiesta del Inti Raymi"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 0,
+   "temp_max_c": 19,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 1,
+   "temp_max_c": 20,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 4,
+   "temp_max_c": 20,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 6,
+   "temp_max_c": 21,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 6,
+   "temp_max_c": 21,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 7,
+   "temp_max_c": 20,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Machu Picchu",
+   "wikipedia_title": "Machu Picchu"
+  },
+  {
+   "name": "Sacsayhuamán",
+   "wikipedia_title": "Sacsayhuamán"
+  },
+  {
+   "name": "Plaza de Armas de Cusco",
+   "wikipedia_title": "Plaza de Armas (Cusco)"
+  },
+  {
+   "name": "Qorikancha",
+   "wikipedia_title": "Coricancha"
+  },
+  {
+   "name": "Montanha Colorida Vinicunca",
+   "wikipedia_title": "Vinicunca"
+  }
+ ],
+ "details": [
+  {
+   "slug": "machu-picchu",
+   "name": {
+    "pt-BR": "Machu Picchu",
+    "en-US": "Machu Picchu",
+    "es-ES": "Machu Picchu"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Aguas Calientes",
+   "categories": [
+    "history",
+    "viewpoints",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "A cidade inca nas montanhas, num dia longo de trem e ônibus.",
+    "en-US": "The Inca city in the mountains, on a long day by train and bus.",
+    "es-ES": "La ciudad inca en las montañas, en un día largo de tren y autobús."
+   },
+   "about": {
+    "pt-BR": "Construída no século 15 e nunca encontrada pelos espanhóis, fica a mais de 2.400 metros. De Cusco é um dia inteiro de viagem; dormir em Aguas Calientes deixa tudo mais leve.",
+    "en-US": "Built in the 15th century and never found by the Spanish, it sits above 2,400 meters. From Cusco it takes a full day; sleeping in Aguas Calientes makes it easier.",
+    "es-ES": "Construida en el siglo XV y nunca hallada por los españoles, está a más de 2.400 metros. Desde Cusco es un día entero de viaje; dormir en Aguas Calientes lo hace más llevadero."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre entrada e trem com meses de antecedência",
+     "Leve o passaporte: é conferido na entrada"
+    ],
+    "en-US": [
+     "Buy entry and train tickets months ahead",
+     "Bring your passport: it's checked at the gate"
+    ],
+    "es-ES": [
+     "Compra entrada y tren con meses de antelación",
+     "Lleva el pasaporte: lo revisan en la entrada"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 840,
+   "duration_max_minutes": 1020,
+   "best_time": "early_morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "sacsayhuaman"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "sacsayhuaman",
+   "name": {
+    "pt-BR": "Sacsayhuamán",
+    "en-US": "Sacsayhuamán",
+    "es-ES": "Sacsayhuamán"
+   },
+   "kind": {
+    "pt-BR": "Sítio arqueológico",
+    "en-US": "Archaeological site",
+    "es-ES": "Sitio arqueológico"
+   },
+   "neighborhood": "",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Muralhas de pedras gigantes encaixadas sem argamassa.",
+    "en-US": "Walls of giant stones fitted together without mortar.",
+    "es-ES": "Muros de piedras gigantes encajadas sin mortero."
+   },
+   "about": {
+    "pt-BR": "O conjunto inca fica no alto da cidade, e algumas pedras pesam mais de cem toneladas. Dali se vê Cusco inteira, e em junho o lugar recebe o Inti Raymi.",
+    "en-US": "The Inca complex stands above the city, and some stones weigh over a hundred tons. It overlooks all of Cusco and hosts Inti Raymi in June.",
+    "es-ES": "El conjunto inca está en lo alto de la ciudad, y algunas piedras pesan más de cien toneladas. Desde allí se ve todo Cusco, y en junio acoge el Inti Raymi."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba de táxi e desça a pé",
+     "O bilhete turístico cobre vários sítios"
+    ],
+    "en-US": [
+     "Take a taxi up and walk down",
+     "The tourist ticket covers several sites"
+    ],
+    "es-ES": [
+     "Sube en taxi y baja a pie",
+     "El boleto turístico cubre varios sitios"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "qorikancha"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "plaza-de-armas-de-cusco",
+   "name": {
+    "pt-BR": "Plaza de Armas de Cusco",
+    "en-US": "Cusco Plaza de Armas",
+    "es-ES": "Plaza de Armas del Cusco"
+   },
+   "kind": {
+    "pt-BR": "Praça",
+    "en-US": "Square",
+    "es-ES": "Plaza"
+   },
+   "neighborhood": "Centro Histórico",
+   "categories": [
+    "history",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Arcadas coloniais, a catedral e o centro do antigo império inca.",
+    "en-US": "Colonial arcades, the cathedral and the heart of the old Inca empire.",
+    "es-ES": "Arcadas coloniales, la catedral y el centro del antiguo imperio inca."
+   },
+   "about": {
+    "pt-BR": "No tempo dos incas, a praça se chamava Huacaypata e recebia as grandes cerimônias. Hoje a catedral e a igreja da Companhia dominam a vista, com varandas de madeira em volta.",
+    "en-US": "In Inca times the square was called Huacaypata and hosted the great ceremonies. Today the cathedral and the Jesuit church dominate, with wooden balconies all around.",
+    "es-ES": "En tiempos incas la plaza se llamaba Huacaypata y acogía las grandes ceremonias. Hoy dominan la catedral y la iglesia de la Compañía, con balcones de madera alrededor."
+   },
+   "tips": {
+    "pt-BR": [
+     "Use o primeiro dia aqui, para aclimatar",
+     "Na catedral, procure a Última Ceia com porquinho-da-índia"
+    ],
+    "en-US": [
+     "Spend day one here to acclimatize",
+     "In the cathedral, find the Last Supper with guinea pig"
+    ],
+    "es-ES": [
+     "Pasa aquí el primer día para aclimatarte",
+     "En la catedral, busca la Última Cena con cuy"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "qorikancha"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "qorikancha",
+   "name": {
+    "pt-BR": "Qorikancha",
+    "en-US": "Coricancha",
+    "es-ES": "Qorikancha"
+   },
+   "kind": {
+    "pt-BR": "Sítio arqueológico",
+    "en-US": "Archaeological site",
+    "es-ES": "Sitio arqueológico"
+   },
+   "neighborhood": "Centro Histórico",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O templo inca do sol, com um convento espanhol por cima.",
+    "en-US": "The Inca temple of the sun, with a Spanish convent on top.",
+    "es-ES": "El templo inca del sol, con un convento español encima."
+   },
+   "about": {
+    "pt-BR": "Era o templo mais importante do império, com paredes cobertas de ouro. Os espanhóis construíram Santo Domingo sobre ele, e nos terremotos foram os muros incas que resistiram.",
+    "en-US": "It was the empire's most important temple, its walls covered in gold. The Spanish built Santo Domingo over it, and in earthquakes it was the Inca walls that held.",
+    "es-ES": "Era el templo más importante del imperio, con muros cubiertos de oro. Los españoles construyeron Santo Domingo encima, y en los terremotos resistieron los muros incas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Repare no encaixe das pedras por dentro",
+     "Veja a base curva do lado de fora, na rua"
+    ],
+    "en-US": [
+     "Notice how the stones fit together inside",
+     "See the curved wall from the street outside"
+    ],
+    "es-ES": [
+     "Fíjate en el encaje de las piedras por dentro",
+     "Mira el muro curvo desde la calle"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "sacsayhuaman"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "montanha-colorida-vinicunca",
+   "name": {
+    "pt-BR": "Montanha Colorida Vinicunca",
+    "en-US": "Vinicunca Rainbow Mountain",
+    "es-ES": "Montaña de Colores Vinicunca"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Pitumarca",
+   "categories": [
+    "adventure",
+    "nature",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Faixas de minerais coloridos a mais de 5.000 metros de altitude.",
+    "en-US": "Bands of colored minerals above 5,000 meters.",
+    "es-ES": "Franjas de minerales de colores a más de 5.000 metros."
+   },
+   "about": {
+    "pt-BR": "As cores vêm dos sedimentos, que ficaram à mostra com o recuo do gelo. A caminhada não é longa, mas a altitude pesa: deixe para o fim da estadia.",
+    "en-US": "The colors come from sediment exposed as the ice retreated. The hike isn't long, but the altitude is hard: save it for the end of your stay.",
+    "es-ES": "Los colores vienen de sedimentos expuestos al retirarse el hielo. La caminata no es larga, pero la altura pesa: déjala para el final de tu estancia."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá só depois de três dias em Cusco",
+     "Leve agasalho: venta e faz frio no alto"
+    ],
+    "en-US": [
+     "Go only after three days in Cusco",
+     "Bring warm layers: it's cold and windy up there"
+    ],
+    "es-ES": [
+     "Ve solo después de tres días en Cusco",
+     "Lleva abrigo: arriba hace frío y viento"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 720,
+   "duration_max_minutes": 840,
+   "best_time": "early_morning",
+   "full_day": true,
+   "season_months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "sacsayhuaman"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

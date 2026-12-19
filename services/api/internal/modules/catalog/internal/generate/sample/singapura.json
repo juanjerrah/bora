@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Jardins e hawkers",
+  "en-US": "Gardens and hawkers",
+  "es-ES": "Jardines y hawkers"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Gardens by the Bay",
+   "wikipedia_title": "Gardens by the Bay"
+  },
+  {
+   "name": "Marina Bay Sands",
+   "wikipedia_title": "Marina Bay Sands"
+  },
+  {
+   "name": "Jardim Botânico de Singapura",
+   "wikipedia_title": "Singapore Botanic Gardens"
+  },
+  {
+   "name": "Maxwell Food Centre",
+   "wikipedia_title": "Maxwell Food Centre"
+  },
+  {
+   "name": "Chinatown",
+   "wikipedia_title": "Chinatown, Singapore"
+  }
+ ],
+ "details": [
+  {
+   "slug": "gardens-by-the-bay",
+   "name": {
+    "pt-BR": "Gardens by the Bay",
+    "en-US": "Gardens by the Bay",
+    "es-ES": "Gardens by the Bay"
+   },
+   "kind": {
+    "pt-BR": "Jardim",
+    "en-US": "Garden",
+    "es-ES": "Jardín"
+   },
+   "neighborhood": "Marina Bay",
+   "categories": [
+    "nature",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Árvores gigantes de metal e uma floresta de névoa sob vidro.",
+    "en-US": "Giant metal trees and a cloud forest under glass.",
+    "es-ES": "Árboles gigantes de metal y un bosque nuboso bajo vidrio."
+   },
+   "about": {
+    "pt-BR": "O parque abriu em 2012 em terra ganha do mar. As estufas têm flores e uma cachoeira interna, e à noite as Supertrees fazem um show de luz e som.",
+    "en-US": "The park opened in 2012 on land reclaimed from the sea. The domes hold flowers and an indoor waterfall, and at night the Supertrees put on a light and sound show.",
+    "es-ES": "El parque abrió en 2012 en terreno ganado al mar. Los invernaderos tienen flores y una cascada interior, y de noche los Supertrees hacen un espectáculo de luz y sonido."
+   },
+   "tips": {
+    "pt-BR": [
+     "Entre nas estufas à tarde e fique para o show",
+     "A área externa é livre"
+    ],
+    "en-US": [
+     "See the domes in the afternoon and stay for the show",
+     "The outdoor gardens are free"
+    ],
+    "es-ES": [
+     "Entra a los invernaderos por la tarde y quédate al show",
+     "Los jardines exteriores son gratis"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 240,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "marina-bay-sands"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "marina-bay-sands",
+   "name": {
+    "pt-BR": "Marina Bay Sands",
+    "en-US": "Marina Bay Sands",
+    "es-ES": "Marina Bay Sands"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Marina Bay",
+   "categories": [
+    "viewpoints",
+    "shopping",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Três torres com um navio em cima e a baía inteira na frente.",
+    "en-US": "Three towers with a ship on top and the whole bay in front.",
+    "es-ES": "Tres torres con un barco encima y toda la bahía enfrente."
+   },
+   "about": {
+    "pt-BR": "O hotel tem um mirante aberto a todos no SkyPark; a piscina infinita é só para hóspedes. Embaixo há shopping e, na orla, um show de água e luz à noite.",
+    "en-US": "The hotel's SkyPark has an observation deck open to all; the infinity pool is for guests only. Below are a mall and, on the waterfront, an evening light and water show.",
+    "es-ES": "El hotel tiene un mirador abierto a todos en el SkyPark; la piscina infinita es solo para huéspedes. Abajo hay un centro comercial y, en la orilla, un show de agua y luz por la noche."
+   },
+   "tips": {
+    "pt-BR": [
+     "O mirante é pago e separado da piscina",
+     "Dê a volta na baía a pé, no começo da noite"
+    ],
+    "en-US": [
+     "The deck is ticketed and separate from the pool",
+     "Walk around the bay at dusk"
+    ],
+    "es-ES": [
+     "El mirador es de pago y aparte de la piscina",
+     "Rodea la bahía a pie al anochecer"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "gardens-by-the-bay"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "jardim-botanico-de-singapura",
+   "name": {
+    "pt-BR": "Jardim Botânico de Singapura",
+    "en-US": "Singapore Botanic Gardens",
+    "es-ES": "Jardín Botánico de Singapur"
+   },
+   "kind": {
+    "pt-BR": "Jardim",
+    "en-US": "Garden",
+    "es-ES": "Jardín"
+   },
+   "neighborhood": "Tanglin",
+   "categories": [
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Gramados, floresta tropical e o jardim nacional de orquídeas.",
+    "en-US": "Lawns, rainforest and the national orchid garden.",
+    "es-ES": "Césped, selva tropical y el jardín nacional de orquídeas."
+   },
+   "about": {
+    "pt-BR": "Fundado em 1859, é Patrimônio Mundial da Unesco. Os moradores vão cedo para correr e fazer piquenique; as orquídeas têm uma área própria, com ingresso à parte.",
+    "en-US": "Founded in 1859, it's a UNESCO World Heritage Site. Locals come early to run and picnic; the orchids have their own area with a separate ticket.",
+    "es-ES": "Fundado en 1859, es Patrimonio Mundial de la Unesco. Los vecinos van temprano a correr y hacer pícnic; las orquídeas tienen un área propia con entrada aparte."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá logo cedo, antes do calor",
+     "Leve guarda-chuva: a pancada vem rápido"
+    ],
+    "en-US": [
+     "Go first thing, before the heat",
+     "Carry an umbrella: showers come fast"
+    ],
+    "es-ES": [
+     "Ve a primera hora, antes del calor",
+     "Lleva paraguas: los chubascos llegan rápido"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "gardens-by-the-bay"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "maxwell-food-centre",
+   "name": {
+    "pt-BR": "Maxwell Food Centre",
+    "en-US": "Maxwell Food Centre",
+    "es-ES": "Maxwell Food Centre"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Chinatown",
+   "categories": [
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Centro de comida de rua com o arroz de frango mais disputado.",
+    "en-US": "A hawker center with the city's most sought-after chicken rice.",
+    "es-ES": "Centro de comida callejera con el arroz con pollo más buscado."
+   },
+   "about": {
+    "pt-BR": "Os hawker centres juntam dezenas de bancas baratas sob o mesmo teto, e a Unesco reconheceu essa cultura como patrimônio. Aqui você almoça como os moradores, dividindo mesa.",
+    "en-US": "Hawker centers gather dozens of low-cost stalls under one roof, a culture recognized by UNESCO. Here you eat as locals do, sharing a table.",
+    "es-ES": "Los hawker centres reúnen decenas de puestos económicos bajo un techo, una cultura reconocida por la Unesco. Aquí comes como los vecinos, compartiendo mesa."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue antes do meio-dia",
+     "Lenço na mesa quer dizer lugar reservado"
+    ],
+    "en-US": [
+     "Arrive before noon",
+     "A tissue pack on a table means it's taken"
+    ],
+    "es-ES": [
+     "Llega antes del mediodía",
+     "Un paquete de pañuelos en la mesa significa reservado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "midday",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "chinatown"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "chinatown",
+   "name": {
+    "pt-BR": "Chinatown",
+    "en-US": "Chinatown",
+    "es-ES": "Chinatown"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Outram",
+   "categories": [
+    "history",
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Templos de três religiões, sobrados coloridos e lojinhas.",
+    "en-US": "Temples of three faiths, colorful shophouses and small stores.",
+    "es-ES": "Templos de tres religiones, casas-tienda de colores y tiendas."
+   },
+   "about": {
+    "pt-BR": "Em poucas quadras estão o Templo da Relíquia do Dente de Buda, o templo hindu Sri Mariamman e uma mesquita. Entre um e outro, murais contam a vida dos imigrantes.",
+    "en-US": "Within a few blocks are the Buddha Tooth Relic Temple, the Hindu Sri Mariamman Temple and a mosque. In between, murals show immigrant life.",
+    "es-ES": "En pocas cuadras están el Templo de la Reliquia del Diente de Buda, el templo hindú Sri Mariamman y una mezquita. Entre ellos, murales cuentan la vida de los inmigrantes."
+   },
+   "tips": {
+    "pt-BR": [
+     "Cubra ombros e joelhos para os templos",
+     "Emende no Maxwell Food Centre"
+    ],
+    "en-US": [
+     "Cover shoulders and knees for the temples",
+     "Follow it with Maxwell Food Centre"
+    ],
+    "es-ES": [
+     "Cubre hombros y rodillas para los templos",
+     "Sigue en el Maxwell Food Centre"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "maxwell-food-centre"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

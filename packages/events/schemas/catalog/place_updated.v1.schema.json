@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bora.app/schemas/events/catalog/place_updated.v1.json",
+  "title": "catalog.place_updated.v1",
+  "description": "Um passeio que está no ar mudou (dados ou fotos).",
+  "type": "object",
+  "required": [
+    "place_id",
+    "destination_id",
+    "name",
+    "categories",
+    "popularity",
+    "thumb_url"
+  ],
+  "properties": {
+    "place_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "destination_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "name": {
+      "type": "object",
+      "description": "Nome por idioma (pt-BR, en-US, es-ES).",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "beaches",
+          "nature",
+          "museums",
+          "food",
+          "viewpoints",
+          "history",
+          "street_art",
+          "nightlife",
+          "adventure",
+          "shopping"
+        ]
+      }
+    },
+    "popularity": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "thumb_url": {
+      "type": "string",
+      "description": "Foto principal; vazio quando não há."
+    }
+  }
+}

@@ -13,6 +13,8 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/redis/go-redis/v9"
+
+	"bora/services/api/internal/platform/messaging"
 )
 
 // Deps são as dependências de infraestrutura que a raiz de composição entrega a cada módulo.
@@ -28,6 +30,11 @@ type Module interface {
 	Name() string
 	// RegisterRoutes liga as rotas REST do módulo (prefixo /v1/<nome>).
 	RegisterRoutes(mux *http.ServeMux)
+}
+
+// Subscriber é o módulo que consome eventos de outros. O worker liga as filas.
+type Subscriber interface {
+	Subscriptions() []messaging.Subscription
 }
 
 // WithModule devolve uma cópia de Deps com o logger marcado com o nome do módulo.

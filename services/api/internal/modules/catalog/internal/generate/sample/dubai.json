@@ -1,0 +1,698 @@
+{
+ "tagline": {
+  "pt-BR": "Deserto e arranha-céus",
+  "en-US": "Desert and skyscrapers",
+  "es-ES": "Desierto y rascacielos"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 14,
+   "temp_max_c": 24,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 15,
+   "temp_max_c": 25,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 18,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 21,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 25,
+   "temp_max_c": 38,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 28,
+   "temp_max_c": 40,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor extremo: deixe a rua para a noite",
+    "en-US": "Extreme heat: save the outdoors for the evening",
+    "es-ES": "Calor extremo: deja la calle para la noche"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 30,
+   "temp_max_c": 41,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor extremo: deixe a rua para a noite",
+    "en-US": "Extreme heat: save the outdoors for the evening",
+    "es-ES": "Calor extremo: deja la calle para la noche"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 31,
+   "temp_max_c": 41,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor extremo: deixe a rua para a noite",
+    "en-US": "Extreme heat: save the outdoors for the evening",
+    "es-ES": "Calor extremo: deja la calle para la noche"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 28,
+   "temp_max_c": 39,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 24,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 20,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 16,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Burj Khalifa",
+   "wikipedia_title": "Burj Khalifa"
+  },
+  {
+   "name": "Dubai Mall",
+   "wikipedia_title": "Dubai Mall"
+  },
+  {
+   "name": "Safári no deserto de Dubai",
+   "wikipedia_title": "Dubai Desert Conservation Reserve"
+  },
+  {
+   "name": "Palm Jumeirah",
+   "wikipedia_title": "Palm Jumeirah"
+  },
+  {
+   "name": "Bairro histórico Al Fahidi",
+   "wikipedia_title": "Al Bastakiya"
+  }
+ ],
+ "details": [
+  {
+   "slug": "burj-khalifa",
+   "name": {
+    "pt-BR": "Burj Khalifa",
+    "en-US": "Burj Khalifa",
+    "es-ES": "Burj Khalifa"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Downtown Dubai",
+   "categories": [
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "O prédio mais alto do mundo, com a cidade e o deserto lá embaixo.",
+    "en-US": "The world's tallest building, with city and desert far below.",
+    "es-ES": "El edificio más alto del mundo, con la ciudad y el desierto a tus pies."
+   },
+   "about": {
+    "pt-BR": "A torre passa dos 800 metros e foi inaugurada em 2010. Os mirantes mostram como a cidade cresceu entre o mar e a areia.",
+    "en-US": "The tower rises over 800 meters and opened in 2010. Its observation decks show how the city grew between sea and sand.",
+    "es-ES": "La torre supera los 800 metros y se inauguró en 2010. Sus miradores muestran cómo creció la ciudad entre el mar y la arena."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve o horário com antecedência",
+     "Chegue antes do pôr do sol e veja a cidade acender"
+    ],
+    "en-US": [
+     "Book your time slot in advance",
+     "Arrive before sunset and watch the city light up"
+    ],
+    "es-ES": [
+     "Reserva la hora con antelación",
+     "Llega antes del atardecer y mira cómo se enciende la ciudad"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ver a cidade acesa, mas a paisagem some",
+      "en-US": "You'll see the city lights, but not the landscape",
+      "es-ES": "Se ve la ciudad iluminada, pero no el paisaje"
+     }
+    }
+   },
+   "alternatives": [
+    "palm-jumeirah"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "dubai-mall",
+   "name": {
+    "pt-BR": "Dubai Mall",
+    "en-US": "The Dubai Mall",
+    "es-ES": "Dubai Mall"
+   },
+   "kind": {
+    "pt-BR": "Compras",
+    "en-US": "Shopping",
+    "es-ES": "Compras"
+   },
+   "neighborhood": "Downtown Dubai",
+   "categories": [
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Shopping gigante com aquário, pista de gelo e a fonte dançante na porta.",
+    "en-US": "A giant mall with an aquarium, an ice rink and the dancing fountain outside.",
+    "es-ES": "Centro comercial enorme con acuario, pista de hielo y la fuente danzante en la puerta."
+   },
+   "about": {
+    "pt-BR": "É um dos maiores shoppings do mundo e fica ao pé do Burj Khalifa. Mesmo sem comprar nada, dá para ver o aquário pelo lado de fora e fugir do calor.",
+    "en-US": "One of the largest malls in the world sits at the foot of the Burj Khalifa. Even without buying anything, you can see the aquarium from outside and escape the heat.",
+    "es-ES": "Es uno de los centros comerciales más grandes del mundo y está al pie del Burj Khalifa. Aunque no compres nada, puedes ver el acuario desde fuera y escapar del calor."
+   },
+   "tips": {
+    "pt-BR": [
+     "Use o mapa: é fácil se perder",
+     "Junte com a subida ao Burj Khalifa"
+    ],
+    "en-US": [
+     "Use the map: it's easy to get lost",
+     "Pair it with the Burj Khalifa"
+    ],
+    "es-ES": [
+     "Usa el mapa: es fácil perderse",
+     "Combínalo con la subida al Burj Khalifa"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "burj-khalifa"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "safari-no-deserto-de-dubai",
+   "name": {
+    "pt-BR": "Safári no deserto de Dubai",
+    "en-US": "Dubai desert safari",
+    "es-ES": "Safari por el desierto de Dubái"
+   },
+   "kind": {
+    "pt-BR": "Passeio no deserto",
+    "en-US": "Desert tour",
+    "es-ES": "Paseo por el desierto"
+   },
+   "neighborhood": "Reserva de Conservação do Deserto",
+   "categories": [
+    "adventure",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Dunas, órix e céu aberto a menos de uma hora dos prédios.",
+    "en-US": "Dunes, oryx and open sky within reach of the high-rises.",
+    "es-ES": "Dunas, órix y cielo abierto no muy lejos de los rascacielos."
+   },
+   "about": {
+    "pt-BR": "A reserva protege um trecho de deserto e animais como o órix-da-arábia. A visita é com operadoras autorizadas e costuma seguir até o fim da tarde.",
+    "en-US": "The reserve protects a stretch of desert and animals such as the Arabian oryx. Visits are with authorized operators and usually run into the late afternoon.",
+    "es-ES": "La reserva protege un tramo de desierto y animales como el órix de Arabia. Se visita con operadores autorizados y suele durar hasta el final de la tarde."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve um casaco: esfria depois do pôr do sol",
+     "Prefira operadoras que não forçam os animais"
+    ],
+    "en-US": [
+     "Bring a jacket: it cools down after sunset",
+     "Choose operators that treat the animals well"
+    ],
+    "es-ES": [
+     "Lleva una chaqueta: refresca al caer el sol",
+     "Elige operadores que cuiden a los animales"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 420,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "bairro-historico-al-fahidi"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "palm-jumeirah",
+   "name": {
+    "pt-BR": "Palm Jumeirah",
+    "en-US": "Palm Jumeirah",
+    "es-ES": "Palm Jumeirah"
+   },
+   "kind": {
+    "pt-BR": "Ilha",
+    "en-US": "Island",
+    "es-ES": "Isla"
+   },
+   "neighborhood": "Palm Jumeirah",
+   "categories": [
+    "viewpoints",
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "A ilha artificial em forma de palmeira, com praia, hotéis e monotrilho.",
+    "en-US": "The palm-shaped artificial island, with beaches, hotels and a monorail.",
+    "es-ES": "La isla artificial con forma de palmera, con playa, hoteles y monorraíl."
+   },
+   "about": {
+    "pt-BR": "O desenho da palmeira só aparece do alto, então vale buscar um mirante. No chão, o calçadão da borda dá vista para o mar aberto e para o hotel Atlantis.",
+    "en-US": "The palm shape only shows from above, so look for a viewing deck. At ground level, the outer boardwalk faces the open sea and the Atlantis hotel.",
+    "es-ES": "La forma de palmera solo se ve desde arriba, así que busca un mirador. Abajo, el paseo exterior mira al mar abierto y al hotel Atlantis."
+   },
+   "tips": {
+    "pt-BR": [
+     "Use o monotrilho para cruzar a ilha",
+     "Escolha a praia antes: muitas são de hotéis"
+    ],
+    "en-US": [
+     "Ride the monorail across the island",
+     "Pick a beach first: many belong to hotels"
+    ],
+    "es-ES": [
+     "Cruza la isla en monorraíl",
+     "Elige la playa antes: muchas son de hoteles"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "burj-khalifa"
+   ],
+   "popularity": 82,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "bairro-historico-al-fahidi",
+   "name": {
+    "pt-BR": "Bairro histórico Al Fahidi",
+    "en-US": "Al Fahidi Historical Neighbourhood",
+    "es-ES": "Barrio histórico Al Fahidi"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Bur Dubai",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Vielas de casas antigas com torres de vento, perto do riacho da cidade.",
+    "en-US": "Lanes of old houses with wind towers, close to the Creek.",
+    "es-ES": "Callejones de casas antiguas con torres de viento, cerca del Creek."
+   },
+   "about": {
+    "pt-BR": "É a parte que mostra Dubai antes dos arranha-céus. As casas viraram pequenos museus, galerias e cafés, e dali se atravessa o Creek de barco até os mercados.",
+    "en-US": "This is Dubai before the skyscrapers. The houses now hold small museums, galleries and cafés, and boats cross the Creek from here to the souks.",
+    "es-ES": "Es la Dubái anterior a los rascacielos. Las casas alojan pequeños museos, galerías y cafés, y desde aquí se cruza el Creek en barco hasta los zocos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Atravesse o Creek num abra, o barquinho tradicional",
+     "Vá cedo para fugir do calor"
+    ],
+    "en-US": [
+     "Cross the Creek on an abra, the traditional boat",
+     "Go early to beat the heat"
+    ],
+    "es-ES": [
+     "Cruza el Creek en abra, la barca tradicional",
+     "Ve temprano para evitar el calor"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [
+    "dubai-mall"
+   ],
+   "popularity": 76,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

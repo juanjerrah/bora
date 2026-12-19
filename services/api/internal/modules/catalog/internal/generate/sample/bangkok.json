@@ -1,0 +1,703 @@
+{
+ "tagline": {
+  "pt-BR": "Templos e mercados",
+  "en-US": "Temples and markets",
+  "es-ES": "Templos y mercados"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 22,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 26,
+   "temp_max_c": 34,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito calor e chuva de vez em quando",
+    "en-US": "Very hot with occasional rain",
+    "es-ES": "Mucho calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 27,
+   "temp_max_c": 35,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "O mês mais quente, com a festa da água do Songkran",
+    "en-US": "The hottest month, with the Songkran water festival",
+    "es-ES": "El mes más caluroso, con la fiesta del agua Songkran"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 26,
+   "temp_max_c": 34,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Muito calor e pancadas fortes; deixe a tarde flexível",
+    "en-US": "Very hot and heavy showers; keep afternoons flexible",
+    "es-ES": "Mucho calor y chubascos fuertes; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 26,
+   "temp_max_c": 33,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Muito calor e pancadas fortes; deixe a tarde flexível",
+    "en-US": "Very hot and heavy showers; keep afternoons flexible",
+    "es-ES": "Mucho calor y chubascos fuertes; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 26,
+   "temp_max_c": 33,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Muito calor e pancadas fortes; deixe a tarde flexível",
+    "en-US": "Very hot and heavy showers; keep afternoons flexible",
+    "es-ES": "Mucho calor y chubascos fuertes; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 26,
+   "temp_max_c": 33,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Muito calor e pancadas fortes; deixe a tarde flexível",
+    "en-US": "Very hot and heavy showers; keep afternoons flexible",
+    "es-ES": "Mucho calor y chubascos fuertes; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 22,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Grande Palácio",
+   "wikipedia_title": "Grand Palace"
+  },
+  {
+   "name": "Wat Pho",
+   "wikipedia_title": "Wat Pho"
+  },
+  {
+   "name": "Wat Arun",
+   "wikipedia_title": "Wat Arun"
+  },
+  {
+   "name": "Mercado Chatuchak",
+   "wikipedia_title": "Chatuchak Weekend Market"
+  },
+  {
+   "name": "Khao San Road",
+   "wikipedia_title": "Khaosan Road"
+  }
+ ],
+ "details": [
+  {
+   "slug": "grande-palacio",
+   "name": {
+    "pt-BR": "Grande Palácio",
+    "en-US": "Grand Palace",
+    "es-ES": "Gran Palacio"
+   },
+   "kind": {
+    "pt-BR": "Palácio",
+    "en-US": "Palace",
+    "es-ES": "Palacio"
+   },
+   "neighborhood": "Rattanakosin",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Telhados dourados e o Buda de Esmeralda, no coração da cidade.",
+    "en-US": "Golden roofs and the Emerald Buddha at the heart of the city.",
+    "es-ES": "Tejados dorados y el Buda de Esmeralda en el corazón de la ciudad."
+   },
+   "about": {
+    "pt-BR": "Foi residência dos reis a partir de 1782, quando a capital mudou para cá. No mesmo terreno fica o Wat Phra Kaew, o templo mais sagrado do país.",
+    "en-US": "It was home to the kings from 1782, when the capital moved here. On the same grounds is Wat Phra Kaew, the country's most sacred temple.",
+    "es-ES": "Fue residencia de los reyes desde 1782, cuando la capital se trasladó aquí. En el mismo recinto está el Wat Phra Kaew, el templo más sagrado del país."
+   },
+   "tips": {
+    "pt-BR": [
+     "Cubra ombros e pernas: há fiscalização",
+     "Ignore quem diz na rua que está fechado"
+    ],
+    "en-US": [
+     "Cover shoulders and legs: they check",
+     "Ignore anyone on the street saying it's closed"
+    ],
+    "es-ES": [
+     "Cubre hombros y piernas: lo controlan",
+     "Ignora a quien diga en la calle que está cerrado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "wat-pho"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "wat-pho",
+   "name": {
+    "pt-BR": "Wat Pho",
+    "en-US": "Wat Pho",
+    "es-ES": "Wat Pho"
+   },
+   "kind": {
+    "pt-BR": "Templo",
+    "en-US": "Temple",
+    "es-ES": "Templo"
+   },
+   "neighborhood": "Rattanakosin",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O Buda reclinado de 46 metros e a escola de massagem tailandesa.",
+    "en-US": "The 46-meter reclining Buddha and the Thai massage school.",
+    "es-ES": "El Buda reclinado de 46 metros y la escuela de masaje tailandés."
+   },
+   "about": {
+    "pt-BR": "É um dos templos mais antigos da cidade, com pátios de estupas coloridas. A massagem tradicional é ensinada aqui, e dá para fazer uma sessão depois da visita.",
+    "en-US": "One of the city's oldest temples has courtyards of colorful stupas. Traditional massage is taught here, and you can have a session after your visit.",
+    "es-ES": "Es uno de los templos más antiguos de la ciudad, con patios de estupas de colores. Aquí se enseña el masaje tradicional, y puedes tomar una sesión tras la visita."
+   },
+   "tips": {
+    "pt-BR": [
+     "Tire os sapatos para ver o Buda",
+     "Fica a dez minutos a pé do Grande Palácio"
+    ],
+    "en-US": [
+     "Take off your shoes to see the Buddha",
+     "It's a ten-minute walk from the Grand Palace"
+    ],
+    "es-ES": [
+     "Quítate los zapatos para ver al Buda",
+     "Está a diez minutos a pie del Gran Palacio"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "wat-arun"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "wat-arun",
+   "name": {
+    "pt-BR": "Wat Arun",
+    "en-US": "Wat Arun",
+    "es-ES": "Wat Arun"
+   },
+   "kind": {
+    "pt-BR": "Templo",
+    "en-US": "Temple",
+    "es-ES": "Templo"
+   },
+   "neighborhood": "Thonburi",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A torre de porcelana na outra margem do Chao Phraya.",
+    "en-US": "The porcelain-covered tower across the Chao Phraya.",
+    "es-ES": "La torre de porcelana en la otra orilla del Chao Phraya."
+   },
+   "about": {
+    "pt-BR": "O templo do Amanhecer tem uma torre central revestida de cacos de porcelana chinesa. Uma balsa curta cruza o rio desde os arredores do Wat Pho.",
+    "en-US": "The Temple of Dawn has a central tower clad in pieces of Chinese porcelain. A short ferry crosses the river from near Wat Pho.",
+    "es-ES": "El templo del Amanecer tiene una torre central revestida de trozos de porcelana china. Un ferry corto cruza el río desde cerca del Wat Pho."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá à tarde e veja o pôr do sol da outra margem",
+     "Os degraus são bem inclinados"
+    ],
+    "en-US": [
+     "Visit late, then watch sunset from across the river",
+     "The steps are very steep"
+    ],
+    "es-ES": [
+     "Ve por la tarde y mira el atardecer desde la otra orilla",
+     "Los escalones son muy empinados"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "wat-pho"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "mercado-chatuchak",
+   "name": {
+    "pt-BR": "Mercado Chatuchak",
+    "en-US": "Chatuchak Weekend Market",
+    "es-ES": "Mercado Chatuchak"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Chatuchak",
+   "categories": [
+    "shopping",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Milhares de barracas de roupa, planta, arte e comida no fim de semana.",
+    "en-US": "Thousands of weekend stalls selling clothes, plants, art and food.",
+    "es-ES": "Miles de puestos de ropa, plantas, arte y comida el fin de semana."
+   },
+   "about": {
+    "pt-BR": "É um dos maiores mercados de fim de semana do mundo, dividido em seções numeradas. Ninguém vê tudo: escolha duas ou três áreas e pare para um sorvete de coco.",
+    "en-US": "One of the world's largest weekend markets is split into numbered sections. Nobody sees it all: choose two or three areas and stop for coconut ice cream.",
+    "es-ES": "Es uno de los mercados de fin de semana más grandes del mundo, dividido en secciones numeradas. Nadie lo ve todo: elige dos o tres zonas y para por un helado de coco."
+   },
+   "tips": {
+    "pt-BR": [
+     "Só funciona completo no sábado e no domingo",
+     "Gostou, compre: é difícil achar a barraca de novo"
+    ],
+    "en-US": [
+     "The full market runs only Saturday and Sunday",
+     "Like it? Buy it: you may never find the stall again"
+    ],
+    "es-ES": [
+     "Completo solo abre sábado y domingo",
+     "Si te gusta, cómpralo: cuesta volver a hallar el puesto"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "khao-san-road"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "khao-san-road",
+   "name": {
+    "pt-BR": "Khao San Road",
+    "en-US": "Khaosan Road",
+    "es-ES": "Khao San Road"
+   },
+   "kind": {
+    "pt-BR": "Rua",
+    "en-US": "Street",
+    "es-ES": "Calle"
+   },
+   "neighborhood": "Banglamphu",
+   "categories": [
+    "nightlife",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "A rua dos mochileiros, com bares, música alta e pad thai.",
+    "en-US": "The backpacker street, with bars, loud music and pad thai.",
+    "es-ES": "La calle de los mochileros, con bares, música alta y pad thai."
+   },
+   "about": {
+    "pt-BR": "Desde os anos 1980 é o ponto de encontro de quem viaja com pouco. Se o barulho cansar, a rua Rambuttri, ali ao lado, tem a mesma comida e mais calma.",
+    "en-US": "Since the 1980s it's been the meeting point for budget travelers. If the noise wears you out, nearby Rambuttri has the same food and more calm.",
+    "es-ES": "Desde los años ochenta es el punto de encuentro de quien viaja con poco. Si cansa el ruido, la calle Rambuttri, al lado, tiene la misma comida y más calma."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue depois das oito da noite",
+     "Jante na Rambuttri, mais tranquila"
+    ],
+    "en-US": [
+     "Come after eight in the evening",
+     "Have dinner on calmer Rambuttri"
+    ],
+    "es-ES": [
+     "Llega después de las ocho de la noche",
+     "Cena en Rambuttri, más tranquila"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Só ganha vida à noite",
+      "en-US": "It only comes alive at night",
+      "es-ES": "Solo cobra vida de noche"
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "mercado-chatuchak"
+   ],
+   "popularity": 82,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

@@ -1,0 +1,704 @@
+{
+ "tagline": {
+  "pt-BR": "Souks e jardins",
+  "en-US": "Souks and gardens",
+  "es-ES": "Zocos y jardines"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 6,
+   "temp_max_c": 18,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 8,
+   "temp_max_c": 20,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 11,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 13,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 16,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 19,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 22,
+   "temp_max_c": 37,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 37,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 20,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 16,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 11,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 7,
+   "temp_max_c": 19,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Praça Jemaa el-Fna",
+   "wikipedia_title": "Jemaa el-Fnaa"
+  },
+  {
+   "name": "Jardim Majorelle",
+   "wikipedia_title": "Majorelle Garden"
+  },
+  {
+   "name": "Palácio da Bahia",
+   "wikipedia_title": "Bahia Palace"
+  },
+  {
+   "name": "Madraça Ben Youssef",
+   "wikipedia_title": "Ben Youssef Madrasa"
+  },
+  {
+   "name": "Vale de Ourika",
+   "wikipedia_title": "Ourika Valley"
+  }
+ ],
+ "details": [
+  {
+   "slug": "praca-jemaa-el-fna",
+   "name": {
+    "pt-BR": "Praça Jemaa el-Fna",
+    "en-US": "Jemaa el-Fnaa",
+    "es-ES": "Plaza Jemaa el-Fna"
+   },
+   "kind": {
+    "pt-BR": "Praça",
+    "en-US": "Square",
+    "es-ES": "Plaza"
+   },
+   "neighborhood": "Medina",
+   "categories": [
+    "food",
+    "nightlife",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A praça que vira restaurante, circo e palco quando escurece.",
+    "en-US": "The square that turns into restaurant, circus and stage after dark.",
+    "es-ES": "La plaza que se vuelve restaurante, circo y escenario al anochecer."
+   },
+   "about": {
+    "pt-BR": "De dia há suco de laranja e vendedores; à noite chegam as barracas de comida, os músicos e os contadores de histórias. A Unesco reconheceu essa cultura como patrimônio imaterial.",
+    "en-US": "By day it's orange juice and vendors; at night come food stalls, musicians and storytellers. UNESCO recognized this culture as intangible heritage.",
+    "es-ES": "De día hay jugo de naranja y vendedores; de noche llegan los puestos de comida, los músicos y los cuentacuentos. La Unesco reconoció esta cultura como patrimonio inmaterial."
+   },
+   "tips": {
+    "pt-BR": [
+     "Veja o pôr do sol de um terraço",
+     "Combine o valor antes de fotografar artistas"
+    ],
+    "en-US": [
+     "Watch the sunset from a rooftop café",
+     "Agree on a tip before photographing performers"
+    ],
+    "es-ES": [
+     "Mira el atardecer desde una terraza",
+     "Acuerda la propina antes de fotografiar a los artistas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "madraca-ben-youssef"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "jardim-majorelle",
+   "name": {
+    "pt-BR": "Jardim Majorelle",
+    "en-US": "Majorelle Garden",
+    "es-ES": "Jardín Majorelle"
+   },
+   "kind": {
+    "pt-BR": "Jardim",
+    "en-US": "Garden",
+    "es-ES": "Jardín"
+   },
+   "neighborhood": "Guéliz",
+   "categories": [
+    "nature",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Cactos, bambus e a casa azul que foi de Yves Saint Laurent.",
+    "en-US": "Cacti, bamboo and the blue house once owned by Yves Saint Laurent.",
+    "es-ES": "Cactus, bambús y la casa azul que fue de Yves Saint Laurent."
+   },
+   "about": {
+    "pt-BR": "O pintor Jacques Majorelle começou o jardim nos anos 1920 e criou o tom de azul que leva seu nome. Yves Saint Laurent e Pierre Bergé o salvaram nos anos 1980; há um museu berbere no antigo ateliê.",
+    "en-US": "Painter Jacques Majorelle began the garden in the 1920s and created the blue that bears his name. Yves Saint Laurent and Pierre Bergé saved it in the 1980s; his studio is now a Berber museum.",
+    "es-ES": "El pintor Jacques Majorelle empezó el jardín en los años veinte y creó el azul que lleva su nombre. Yves Saint Laurent y Pierre Bergé lo salvaron en los ochenta; en el antiguo taller hay un museo bereber."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre online e pegue o primeiro horário",
+     "O museu Yves Saint Laurent fica ao lado"
+    ],
+    "en-US": [
+     "Buy online and take the first slot",
+     "The Yves Saint Laurent museum is next door"
+    ],
+    "es-ES": [
+     "Compra en línea y toma el primer horario",
+     "El museo Yves Saint Laurent está al lado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "palacio-da-bahia"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "palacio-da-bahia",
+   "name": {
+    "pt-BR": "Palácio da Bahia",
+    "en-US": "Bahia Palace",
+    "es-ES": "Palacio de la Bahía"
+   },
+   "kind": {
+    "pt-BR": "Palácio",
+    "en-US": "Palace",
+    "es-ES": "Palacio"
+   },
+   "neighborhood": "Medina",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Tetos de cedro pintado e pátios de azulejo do século 19.",
+    "en-US": "Painted cedar ceilings and tiled courtyards from the 19th century.",
+    "es-ES": "Techos de cedro pintado y patios de azulejo del siglo XIX."
+   },
+   "about": {
+    "pt-BR": "Foi casa de grão-vizires, ampliada para receber esposas e concubinas em alas próprias. Os cômodos estão vazios, e é isso que deixa ver o trabalho dos artesãos.",
+    "en-US": "Home to grand viziers, it was expanded to house wives and concubines in separate wings. The rooms are empty, which lets the craftsmanship stand out.",
+    "es-ES": "Fue casa de grandes visires, ampliada para alojar esposas y concubinas en alas propias. Las salas están vacías, y eso deja ver el trabajo de los artesanos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue na abertura, antes dos grupos",
+     "Olhe para o teto em cada sala"
+    ],
+    "en-US": [
+     "Arrive at opening, before the groups",
+     "Look up at the ceiling in every room"
+    ],
+    "es-ES": [
+     "Llega a la apertura, antes de los grupos",
+     "Mira el techo en cada sala"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "madraca-ben-youssef"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "madraca-ben-youssef",
+   "name": {
+    "pt-BR": "Madraça Ben Youssef",
+    "en-US": "Ben Youssef Madrasa",
+    "es-ES": "Madraza Ben Youssef"
+   },
+   "kind": {
+    "pt-BR": "Monumento",
+    "en-US": "Monument",
+    "es-ES": "Monumento"
+   },
+   "neighborhood": "Medina",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Antiga escola corânica com um pátio de estuque e azulejo.",
+    "en-US": "A former Quranic school with a courtyard of stucco and tile.",
+    "es-ES": "Antigua escuela coránica con un patio de estuco y azulejo."
+   },
+   "about": {
+    "pt-BR": "O prédio atual é do século 16 e já abrigou centenas de estudantes em quartinhos minúsculos. O pátio com espelho d'água é um dos melhores exemplos de arte islâmica do país.",
+    "en-US": "The present building dates to the 16th century and once housed hundreds of students in tiny rooms. Its courtyard with a pool is among the country's best examples of Islamic art.",
+    "es-ES": "El edificio actual es del siglo XVI y alojó a cientos de estudiantes en cuartos diminutos. Su patio con estanque es uno de los mejores ejemplos de arte islámico del país."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba para ver os quartos dos alunos",
+     "Depois, entre nos souks, que começam ao lado"
+    ],
+    "en-US": [
+     "Go upstairs to see the student rooms",
+     "Then dive into the souks next door"
+    ],
+    "es-ES": [
+     "Sube a ver los cuartos de los alumnos",
+     "Después, entra en los zocos, justo al lado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "palacio-da-bahia"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "vale-de-ourika",
+   "name": {
+    "pt-BR": "Vale de Ourika",
+    "en-US": "Ourika Valley",
+    "es-ES": "Valle de Ourika"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Alto Atlas",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Rio, aldeias berberes e cachoeiras no pé do Atlas.",
+    "en-US": "A river, Berber villages and waterfalls at the foot of the Atlas.",
+    "es-ES": "Río, aldeas bereberes y cascadas al pie del Atlas."
+   },
+   "about": {
+    "pt-BR": "O vale começa a uns 30 km da cidade e é o escape dos moradores no calor. Em Setti Fatma, uma trilha com pedras leva às cachoeiras, e o almoço é à beira do rio.",
+    "en-US": "The valley starts about 30 km from the city and is where locals escape the heat. In Setti Fatma a rocky trail leads to the waterfalls, and lunch is by the river.",
+    "es-ES": "El valle empieza a unos 30 km de la ciudad y es el escape de los vecinos en verano. En Setti Fatma un sendero con rocas lleva a las cascadas, y se almuerza junto al río."
+   },
+   "tips": {
+    "pt-BR": [
+     "Use tênis com boa sola para a trilha",
+     "Evite o passeio depois de chuva forte"
+    ],
+    "en-US": [
+     "Wear shoes with good grip for the trail",
+     "Skip it after heavy rain"
+    ],
+    "es-ES": [
+     "Usa calzado con buena suela para el sendero",
+     "Evita la excursión tras lluvias fuertes"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 420,
+   "duration_max_minutes": 540,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "jardim-majorelle"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

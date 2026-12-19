@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bora.app/schemas/events/catalog/photos_task_queued.v1.json",
+  "title": "catalog.photos_task_queued.v1",
+  "description": "Há uma busca de fotos de um passeio para o worker. Interno do catálogo.",
+  "type": "object",
+  "required": [
+    "task_id"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "format": "uuid"
+    }
+  }
+}

@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Cinema e praia",
+  "en-US": "Movies and beach",
+  "es-ES": "Cine y playa"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 9,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 10,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 11,
+   "temp_max_c": 21,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 12,
+   "temp_max_c": 22,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 14,
+   "temp_max_c": 23,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 16,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 18,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 18,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 18,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 15,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 12,
+   "temp_max_c": 23,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 9,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Observatório Griffith",
+   "wikipedia_title": "Griffith Observatory"
+  },
+  {
+   "name": "Letreiro de Hollywood",
+   "wikipedia_title": "Hollywood Sign"
+  },
+  {
+   "name": "Píer de Santa Monica",
+   "wikipedia_title": "Santa Monica Pier"
+  },
+  {
+   "name": "Calçada da Fama",
+   "wikipedia_title": "Hollywood Walk of Fame"
+  },
+  {
+   "name": "Getty Center",
+   "wikipedia_title": "Getty Center"
+  }
+ ],
+ "details": [
+  {
+   "slug": "observatorio-griffith",
+   "name": {
+    "pt-BR": "Observatório Griffith",
+    "en-US": "Griffith Observatory",
+    "es-ES": "Observatorio Griffith"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Griffith Park",
+   "categories": [
+    "viewpoints",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Planetário, letreiro de Hollywood e a cidade acendendo embaixo.",
+    "en-US": "A planetarium, the Hollywood Sign and the city lighting up below.",
+    "es-ES": "Planetario, el letrero de Hollywood y la ciudad encendiéndose abajo."
+   },
+   "about": {
+    "pt-BR": "Aberto em 1935, é um museu de astronomia com entrada gratuita e cenário de vários filmes. Nas noites de céu limpo, há telescópios para o público.",
+    "en-US": "Open since 1935, it's a free astronomy museum and the setting of many films. On clear nights there are telescopes for the public.",
+    "es-ES": "Abierto desde 1935, es un museo de astronomía gratuito y escenario de muchas películas. En noches despejadas hay telescopios para el público."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba de ônibus: estacionar é difícil",
+     "Chegue uma hora antes do pôr do sol"
+    ],
+    "en-US": [
+     "Take the bus up: parking is hard",
+     "Arrive an hour before sunset"
+    ],
+    "es-ES": [
+     "Sube en autobús: aparcar es difícil",
+     "Llega una hora antes del atardecer"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "letreiro-de-hollywood"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "letreiro-de-hollywood",
+   "name": {
+    "pt-BR": "Letreiro de Hollywood",
+    "en-US": "Hollywood Sign",
+    "es-ES": "Letrero de Hollywood"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Hollywood Hills",
+   "categories": [
+    "viewpoints",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "As nove letras brancas no morro, para ver de longe ou por trilha.",
+    "en-US": "The nine white letters on the hill, from afar or by trail.",
+    "es-ES": "Las nueve letras blancas en el cerro, de lejos o por sendero."
+   },
+   "about": {
+    "pt-BR": "O letreiro nasceu em 1923 como anúncio de um loteamento, Hollywoodland. Não se chega até as letras, mas as trilhas levam para trás delas, com a cidade na frente.",
+    "en-US": "It went up in 1923 as an ad for a housing development, Hollywoodland. You can't touch the letters, but trails lead behind them, with the city in front.",
+    "es-ES": "Nació en 1923 como anuncio de una urbanización, Hollywoodland. No se llega a las letras, pero los senderos pasan por detrás, con la ciudad enfrente."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve água: as trilhas têm pouca sombra",
+     "Para só fotografar, vá ao Lake Hollywood Park"
+    ],
+    "en-US": [
+     "Bring water: the trails have little shade",
+     "Just want a photo? Go to Lake Hollywood Park"
+    ],
+    "es-ES": [
+     "Lleva agua: los senderos tienen poca sombra",
+     "Solo para la foto, ve al Lake Hollywood Park"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "observatorio-griffith"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "pier-de-santa-monica",
+   "name": {
+    "pt-BR": "Píer de Santa Monica",
+    "en-US": "Santa Monica Pier",
+    "es-ES": "Muelle de Santa Mónica"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Santa Monica",
+   "categories": [
+    "beaches",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Roda-gigante sobre o mar e o fim simbólico da Rota 66.",
+    "en-US": "A Ferris wheel over the sea and the symbolic end of Route 66.",
+    "es-ES": "Una noria sobre el mar y el final simbólico de la Ruta 66."
+   },
+   "about": {
+    "pt-BR": "O píer é de 1909 e tem parque de diversões, pescadores e músicos. Da areia saem a pé e de bicicleta os caminhos para Venice, logo ao sul.",
+    "en-US": "The pier dates to 1909 and has an amusement park, anglers and buskers. From the sand, paths for walkers and bikes head to Venice, just south.",
+    "es-ES": "El muelle es de 1909 y tiene parque de diversiones, pescadores y músicos. Desde la arena salen caminos a pie y en bici hacia Venice, justo al sur."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pedale até Venice Beach",
+     "Leve casaco: esfria depois do pôr do sol"
+    ],
+    "en-US": [
+     "Bike down to Venice Beach",
+     "Bring a jacket: it cools after sunset"
+    ],
+    "es-ES": [
+     "Pedalea hasta Venice Beach",
+     "Lleva chaqueta: refresca al caer el sol"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "getty-center"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "calcada-da-fama",
+   "name": {
+    "pt-BR": "Calçada da Fama",
+    "en-US": "Hollywood Walk of Fame",
+    "es-ES": "Paseo de la Fama"
+   },
+   "kind": {
+    "pt-BR": "Rua",
+    "en-US": "Street",
+    "es-ES": "Calle"
+   },
+   "neighborhood": "Hollywood",
+   "categories": [
+    "history",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Mais de 2.800 estrelas na calçada e as mãos dos artistas no cimento.",
+    "en-US": "More than 2,800 stars in the sidewalk and handprints in cement.",
+    "es-ES": "Más de 2.800 estrellas en la acera y manos de artistas en el cemento."
+   },
+   "about": {
+    "pt-BR": "As estrelas ocupam a Hollywood Boulevard e a Vine Street desde 1960. Em frente ao TCL Chinese Theatre ficam as marcas de mãos e pés; o passeio é rápido e cheio de gente.",
+    "en-US": "The stars have lined Hollywood Boulevard and Vine Street since 1960. Outside the TCL Chinese Theatre are the hand and footprints; it's a quick, crowded stop.",
+    "es-ES": "Las estrellas ocupan Hollywood Boulevard y Vine Street desde 1960. Frente al TCL Chinese Theatre están las huellas de manos y pies; es una parada rápida y concurrida."
+   },
+   "tips": {
+    "pt-BR": [
+     "Procure antes a estrela que quer ver",
+     "Personagens fantasiados cobram pela foto"
+    ],
+    "en-US": [
+     "Look up the star you want beforehand",
+     "Costumed characters charge for photos"
+    ],
+    "es-ES": [
+     "Busca antes la estrella que quieres ver",
+     "Los personajes disfrazados cobran por la foto"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "observatorio-griffith"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "getty-center",
+   "name": {
+    "pt-BR": "Getty Center",
+    "en-US": "Getty Center",
+    "es-ES": "Getty Center"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Brentwood",
+   "categories": [
+    "museums",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Van Gogh, jardins e vista da cidade até o mar, no alto do morro.",
+    "en-US": "Van Gogh, gardens and a view of the city to the sea, on a hilltop.",
+    "es-ES": "Van Gogh, jardines y vista de la ciudad hasta el mar, en lo alto."
+   },
+   "about": {
+    "pt-BR": "O complexo de Richard Meier abriu em 1997, e um trenzinho leva do estacionamento ao topo. A coleção tem \"Íris\", de Van Gogh, mas muita gente vai pelos jardins e pela luz.",
+    "en-US": "Richard Meier's complex opened in 1997, with a tram from the parking lot to the top. It has Van Gogh's \"Irises\", but many come for the gardens and the light.",
+    "es-ES": "El complejo de Richard Meier abrió en 1997, y un tranvía sube del estacionamiento a la cima. Tiene los \"Lirios\" de Van Gogh, pero muchos van por los jardines y la luz."
+   },
+   "tips": {
+    "pt-BR": [
+     "A entrada é gratuita, com reserva de horário",
+     "Caminhe pelo jardim central sem pressa"
+    ],
+    "en-US": [
+     "Entry is free, with a timed reservation",
+     "Take your time in the Central Garden"
+    ],
+    "es-ES": [
+     "La entrada es gratis, con reserva de hora",
+     "Recorre el jardín central sin prisa"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 240,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "observatorio-griffith"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

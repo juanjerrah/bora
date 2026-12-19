@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: Bora API
-  version: 0.1.0
+  version: 0.3.0
   description: |
     API REST do Bora. Este arquivo é a fonte do cliente TypeScript
     (packages/api-client). Cada módulo acrescenta as suas rotas sob /v1/<módulo>.
@@ -10,6 +10,12 @@ servers:
     description: Local (Docker Compose)
 tags:
   - name: health
+  - name: identity
+    description: Contas, login sem senha e sessões
+  - name: catalog
+    description: Cidades e passeios publicados (leitura aberta, sem login)
+  - name: catalog-admin
+    description: Carga e revisão do catálogo (só administradores)
 paths:
   /healthz:
     get:
@@ -38,8 +44,884 @@ paths:
           content:
             application/json:
               schema: { $ref: "#/components/schemas/Readiness" }
+  /v1/identity/anonymous:
+    post:
+      tags: [identity]
+      operationId: startAnonymous
+      summary: Explorar sem conta (P-07)
+      responses:
+        "201":
+          description: Conta anônima criada
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Session" }
+        "429": { $ref: "#/components/responses/RateLimited" }
+  /v1/identity/otp:
+    post:
+      tags: [identity]
+      operationId: requestOtp
+      summary: Pedir o código de 6 dígitos por e-mail
+      description: A resposta é a mesma para conta nova e existente.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/OtpRequest" }
+      responses:
+        "202":
+          description: Código a caminho
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/OtpSent" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "429": { $ref: "#/components/responses/RateLimited" }
+  /v1/identity/otp/verify:
+    post:
+      tags: [identity]
+      operationId: verifyOtp
+      summary: Confirmar o código e entrar
+      description: Com o token de uma conta anônima, une os dados dela à conta (P-07). Erros 422 — otp_invalid ou otp_expired.
+      security: [{}, { bearer: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/OtpVerify" }
+      responses:
+        "200":
+          description: Sessão aberta
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Session" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "422": { $ref: "#/components/responses/Rejected" }
+  /v1/identity/google:
+    post:
+      tags: [identity]
+      operationId: signInWithGoogle
+      summary: Entrar com o Google
+      description: Aceita o token de uma conta anônima, como em otp/verify.
+      security: [{}, { bearer: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/IdTokenSignIn" }
+      responses:
+        "200":
+          description: Sessão aberta
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Session" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "422": { $ref: "#/components/responses/Rejected" }
+        "503": { $ref: "#/components/responses/ProviderUnavailable" }
+  /v1/identity/apple:
+    post:
+      tags: [identity]
+      operationId: signInWithApple
+      summary: Entrar com a Apple
+      description: Aceita o token de uma conta anônima, como em otp/verify.
+      security: [{}, { bearer: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/IdTokenSignIn" }
+      responses:
+        "200":
+          description: Sessão aberta
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Session" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "422": { $ref: "#/components/responses/Rejected" }
+        "503": { $ref: "#/components/responses/ProviderUnavailable" }
+  /v1/identity/refresh:
+    post:
+      tags: [identity]
+      operationId: refreshSession
+      summary: Trocar o token de refresh por um novo par
+      description: O token anterior deixa de valer. Reusá-lo depois de 30 s encerra a sessão.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/RefreshRequest" }
+      responses:
+        "200":
+          description: Sessão renovada
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Session" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+  /v1/identity/logout:
+    post:
+      tags: [identity]
+      operationId: logout
+      summary: Sair da conta
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/RefreshRequest" }
+      responses:
+        "204":
+          description: Sessão encerrada
+  /v1/identity/me:
+    get:
+      tags: [identity]
+      operationId: getMe
+      summary: A conta de quem chama
+      security: [{ bearer: [] }]
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/User" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+    patch:
+      tags: [identity]
+      operationId: updateMe
+      summary: Mudar nome e interesses
+      description: Campos ausentes ficam como estão. Conta anônima recebe 403 account_required.
+      security: [{ bearer: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ProfileUpdate" }
+      responses:
+        "200":
+          description: Conta atualizada
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/User" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+  /v1/catalog/home:
+    get:
+      tags: [catalog]
+      operationId: getHome
+      summary: Listas editoriais da tela Início (P-04)
+      parameters:
+        - { $ref: "#/components/parameters/Lang" }
+        - { name: country, in: query, schema: { type: string, pattern: "^[A-Z]{2}$" }, description: "País de onde a pessoa está" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Home" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+  /v1/catalog/nearby:
+    get:
+      tags: [catalog]
+      operationId: listNearby
+      summary: Passeios a até 50 km, do mais perto ao mais longe
+      description: A posição só serve para responder; não é gravada. Distância em linha reta (P-03).
+      parameters:
+        - { $ref: "#/components/parameters/Lang" }
+        - { name: lat, in: query, required: true, schema: { type: number } }
+        - { name: lng, in: query, required: true, schema: { type: number } }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/NearbyPlaces" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+  /v1/catalog/search:
+    get:
+      tags: [catalog]
+      operationId: searchDestinations
+      summary: Busca por cidade, estado ou país, com erro de digitação
+      parameters:
+        - { $ref: "#/components/parameters/Lang" }
+        - { name: q, in: query, required: true, schema: { type: string, maxLength: 200 }, description: "Com menos de 2 letras a lista vem vazia" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/DestinationList" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+  /v1/catalog/countries:
+    get:
+      tags: [catalog]
+      operationId: listCountries
+      summary: Países com cidade publicada e até 3 cidades de cada
+      parameters:
+        - { $ref: "#/components/parameters/Lang" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/CountryList" }
+  /v1/catalog/destinations:
+    get:
+      tags: [catalog]
+      operationId: listDestinations
+      summary: Cidades publicadas
+      description: Use um dos filtros world, country ou parent.
+      parameters:
+        - { $ref: "#/components/parameters/Lang" }
+        - { name: world, in: query, schema: { type: boolean }, description: "Mais visitadas do mundo" }
+        - { name: country, in: query, schema: { type: string, pattern: "^[A-Z]{2}$" } }
+        - { name: parent, in: query, schema: { type: string, format: uuid }, description: "Id do país ou do estado" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/DestinationList" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+  /v1/catalog/destinations/{id}:
+    get:
+      tags: [catalog]
+      operationId: getDestination
+      summary: Um destino publicado
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+        - { $ref: "#/components/parameters/Lang" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/DestinationDetail" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/catalog/destinations/{id}/places:
+    get:
+      tags: [catalog]
+      operationId: listPlaces
+      summary: Passeios publicados de uma cidade, por popularidade
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+        - { $ref: "#/components/parameters/Lang" }
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Offset" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/PlaceList" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/catalog/places/{id}:
+    get:
+      tags: [catalog]
+      operationId: getPlace
+      summary: Detalhes de um passeio
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+        - { $ref: "#/components/parameters/Lang" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/PlaceDetail" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/catalog/admin/destinations:
+    get:
+      tags: [catalog-admin]
+      operationId: adminListDestinations
+      summary: Todas as cidades, com o estado da carga
+      security: [{ bearer: [] }]
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AdminDestinationList" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AdminRequired" }
+  /v1/catalog/admin/destinations/{id}:
+    get:
+      tags: [catalog-admin]
+      operationId: adminGetDestination
+      summary: Uma cidade
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AdminDestination" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AdminRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+    put:
+      tags: [catalog-admin]
+      operationId: adminSaveDestination
+      summary: Salvar textos, ordem e estado da cidade
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/DestinationEdit" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AdminDestination" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AdminRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "409": { $ref: "#/components/responses/Conflict" }
+  /v1/catalog/admin/destinations/{id}/ingest:
+    post:
+      tags: [catalog-admin]
+      operationId: adminIngest
+      summary: Pedir a carga por IA da cidade (P-23)
+      description: Repetir é seguro. A carga só acrescenta passeios que faltam e fotos a rascunhos sem foto.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/IngestRequest" }
+      responses:
+        "202":
+          description: Carga na fila
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AdminDestination" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AdminRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "409": { $ref: "#/components/responses/Conflict" }
+  /v1/catalog/admin/places:
+    get:
+      tags: [catalog-admin]
+      operationId: adminListPlaces
+      summary: Fila de revisão
+      security: [{ bearer: [] }]
+      parameters:
+        - { name: destination, in: query, schema: { type: string, format: uuid } }
+        - { name: status, in: query, schema: { $ref: "#/components/schemas/ReviewStatus" } }
+        - { name: sample, in: query, schema: { type: boolean }, description: "Só a amostra de tradução (P-25)" }
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Offset" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AdminPlaceList" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AdminRequired" }
+  /v1/catalog/admin/places/{id}:
+    get:
+      tags: [catalog-admin]
+      operationId: adminGetPlace
+      summary: Um passeio, com fontes e avisos
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AdminPlace" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AdminRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+    put:
+      tags: [catalog-admin]
+      operationId: adminSavePlace
+      summary: Salvar os dados de um passeio
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/PlaceEdit" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AdminPlace" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AdminRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "409": { $ref: "#/components/responses/Conflict" }
+  /v1/catalog/admin/places/{id}/status:
+    put:
+      tags: [catalog-admin]
+      operationId: adminReviewPlace
+      summary: Aprovar, rejeitar ou devolver para rascunho
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ReviewRequest" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AdminPlace" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AdminRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/catalog/admin/places/{id}/photos:
+    put:
+      tags: [catalog-admin]
+      operationId: adminSavePhotos
+      summary: Definir quais fotos ficam e em que ordem
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/PhotoOrder" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/AdminPlace" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AdminRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
 components:
+  parameters:
+    Lang:
+      name: lang
+      in: query
+      description: Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14)
+      schema: { $ref: "#/components/schemas/Locale" }
+    Id:
+      name: id
+      in: path
+      required: true
+      schema: { type: string, format: uuid }
+    Limit:
+      name: limit
+      in: query
+      schema: { type: integer, minimum: 1, maximum: 100 }
+    Offset:
+      name: offset
+      in: query
+      schema: { type: integer, minimum: 0 }
+  securitySchemes:
+    bearer:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  responses:
+    BadRequest:
+      description: Dados inválidos (invalid_request)
+      content:
+        application/problem+json:
+          schema: { $ref: "#/components/schemas/Problem" }
+    Unauthorized:
+      description: Sessão inválida ou expirada (unauthorized)
+      content:
+        application/problem+json:
+          schema: { $ref: "#/components/schemas/Problem" }
+    AccountRequired:
+      description: Precisa de conta (account_required)
+      content:
+        application/problem+json:
+          schema: { $ref: "#/components/schemas/Problem" }
+    AdminRequired:
+      description: Só administradores (admin_required)
+      content:
+        application/problem+json:
+          schema: { $ref: "#/components/schemas/Problem" }
+    NotFound:
+      description: Não existe ou não está publicado (not_found)
+      content:
+        application/problem+json:
+          schema: { $ref: "#/components/schemas/Problem" }
+    Conflict:
+      description: Mudou desde a leitura, ou já há carga em andamento (conflict, ingest_running)
+      content:
+        application/problem+json:
+          schema: { $ref: "#/components/schemas/Problem" }
+    Rejected:
+      description: Código ou token recusado (otp_invalid, otp_expired, invalid_token)
+      content:
+        application/problem+json:
+          schema: { $ref: "#/components/schemas/Problem" }
+    ProviderUnavailable:
+      description: Login com o provedor desligado ou fora do ar (provider_unavailable)
+      content:
+        application/problem+json:
+          schema: { $ref: "#/components/schemas/Problem" }
+    RateLimited:
+      description: Muitas tentativas (rate_limited)
+      headers:
+        Retry-After:
+          description: Segundos até poder tentar de novo
+          schema: { type: integer }
+      content:
+        application/problem+json:
+          schema: { $ref: "#/components/schemas/Problem" }
   schemas:
+    Interest:
+      type: string
+      enum: [beaches, nature, museums, food, viewpoints, history, street_art, nightlife, adventure, shopping]
+    Locale:
+      type: string
+      enum: [pt-BR, en-US, es-ES]
+    User:
+      type: object
+      required: [id, anonymous, name, email, interests, needs_onboarding, admin, created_at]
+      properties:
+        id: { type: string, format: uuid }
+        anonymous: { type: boolean }
+        name: { type: string, description: Vazio até o cadastro }
+        email: { type: [string, "null"], format: email }
+        interests:
+          type: array
+          items: { $ref: "#/components/schemas/Interest" }
+        needs_onboarding: { type: boolean, description: Falta informar nome e 3 ou mais interesses }
+        admin: { type: boolean, description: Pode usar o painel do catálogo }
+        created_at: { type: string, format: date-time }
+    Session:
+      type: object
+      required: [access_token, expires_in, refresh_token, user]
+      properties:
+        access_token: { type: string }
+        expires_in: { type: integer, description: Validade do token de acesso em segundos }
+        refresh_token: { type: string }
+        user: { $ref: "#/components/schemas/User" }
+    OtpRequest:
+      type: object
+      required: [email]
+      properties:
+        email: { type: string, format: email }
+        locale: { $ref: "#/components/schemas/Locale" }
+    OtpSent:
+      type: object
+      required: [resend_after, expires_in]
+      properties:
+        resend_after: { type: integer, description: Segundos até liberar o reenvio }
+        expires_in: { type: integer, description: Validade do código em segundos }
+    OtpVerify:
+      type: object
+      required: [email, code]
+      properties:
+        email: { type: string, format: email }
+        code: { type: string, pattern: "^[0-9]{6}$" }
+    IdTokenSignIn:
+      type: object
+      required: [id_token]
+      properties:
+        id_token: { type: string }
+        name: { type: string, description: A Apple só entrega o nome ao app, no primeiro login }
+    RefreshRequest:
+      type: object
+      required: [refresh_token]
+      properties:
+        refresh_token: { type: string }
+    ProfileUpdate:
+      type: object
+      properties:
+        name: { type: string, minLength: 1, maxLength: 80 }
+        interests:
+          type: array
+          minItems: 3
+          uniqueItems: true
+          items: { $ref: "#/components/schemas/Interest" }
+    BestTime: { type: string, enum: [early_morning, morning, midday, afternoon, sunset, night, any] }
+    ReviewStatus: { type: string, enum: [draft, approved, rejected] }
+    Destination:
+      type: object
+      required: [id, kind, name, country_code, country_name, region_name, region_code, code, tagline, places_count, cover_photo]
+      properties:
+        id: { type: string, format: uuid }
+        kind: { type: string, enum: [country, region, city] }
+        name: { type: string }
+        country_code: { type: string }
+        country_name: { type: string }
+        region_name: { type: string, description: Vazio quando não se aplica }
+        region_code: { type: string }
+        code: { type: string, description: Sigla curta da cidade para o selo da lista }
+        tagline: { type: string }
+        places_count: { type: integer, description: Passeios publicados }
+        cover_photo:
+          oneOf: [{ $ref: "#/components/schemas/Photo" }, { type: "null" }]
+          description: Foto de um passeio da cidade; vazio se nenhum passeio publicado tem foto
+    DestinationList:
+      type: object
+      required: [destinations]
+      properties:
+        destinations: { type: array, items: { $ref: "#/components/schemas/Destination" } }
+    Climate:
+      type: object
+      required: [month, temp_min_c, temp_max_c, rain, text]
+      properties:
+        month: { type: integer, minimum: 1, maximum: 12 }
+        temp_min_c: { type: integer }
+        temp_max_c: { type: integer }
+        rain: { type: string, enum: [low, medium, high] }
+        text: { type: string }
+    DestinationDetail:
+      allOf:
+        - { $ref: "#/components/schemas/Destination" }
+        - type: object
+          required: [climate]
+          properties:
+            climate: { type: array, items: { $ref: "#/components/schemas/Climate" } }
+    HomeCountry:
+      type: object
+      required: [code, name, locative]
+      properties:
+        code: { type: string }
+        name: { type: string }
+        locative: { type: string, examples: ["no Brasil"] }
+    Home:
+      type: object
+      required: [country, popular, world]
+      properties:
+        country: { oneOf: [{ $ref: "#/components/schemas/HomeCountry" }, { type: "null" }] }
+        popular: { type: array, items: { $ref: "#/components/schemas/Destination" } }
+        world: { type: array, items: { $ref: "#/components/schemas/Destination" } }
+    Country:
+      type: object
+      required: [id, code, name, cities]
+      properties:
+        id: { type: string, format: uuid }
+        code: { type: string }
+        name: { type: string }
+        cities: { type: array, items: { type: string } }
+    CountryList:
+      type: object
+      required: [countries]
+      properties:
+        countries: { type: array, items: { $ref: "#/components/schemas/Country" } }
+    Photo:
+      type: object
+      required: [id, url, thumb_url, page_url, width, height, source, author, license, license_url, credit_required]
+      properties:
+        id: { type: string, format: uuid }
+        url: { type: string }
+        thumb_url: { type: string }
+        page_url: { type: string, description: Página da foto na fonte }
+        width: { type: integer }
+        height: { type: integer }
+        source: { type: string, enum: [wikimedia, unsplash, pexels] }
+        author: { type: string }
+        license: { type: string }
+        license_url: { type: string }
+        credit_required: { type: boolean }
+    Place:
+      type: object
+      required: [id, destination_id, name, kind, neighborhood, categories, description, duration_min, duration_max, best_time, full_day, lat, lng, photos, rating_avg, rating_count]
+      properties:
+        id: { type: string, format: uuid }
+        destination_id: { type: string, format: uuid }
+        name: { type: string }
+        kind: { type: string, description: Tipo do lugar em uma ou duas palavras }
+        neighborhood: { type: string }
+        categories: { type: array, items: { $ref: "#/components/schemas/Interest" } }
+        description: { type: string }
+        duration_min: { type: integer, description: Minutos }
+        duration_max: { type: integer, description: Minutos }
+        best_time: { $ref: "#/components/schemas/BestTime" }
+        full_day: { type: boolean }
+        lat: { type: number }
+        lng: { type: number }
+        photos: { type: array, items: { $ref: "#/components/schemas/Photo" } }
+        rating_avg: { type: [number, "null"] }
+        rating_count: { type: integer }
+    PlaceList:
+      type: object
+      required: [total, places]
+      properties:
+        total: { type: integer }
+        places: { type: array, items: { $ref: "#/components/schemas/Place" } }
+    PlaceDetail:
+      allOf:
+        - { $ref: "#/components/schemas/Place" }
+        - type: object
+          required: [destination_name, about, tips, season_months]
+          properties:
+            destination_name: { type: string }
+            about: { type: string }
+            tips: { type: array, items: { type: string } }
+            season_months: { type: array, items: { type: integer } }
+    NearbyPlace:
+      allOf:
+        - { $ref: "#/components/schemas/Place" }
+        - type: object
+          required: [distance_m, travel_mode, travel_minutes]
+          properties:
+            distance_m: { type: integer }
+            travel_mode: { type: string, enum: [walk, car] }
+            travel_minutes: { type: integer }
+    NearbyPlaces:
+      type: object
+      required: [places]
+      properties:
+        places: { type: array, items: { $ref: "#/components/schemas/NearbyPlace" } }
+    LocalizedText: { type: object, required: [pt-BR, en-US, es-ES], properties: { pt-BR: { type: string }, en-US: { type: string }, es-ES: { type: string } } }
+    LocalizedList: { type: object, required: [pt-BR, en-US, es-ES], properties: { pt-BR: { type: array, items: { type: string } }, en-US: { type: array, items: { type: string } }, es-ES: { type: array, items: { type: string } } } }
+    IngestJob:
+      type: object
+      required: [id, status, target, model, input_tokens, output_tokens, tasks_total, tasks_done, tasks_failed, errors, created_at, finished_at]
+      properties:
+        id: { type: string, format: uuid }
+        status: { type: string, enum: [running, done, failed] }
+        target: { type: integer }
+        model: { type: string, description: amostra quando não há chave do Claude }
+        input_tokens: { type: integer }
+        output_tokens: { type: integer }
+        tasks_total: { type: integer }
+        tasks_done: { type: integer }
+        tasks_failed: { type: integer }
+        errors: { type: array, items: { type: string } }
+        created_at: { type: string, format: date-time }
+        finished_at: { type: [string, "null"], format: date-time }
+    DestinationEdit:
+      type: object
+      required: [name, tagline, popularity, country_rank, world_rank, status, updated_at]
+      properties:
+        name: { $ref: "#/components/schemas/LocalizedText" }
+        tagline: { $ref: "#/components/schemas/LocalizedText" }
+        popularity: { type: integer, minimum: 0, maximum: 100 }
+        country_rank: { type: [integer, "null"] }
+        world_rank: { type: [integer, "null"] }
+        status: { type: string, enum: [draft, approved] }
+        updated_at: { type: string, format: date-time, description: O valor lido; se mudou, a resposta é 409 }
+    AdminClimate:
+      type: object
+      required: [month, temp_min_c, temp_max_c, rain, text]
+      properties:
+        month: { type: integer }
+        temp_min_c: { type: integer }
+        temp_max_c: { type: integer }
+        rain: { type: string, enum: [low, medium, high] }
+        text: { $ref: "#/components/schemas/LocalizedText" }
+    AdminDestination:
+      allOf:
+        - { $ref: "#/components/schemas/DestinationEdit" }
+        - type: object
+          required: [id, slug, country_name, climate, drafts, approved, rejected, last_job]
+          properties:
+            id: { type: string, format: uuid }
+            slug: { type: string }
+            country_name: { type: string }
+            climate: { type: array, items: { $ref: "#/components/schemas/AdminClimate" } }
+            drafts: { type: integer }
+            approved: { type: integer }
+            rejected: { type: integer }
+            last_job: { oneOf: [{ $ref: "#/components/schemas/IngestJob" }, { type: "null" }] }
+    AdminDestinationList:
+      type: object
+      required: [destinations]
+      properties:
+        destinations: { type: array, items: { $ref: "#/components/schemas/AdminDestination" } }
+    IngestRequest:
+      type: object
+      required: [places]
+      properties:
+        places: { type: integer, minimum: 5, maximum: 60 }
+    PeriodFit:
+      type: object
+      required: [status, reason]
+      properties:
+        status: { type: string, enum: [fits, adjust, no] }
+        reason: { $ref: "#/components/schemas/LocalizedText" }
+    PeriodFits: { type: object, required: [full_day, morning, afternoon, night], properties: { full_day: { $ref: "#/components/schemas/PeriodFit" }, morning: { $ref: "#/components/schemas/PeriodFit" }, afternoon: { $ref: "#/components/schemas/PeriodFit" }, night: { $ref: "#/components/schemas/PeriodFit" } } }
+    GeoPoint:
+      type: object
+      required: [lat, lng]
+      properties:
+        lat: { type: number }
+        lng: { type: number }
+    PlaceEdit:
+      type: object
+      required: [name, kind, neighborhood, categories, description, about, tips, geo, duration_min, duration_max, best_time, full_day, season_months, period_fit, alternatives, popularity, updated_at]
+      properties:
+        name: { $ref: "#/components/schemas/LocalizedText" }
+        kind: { $ref: "#/components/schemas/LocalizedText" }
+        neighborhood: { type: string }
+        categories: { type: array, items: { $ref: "#/components/schemas/Interest" } }
+        description: { $ref: "#/components/schemas/LocalizedText" }
+        about: { $ref: "#/components/schemas/LocalizedText" }
+        tips: { $ref: "#/components/schemas/LocalizedList" }
+        geo: { oneOf: [{ $ref: "#/components/schemas/GeoPoint" }, { type: "null" }] }
+        duration_min: { type: integer }
+        duration_max: { type: integer }
+        best_time: { $ref: "#/components/schemas/BestTime" }
+        full_day: { type: boolean }
+        season_months: { type: array, items: { type: integer } }
+        period_fit: { $ref: "#/components/schemas/PeriodFits" }
+        alternatives: { type: array, items: { type: string }, description: Slugs de passeios parecidos na mesma cidade }
+        popularity: { type: integer, minimum: 0, maximum: 100 }
+        updated_at: { type: string, format: date-time }
+    FieldSource:
+      type: object
+      required: [source, confidence]
+      properties:
+        source: { type: string }
+        confidence: { type: string, enum: [high, medium, low] }
+    AdminPlace:
+      allOf:
+        - { $ref: "#/components/schemas/PlaceEdit" }
+        - type: object
+          required: [id, destination_id, destination_name, slug, status, wikipedia_title, sources, translation_sample, warnings, photos]
+          properties:
+            id: { type: string, format: uuid }
+            destination_id: { type: string, format: uuid }
+            destination_name: { type: string }
+            slug: { type: string }
+            status: { $ref: "#/components/schemas/ReviewStatus" }
+            wikipedia_title: { type: string }
+            sources: { type: object, additionalProperties: { $ref: "#/components/schemas/FieldSource" } }
+            translation_sample: { type: boolean }
+            warnings: { type: array, items: { type: string }, description: "geo_missing, geo_unverified, far_from_city, no_photos, missing_translation ou low_confidence_<campo>" }
+            photos: { type: array, items: { $ref: "#/components/schemas/Photo" } }
+    AdminPlaceList:
+      type: object
+      required: [total, places]
+      properties:
+        total: { type: integer }
+        places: { type: array, items: { $ref: "#/components/schemas/AdminPlace" } }
+    ReviewRequest:
+      type: object
+      required: [status]
+      properties:
+        status: { $ref: "#/components/schemas/ReviewStatus" }
+    PhotoOrder:
+      type: object
+      required: [photo_ids]
+      properties:
+        photo_ids: { type: array, items: { type: string, format: uuid } }
     Liveness:
       type: object
       required: [status, version, uptime]
@@ -71,3 +953,4 @@ components:
         title: { type: string }
         status: { type: integer }
         detail: { type: string }
+        code: { type: string, description: Código estável do erro }

@@ -1,0 +1,817 @@
+{
+ "tagline": {
+  "pt-BR": "Praia e cidade",
+  "en-US": "Beach and city",
+  "es-ES": "Playa y ciudad"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor forte e pancadas de chuva no fim da tarde",
+    "en-US": "Hot, with heavy showers late in the day",
+    "es-ES": "Mucho calor y chubascos al final de la tarde"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor forte e pancadas de chuva no fim da tarde",
+    "en-US": "Hot, with heavy showers late in the day",
+    "es-ES": "Mucho calor y chubascos al final de la tarde"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor forte e pancadas de chuva no fim da tarde",
+    "en-US": "Hot, with heavy showers late in the day",
+    "es-ES": "Mucho calor y chubascos al final de la tarde"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 22,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor mais suave e menos chuva",
+    "en-US": "Milder heat and less rain",
+    "es-ES": "Calor más suave y menos lluvia"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor mais suave e menos chuva",
+    "en-US": "Milder heat and less rain",
+    "es-ES": "Calor más suave y menos lluvia"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 19,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Dias secos e céu limpo, bons para os mirantes",
+    "en-US": "Dry days and clear skies, good for viewpoints",
+    "es-ES": "Días secos y cielo despejado, buenos para los miradores"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Dias secos e céu limpo, bons para os mirantes",
+    "en-US": "Dry days and clear skies, good for viewpoints",
+    "es-ES": "Días secos y cielo despejado, buenos para los miradores"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 19,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Dias secos e céu limpo, bons para os mirantes",
+    "en-US": "Dry days and clear skies, good for viewpoints",
+    "es-ES": "Días secos y cielo despejado, buenos para los miradores"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 19,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e tempo que muda rápido",
+    "en-US": "Mild, with weather that changes quickly",
+    "es-ES": "Temperatura suave y tiempo cambiante"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e tempo que muda rápido",
+    "en-US": "Mild, with weather that changes quickly",
+    "es-ES": "Temperatura suave y tiempo cambiante"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 21,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "O calor volta e a chuva aumenta",
+    "en-US": "The heat returns and rain picks up",
+    "es-ES": "Vuelve el calor y aumenta la lluvia"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "O calor volta e a chuva aumenta",
+    "en-US": "The heat returns and rain picks up",
+    "es-ES": "Vuelve el calor y aumenta la lluvia"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Cristo Redentor",
+   "wikipedia_title": "Christ the Redeemer (statue)"
+  },
+  {
+   "name": "Pão de Açúcar",
+   "wikipedia_title": "Sugarloaf Mountain"
+  },
+  {
+   "name": "Praia de Copacabana",
+   "wikipedia_title": "Copacabana, Rio de Janeiro"
+  },
+  {
+   "name": "Escadaria Selarón",
+   "wikipedia_title": "Escadaria Selarón"
+  },
+  {
+   "name": "Jardim Botânico do Rio de Janeiro",
+   "wikipedia_title": "Rio de Janeiro Botanical Garden"
+  },
+  {
+   "name": "Museu do Amanhã",
+   "wikipedia_title": "Museum of Tomorrow"
+  }
+ ],
+ "details": [
+  {
+   "slug": "cristo-redentor",
+   "name": {
+    "pt-BR": "Cristo Redentor",
+    "en-US": "Christ the Redeemer",
+    "es-ES": "Cristo Redentor"
+   },
+   "kind": {
+    "pt-BR": "Monumento",
+    "en-US": "Monument",
+    "es-ES": "Monumento"
+   },
+   "neighborhood": "Corcovado",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A estátua art déco no alto do Corcovado, com a cidade inteira aos pés.",
+    "en-US": "The Art Deco statue atop Corcovado, with the whole city below.",
+    "es-ES": "La estatua art déco en lo alto del Corcovado, con toda la ciudad a sus pies."
+   },
+   "about": {
+    "pt-BR": "A estátua de 30 metros foi inaugurada em 1931 e virou o símbolo da cidade. Lá de cima você entende o desenho do Rio: baía, lagoa, praias e morros.",
+    "en-US": "The 30-metre statue opened in 1931 and became the city's symbol. From up there the layout of Rio makes sense: bay, lagoon, beaches and hills.",
+    "es-ES": "La estatua de 30 metros se inauguró en 1931 y se convirtió en el símbolo de la ciudad. Desde arriba se entiende Río: bahía, laguna, playas y cerros."
+   },
+   "tips": {
+    "pt-BR": [
+     "Veja a previsão: com neblina, a vista some",
+     "Vá cedo para pegar o mirante mais vazio",
+     "Suba de trem ou com as vans oficiais"
+    ],
+    "en-US": [
+     "Check the forecast: fog hides the view",
+     "Go early for a quieter viewpoint",
+     "Take the train or the official vans"
+    ],
+    "es-ES": [
+     "Mira el pronóstico: con niebla no se ve nada",
+     "Ve temprano para encontrar el mirador más vacío",
+     "Sube en tren o en las furgonetas oficiales"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "pao-de-acucar"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "pao-de-acucar",
+   "name": {
+    "pt-BR": "Pão de Açúcar",
+    "en-US": "Sugarloaf Mountain",
+    "es-ES": "Pan de Azúcar"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Urca",
+   "categories": [
+    "viewpoints",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Dois bondinhos até o alto da pedra, com a baía dos dois lados.",
+    "en-US": "Two cable cars to the top of the rock, with the bay on both sides.",
+    "es-ES": "Dos teleféricos hasta lo alto de la roca, con la bahía a ambos lados."
+   },
+   "about": {
+    "pt-BR": "O morro guarda a entrada da Baía de Guanabara. O passeio tem uma parada no Morro da Urca, que já rende boa vista, antes do trecho final.",
+    "en-US": "The peak guards the mouth of Guanabara Bay. The ride stops at Morro da Urca, which already has a fine view, before the final stretch.",
+    "es-ES": "El cerro guarda la entrada de la bahía de Guanabara. El trayecto para en el Morro da Urca, que ya ofrece buena vista, antes del tramo final."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue uma hora antes do pôr do sol",
+     "Leve um casaco leve: venta no alto"
+    ],
+    "en-US": [
+     "Arrive an hour before sunset",
+     "Bring a light jacket: it's windy up there"
+    ],
+    "es-ES": [
+     "Llega una hora antes del atardecer",
+     "Lleva una chaqueta ligera: arriba hace viento"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ver a cidade acesa, mas a paisagem some",
+      "en-US": "You'll see the city lights, but not the landscape",
+      "es-ES": "Se ve la ciudad iluminada, pero no el paisaje"
+     }
+    }
+   },
+   "alternatives": [
+    "cristo-redentor"
+   ],
+   "popularity": 97,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "praia-de-copacabana",
+   "name": {
+    "pt-BR": "Praia de Copacabana",
+    "en-US": "Copacabana Beach",
+    "es-ES": "Playa de Copacabana"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Copacabana",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Quilômetros de areia, calçadão de ondas e mate gelado na mão.",
+    "en-US": "Miles of sand, a wave-patterned promenade and iced mate in hand.",
+    "es-ES": "Kilómetros de arena, paseo de ondas y mate helado en mano."
+   },
+   "about": {
+    "pt-BR": "A praia mais conhecida do Brasil funciona do nascer do sol à caminhada da noite. O calçadão em ondas pretas e brancas é ponto de encontro da cidade.",
+    "en-US": "Brazil's best-known beach works from sunrise to an evening stroll. Its black-and-white wave promenade is a meeting point for the whole city.",
+    "es-ES": "La playa más conocida de Brasil funciona desde el amanecer hasta el paseo nocturno. Su paseo de ondas blancas y negras es punto de encuentro."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve pouca coisa e nada de valor",
+     "Olhe as bandeiras: o mar puxa"
+    ],
+    "en-US": [
+     "Bring little, and nothing valuable",
+     "Watch the flags: currents are strong"
+    ],
+    "es-ES": [
+     "Lleva pocas cosas y nada de valor",
+     "Mira las banderas: hay corrientes"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar no calçadão, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "jardim-botanico-do-rio-de-janeiro"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "escadaria-selaron",
+   "name": {
+    "pt-BR": "Escadaria Selarón",
+    "en-US": "Selarón Steps",
+    "es-ES": "Escalera Selarón"
+   },
+   "kind": {
+    "pt-BR": "Arte urbana",
+    "en-US": "Street art",
+    "es-ES": "Arte urbano"
+   },
+   "neighborhood": "Lapa",
+   "categories": [
+    "street_art"
+   ],
+   "description": {
+    "pt-BR": "Uma escadaria coberta de azulejos de várias partes do mundo.",
+    "en-US": "A stairway covered in tiles from many parts of the world.",
+    "es-ES": "Una escalera cubierta de azulejos de muchas partes del mundo."
+   },
+   "about": {
+    "pt-BR": "O artista chileno Jorge Selarón cobriu os degraus em frente à própria casa e não parou mais. Fica entre a Lapa e Santa Teresa, dois bairros que valem a caminhada.",
+    "en-US": "Chilean artist Jorge Selarón tiled the steps outside his home and never stopped. It links Lapa and Santa Teresa, two neighbourhoods worth walking.",
+    "es-ES": "El artista chileno Jorge Selarón cubrió los escalones frente a su casa y ya no paró. Une Lapa y Santa Teresa, dos barrios que merecen el paseo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá cedo para fotografar sem fila",
+     "Junte com os Arcos da Lapa, ali perto"
+    ],
+    "en-US": [
+     "Go early for photos without a queue",
+     "Pair it with the nearby Lapa Arches"
+    ],
+    "es-ES": [
+     "Ve temprano para hacer fotos sin cola",
+     "Combínalo con los Arcos de Lapa, muy cerca"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "A região tem bares, mas a luz não ajuda os azulejos",
+      "en-US": "There are bars nearby, but poor light for the tiles",
+      "es-ES": "Hay bares cerca, pero poca luz para los azulejos"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-do-amanha"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "jardim-botanico-do-rio-de-janeiro",
+   "name": {
+    "pt-BR": "Jardim Botânico do Rio de Janeiro",
+    "en-US": "Rio de Janeiro Botanical Garden",
+    "es-ES": "Jardín Botánico de Río de Janeiro"
+   },
+   "kind": {
+    "pt-BR": "Jardim",
+    "en-US": "Garden",
+    "es-ES": "Jardín"
+   },
+   "neighborhood": "Jardim Botânico",
+   "categories": [
+    "nature",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Palmeiras-imperiais, orquídeas e sombra a poucos minutos da Lagoa.",
+    "en-US": "Imperial palms, orchids and shade, minutes from the lagoon.",
+    "es-ES": "Palmeras imperiales, orquídeas y sombra a minutos de la laguna."
+   },
+   "about": {
+    "pt-BR": "O jardim foi criado em 1808 e reúne espécies do Brasil e de fora. A alameda de palmeiras-imperiais é a imagem mais conhecida; as trilhas laterais são mais tranquilas.",
+    "en-US": "Founded in 1808, the garden gathers species from Brazil and abroad. The avenue of imperial palms is the famous view; the side paths are calmer.",
+    "es-ES": "Creado en 1808, el jardín reúne especies de Brasil y de fuera. La avenida de palmeras imperiales es la imagen famosa; los senderos laterales son más tranquilos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Passe repelente antes de entrar",
+     "De manhã há mais pássaros e menos calor"
+    ],
+    "en-US": [
+     "Put on insect repellent before going in",
+     "Mornings bring more birds and less heat"
+    ],
+    "es-ES": [
+     "Ponte repelente antes de entrar",
+     "Por la mañana hay más aves y menos calor"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-copacabana"
+   ],
+   "popularity": 78,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museu-do-amanha",
+   "name": {
+    "pt-BR": "Museu do Amanhã",
+    "en-US": "Museum of Tomorrow",
+    "es-ES": "Museo del Mañana"
+   },
+   "kind": {
+    "pt-BR": "Museu de ciência",
+    "en-US": "Science museum",
+    "es-ES": "Museo de ciencia"
+   },
+   "neighborhood": "Praça Mauá",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Ciência e futuro num prédio de Calatrava à beira da baía.",
+    "en-US": "Science and the future in a Calatrava building by the bay.",
+    "es-ES": "Ciencia y futuro en un edificio de Calatrava junto a la bahía."
+   },
+   "about": {
+    "pt-BR": "O museu trata de clima, cidades e do que fazemos com o planeta, com muita projeção e interação. O prédio de Santiago Calatrava avança sobre o píer e já vale a visita.",
+    "en-US": "The museum looks at climate, cities and what we do with the planet, with plenty of projections and hands-on displays. Santiago Calatrava's building reaching over the pier is worth the trip alone.",
+    "es-ES": "El museo habla del clima, las ciudades y lo que hacemos con el planeta, con proyecciones e interacción. El edificio de Santiago Calatrava sobre el muelle ya vale la visita."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve o ingresso com antecedência",
+     "Depois, caminhe pelo Boulevard Olímpico"
+    ],
+    "en-US": [
+     "Book your ticket in advance",
+     "Afterwards, walk the Olympic Boulevard"
+    ],
+    "es-ES": [
+     "Reserva la entrada con antelación",
+     "Después, pasea por el Boulevard Olímpico"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "escadaria-selaron"
+   ],
+   "popularity": 82,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  }
+ ]
+}

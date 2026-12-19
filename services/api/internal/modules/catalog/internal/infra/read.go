@@ -1,0 +1,248 @@
+// Package infra guarda o catálogo no PostgreSQL.
+package infra
+
+import (
+	"context"
+	"errors"
+	"strings"
+
+	"github.com/jackc/pgx/v5"
+	"github.com/jackc/pgx/v5/pgxpool"
+
+	"bora/services/api/internal/modules/catalog/internal/app"
+	"bora/services/api/internal/modules/catalog/internal/domain"
+)
+
+// Store implementa app.Catalog, app.Admin e app.Jobs no schema catalog.
+type Store struct {
+	DB     *pgxpool.Pool
+	Module string // schema do outbox
+}
+
+// photoJSON monta a foto de f (place_photos) com os nomes dos campos de domain.Photo.
+const photoJSON = `jsonb_build_object('ID', f.id, 'URL', f.url, 'ThumbURL', f.thumb_url, 'PageURL', f.page_url,
+	'Width', f.width, 'Height', f.height, 'Source', f.source, 'Author', f.author, 'License', f.license,
+	'LicenseURL', f.license_url, 'CreditRequired', f.credit_required)`
+
+// coverPhoto escolhe a capa de d: a foto marcada em cover_photo_url ou, se ela não existe,
+// a primeira foto do passeio publicado mais popular.
+const coverPhoto = `(SELECT ` + photoJSON + `
+	FROM catalog.places p JOIN catalog.place_photos f ON f.place_id = p.id
+	WHERE p.destination_id = d.id AND p.status = 'approved'
+	ORDER BY (f.url = d.cover_photo_url) DESC, p.popularity DESC, p.slug, f.position, f.created_at LIMIT 1)`
+
+// destinationColumns espera d (destino), r (estado, se houver) e c (país).
+const destinationColumns = `d.id::text, d.slug, d.kind, coalesce(d.parent_id::text, ''), d.country_code, d.code,
+	d.name, d.locative, d.tagline, coalesce(c.name, '{}'), coalesce(r.name, '{}'), coalesce(r.code, ''),
+	ST_Y(d.geo::geometry), ST_X(d.geo::geometry), d.climate, d.popularity, d.country_rank, d.world_rank,
+	d.status, d.wikipedia_title, d.updated_at, ` + coverPhoto
+
+const destinationJoins = `
+	LEFT JOIN catalog.destinations r ON r.id = d.parent_id AND r.kind = 'region'
+	LEFT JOIN catalog.destinations c ON c.kind = 'country' AND c.country_code = d.country_code AND d.kind <> 'country'`
+
+func destinationDest(d *domain.Destination, lat, lng **float64) []any {
+	return []any{
+		&d.ID, &d.Slug, &d.Kind, &d.ParentID, &d.CountryCode, &d.Code,
+		&d.Name, &d.Locative, &d.Tagline, &d.CountryName, &d.RegionName, &d.RegionCode,
+		lat, lng, &d.Climate, &d.Popularity, &d.CountryRank, &d.WorldRank,
+		&d.Status, &d.WikipediaTitle, &d.UpdatedAt, &d.Cover,
+	}
+}
+
+func scanDestination(row pgx.CollectableRow, extra ...any) (domain.Destination, error) {
+	var d domain.Destination
+	var lat, lng *float64
+	err := row.Scan(append(destinationDest(&d, &lat, &lng), extra...)...)
+	d.Geo = point(lat, lng)
+	return d, err
+}
+
+func point(lat, lng *float64) *domain.Point {
+	if lat == nil || lng == nil {
+		return nil
+	}
+	return &domain.Point{Lat: *lat, Lng: *lng}
+}
+
+func (s *Store) destinations(ctx context.Context, sql string, args ...any) ([]domain.Destination, error) {
+	rows, err := s.DB.Query(ctx, sql, args...)
+	if err != nil {
+		return nil, err
+	}
+	return pgx.CollectRows(rows, func(row pgx.CollectableRow) (domain.Destination, error) {
+		var n int
+		d, err := scanDestination(row, &n)
+		d.PlacesCount = n
+		return d, err
+	})
+}
+
+func one[T any](list []T, err error) (T, error) {
+	var zero T
+	if err != nil {
+		return zero, err
+	}
+	if len(list) == 0 {
+		return zero, app.ErrNotFound
+	}
+	return list[0], nil
+}
+
+// Country devolve o país, com ou sem cidades publicadas.
+func (s *Store) Country(ctx context.Context, code string) (domain.Destination, error) {
+	return one(s.destinations(ctx, `SELECT `+destinationColumns+`, 0 FROM catalog.destinations d`+destinationJoins+`
+		WHERE d.kind = 'country' AND d.country_code = $1`, code))
+}
+
+// Destinations lista cidades publicadas, na ordem editorial.
+func (s *Store) Destinations(ctx context.Context, f app.DestinationFilter) ([]domain.Destination, error) {
+	where, args := "", []any{f.Limit}
+	order := "d.country_rank NULLS LAST, d.popularity DESC, d.slug"
+	switch {
+	case f.World:
+		where, order = "d.world_rank IS NOT NULL", "d.world_rank, d.popularity DESC, d.slug"
+	case f.ParentID != "":
+		args = append(args, f.ParentID)
+		where = `(d.parent_id = $2 OR d.country_code = (SELECT country_code FROM catalog.destinations WHERE id = $2 AND kind = 'country'))`
+	default:
+		args = append(args, f.CountryCode)
+		where = "d.country_code = $2"
+	}
+	return s.destinations(ctx, `SELECT `+destinationColumns+`, d.places_count FROM catalog.live_cities d`+destinationJoins+`
+		WHERE `+where+` ORDER BY `+order+` LIMIT $1`, args...)
+}
+
+// Destination devolve uma cidade publicada, ou um país ou estado que tenha alguma.
+func (s *Store) Destination(ctx context.Context, id string) (domain.Destination, error) {
+	return one(s.destinations(ctx, `SELECT `+destinationColumns+`, coalesce(l.places_count, 0)
+		FROM catalog.destinations d LEFT JOIN catalog.live_cities l ON l.id = d.id`+destinationJoins+`
+		WHERE d.id = $1 AND `+visible, id))
+}
+
+// visible espera o LEFT JOIN de live_cities como l.
+const visible = `(l.id IS NOT NULL
+	OR d.kind = 'region' AND EXISTS (SELECT 1 FROM catalog.live_cities x WHERE x.parent_id = d.id)
+	OR d.kind = 'country' AND EXISTS (SELECT 1 FROM catalog.live_cities x WHERE x.country_code = d.country_code))`
+
+// Countries lista os países com cidade publicada e até 3 cidades de cada.
+func (s *Store) Countries(ctx context.Context) ([]app.Country, error) {
+	rows, err := s.DB.Query(ctx, `SELECT `+destinationColumns+`, l.n, l.cities
+		FROM catalog.destinations d
+		JOIN (SELECT country_code, count(*) AS n, max(popularity) AS top,
+				(array_agg(name ORDER BY country_rank NULLS LAST, popularity DESC))[1:3] AS cities
+			FROM catalog.live_cities GROUP BY country_code) l ON l.country_code = d.country_code`+destinationJoins+`
+		WHERE d.kind = 'country' ORDER BY l.n DESC, l.top DESC, d.slug`)
+	if err != nil {
+		return nil, err
+	}
+	return pgx.CollectRows(rows, func(row pgx.CollectableRow) (app.Country, error) {
+		var c app.Country
+		var n int
+		d, err := scanDestination(row, &n, &c.Cities)
+		d.PlacesCount = n
+		c.Destination = d
+		return c, err
+	})
+}
+
+var escapeLike = strings.NewReplacer(`\`, `\\`, `%`, `\%`, `_`, `\_`)
+
+// Search procura no começo das palavras e, por semelhança, perdoa erro de digitação.
+func (s *Store) Search(ctx context.Context, q string, limit int) ([]domain.Destination, error) {
+	return s.destinations(ctx, `SELECT `+destinationColumns+`, coalesce(l.places_count, 0)
+		FROM catalog.destinations d LEFT JOIN catalog.live_cities l ON l.id = d.id`+destinationJoins+`
+		WHERE `+visible+` AND (d.search_text LIKE $2 || '%' OR d.search_text LIKE '% ' || $2 || '%'
+			OR length($1) >= 4 AND word_similarity($1, d.search_text) >= 0.5)
+		-- Palavra inteira antes de prefixo, para "brasil" trazer o país antes de Brasília.
+		ORDER BY CASE WHEN ' ' || d.search_text || ' ' LIKE '% ' || $2 || ' %' THEN 0
+				WHEN d.search_text LIKE $2 || '%' THEN 1
+				WHEN d.search_text LIKE '% ' || $2 || '%' THEN 2 ELSE 3 END,
+			round(word_similarity($1, d.search_text)::numeric, 1) DESC,
+			(d.kind = 'city') DESC, d.popularity DESC, d.slug
+		LIMIT $3`, q, escapeLike.Replace(q), limit)
+}
+
+// placeColumns espera p (passeio) e d (destino). As fotos vêm em JSON para não virar N+1.
+const placeColumns = `p.id::text, p.destination_id::text, p.slug, p.status, d.name, p.name, p.kind, p.neighborhood,
+	p.categories, p.description, p.about, p.tips, ST_Y(p.geo::geometry), ST_X(p.geo::geometry),
+	p.duration_min, p.duration_max, p.best_time, p.full_day, p.season_months, p.period_fit, p.alternatives,
+	p.popularity, p.wikipedia_title, p.wikidata_id, p.sources, p.translation_sample, p.rating_avg, p.rating_count,
+	p.updated_at, coalesce(ST_Distance(p.geo, d.geo) / 1000, 0),
+	(SELECT coalesce(jsonb_agg(` + photoJSON + ` ORDER BY f.position, f.created_at), '[]')
+		FROM catalog.place_photos f WHERE f.place_id = p.id)`
+
+func scanPlace(row pgx.CollectableRow, extra ...any) (domain.Place, error) {
+	var p domain.Place
+	var lat, lng *float64
+	err := row.Scan(append([]any{
+		&p.ID, &p.DestinationID, &p.Slug, &p.Status, &p.DestinationName, &p.Name, &p.Kind, &p.Neighborhood,
+		&p.Categories, &p.Description, &p.About, &p.Tips, &lat, &lng,
+		&p.DurationMin, &p.DurationMax, &p.BestTime, &p.FullDay, &p.SeasonMonths, &p.PeriodFit, &p.Alternatives,
+		&p.Popularity, &p.WikipediaTitle, &p.WikidataID, &p.Sources, &p.TranslationSample, &p.RatingAvg, &p.RatingCount,
+		&p.UpdatedAt, &p.DestinationDistanceKm, &p.Photos,
+	}, extra...)...)
+	p.Geo = point(lat, lng)
+	return p, err
+}
+
+// page lê uma página e o total, que vem repetido em cada linha.
+func (s *Store) page(ctx context.Context, sql string, args ...any) ([]domain.Place, int, error) {
+	rows, err := s.DB.Query(ctx, sql, args...)
+	if err != nil {
+		return nil, 0, err
+	}
+	total := 0
+	list, err := pgx.CollectRows(rows, func(row pgx.CollectableRow) (domain.Place, error) { return scanPlace(row, &total) })
+	return list, total, err
+}
+
+const livePlace = `p.status = 'approved' AND d.status = 'approved'`
+
+// Places lista os passeios publicados de uma cidade, do mais para o menos popular.
+func (s *Store) Places(ctx context.Context, destinationID string, limit, offset int) ([]domain.Place, int, error) {
+	return s.page(ctx, `SELECT `+placeColumns+`, count(*) OVER ()
+		FROM catalog.places p JOIN catalog.destinations d ON d.id = p.destination_id
+		WHERE p.destination_id = $1 AND `+livePlace+`
+		ORDER BY p.popularity DESC, p.slug LIMIT $2 OFFSET $3`, destinationID, limit, offset)
+}
+
+// Place devolve um passeio publicado.
+func (s *Store) Place(ctx context.Context, id string) (domain.Place, error) {
+	return s.place(ctx, s.DB, livePlace, id)
+}
+
+type querier interface {
+	Query(ctx context.Context, sql string, args ...any) (pgx.Rows, error)
+}
+
+func (s *Store) place(ctx context.Context, db querier, where, id string) (domain.Place, error) {
+	rows, err := db.Query(ctx, `SELECT `+placeColumns+`
+		FROM catalog.places p JOIN catalog.destinations d ON d.id = p.destination_id WHERE p.id = $1 AND `+where, id)
+	if err != nil {
+		return domain.Place{}, err
+	}
+	p, err := pgx.CollectExactlyOneRow(rows, func(row pgx.CollectableRow) (domain.Place, error) { return scanPlace(row) })
+	if errors.Is(err, pgx.ErrNoRows) {
+		return p, app.ErrNotFound
+	}
+	return p, err
+}
+
+// Nearby devolve os passeios publicados no raio, do mais perto para o mais longe.
+func (s *Store) Nearby(ctx context.Context, at domain.Point, radiusM float64, limit int) ([]domain.Place, error) {
+	rows, err := s.DB.Query(ctx, `SELECT `+placeColumns+`, ST_Distance(p.geo, me.at)
+		FROM catalog.places p JOIN catalog.destinations d ON d.id = p.destination_id,
+			(SELECT ST_SetSRID(ST_MakePoint($1, $2), 4326)::geography AS at) me
+		WHERE `+livePlace+` AND ST_DWithin(p.geo, me.at, $3)
+		ORDER BY p.geo <-> me.at LIMIT $4`, at.Lng, at.Lat, radiusM, limit)
+	if err != nil {
+		return nil, err
+	}
+	return pgx.CollectRows(rows, func(row pgx.CollectableRow) (domain.Place, error) {
+		var m float64
+		p, err := scanPlace(row, &m)
+		p.DistanceM = m
+		return p, err
+	})
+}

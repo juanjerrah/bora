@@ -1,0 +1,703 @@
+{
+ "tagline": {
+  "pt-BR": "Ruínas e gelato",
+  "en-US": "Ruins and gelato",
+  "es-ES": "Ruinas y gelato"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 3,
+   "temp_max_c": 12,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 4,
+   "temp_max_c": 13,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 6,
+   "temp_max_c": 16,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 8,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 12,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 16,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 18,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 19,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 16,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 12,
+   "temp_max_c": 22,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 8,
+   "temp_max_c": 17,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 4,
+   "temp_max_c": 13,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Coliseu",
+   "wikipedia_title": "Colosseum"
+  },
+  {
+   "name": "Museus do Vaticano",
+   "wikipedia_title": "Vatican Museums"
+  },
+  {
+   "name": "Fontana di Trevi",
+   "wikipedia_title": "Trevi Fountain"
+  },
+  {
+   "name": "Panteão",
+   "wikipedia_title": "Pantheon, Rome"
+  },
+  {
+   "name": "Trastevere",
+   "wikipedia_title": "Trastevere"
+  }
+ ],
+ "details": [
+  {
+   "slug": "coliseu",
+   "name": {
+    "pt-BR": "Coliseu",
+    "en-US": "Colosseum",
+    "es-ES": "Coliseo"
+   },
+   "kind": {
+    "pt-BR": "Sítio arqueológico",
+    "en-US": "Archaeological site",
+    "es-ES": "Sitio arqueológico"
+   },
+   "neighborhood": "Monti",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A arena dos gladiadores, com o Fórum Romano ao lado.",
+    "en-US": "The gladiators' arena, with the Roman Forum next door.",
+    "es-ES": "La arena de los gladiadores, con el Foro Romano al lado."
+   },
+   "about": {
+    "pt-BR": "O anfiteatro foi inaugurado no ano 80 e recebia dezenas de milhares de pessoas. O ingresso costuma incluir o Fórum e o Palatino, então reserve boa parte da manhã.",
+    "en-US": "The amphitheater opened in AD 80 and held tens of thousands of people. Tickets usually include the Forum and Palatine Hill, so set aside most of the morning.",
+    "es-ES": "El anfiteatro se inauguró en el año 80 y recibía a decenas de miles de personas. La entrada suele incluir el Foro y el Palatino, así que reserva buena parte de la mañana."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre com antecedência no site oficial",
+     "Comece pelo Palatino para driblar a fila"
+    ],
+    "en-US": [
+     "Buy ahead on the official site",
+     "Start at the Palatine to dodge the line"
+    ],
+    "es-ES": [
+     "Compra con antelación en el sitio oficial",
+     "Empieza por el Palatino para evitar la fila"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "fontana-di-trevi"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museus-do-vaticano",
+   "name": {
+    "pt-BR": "Museus do Vaticano",
+    "en-US": "Vatican Museums",
+    "es-ES": "Museos Vaticanos"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Cidade do Vaticano",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Quilômetros de arte até o teto da Capela Sistina.",
+    "en-US": "Miles of art leading to the Sistine Chapel ceiling.",
+    "es-ES": "Kilómetros de arte hasta el techo de la Capilla Sixtina."
+   },
+   "about": {
+    "pt-BR": "As coleções dos papas vão de esculturas gregas às salas de Rafael. No fim do percurso está a Capela Sistina, de Michelangelo, onde se fica em silêncio e sem fotos.",
+    "en-US": "The papal collections run from Greek sculpture to Raphael's rooms. At the end is Michelangelo's Sistine Chapel, where silence is kept and photos aren't allowed.",
+    "es-ES": "Las colecciones papales van de la escultura griega a las salas de Rafael. Al final está la Capilla Sixtina, de Miguel Ángel, donde se guarda silencio y no se permiten fotos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Cubra ombros e joelhos",
+     "Reserve o primeiro horário ou o fim da tarde"
+    ],
+    "en-US": [
+     "Cover shoulders and knees",
+     "Book the first slot or late afternoon"
+    ],
+    "es-ES": [
+     "Cubre hombros y rodillas",
+     "Reserva el primer horario o el final de la tarde"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 270,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "coliseu"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "fontana-di-trevi",
+   "name": {
+    "pt-BR": "Fontana di Trevi",
+    "en-US": "Trevi Fountain",
+    "es-ES": "Fontana de Trevi"
+   },
+   "kind": {
+    "pt-BR": "Monumento",
+    "en-US": "Monument",
+    "es-ES": "Monumento"
+   },
+   "neighborhood": "Trevi",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A fonte barroca onde todo mundo joga uma moeda.",
+    "en-US": "The Baroque fountain where everyone tosses a coin.",
+    "es-ES": "La fuente barroca donde todos tiran una moneda."
+   },
+   "about": {
+    "pt-BR": "A fonte ficou pronta em 1762 e ocupa a parede inteira de um palácio. A moeda vai com a mão direita por cima do ombro esquerdo, para garantir a volta a Roma.",
+    "en-US": "Finished in 1762, the fountain fills the whole side of a palace. Toss the coin with your right hand over your left shoulder to make sure you return to Rome.",
+    "es-ES": "Se terminó en 1762 y ocupa toda la pared de un palacio. La moneda se lanza con la mano derecha sobre el hombro izquierdo, para asegurar la vuelta a Roma."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá antes das oito ou tarde da noite",
+     "O acesso à beira pode ter controle de entrada"
+    ],
+    "en-US": [
+     "Go before eight or late at night",
+     "Access to the basin may be controlled"
+    ],
+    "es-ES": [
+     "Ve antes de las ocho o tarde en la noche",
+     "El acceso al borde puede estar controlado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 20,
+   "duration_max_minutes": 45,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "panteao"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "panteao",
+   "name": {
+    "pt-BR": "Panteão",
+    "en-US": "Pantheon",
+    "es-ES": "Panteón"
+   },
+   "kind": {
+    "pt-BR": "Templo",
+    "en-US": "Temple",
+    "es-ES": "Templo"
+   },
+   "neighborhood": "Pigna",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Um templo romano inteiro, com um olho aberto para o céu.",
+    "en-US": "A complete Roman temple, with an eye open to the sky.",
+    "es-ES": "Un templo romano entero, con un ojo abierto al cielo."
+   },
+   "about": {
+    "pt-BR": "Foi erguido no século 2, no tempo de Adriano, e tem a maior cúpula de concreto sem armação do mundo. Rafael está enterrado ali, e quando chove a água entra pelo óculo.",
+    "en-US": "Built in the 2nd century under Hadrian, it has the world's largest unreinforced concrete dome. Raphael is buried here, and when it rains, water falls through the oculus.",
+    "es-ES": "Se levantó en el siglo II, en tiempos de Adriano, y tiene la mayor cúpula de hormigón sin armar del mundo. Rafael está enterrado allí, y cuando llueve el agua entra por el óculo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Perto do meio-dia, o sol entra na vertical",
+     "Tome um café nas ruas ao lado, não na praça"
+    ],
+    "en-US": [
+     "Around noon the light beam is strongest",
+     "Have coffee on a side street, not the square"
+    ],
+    "es-ES": [
+     "Hacia el mediodía el sol entra más vertical",
+     "Toma el café en las calles de al lado, no en la plaza"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "fontana-di-trevi"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "trastevere",
+   "name": {
+    "pt-BR": "Trastevere",
+    "en-US": "Trastevere",
+    "es-ES": "Trastevere"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Trastevere",
+   "categories": [
+    "food",
+    "nightlife",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Vielas cobertas de hera, trattorias e praças cheias à noite.",
+    "en-US": "Ivy-clad lanes, trattorias and squares that fill at night.",
+    "es-ES": "Callejuelas con hiedra, trattorias y plazas llenas de noche."
+   },
+   "about": {
+    "pt-BR": "O bairro fica do outro lado do Tibre e guarda um ar de vila. Veja os mosaicos de Santa Maria in Trastevere, suba ao Janículo pela vista e fique para jantar.",
+    "en-US": "Across the Tiber, the neighborhood keeps a village feel. See the mosaics at Santa Maria in Trastevere, climb the Janiculum for the view and stay for dinner.",
+    "es-ES": "Al otro lado del Tíber, el barrio conserva aire de pueblo. Mira los mosaicos de Santa Maria in Trastevere, sube al Janículo por la vista y quédate a cenar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba ao Janículo no fim da tarde",
+     "Reserve o jantar no fim de semana"
+    ],
+    "en-US": [
+     "Climb the Janiculum in the late afternoon",
+     "Book dinner on weekends"
+    ],
+    "es-ES": [
+     "Sube al Janículo al final de la tarde",
+     "Reserva la cena en fin de semana"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "panteao"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

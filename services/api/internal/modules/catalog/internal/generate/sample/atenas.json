@@ -1,0 +1,706 @@
+{
+ "tagline": {
+  "pt-BR": "Berço da história",
+  "en-US": "Cradle of history",
+  "es-ES": "Cuna de la historia"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 7,
+   "temp_max_c": 13,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 7,
+   "temp_max_c": 14,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 9,
+   "temp_max_c": 16,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 12,
+   "temp_max_c": 20,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 17,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 21,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 24,
+   "temp_max_c": 34,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 24,
+   "temp_max_c": 34,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 20,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 16,
+   "temp_max_c": 24,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 12,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 8,
+   "temp_max_c": 15,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Acrópole de Atenas",
+   "wikipedia_title": "Acropolis of Athens"
+  },
+  {
+   "name": "Museu da Acrópole",
+   "wikipedia_title": "Acropolis Museum"
+  },
+  {
+   "name": "Plaka",
+   "wikipedia_title": "Plaka"
+  },
+  {
+   "name": "Monte Licabeto",
+   "wikipedia_title": "Mount Lycabettus"
+  },
+  {
+   "name": "Cabo Súnio",
+   "wikipedia_title": "Temple of Poseidon, Sounion"
+  }
+ ],
+ "details": [
+  {
+   "slug": "acropole-de-atenas",
+   "name": {
+    "pt-BR": "Acrópole de Atenas",
+    "en-US": "Acropolis of Athens",
+    "es-ES": "Acrópolis de Atenas"
+   },
+   "kind": {
+    "pt-BR": "Sítio arqueológico",
+    "en-US": "Archaeological site",
+    "es-ES": "Sitio arqueológico"
+   },
+   "neighborhood": "Acrópole",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "O Partenon no alto da rocha, com Atenas em volta.",
+    "en-US": "The Parthenon on its rock, with Athens all around.",
+    "es-ES": "El Partenón en lo alto de la roca, con Atenas alrededor."
+   },
+   "about": {
+    "pt-BR": "Os templos que você vê são do século 5 a.C., na época de Péricles. Além do Partenon, repare nas cariátides do Erecteion e nos teatros antigos da encosta.",
+    "en-US": "The temples you see date to the 5th century BC, in the age of Pericles. Beyond the Parthenon, look for the Erechtheion's caryatids and the ancient theaters on the slope.",
+    "es-ES": "Los templos que ves son del siglo V a. C., en época de Pericles. Además del Partenón, fíjate en las cariátides del Erecteión y en los teatros antiguos de la ladera."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá na abertura: não há sombra",
+     "Use sola firme: o mármore escorrega"
+    ],
+    "en-US": [
+     "Go at opening: there's no shade",
+     "Wear grippy soles: the marble is slippery"
+    ],
+    "es-ES": [
+     "Ve a la apertura: no hay sombra",
+     "Usa suela firme: el mármol resbala"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-da-acropole"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museu-da-acropole",
+   "name": {
+    "pt-BR": "Museu da Acrópole",
+    "en-US": "Acropolis Museum",
+    "es-ES": "Museo de la Acrópolis"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Makrygianni",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "As esculturas da Acrópole de perto, com o Partenon na janela.",
+    "en-US": "The Acropolis sculptures up close, with the Parthenon in the window.",
+    "es-ES": "Las esculturas de la Acrópolis de cerca, con el Partenón en la ventana."
+   },
+   "about": {
+    "pt-BR": "O prédio de 2009 fica sobre ruínas que aparecem pelo piso de vidro. No último andar, os frisos estão na mesma orientação do templo, e há espaço para as peças que estão em Londres.",
+    "en-US": "The 2009 building stands over ruins visible through the glass floor. On the top level the friezes follow the temple's orientation, with gaps for the pieces held in London.",
+    "es-ES": "El edificio de 2009 está sobre ruinas visibles por el suelo de vidrio. En la última planta los frisos siguen la orientación del templo, con huecos para las piezas que están en Londres."
+   },
+   "tips": {
+    "pt-BR": [
+     "Visite depois da Acrópole, para ligar os pontos",
+     "O terraço do café tem boa vista"
+    ],
+    "en-US": [
+     "Visit after the Acropolis to connect the dots",
+     "The café terrace has a good view"
+    ],
+    "es-ES": [
+     "Visítalo después de la Acrópolis para unir todo",
+     "La terraza del café tiene buena vista"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "acropole-de-atenas"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "plaka",
+   "name": {
+    "pt-BR": "Plaka",
+    "en-US": "Plaka",
+    "es-ES": "Plaka"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Plaka",
+   "categories": [
+    "history",
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Ruas de pedestres e tavernas ao pé da Acrópole.",
+    "en-US": "Pedestrian lanes and tavernas at the foot of the Acropolis.",
+    "es-ES": "Calles peatonales y tabernas al pie de la Acrópolis."
+   },
+   "about": {
+    "pt-BR": "É o bairro antigo da cidade, com casas neoclássicas e lojinhas. Suba até Anafiotika, um canto de casas brancas que parece vila de ilha.",
+    "en-US": "This is the old quarter, with neoclassical houses and small shops. Climb up to Anafiotika, a corner of white houses that feels like an island village.",
+    "es-ES": "Es el barrio antiguo, con casas neoclásicas y tiendas pequeñas. Sube a Anafiotika, un rincón de casas blancas que parece un pueblo de isla."
+   },
+   "tips": {
+    "pt-BR": [
+     "Procure Anafiotika nas ruas mais altas",
+     "Jante longe das ruas com garçom na porta"
+    ],
+    "en-US": [
+     "Look for Anafiotika on the upper lanes",
+     "Eat away from streets with pushy hosts"
+    ],
+    "es-ES": [
+     "Busca Anafiotika en las calles más altas",
+     "Cena lejos de las calles con camareros en la puerta"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "acropole-de-atenas"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "monte-licabeto",
+   "name": {
+    "pt-BR": "Monte Licabeto",
+    "en-US": "Mount Lycabettus",
+    "es-ES": "Monte Licabeto"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Kolonaki",
+   "categories": [
+    "viewpoints",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "O mirante mais alto do centro, com a Acrópole e o mar ao fundo.",
+    "en-US": "The highest viewpoint in the center, with the Acropolis and the sea.",
+    "es-ES": "El mirador más alto del centro, con la Acrópolis y el mar al fondo."
+   },
+   "about": {
+    "pt-BR": "O morro passa dos 270 metros e tem uma capela branca no topo. Dá para subir a pé pela trilha de pinheiros ou de funicular, a partir de Kolonaki.",
+    "en-US": "The hill rises over 270 meters, with a white chapel on top. Walk up the pine-lined trail or take the funicular from Kolonaki.",
+    "es-ES": "El monte supera los 270 metros y tiene una capilla blanca en la cima. Sube a pie entre pinos o en funicular desde Kolonaki."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba meia hora antes do pôr do sol",
+     "Leve água se for a pé"
+    ],
+    "en-US": [
+     "Head up half an hour before sunset",
+     "Bring water if you walk"
+    ],
+    "es-ES": [
+     "Sube media hora antes del atardecer",
+     "Lleva agua si vas a pie"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "acropole-de-atenas"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "cabo-sunio",
+   "name": {
+    "pt-BR": "Cabo Súnio",
+    "en-US": "Cape Sounion",
+    "es-ES": "Cabo Sunión"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Súnio",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "O templo de Poseidon sobre o mar, a melhor hora é o fim da tarde.",
+    "en-US": "Poseidon's temple above the sea, at its best in late afternoon.",
+    "es-ES": "El templo de Poseidón sobre el mar, mejor al caer la tarde."
+   },
+   "about": {
+    "pt-BR": "As colunas de mármore do século 5 a.C. ficam na ponta da Ática, a cerca de 70 km de Atenas. A estrada pela costa já é parte do passeio, com praias para parar.",
+    "en-US": "The 5th-century BC marble columns stand at the tip of Attica, about 70 km from Athens. The coast road is part of the trip, with beaches to stop at.",
+    "es-ES": "Las columnas de mármol del siglo V a. C. están en la punta del Ática, a unos 70 km de Atenas. La carretera de la costa es parte del paseo, con playas para parar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Saia no começo da tarde e pare na costa",
+     "Leve casaco: venta no promontório"
+    ],
+    "en-US": [
+     "Leave early afternoon and stop along the coast",
+     "Bring a jacket: the headland is windy"
+    ],
+    "es-ES": [
+     "Sal a primera hora de la tarde y para en la costa",
+     "Lleva chaqueta: en el cabo hace viento"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 420,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "monte-licabeto"
+   ],
+   "popularity": 82,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

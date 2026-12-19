@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bora.app/schemas/events/identity/anonymous_merged.v1.json",
+  "title": "identity.anonymous_merged.v1",
+  "description": "Uma conta anônima foi unida a uma conta que já existia e deixou de existir. Quem guarda dados por user_id move os de from_user_id para to_user_id (P-07).",
+  "type": "object",
+  "required": [
+    "from_user_id",
+    "to_user_id"
+  ],
+  "properties": {
+    "from_user_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "to_user_id": {
+      "type": "string",
+      "format": "uuid"
+    }
+  }
+}

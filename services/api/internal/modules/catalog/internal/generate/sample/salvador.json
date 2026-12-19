@@ -1,0 +1,706 @@
+{
+ "tagline": {
+  "pt-BR": "Axé e história",
+  "en-US": "Rhythm and history",
+  "es-ES": "Ritmo e historia"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 21,
+   "temp_max_c": 26,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 21,
+   "temp_max_c": 26,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 21,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Pelourinho",
+   "wikipedia_title": "Pelourinho"
+  },
+  {
+   "name": "Elevador Lacerda",
+   "wikipedia_title": "Elevador Lacerda"
+  },
+  {
+   "name": "Igreja do Senhor do Bonfim",
+   "wikipedia_title": "Church of Nosso Senhor do Bonfim, Salvador"
+  },
+  {
+   "name": "Farol da Barra",
+   "wikipedia_title": "Barra Lighthouse"
+  },
+  {
+   "name": "Praia do Forte",
+   "wikipedia_title": "Praia do Forte"
+  }
+ ],
+ "details": [
+  {
+   "slug": "pelourinho",
+   "name": {
+    "pt-BR": "Pelourinho",
+    "en-US": "Pelourinho",
+    "es-ES": "Pelourinho"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Centro Histórico",
+   "categories": [
+    "history",
+    "nightlife",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Casarões coloridos, igrejas e batuque nas ladeiras de pedra.",
+    "en-US": "Colorful mansions, churches and drumming on stone streets.",
+    "es-ES": "Casonas de colores, iglesias y tambores en cuestas de piedra."
+   },
+   "about": {
+    "pt-BR": "O centro histórico é Patrimônio Mundial da Unesco e guarda a memória africana e colonial da cidade. O nome vem do lugar onde pessoas escravizadas eram castigadas; hoje é palco de música, capoeira e museus.",
+    "en-US": "The historic center is a UNESCO World Heritage Site that holds the city's African and colonial memory. It's named for the whipping post where enslaved people were punished; today it's alive with music, capoeira and museums.",
+    "es-ES": "El centro histórico es Patrimonio Mundial de la Unesco y guarda la memoria africana y colonial de la ciudad. Su nombre viene del lugar donde se castigaba a personas esclavizadas; hoy hay música, capoeira y museos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Use sapato firme: o chão é irregular",
+     "Às terças costuma ter música à noite"
+    ],
+    "en-US": [
+     "Wear sturdy shoes: the paving is uneven",
+     "Tuesday nights usually bring live music"
+    ],
+    "es-ES": [
+     "Usa calzado firme: el suelo es irregular",
+     "Los martes por la noche suele haber música"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "elevador-lacerda"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "elevador-lacerda",
+   "name": {
+    "pt-BR": "Elevador Lacerda",
+    "en-US": "Lacerda Elevator",
+    "es-ES": "Elevador Lacerda"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Centro Histórico",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O elevador que liga a Cidade Alta à Baixa, com vista da baía.",
+    "en-US": "The elevator linking the upper and lower cities, with bay views.",
+    "es-ES": "El ascensor que une la Ciudad Alta y la Baja, con vista a la bahía."
+   },
+   "about": {
+    "pt-BR": "Inaugurado em 1873, o elevador ainda é transporte do dia a dia. No alto, a praça Tomé de Souza tem a vista da Baía de Todos-os-Santos; embaixo, você sai perto do Mercado Modelo.",
+    "en-US": "Opened in 1873, it's still everyday transport. Up top, Tomé de Souza square looks over All Saints Bay; at the bottom you come out near Mercado Modelo.",
+    "es-ES": "Inaugurado en 1873, sigue siendo transporte diario. Arriba, la plaza Tomé de Souza mira a la Bahía de Todos los Santos; abajo sales cerca del Mercado Modelo."
+   },
+   "tips": {
+    "pt-BR": [
+     "A vista está na praça, não dentro da cabine",
+     "Desça e emende no Mercado Modelo"
+    ],
+    "en-US": [
+     "The view is from the square, not the cabin",
+     "Ride down and carry on to Mercado Modelo"
+    ],
+    "es-ES": [
+     "La vista está en la plaza, no en la cabina",
+     "Baja y sigue al Mercado Modelo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ver a cidade acesa, mas a paisagem some",
+      "en-US": "You'll see the city lights, but not the landscape",
+      "es-ES": "Se ve la ciudad iluminada, pero no el paisaje"
+     }
+    }
+   },
+   "alternatives": [
+    "pelourinho"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "igreja-do-senhor-do-bonfim",
+   "name": {
+    "pt-BR": "Igreja do Senhor do Bonfim",
+    "en-US": "Church of Nosso Senhor do Bonfim",
+    "es-ES": "Iglesia del Señor de Bonfim"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Bonfim",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A igreja das fitinhas coloridas amarradas na grade.",
+    "en-US": "The church of the colorful ribbons tied to the railings.",
+    "es-ES": "La iglesia de las cintas de colores atadas a la reja."
+   },
+   "about": {
+    "pt-BR": "É a igreja mais querida da cidade e mistura devoção católica e candomblé. Em janeiro, a lavagem da escadaria leva uma multidão de branco; no resto do ano, a sala dos milagres conta histórias de promessas.",
+    "en-US": "The city's best-loved church blends Catholic and Candomblé devotion. In January the washing of the steps draws a crowd in white; the rest of the year, the room of miracles tells stories of vows.",
+    "es-ES": "Es la iglesia más querida de la ciudad y mezcla devoción católica y candomblé. En enero el lavado de la escalinata reúne a una multitud de blanco; el resto del año, la sala de los milagros cuenta historias de promesas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Amarre a fitinha com três nós e três pedidos",
+     "Vá de carro ou táxi: fica longe do centro"
+    ],
+    "en-US": [
+     "Tie your ribbon with three knots and three wishes",
+     "Take a taxi: it's far from the center"
+    ],
+    "es-ES": [
+     "Ata la cinta con tres nudos y tres deseos",
+     "Ve en taxi: está lejos del centro"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "pelourinho"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "farol-da-barra",
+   "name": {
+    "pt-BR": "Farol da Barra",
+    "en-US": "Barra Lighthouse",
+    "es-ES": "Faro de Barra"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Barra",
+   "categories": [
+    "viewpoints",
+    "history",
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Forte, farol e o pôr do sol mais concorrido da cidade.",
+    "en-US": "A fort, a lighthouse and the city's most popular sunset.",
+    "es-ES": "Fuerte, faro y el atardecer más concurrido de la ciudad."
+   },
+   "about": {
+    "pt-BR": "O farol fica dentro do Forte de Santo Antônio da Barra, na ponta entre o mar aberto e a baía. Lá dentro há um museu náutico, e o gramado em volta enche no fim da tarde.",
+    "en-US": "The lighthouse stands inside the Santo Antônio da Barra fort, on the point between open sea and bay. There's a nautical museum inside, and the lawn fills up in the late afternoon.",
+    "es-ES": "El faro está dentro del Fuerte de Santo Antônio da Barra, en la punta entre el mar abierto y la bahía. Dentro hay un museo náutico, y el césped se llena al caer la tarde."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue cedo para sentar no gramado",
+     "Combine com um banho no Porto da Barra"
+    ],
+    "en-US": [
+     "Arrive early for a spot on the grass",
+     "Pair it with a swim at Porto da Barra"
+    ],
+    "es-ES": [
+     "Llega temprano para sentarte en el césped",
+     "Combínalo con un baño en Porto da Barra"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ver a cidade acesa, mas a paisagem some",
+      "en-US": "You'll see the city lights, but not the landscape",
+      "es-ES": "Se ve la ciudad iluminada, pero no el paisaje"
+     }
+    }
+   },
+   "alternatives": [
+    "elevador-lacerda"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "praia-do-forte",
+   "name": {
+    "pt-BR": "Praia do Forte",
+    "en-US": "Praia do Forte",
+    "es-ES": "Praia do Forte"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Mata de São João",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Vila de praia, piscinas naturais e tartarugas no Projeto Tamar.",
+    "en-US": "A beach village, natural pools and turtles at Projeto Tamar.",
+    "es-ES": "Pueblo de playa, piscinas naturales y tortugas en el Projeto Tamar."
+   },
+   "about": {
+    "pt-BR": "A vila fica ao norte de Salvador, numa rua de pedestres que termina no mar. O Projeto Tamar mostra a proteção das tartarugas marinhas, e as piscinas aparecem na maré baixa.",
+    "en-US": "The village lies north of Salvador, on a pedestrian street that ends at the sea. Projeto Tamar shows how sea turtles are protected, and the pools appear at low tide.",
+    "es-ES": "El pueblo está al norte de Salvador, en una calle peatonal que termina en el mar. El Projeto Tamar muestra la protección de las tortugas marinas, y las piscinas aparecen con marea baja."
+   },
+   "tips": {
+    "pt-BR": [
+     "Escolha um dia de maré baixa de manhã",
+     "De julho a outubro, há passeios para ver baleias"
+    ],
+    "en-US": [
+     "Pick a day with a morning low tide",
+     "July to October brings whale-watching trips"
+    ],
+    "es-ES": [
+     "Elige un día con marea baja por la mañana",
+     "De julio a octubre hay salidas para ver ballenas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 480,
+   "duration_max_minutes": 600,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "farol-da-barra"
+   ],
+   "popularity": 82,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

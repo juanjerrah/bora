@@ -1,0 +1,704 @@
+{
+ "tagline": {
+  "pt-BR": "Comida de rua",
+  "en-US": "Street food",
+  "es-ES": "Comida callejera"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 3,
+   "temp_max_c": 10,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Frio e tempo mais seco; vista camadas",
+    "en-US": "Cold and fairly dry; dress in layers",
+    "es-ES": "Frío y tiempo más seco; vístete por capas"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 3,
+   "temp_max_c": 10,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 6,
+   "temp_max_c": 14,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 11,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Cerejeiras no começo do mês e dias amenos",
+    "en-US": "Cherry blossoms early in the month and mild days",
+    "es-ES": "Cerezos en flor a principios de mes y días suaves"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 16,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 20,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 24,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 25,
+   "temp_max_c": 34,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito calor e chuva de vez em quando",
+    "en-US": "Very hot with occasional rain",
+    "es-ES": "Mucho calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 15,
+   "temp_max_c": 24,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 10,
+   "temp_max_c": 18,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 5,
+   "temp_max_c": 12,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Frio e tempo mais seco; vista camadas",
+    "en-US": "Cold and fairly dry; dress in layers",
+    "es-ES": "Frío y tiempo más seco; vístete por capas"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Castelo de Osaka",
+   "wikipedia_title": "Osaka Castle"
+  },
+  {
+   "name": "Dotonbori",
+   "wikipedia_title": "Dōtonbori"
+  },
+  {
+   "name": "Shinsekai",
+   "wikipedia_title": "Shinsekai"
+  },
+  {
+   "name": "Universal Studios Japan",
+   "wikipedia_title": "Universal Studios Japan"
+  },
+  {
+   "name": "Aquário Kaiyukan",
+   "wikipedia_title": "Osaka Aquarium Kaiyukan"
+  }
+ ],
+ "details": [
+  {
+   "slug": "castelo-de-osaka",
+   "name": {
+    "pt-BR": "Castelo de Osaka",
+    "en-US": "Osaka Castle",
+    "es-ES": "Castillo de Osaka"
+   },
+   "kind": {
+    "pt-BR": "Castelo",
+    "en-US": "Castle",
+    "es-ES": "Castillo"
+   },
+   "neighborhood": "Chūō",
+   "categories": [
+    "history",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Torre branca e dourada cercada de fossos e cerejeiras.",
+    "en-US": "A white-and-gold tower ringed by moats and cherry trees.",
+    "es-ES": "Torre blanca y dorada rodeada de fosos y cerezos."
+   },
+   "about": {
+    "pt-BR": "Toyotomi Hideyoshi ergueu o castelo no fim do século 16, e a torre atual é uma reconstrução de 1931. Por dentro é um museu; por fora, o parque é o programa dos moradores.",
+    "en-US": "Toyotomi Hideyoshi built the castle in the late 16th century, and today's tower is a 1931 reconstruction. Inside is a museum; outside, the park is where locals spend time.",
+    "es-ES": "Toyotomi Hideyoshi levantó el castillo a finales del siglo XVI, y la torre actual es una reconstrucción de 1931. Por dentro es un museo; por fuera, el parque es el plan de los vecinos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Se a fila for longa, fique só no parque",
+     "No fim de março, vá pelas cerejeiras"
+    ],
+    "en-US": [
+     "If the line is long, just enjoy the park",
+     "In late March, come for the cherry blossoms"
+    ],
+    "es-ES": [
+     "Si hay mucha fila, quédate en el parque",
+     "A finales de marzo, ve por los cerezos"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "shinsekai"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "dotonbori",
+   "name": {
+    "pt-BR": "Dotonbori",
+    "en-US": "Dotonbori",
+    "es-ES": "Dotonbori"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Namba",
+   "categories": [
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Letreiros gigantes, canal e takoyaki saindo da chapa.",
+    "en-US": "Giant neon signs, a canal and takoyaki fresh off the griddle.",
+    "es-ES": "Letreros gigantes, un canal y takoyaki recién hecho."
+   },
+   "about": {
+    "pt-BR": "É a rua que resume a cidade: comida, barulho e o corredor da Glico aceso sobre o canal. Os moradores chamam de kuidaore, comer até falir.",
+    "en-US": "This street sums up the city: food, noise and the Glico running man glowing over the canal. Locals call it kuidaore, eating yourself broke.",
+    "es-ES": "Es la calle que resume la ciudad: comida, ruido y el corredor de Glico encendido sobre el canal. Los vecinos lo llaman kuidaore, comer hasta arruinarse."
+   },
+   "tips": {
+    "pt-BR": [
+     "Prove porções pequenas em vários lugares",
+     "Espere o takoyaki esfriar: queima"
+    ],
+    "en-US": [
+     "Share small portions at several stalls",
+     "Let the takoyaki cool: it's scalding"
+    ],
+    "es-ES": [
+     "Prueba porciones pequeñas en varios sitios",
+     "Deja enfriar el takoyaki: quema"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "shinsekai"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "shinsekai",
+   "name": {
+    "pt-BR": "Shinsekai",
+    "en-US": "Shinsekai",
+    "es-ES": "Shinsekai"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Naniwa",
+   "categories": [
+    "food",
+    "history",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Bairro retrô de espetinhos fritos ao pé da torre Tsutenkaku.",
+    "en-US": "A retro district of fried skewers below Tsutenkaku Tower.",
+    "es-ES": "Barrio retro de brochetas fritas al pie de la torre Tsutenkaku."
+   },
+   "about": {
+    "pt-BR": "Foi criado no começo do século 20, inspirado em Paris e Nova York, e parou no tempo de um jeito simpático. O prato é o kushikatsu, espetinho empanado.",
+    "en-US": "Laid out in the early 20th century with Paris and New York in mind, it froze in time in a likeable way. The dish to have is kushikatsu, breaded skewers.",
+    "es-ES": "Se creó a principios del siglo XX inspirado en París y Nueva York, y se detuvo en el tiempo con encanto. El plato es el kushikatsu, brochetas empanizadas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Não mergulhe o espetinho duas vezes no molho",
+     "Vá no fim da tarde, quando as luzes acendem"
+    ],
+    "en-US": [
+     "Never dip your skewer in the sauce twice",
+     "Go late afternoon, as the lights come on"
+    ],
+    "es-ES": [
+     "No mojes la brocheta dos veces en la salsa",
+     "Ve al final de la tarde, cuando se encienden las luces"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "dotonbori"
+   ],
+   "popularity": 82,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "universal-studios-japan",
+   "name": {
+    "pt-BR": "Universal Studios Japan",
+    "en-US": "Universal Studios Japan",
+    "es-ES": "Universal Studios Japan"
+   },
+   "kind": {
+    "pt-BR": "Parque temático",
+    "en-US": "Theme park",
+    "es-ES": "Parque temático"
+   },
+   "neighborhood": "Konohana",
+   "categories": [
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Parque com Super Nintendo World e Harry Potter, para o dia todo.",
+    "en-US": "A theme park with Super Nintendo World and Harry Potter, all day long.",
+    "es-ES": "Parque con Super Nintendo World y Harry Potter, para todo el día."
+   },
+   "about": {
+    "pt-BR": "Abriu em 2001 e foi o primeiro parque da Universal fora dos Estados Unidos. A área da Nintendo é a mais disputada, com entrada controlada nos dias cheios.",
+    "en-US": "It opened in 2001 as Universal's first park outside the United States. The Nintendo area is the most sought after, with timed entry on busy days.",
+    "es-ES": "Abrió en 2001 y fue el primer parque de Universal fuera de Estados Unidos. El área de Nintendo es la más solicitada, con entrada controlada en días llenos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue antes da abertura",
+     "Garanta a entrada da área da Nintendo pelo aplicativo"
+    ],
+    "en-US": [
+     "Arrive before opening",
+     "Secure Nintendo area entry through the app"
+    ],
+    "es-ES": [
+     "Llega antes de la apertura",
+     "Asegura la entrada al área de Nintendo por la aplicación"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 540,
+   "duration_max_minutes": 720,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "aquario-kaiyukan"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "aquario-kaiyukan",
+   "name": {
+    "pt-BR": "Aquário Kaiyukan",
+    "en-US": "Osaka Aquarium Kaiyukan",
+    "es-ES": "Acuario Kaiyukan"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Tempozan",
+   "categories": [
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Um dos maiores aquários do mundo, com tubarão-baleia.",
+    "en-US": "One of the world's largest aquariums, with whale sharks.",
+    "es-ES": "Uno de los acuarios más grandes del mundo, con tiburón ballena."
+   },
+   "about": {
+    "pt-BR": "O percurso desce em espiral ao redor de um tanque que representa o oceano Pacífico. Cada andar mostra os mesmos animais em outra profundidade.",
+    "en-US": "The route spirals down around a tank that represents the Pacific Ocean. Each level shows the same animals at a different depth.",
+    "es-ES": "El recorrido baja en espiral alrededor de un tanque que representa el océano Pacífico. Cada nivel muestra los mismos animales a otra profundidad."
+   },
+   "tips": {
+    "pt-BR": [
+     "No fim da tarde há menos excursões",
+     "A roda-gigante Tempozan fica ao lado"
+    ],
+    "en-US": [
+     "Late afternoon has fewer school groups",
+     "The Tempozan Ferris wheel is next door"
+    ],
+    "es-ES": [
+     "Al final de la tarde hay menos grupos",
+     "La noria Tempozan está al lado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "castelo-de-osaka"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

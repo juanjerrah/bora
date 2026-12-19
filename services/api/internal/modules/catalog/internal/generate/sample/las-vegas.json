@@ -1,0 +1,707 @@
+{
+ "tagline": {
+  "pt-BR": "Luzes e deserto",
+  "en-US": "Lights and desert",
+  "es-ES": "Luces y desierto"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 4,
+   "temp_max_c": 15,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Frio e tempo mais seco; vista camadas",
+    "en-US": "Cold and fairly dry; dress in layers",
+    "es-ES": "Frío y tiempo más seco; vístete por capas"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 6,
+   "temp_max_c": 17,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 10,
+   "temp_max_c": 22,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 14,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 19,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 24,
+   "temp_max_c": 38,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor extremo: rua só cedo ou à noite",
+    "en-US": "Extreme heat: go out early or at night",
+    "es-ES": "Calor extremo: sal solo temprano o de noche"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 28,
+   "temp_max_c": 41,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor extremo: rua só cedo ou à noite",
+    "en-US": "Extreme heat: go out early or at night",
+    "es-ES": "Calor extremo: sal solo temprano o de noche"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 27,
+   "temp_max_c": 40,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor extremo: rua só cedo ou à noite",
+    "en-US": "Extreme heat: go out early or at night",
+    "es-ES": "Calor extremo: sal solo temprano o de noche"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 15,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 8,
+   "temp_max_c": 19,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 4,
+   "temp_max_c": 14,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Frio e tempo mais seco; vista camadas",
+    "en-US": "Cold and fairly dry; dress in layers",
+    "es-ES": "Frío y tiempo más seco; vístete por capas"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Las Vegas Strip",
+   "wikipedia_title": "Las Vegas Strip"
+  },
+  {
+   "name": "Fontes do Bellagio",
+   "wikipedia_title": "Fountains of Bellagio"
+  },
+  {
+   "name": "Fremont Street",
+   "wikipedia_title": "Fremont Street Experience"
+  },
+  {
+   "name": "Red Rock Canyon",
+   "wikipedia_title": "Red Rock Canyon National Conservation Area"
+  },
+  {
+   "name": "Represa Hoover",
+   "wikipedia_title": "Hoover Dam"
+  }
+ ],
+ "details": [
+  {
+   "slug": "las-vegas-strip",
+   "name": {
+    "pt-BR": "Las Vegas Strip",
+    "en-US": "Las Vegas Strip",
+    "es-ES": "Las Vegas Strip"
+   },
+   "kind": {
+    "pt-BR": "Avenida",
+    "en-US": "Boulevard",
+    "es-ES": "Avenida"
+   },
+   "neighborhood": "The Strip",
+   "categories": [
+    "nightlife",
+    "shopping",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Hotéis-cassino, réplicas de cidades e neon por quilômetros.",
+    "en-US": "Casino hotels, replica cities and neon for miles.",
+    "es-ES": "Hoteles casino, réplicas de ciudades y neón por kilómetros."
+   },
+   "about": {
+    "pt-BR": "São cerca de 7 km de avenida, e a distância engana: um hotel \"ao lado\" pode levar meia hora. Muita coisa é grátis, como as fontes do Bellagio e os saguões temáticos.",
+    "en-US": "The boulevard runs about 4 miles, and distances deceive: the hotel \"next door\" can take half an hour. Plenty is free, like the Bellagio fountains and the themed lobbies.",
+    "es-ES": "Son unos 7 km de avenida, y la distancia engaña: el hotel \"de al lado\" puede tomar media hora. Mucho es gratis, como las fuentes del Bellagio y los vestíbulos temáticos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Use tênis e leve água",
+     "Faça um trecho por noite, não tudo de uma vez"
+    ],
+    "en-US": [
+     "Wear sneakers and carry water",
+     "Do one stretch a night, not all at once"
+    ],
+    "es-ES": [
+     "Usa zapatillas y lleva agua",
+     "Haz un tramo por noche, no todo de una vez"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "fontes-do-bellagio"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "fontes-do-bellagio",
+   "name": {
+    "pt-BR": "Fontes do Bellagio",
+    "en-US": "Fountains of Bellagio",
+    "es-ES": "Fuentes del Bellagio"
+   },
+   "kind": {
+    "pt-BR": "Monumento",
+    "en-US": "Monument",
+    "es-ES": "Monumento"
+   },
+   "neighborhood": "The Strip",
+   "categories": [
+    "nightlife",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Jatos d'água que dançam com música em frente ao hotel.",
+    "en-US": "Water jets that dance to music in front of the hotel.",
+    "es-ES": "Chorros de agua que bailan con música frente al hotel."
+   },
+   "about": {
+    "pt-BR": "O show acontece num lago artificial e muda de música a cada apresentação. À noite ele se repete com mais frequência, e assistir da calçada é gratuito.",
+    "en-US": "The show plays on an artificial lake, with a different song each time. It runs more often at night, and watching from the sidewalk is free.",
+    "es-ES": "El espectáculo es en un lago artificial y cambia de música cada vez. De noche se repite más seguido, y verlo desde la acera es gratis."
+   },
+   "tips": {
+    "pt-BR": [
+     "Veja também do outro lado, no mirante do Paris",
+     "Entre no jardim interno do hotel"
+    ],
+    "en-US": [
+     "See it from above at the Paris hotel tower",
+     "Step inside to see the hotel's conservatory"
+    ],
+    "es-ES": [
+     "Míralo también desde la torre del hotel Paris",
+     "Entra al jardín interior del hotel"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 20,
+   "duration_max_minutes": 45,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Só ganha vida à noite",
+      "en-US": "It only comes alive at night",
+      "es-ES": "Solo cobra vida de noche"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "las-vegas-strip"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "fremont-street",
+   "name": {
+    "pt-BR": "Fremont Street",
+    "en-US": "Fremont Street Experience",
+    "es-ES": "Fremont Street"
+   },
+   "kind": {
+    "pt-BR": "Rua",
+    "en-US": "Street",
+    "es-ES": "Calle"
+   },
+   "neighborhood": "Downtown",
+   "categories": [
+    "nightlife",
+    "street_art"
+   ],
+   "description": {
+    "pt-BR": "A Las Vegas antiga, sob um teto de luzes com tirolesa.",
+    "en-US": "Old Las Vegas, under a canopy of lights with a zip line.",
+    "es-ES": "La Las Vegas antigua, bajo un techo de luces con tirolesa."
+   },
+   "about": {
+    "pt-BR": "Foi aqui que a cidade começou a brilhar, e os cassinos são mais antigos e baratos que os da Strip. Hoje a rua é coberta por uma tela gigante com shows de luz.",
+    "en-US": "This is where the city first lit up, and the casinos are older and cheaper than on the Strip. A giant screen now covers the street with light shows.",
+    "es-ES": "Aquí empezó a brillar la ciudad, y los casinos son más antiguos y baratos que los del Strip. Hoy una pantalla gigante cubre la calle con shows de luz."
+   },
+   "tips": {
+    "pt-BR": [
+     "Os shows do teto são em horários marcados",
+     "Junte com o Museu da Máfia, ali perto"
+    ],
+    "en-US": [
+     "Canopy shows run at set times",
+     "Pair it with the nearby Mob Museum"
+    ],
+    "es-ES": [
+     "Los shows del techo son a horas fijas",
+     "Combínala con el Museo de la Mafia, muy cerca"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Só ganha vida à noite",
+      "en-US": "It only comes alive at night",
+      "es-ES": "Solo cobra vida de noche"
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "las-vegas-strip"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "red-rock-canyon",
+   "name": {
+    "pt-BR": "Red Rock Canyon",
+    "en-US": "Red Rock Canyon",
+    "es-ES": "Red Rock Canyon"
+   },
+   "kind": {
+    "pt-BR": "Parque natural",
+    "en-US": "Nature park",
+    "es-ES": "Parque natural"
+   },
+   "neighborhood": "Deserto de Mojave",
+   "categories": [
+    "nature",
+    "adventure",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Paredões vermelhos e trilhas a meia hora dos cassinos.",
+    "en-US": "Red cliffs and trails half an hour from the casinos.",
+    "es-ES": "Paredones rojos y senderos a media hora de los casinos."
+   },
+   "about": {
+    "pt-BR": "Uma estrada panorâmica de cerca de 21 km passa pelos mirantes e pelo começo das trilhas. É a forma mais rápida de trocar o neon pelo deserto.",
+    "en-US": "A 13-mile scenic drive passes the viewpoints and trailheads. It's the quickest way to trade neon for desert.",
+    "es-ES": "Una ruta panorámica de unos 21 km pasa por los miradores y el inicio de los senderos. Es la forma más rápida de cambiar el neón por el desierto."
+   },
+   "tips": {
+    "pt-BR": [
+     "Em parte do ano, é preciso reservar a entrada",
+     "Leve mais água do que acha que precisa"
+    ],
+    "en-US": [
+     "Timed entry is required part of the year",
+     "Bring more water than you think you need"
+    ],
+    "es-ES": [
+     "Parte del año hay que reservar la entrada",
+     "Lleva más agua de la que crees necesitar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "represa-hoover"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "represa-hoover",
+   "name": {
+    "pt-BR": "Represa Hoover",
+    "en-US": "Hoover Dam",
+    "es-ES": "Presa Hoover"
+   },
+   "kind": {
+    "pt-BR": "Usina hidrelétrica",
+    "en-US": "Hydroelectric dam",
+    "es-ES": "Central hidroeléctrica"
+   },
+   "neighborhood": "Black Canyon",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A barragem dos anos 1930 entre Nevada e Arizona.",
+    "en-US": "The 1930s dam between Nevada and Arizona.",
+    "es-ES": "La presa de los años treinta entre Nevada y Arizona."
+   },
+   "about": {
+    "pt-BR": "Foi construída durante a Grande Depressão e represou o rio Colorado no lago Mead. Dá para andar sobre ela, com um pé em cada estado, e ver tudo da ponte ao lado.",
+    "en-US": "Built during the Great Depression, it dammed the Colorado River to form Lake Mead. You can walk across it, one foot in each state, and see it all from the bridge nearby.",
+    "es-ES": "Se construyó durante la Gran Depresión y represó el río Colorado en el lago Mead. Puedes caminar sobre ella, con un pie en cada estado, y verla entera desde el puente vecino."
+   },
+   "tips": {
+    "pt-BR": [
+     "Caminhe pela ponte para a melhor foto",
+     "Passe por controle de segurança na chegada"
+    ],
+    "en-US": [
+     "Walk the bridge for the best photo",
+     "Expect a security check on arrival"
+    ],
+    "es-ES": [
+     "Camina por el puente para la mejor foto",
+     "Hay control de seguridad al llegar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "red-rock-canyon"
+   ],
+   "popularity": 82,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

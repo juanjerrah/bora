@@ -1,0 +1,703 @@
+{
+ "tagline": {
+  "pt-BR": "Cidade sem pausa",
+  "en-US": "The city that never stops",
+  "es-ES": "Ciudad sin pausa"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": -2,
+   "temp_max_c": 4,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": -1,
+   "temp_max_c": 6,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 2,
+   "temp_max_c": 10,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 7,
+   "temp_max_c": 16,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 12,
+   "temp_max_c": 22,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 18,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 21,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 20,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 17,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 11,
+   "temp_max_c": 18,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 6,
+   "temp_max_c": 12,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 1,
+   "temp_max_c": 7,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio, vitrines e árvores de Natal; a cidade enche",
+    "en-US": "Cold, with holiday windows and trees; the city fills up",
+    "es-ES": "Frío, vitrinas y árboles de Navidad; la ciudad se llena"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Central Park",
+   "wikipedia_title": "Central Park"
+  },
+  {
+   "name": "Metropolitan Museum of Art",
+   "wikipedia_title": "Metropolitan Museum of Art"
+  },
+  {
+   "name": "Estátua da Liberdade",
+   "wikipedia_title": "Statue of Liberty"
+  },
+  {
+   "name": "Ponte do Brooklyn",
+   "wikipedia_title": "Brooklyn Bridge"
+  },
+  {
+   "name": "Times Square",
+   "wikipedia_title": "Times Square"
+  }
+ ],
+ "details": [
+  {
+   "slug": "central-park",
+   "name": {
+    "pt-BR": "Central Park",
+    "en-US": "Central Park",
+    "es-ES": "Central Park"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Manhattan",
+   "categories": [
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Lagos, pontes e gramados no meio dos prédios.",
+    "en-US": "Lakes, bridges and lawns in the middle of the skyscrapers.",
+    "es-ES": "Lagos, puentes y césped en medio de los rascacielos."
+   },
+   "about": {
+    "pt-BR": "Projetado por Olmsted e Vaux no século 19, o parque parece natural, mas foi todo construído. Bethesda Terrace, a Bow Bridge e o Great Lawn cabem numa manhã a pé.",
+    "en-US": "Designed by Olmsted and Vaux in the 19th century, the park looks natural but was entirely built. Bethesda Terrace, Bow Bridge and the Great Lawn fit in a morning's walk.",
+    "es-ES": "Diseñado por Olmsted y Vaux en el siglo XIX, parece natural, pero se construyó entero. Bethesda Terrace, el Bow Bridge y el Great Lawn caben en una mañana a pie."
+   },
+   "tips": {
+    "pt-BR": [
+     "Entre pela rua 72 para ver o melhor em menos tempo",
+     "Alugue bicicleta para dar a volta inteira"
+    ],
+    "en-US": [
+     "Enter at 72nd Street to see the best in less time",
+     "Rent a bike for the full loop"
+    ],
+    "es-ES": [
+     "Entra por la calle 72 para ver lo mejor en menos tiempo",
+     "Alquila una bici para la vuelta completa"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "metropolitan-museum-of-art"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "metropolitan-museum-of-art",
+   "name": {
+    "pt-BR": "Metropolitan Museum of Art",
+    "en-US": "The Metropolitan Museum of Art",
+    "es-ES": "Museo Metropolitano de Arte"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Upper East Side",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Um templo egípcio inteiro e cinco mil anos de arte.",
+    "en-US": "A whole Egyptian temple and five thousand years of art.",
+    "es-ES": "Un templo egipcio entero y cinco mil años de arte."
+   },
+   "about": {
+    "pt-BR": "É o maior museu dos Estados Unidos, com peças de quase todas as culturas. O Templo de Dendur, a pintura europeia e a ala americana são bons pontos de partida.",
+    "en-US": "The largest museum in the United States has works from almost every culture. The Temple of Dendur, European paintings and the American Wing are good places to start.",
+    "es-ES": "Es el museo más grande de Estados Unidos, con piezas de casi todas las culturas. El Templo de Dendur, la pintura europea y el ala americana son buenos puntos de partida."
+   },
+   "tips": {
+    "pt-BR": [
+     "Escolha três alas e aceite que não verá tudo",
+     "Quando aberto, suba ao terraço"
+    ],
+    "en-US": [
+     "Pick three wings and accept you won't see it all",
+     "When it's open, go up to the roof"
+    ],
+    "es-ES": [
+     "Elige tres alas y acepta que no lo verás todo",
+     "Cuando esté abierta, sube a la azotea"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "central-park"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "estatua-da-liberdade",
+   "name": {
+    "pt-BR": "Estátua da Liberdade",
+    "en-US": "Statue of Liberty",
+    "es-ES": "Estatua de la Libertad"
+   },
+   "kind": {
+    "pt-BR": "Monumento",
+    "en-US": "Monument",
+    "es-ES": "Monumento"
+   },
+   "neighborhood": "Liberty Island",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A balsa até a estátua, com parada no museu da imigração.",
+    "en-US": "The ferry to the statue, with a stop at the immigration museum.",
+    "es-ES": "El ferry a la estatua, con parada en el museo de la inmigración."
+   },
+   "about": {
+    "pt-BR": "Presente da França, foi inaugurada em 1886. O mesmo barco para em Ellis Island, por onde entraram milhões de imigrantes, e essa parte costuma surpreender mais.",
+    "en-US": "A gift from France, it was dedicated in 1886. The same boat stops at Ellis Island, where millions of immigrants arrived, and that part often surprises more.",
+    "es-ES": "Regalo de Francia, se inauguró en 1886. El mismo barco para en Ellis Island, por donde entraron millones de inmigrantes, y esa parte suele sorprender más."
+   },
+   "tips": {
+    "pt-BR": [
+     "A coroa exige reserva com muita antecedência",
+     "Só para ver de longe, use a balsa de Staten Island"
+    ],
+    "en-US": [
+     "Crown access must be booked far ahead",
+     "Just want a look? Take the Staten Island Ferry"
+    ],
+    "es-ES": [
+     "Subir a la corona exige reservar con mucha antelación",
+     "Solo para verla, toma el ferry de Staten Island"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 210,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "ponte-do-brooklyn"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "ponte-do-brooklyn",
+   "name": {
+    "pt-BR": "Ponte do Brooklyn",
+    "en-US": "Brooklyn Bridge",
+    "es-ES": "Puente de Brooklyn"
+   },
+   "kind": {
+    "pt-BR": "Ponte",
+    "en-US": "Bridge",
+    "es-ES": "Puente"
+   },
+   "neighborhood": "Dumbo",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A travessia a pé entre Manhattan e Brooklyn, com os cabos de moldura.",
+    "en-US": "The walk between Manhattan and Brooklyn, framed by cables.",
+    "es-ES": "El cruce a pie entre Manhattan y Brooklyn, enmarcado por cables."
+   },
+   "about": {
+    "pt-BR": "Aberta em 1883, foi a primeira ponte pênsil com cabos de aço. Comece pelo lado do Brooklyn para andar com os prédios na frente, e explore o Dumbo antes ou depois.",
+    "en-US": "Opened in 1883, it was the first suspension bridge with steel-wire cables. Start on the Brooklyn side to walk toward the skyline, and explore Dumbo before or after.",
+    "es-ES": "Abierto en 1883, fue el primer puente colgante con cables de acero. Empieza por el lado de Brooklyn para caminar con los edificios enfrente, y explora Dumbo antes o después."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá ao nascer do sol para ter espaço",
+     "Faça o sentido Brooklyn a Manhattan"
+    ],
+    "en-US": [
+     "Go at sunrise for some space",
+     "Walk from Brooklyn to Manhattan"
+    ],
+    "es-ES": [
+     "Ve al amanecer para tener espacio",
+     "Hazlo de Brooklyn a Manhattan"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "estatua-da-liberdade"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "times-square",
+   "name": {
+    "pt-BR": "Times Square",
+    "en-US": "Times Square",
+    "es-ES": "Times Square"
+   },
+   "kind": {
+    "pt-BR": "Praça",
+    "en-US": "Square",
+    "es-ES": "Plaza"
+   },
+   "neighborhood": "Midtown",
+   "categories": [
+    "nightlife",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Telões, teatros da Broadway e movimento a qualquer hora.",
+    "en-US": "Giant screens, Broadway theaters and crowds at any hour.",
+    "es-ES": "Pantallas gigantes, teatros de Broadway y movimiento a cualquier hora."
+   },
+   "about": {
+    "pt-BR": "O cruzamento ganhou o nome do jornal New York Times, que se mudou para lá em 1904. É barulhento e lotado, e faz mais sentido combinado com um musical.",
+    "en-US": "The crossroads took its name from The New York Times, which moved there in 1904. It's loud and packed, and makes most sense paired with a musical.",
+    "es-ES": "El cruce tomó su nombre del New York Times, que se mudó allí en 1904. Es ruidoso y está lleno, y tiene más sentido combinado con un musical."
+   },
+   "tips": {
+    "pt-BR": [
+     "Procure ingressos da Broadway com desconto no TKTS",
+     "Personagens fantasiados cobram pela foto"
+    ],
+    "en-US": [
+     "Look for discount Broadway tickets at TKTS",
+     "Costumed characters expect a tip for photos"
+    ],
+    "es-ES": [
+     "Busca entradas de Broadway con descuento en TKTS",
+     "Los personajes disfrazados cobran por la foto"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "ponte-do-brooklyn"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

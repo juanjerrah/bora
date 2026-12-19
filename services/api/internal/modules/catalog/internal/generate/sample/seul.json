@@ -1,0 +1,703 @@
+{
+ "tagline": {
+  "pt-BR": "Palácios e K-pop",
+  "en-US": "Palaces and K-pop",
+  "es-ES": "Palacios y K-pop"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": -6,
+   "temp_max_c": 2,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito frio e pouca chuva; capriche no casaco",
+    "en-US": "Very cold with little rain or snow; bundle up",
+    "es-ES": "Mucho frío y poca precipitación; abrígate bien"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": -3,
+   "temp_max_c": 5,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito frio e pouca chuva; capriche no casaco",
+    "en-US": "Very cold with little rain or snow; bundle up",
+    "es-ES": "Mucho frío y poca precipitación; abrígate bien"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 2,
+   "temp_max_c": 11,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 8,
+   "temp_max_c": 18,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 13,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 18,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 22,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 17,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 10,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 3,
+   "temp_max_c": 12,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": -3,
+   "temp_max_c": 4,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito frio e pouca chuva; capriche no casaco",
+    "en-US": "Very cold with little rain or snow; bundle up",
+    "es-ES": "Mucho frío y poca precipitación; abrígate bien"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Palácio Gyeongbokgung",
+   "wikipedia_title": "Gyeongbokgung"
+  },
+  {
+   "name": "Vila Hanok de Bukchon",
+   "wikipedia_title": "Bukchon Hanok Village"
+  },
+  {
+   "name": "Torre N de Seul",
+   "wikipedia_title": "N Seoul Tower"
+  },
+  {
+   "name": "Mercado Gwangjang",
+   "wikipedia_title": "Gwangjang Market"
+  },
+  {
+   "name": "Myeongdong",
+   "wikipedia_title": "Myeong-dong"
+  }
+ ],
+ "details": [
+  {
+   "slug": "palacio-gyeongbokgung",
+   "name": {
+    "pt-BR": "Palácio Gyeongbokgung",
+    "en-US": "Gyeongbokgung Palace",
+    "es-ES": "Palacio Gyeongbokgung"
+   },
+   "kind": {
+    "pt-BR": "Palácio",
+    "en-US": "Palace",
+    "es-ES": "Palacio"
+   },
+   "neighborhood": "Jongno",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O maior palácio da dinastia Joseon, com montanha ao fundo.",
+    "en-US": "The grandest Joseon dynasty palace, with a mountain behind it.",
+    "es-ES": "El mayor palacio de la dinastía Joseon, con una montaña al fondo."
+   },
+   "about": {
+    "pt-BR": "Foi construído em 1395 e reerguido depois de guerras e da ocupação japonesa. Muita gente visita de hanbok alugado, e a troca da guarda acontece no portão principal.",
+    "en-US": "Built in 1395, it was raised again after wars and the Japanese occupation. Many visit in rented hanbok, and the changing of the guard takes place at the main gate.",
+    "es-ES": "Se construyó en 1395 y se levantó de nuevo tras guerras y la ocupación japonesa. Muchos lo visitan con hanbok alquilado, y el cambio de guardia es en la puerta principal."
+   },
+   "tips": {
+    "pt-BR": [
+     "De hanbok, a entrada costuma ser gratuita",
+     "Confira o dia de fechamento na semana"
+    ],
+    "en-US": [
+     "Wearing hanbok usually gets you in free",
+     "Check the weekly closing day"
+    ],
+    "es-ES": [
+     "Con hanbok la entrada suele ser gratis",
+     "Mira qué día cierra en la semana"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "vila-hanok-de-bukchon"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "vila-hanok-de-bukchon",
+   "name": {
+    "pt-BR": "Vila Hanok de Bukchon",
+    "en-US": "Bukchon Hanok Village",
+    "es-ES": "Aldea Hanok de Bukchon"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Jongno",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Ladeiras de casas tradicionais entre dois palácios.",
+    "en-US": "Sloping lanes of traditional houses between two palaces.",
+    "es-ES": "Cuestas de casas tradicionales entre dos palacios."
+   },
+   "about": {
+    "pt-BR": "São centenas de hanoks, as casas coreanas de madeira e telha, muitas ainda habitadas. Algumas viraram casas de chá e ateliês, boa desculpa para entrar numa delas.",
+    "en-US": "Hundreds of hanok, Korean houses of timber and tile, line the hills, many still lived in. Some are now teahouses and workshops, a good excuse to step inside.",
+    "es-ES": "Son cientos de hanoks, casas coreanas de madera y teja, muchas aún habitadas. Algunas son casas de té y talleres, buena excusa para entrar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Fale baixo: é bairro residencial",
+     "Respeite os horários de visita das ruas"
+    ],
+    "en-US": [
+     "Keep your voice down: people live here",
+     "Respect the street visiting hours"
+    ],
+    "es-ES": [
+     "Habla bajo: es un barrio residencial",
+     "Respeta los horarios de visita de las calles"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "palacio-gyeongbokgung"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "torre-n-de-seul",
+   "name": {
+    "pt-BR": "Torre N de Seul",
+    "en-US": "N Seoul Tower",
+    "es-ES": "Torre N de Seúl"
+   },
+   "kind": {
+    "pt-BR": "Torre",
+    "en-US": "Tower",
+    "es-ES": "Torre"
+   },
+   "neighborhood": "Namsan",
+   "categories": [
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A torre no alto do monte Namsan, com a cidade acendendo embaixo.",
+    "en-US": "The tower atop Namsan, with the city lighting up below.",
+    "es-ES": "La torre en lo alto del monte Namsan, con la ciudad encendiéndose abajo."
+   },
+   "about": {
+    "pt-BR": "Dá para subir de teleférico, ônibus ou a pé, por uma trilha de árvores. No terraço, casais prendem cadeados, e a vista já é boa sem pagar o mirante.",
+    "en-US": "Go up by cable car, bus or on foot along a wooded path. Couples leave padlocks on the terrace, and the view is already good without paying for the deck.",
+    "es-ES": "Se sube en teleférico, autobús o a pie por un sendero arbolado. En la terraza las parejas dejan candados, y la vista ya es buena sin pagar el mirador."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue uma hora antes do pôr do sol",
+     "Desça a pé até Myeong-dong"
+    ],
+    "en-US": [
+     "Arrive an hour before sunset",
+     "Walk down to Myeong-dong"
+    ],
+    "es-ES": [
+     "Llega una hora antes del atardecer",
+     "Baja a pie hasta Myeong-dong"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "myeongdong"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "mercado-gwangjang",
+   "name": {
+    "pt-BR": "Mercado Gwangjang",
+    "en-US": "Gwangjang Market",
+    "es-ES": "Mercado Gwangjang"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Jongno",
+   "categories": [
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Panqueca de feijão, kimbap e banquinhos apertados no balcão.",
+    "en-US": "Mung bean pancakes, kimbap and tight stools at the counter.",
+    "es-ES": "Tortitas de frijol mungo, kimbap y banquitos apretados en la barra."
+   },
+   "about": {
+    "pt-BR": "É um dos mercados mais antigos do país, aberto em 1905, e também vende tecidos. No corredor de comida, você senta na frente da cozinheira e aponta o que quer.",
+    "en-US": "One of the country's oldest markets, open since 1905, it also sells textiles. In the food aisle you sit in front of the cook and point at what you want.",
+    "es-ES": "Es uno de los mercados más antiguos del país, abierto en 1905, y también vende telas. En el pasillo de comida te sientas frente a la cocinera y señalas lo que quieres."
+   },
+   "tips": {
+    "pt-BR": [
+     "Peça o bindaetteok, frito na hora",
+     "Confirme o preço antes de sentar"
+    ],
+    "en-US": [
+     "Order bindaetteok, fried to order",
+     "Confirm the price before you sit"
+    ],
+    "es-ES": [
+     "Pide el bindaetteok, frito al momento",
+     "Confirma el precio antes de sentarte"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "myeongdong"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "myeongdong",
+   "name": {
+    "pt-BR": "Myeongdong",
+    "en-US": "Myeongdong",
+    "es-ES": "Myeongdong"
+   },
+   "kind": {
+    "pt-BR": "Compras",
+    "en-US": "Shopping",
+    "es-ES": "Compras"
+   },
+   "neighborhood": "Jung-gu",
+   "categories": [
+    "shopping",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Cosméticos coreanos, lojas e comida de rua até tarde.",
+    "en-US": "Korean cosmetics, shops and street food until late.",
+    "es-ES": "Cosméticos coreanos, tiendas y comida callejera hasta tarde."
+   },
+   "about": {
+    "pt-BR": "As ruas de pedestres juntam marcas de beleza, moda e barracas de comida. No meio do movimento, a catedral de Myeongdong, do fim do século 19, é um respiro.",
+    "en-US": "The pedestrian streets mix beauty brands, fashion and food stalls. Amid the bustle, the late 19th-century Myeongdong Cathedral is a breather.",
+    "es-ES": "Las calles peatonales reúnen marcas de belleza, moda y puestos de comida. En medio del movimiento, la catedral de Myeongdong, de finales del siglo XIX, es un respiro."
+   },
+   "tips": {
+    "pt-BR": [
+     "As barracas montam no fim da tarde",
+     "Leve o passaporte para compras sem imposto"
+    ],
+    "en-US": [
+     "Food stalls set up in the late afternoon",
+     "Bring your passport for tax-free shopping"
+    ],
+    "es-ES": [
+     "Los puestos se montan al final de la tarde",
+     "Lleva el pasaporte para compras sin impuestos"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "mercado-gwangjang"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

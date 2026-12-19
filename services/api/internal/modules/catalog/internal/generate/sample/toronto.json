@@ -1,0 +1,699 @@
+{
+ "tagline": {
+  "pt-BR": "Cidade do mundo",
+  "en-US": "City of the world",
+  "es-ES": "Ciudad del mundo"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": -7,
+   "temp_max_c": -1,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": -6,
+   "temp_max_c": 0,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": -2,
+   "temp_max_c": 5,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 4,
+   "temp_max_c": 12,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 10,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 15,
+   "temp_max_c": 24,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 18,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 14,
+   "temp_max_c": 22,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 7,
+   "temp_max_c": 14,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 2,
+   "temp_max_c": 8,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": -3,
+   "temp_max_c": 2,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Torre CN",
+   "wikipedia_title": "CN Tower"
+  },
+  {
+   "name": "Cataratas do Niágara",
+   "wikipedia_title": "Niagara Falls"
+  },
+  {
+   "name": "Royal Ontario Museum",
+   "wikipedia_title": "Royal Ontario Museum"
+  },
+  {
+   "name": "Ilhas de Toronto",
+   "wikipedia_title": "Toronto Islands"
+  },
+  {
+   "name": "Mercado St. Lawrence",
+   "wikipedia_title": "St. Lawrence Market"
+  }
+ ],
+ "details": [
+  {
+   "slug": "torre-cn",
+   "name": {
+    "pt-BR": "Torre CN",
+    "en-US": "CN Tower",
+    "es-ES": "Torre CN"
+   },
+   "kind": {
+    "pt-BR": "Torre",
+    "en-US": "Tower",
+    "es-ES": "Torre"
+   },
+   "neighborhood": "Downtown",
+   "categories": [
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A torre de 553 metros que marca o horizonte da cidade.",
+    "en-US": "The 553-meter tower that defines the city's skyline.",
+    "es-ES": "La torre de 553 metros que marca el perfil de la ciudad."
+   },
+   "about": {
+    "pt-BR": "Aberta em 1976, foi por décadas a estrutura mais alta do mundo. Do mirante você vê o lago Ontário, as ilhas e, em dia limpo, bem longe; há também um piso de vidro.",
+    "en-US": "Opened in 1976, it was the world's tallest structure for decades. The deck looks over Lake Ontario and the islands, and far beyond on clear days; there's a glass floor too.",
+    "es-ES": "Abierta en 1976, fue durante décadas la estructura más alta del mundo. Desde el mirador ves el lago Ontario, las islas y, en días claros, mucho más lejos; también hay un suelo de vidrio."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre com hora marcada no fim da tarde",
+     "Com nuvem baixa, deixe para outro dia"
+    ],
+    "en-US": [
+     "Book a late-afternoon time slot",
+     "If clouds are low, save it for another day"
+    ],
+    "es-ES": [
+     "Compra con hora para el final de la tarde",
+     "Con nubes bajas, déjalo para otro día"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "ilhas-de-toronto"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "cataratas-do-niagara",
+   "name": {
+    "pt-BR": "Cataratas do Niágara",
+    "en-US": "Niagara Falls",
+    "es-ES": "Cataratas del Niágara"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Niagara Falls",
+   "categories": [
+    "nature",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Bate-volta até as quedas, com barco que chega na névoa.",
+    "en-US": "A day trip to the falls, with a boat into the mist.",
+    "es-ES": "Excursión a las cataratas, con barco que entra en la niebla."
+   },
+   "about": {
+    "pt-BR": "São três quedas na fronteira com os Estados Unidos, e o lado canadense tem a vista de frente. De barco, de túnel ou do calçadão, você se molha de qualquer jeito.",
+    "en-US": "Three falls sit on the US border, and the Canadian side has the head-on view. By boat, tunnel or promenade, you'll get wet either way.",
+    "es-ES": "Son tres saltos en la frontera con Estados Unidos, y el lado canadiense tiene la vista de frente. En barco, túnel o desde el paseo, te mojas igual."
+   },
+   "tips": {
+    "pt-BR": [
+     "Os barcos não navegam no inverno",
+     "Junte com as vinícolas de Niagara-on-the-Lake"
+    ],
+    "en-US": [
+     "Boats don't run in winter",
+     "Add the wineries at Niagara-on-the-Lake"
+    ],
+    "es-ES": [
+     "Los barcos no navegan en invierno",
+     "Suma las bodegas de Niagara-on-the-Lake"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 540,
+   "duration_max_minutes": 720,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "ilhas-de-toronto"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "royal-ontario-museum",
+   "name": {
+    "pt-BR": "Royal Ontario Museum",
+    "en-US": "Royal Ontario Museum",
+    "es-ES": "Museo Real de Ontario"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Bloor-Yorkville",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Dinossauros, múmias e arte do mundo inteiro sob um cristal de vidro.",
+    "en-US": "Dinosaurs, mummies and world art under a glass crystal.",
+    "es-ES": "Dinosaurios, momias y arte de todo el mundo bajo un cristal de vidrio."
+   },
+   "about": {
+    "pt-BR": "É o maior museu do Canadá e junta natureza e cultura no mesmo prédio. A ampliação de Daniel Libeskind, em forma de cristal, já chama atenção da calçada.",
+    "en-US": "Canada's largest museum puts nature and culture under one roof. Daniel Libeskind's crystal-shaped extension catches the eye from the sidewalk.",
+    "es-ES": "Es el museo más grande de Canadá y reúne naturaleza y cultura en un edificio. La ampliación de Daniel Libeskind, en forma de cristal, llama la atención desde la calle."
+   },
+   "tips": {
+    "pt-BR": [
+     "Escolha duas ou três galerias: é grande",
+     "Depois, caminhe até Kensington Market"
+    ],
+    "en-US": [
+     "Pick two or three galleries: it's big",
+     "Walk on to Kensington Market afterwards"
+    ],
+    "es-ES": [
+     "Elige dos o tres salas: es grande",
+     "Después, camina hasta Kensington Market"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "mercado-st-lawrence"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "ilhas-de-toronto",
+   "name": {
+    "pt-BR": "Ilhas de Toronto",
+    "en-US": "Toronto Islands",
+    "es-ES": "Islas de Toronto"
+   },
+   "kind": {
+    "pt-BR": "Ilha",
+    "en-US": "Island",
+    "es-ES": "Isla"
+   },
+   "neighborhood": "Lago Ontário",
+   "categories": [
+    "nature",
+    "beaches",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Parque sem carros no lago, com a vista clássica dos prédios.",
+    "en-US": "A car-free park in the lake, with the classic skyline view.",
+    "es-ES": "Parque sin autos en el lago, con la vista clásica de los edificios."
+   },
+   "about": {
+    "pt-BR": "Uma balsa curta leva a um conjunto de ilhas com praias, ciclovias e gramados. É de lá que saem as fotos da cidade inteira refletida no lago.",
+    "en-US": "A short ferry ride leads to a chain of islands with beaches, bike paths and lawns. This is where the photos of the whole skyline over the lake come from.",
+    "es-ES": "Un ferry corto lleva a un grupo de islas con playas, ciclovías y césped. De ahí salen las fotos de la ciudad entera sobre el lago."
+   },
+   "tips": {
+    "pt-BR": [
+     "Alugue uma bicicleta para ver mais de uma ilha",
+     "Fins de semana de verão têm fila na balsa"
+    ],
+    "en-US": [
+     "Rent a bike to see more than one island",
+     "Summer weekends mean ferry lines"
+    ],
+    "es-ES": [
+     "Alquila una bici para ver más de una isla",
+     "En fines de semana de verano hay fila en el ferry"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "torre-cn"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "mercado-st-lawrence",
+   "name": {
+    "pt-BR": "Mercado St. Lawrence",
+    "en-US": "St. Lawrence Market",
+    "es-ES": "Mercado St. Lawrence"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Old Toronto",
+   "categories": [
+    "food",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Mercado coberto para provar queijos, pães e o sanduíche de peameal.",
+    "en-US": "A covered market for cheese, bread and a peameal bacon sandwich.",
+    "es-ES": "Mercado cubierto para probar quesos, panes y el sándwich de peameal."
+   },
+   "about": {
+    "pt-BR": "O mercado funciona na região desde o século 19 e ocupa um prédio de tijolos perto do centro antigo. As bancas dividem espaço com balcões de almoço.",
+    "en-US": "There's been a market here since the 19th century, now in a brick hall near the old town. Food stalls share the space with lunch counters.",
+    "es-ES": "Hay mercado en la zona desde el siglo XIX, hoy en un edificio de ladrillo cerca del casco antiguo. Los puestos comparten espacio con mostradores de comida."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá antes do almoço, com fome",
+     "Emende no Distillery District a pé"
+    ],
+    "en-US": [
+     "Go before lunch, hungry",
+     "Walk on to the Distillery District"
+    ],
+    "es-ES": [
+     "Ve antes del almuerzo, con hambre",
+     "Sigue a pie al Distillery District"
+    ]
+   },
+   "lat": 43.6487,
+   "lng": -79.3716,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "royal-ontario-museum"
+   ],
+   "popularity": 82,
+   "confidence": {
+    "geo": "high",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

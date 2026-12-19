@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Gaudí e mar",
+  "en-US": "Gaudí and the sea",
+  "es-ES": "Gaudí y mar"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 5,
+   "temp_max_c": 14,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 6,
+   "temp_max_c": 15,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 8,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 10,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 13,
+   "temp_max_c": 22,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 17,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 20,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 20,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 17,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 14,
+   "temp_max_c": 22,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 9,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 6,
+   "temp_max_c": 15,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Sagrada Família",
+   "wikipedia_title": "Sagrada Família"
+  },
+  {
+   "name": "Park Güell",
+   "wikipedia_title": "Park Güell"
+  },
+  {
+   "name": "Casa Batlló",
+   "wikipedia_title": "Casa Batlló"
+  },
+  {
+   "name": "Bairro Gótico",
+   "wikipedia_title": "Gothic Quarter, Barcelona"
+  },
+  {
+   "name": "Mercado da Boqueria",
+   "wikipedia_title": "La Boqueria"
+  }
+ ],
+ "details": [
+  {
+   "slug": "sagrada-familia",
+   "name": {
+    "pt-BR": "Sagrada Família",
+    "en-US": "Sagrada Família",
+    "es-ES": "Sagrada Familia"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Eixample",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A basílica de Gaudí, em obras desde 1882, com luz de floresta por dentro.",
+    "en-US": "Gaudí's basilica, under construction since 1882, with forest-like light inside.",
+    "es-ES": "La basílica de Gaudí, en obras desde 1882, con luz de bosque por dentro."
+   },
+   "about": {
+    "pt-BR": "Gaudí dedicou a ela décadas de trabalho e está enterrado na cripta. As colunas se abrem como árvores, e os vitrais mudam a cor do espaço ao longo do dia.",
+    "en-US": "Gaudí gave it decades of work and is buried in the crypt. The columns branch like trees, and the stained glass shifts the color of the space through the day.",
+    "es-ES": "Gaudí le dedicó décadas y está enterrado en la cripta. Las columnas se abren como árboles, y los vitrales cambian el color del espacio a lo largo del día."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre com dias de antecedência",
+     "De manhã a luz é fria; à tarde, quente"
+    ],
+    "en-US": [
+     "Book days in advance",
+     "Morning light is cool; afternoon light is warm"
+    ],
+    "es-ES": [
+     "Compra con días de antelación",
+     "Por la mañana la luz es fría; por la tarde, cálida"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "casa-batllo"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "park-guell",
+   "name": {
+    "pt-BR": "Park Güell",
+    "en-US": "Park Güell",
+    "es-ES": "Park Güell"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Gràcia",
+   "categories": [
+    "viewpoints",
+    "nature",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Bancos de mosaico, colunas tortas e a cidade até o mar.",
+    "en-US": "Mosaic benches, slanting columns and the city down to the sea.",
+    "es-ES": "Bancos de mosaico, columnas inclinadas y la ciudad hasta el mar."
+   },
+   "about": {
+    "pt-BR": "Gaudí projetou o lugar como um condomínio de luxo que não vingou, e ele virou parque público. A área monumental tem o banco ondulado e o lagarto; em volta, a mata é livre para caminhar.",
+    "en-US": "Gaudí designed it as an upscale housing estate that never took off, and it became a public park. The monumental area has the wavy bench and the lizard; around it are wooded paths.",
+    "es-ES": "Gaudí lo diseñó como una urbanización de lujo que no prosperó, y acabó siendo parque público. La zona monumental tiene el banco ondulado y la salamandra; alrededor hay senderos arbolados."
+   },
+   "tips": {
+    "pt-BR": [
+     "A área monumental tem hora marcada",
+     "Use tênis: a subida é puxada"
+    ],
+    "en-US": [
+     "The monumental area needs a timed ticket",
+     "Wear sneakers: the climb is steep"
+    ],
+    "es-ES": [
+     "La zona monumental requiere entrada con hora",
+     "Usa zapatillas: la subida es fuerte"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "sagrada-familia"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "casa-batllo",
+   "name": {
+    "pt-BR": "Casa Batlló",
+    "en-US": "Casa Batlló",
+    "es-ES": "Casa Batlló"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Passeig de Gràcia",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A casa de Gaudí com fachada de escamas e telhado de dragão.",
+    "en-US": "Gaudí's house with a scaly facade and a dragon-back roof.",
+    "es-ES": "La casa de Gaudí con fachada de escamas y tejado de dragón."
+   },
+   "about": {
+    "pt-BR": "Entre 1904 e 1906, Gaudí reformou um prédio comum e o encheu de curvas, cerâmica e luz. Por dentro não há linha reta que resista, e a visita termina no terraço.",
+    "en-US": "Between 1904 and 1906 Gaudí reworked an ordinary building with curves, ceramics and light. Hardly a straight line survives inside, and the visit ends on the roof terrace.",
+    "es-ES": "Entre 1904 y 1906 Gaudí reformó un edificio corriente y lo llenó de curvas, cerámica y luz. Por dentro casi no quedan líneas rectas, y la visita termina en la azotea."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pegue o primeiro horário, mais vazio",
+     "A Casa Milà fica a poucas quadras"
+    ],
+    "en-US": [
+     "Take the first slot, the quietest",
+     "Casa Milà is a few blocks away"
+    ],
+    "es-ES": [
+     "Toma el primer horario, el más tranquilo",
+     "La Casa Milà queda a pocas cuadras"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "sagrada-familia"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "bairro-gotico",
+   "name": {
+    "pt-BR": "Bairro Gótico",
+    "en-US": "Gothic Quarter",
+    "es-ES": "Barrio Gótico"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Barri Gòtic",
+   "categories": [
+    "history",
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Vielas medievais, a catedral e praças escondidas.",
+    "en-US": "Medieval lanes, the cathedral and tucked-away squares.",
+    "es-ES": "Callejones medievales, la catedral y plazas escondidas."
+   },
+   "about": {
+    "pt-BR": "É o centro mais antigo da cidade, com restos da muralha romana entre as casas. O melhor é andar sem roteiro, da catedral à Plaça Reial, parando nas praças pequenas.",
+    "en-US": "The city's oldest core still has pieces of Roman wall between the houses. Wander without a plan, from the cathedral to Plaça Reial, stopping in the small squares.",
+    "es-ES": "Es el núcleo más antiguo de la ciudad, con restos de muralla romana entre las casas. Lo mejor es andar sin plan, de la catedral a la Plaça Reial, parando en las plazas pequeñas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Cuide da bolsa e do celular",
+     "Vá cedo para ver as vielas vazias"
+    ],
+    "en-US": [
+     "Keep an eye on your bag and phone",
+     "Go early to see the lanes empty"
+    ],
+    "es-ES": [
+     "Cuida el bolso y el celular",
+     "Ve temprano para ver las callejuelas vacías"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "mercado-da-boqueria"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "mercado-da-boqueria",
+   "name": {
+    "pt-BR": "Mercado da Boqueria",
+    "en-US": "La Boqueria Market",
+    "es-ES": "Mercado de la Boqueria"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "La Rambla",
+   "categories": [
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Frutas, presunto e balcões para comer no meio do movimento.",
+    "en-US": "Fruit, ham and counters for eating in the thick of it.",
+    "es-ES": "Frutas, jamón y barras para comer en medio del movimiento."
+   },
+   "about": {
+    "pt-BR": "O mercado fica na Rambla e tem origem nas feiras que aconteciam junto às portas da cidade. As bancas da entrada são mais turísticas; no fundo, ficam peixes e balcões de tapas.",
+    "en-US": "Right on La Rambla, it grew out of the markets held by the city gates. The front stalls are touristy; farther back you'll find fish and tapas counters.",
+    "es-ES": "Está en la Rambla y nació de las ferias junto a las puertas de la ciudad. Los puestos de la entrada son más turísticos; al fondo hay pescado y barras de tapas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá antes das dez para andar com folga",
+     "Aos domingos costuma estar fechado"
+    ],
+    "en-US": [
+     "Go before ten for elbow room",
+     "It's usually closed on Sundays"
+    ],
+    "es-ES": [
+     "Ve antes de las diez para andar con holgura",
+     "Los domingos suele estar cerrado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "bairro-gotico"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

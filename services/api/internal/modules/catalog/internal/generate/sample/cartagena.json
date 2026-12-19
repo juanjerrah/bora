@@ -1,0 +1,707 @@
+{
+ "tagline": {
+  "pt-BR": "Muralhas e Caribe",
+  "en-US": "City walls and Caribbean",
+  "es-ES": "Murallas y Caribe"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 26,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 26,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Castelo de San Felipe de Barajas",
+   "wikipedia_title": "Castillo San Felipe de Barajas"
+  },
+  {
+   "name": "Ilhas do Rosário",
+   "wikipedia_title": "Rosario Islands"
+  },
+  {
+   "name": "Palácio da Inquisição",
+   "wikipedia_title": "Palace of Inquisition"
+  },
+  {
+   "name": "Las Bóvedas e as muralhas",
+   "wikipedia_title": "Las Bóvedas"
+  },
+  {
+   "name": "Convento de La Popa",
+   "wikipedia_title": "Convento de la Popa"
+  }
+ ],
+ "details": [
+  {
+   "slug": "castelo-de-san-felipe-de-barajas",
+   "name": {
+    "pt-BR": "Castelo de San Felipe de Barajas",
+    "en-US": "San Felipe de Barajas Castle",
+    "es-ES": "Castillo San Felipe de Barajas"
+   },
+   "kind": {
+    "pt-BR": "Fortaleza",
+    "en-US": "Fortress",
+    "es-ES": "Fortaleza"
+   },
+   "neighborhood": "San Lázaro",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A fortaleza espanhola com túneis e vista da cidade murada.",
+    "en-US": "The Spanish fortress with tunnels and views of the walled city.",
+    "es-ES": "La fortaleza española con túneles y vista de la ciudad amurallada."
+   },
+   "about": {
+    "pt-BR": "Começou a ser erguida no século 17 e foi ampliada para proteger o porto de ataques. Você anda pelas rampas, entra nos túneis e entende por que era tão difícil de tomar.",
+    "en-US": "Construction began in the 17th century, and it was expanded to guard the port from attack. Walk the ramps, enter the tunnels and see why it was so hard to take.",
+    "es-ES": "Empezó a construirse en el siglo XVII y se amplió para proteger el puerto de ataques. Recorres las rampas, entras en los túneles y entiendes por qué era tan difícil de tomar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá na abertura: quase não há sombra",
+     "Leve água e chapéu"
+    ],
+    "en-US": [
+     "Go at opening: there's almost no shade",
+     "Bring water and a hat"
+    ],
+    "es-ES": [
+     "Ve a la apertura: casi no hay sombra",
+     "Lleva agua y sombrero"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "palacio-da-inquisicao"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "ilhas-do-rosario",
+   "name": {
+    "pt-BR": "Ilhas do Rosário",
+    "en-US": "Rosario Islands",
+    "es-ES": "Islas del Rosario"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Parque Corales del Rosario",
+   "categories": [
+    "beaches",
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Um dia de barco entre ilhotas, recifes e mar azul-claro.",
+    "en-US": "A day by boat among islets, reefs and pale blue sea.",
+    "es-ES": "Un día en barco entre islotes, arrecifes y mar celeste."
+   },
+   "about": {
+    "pt-BR": "O arquipélago tem cerca de 30 ilhas e faz parte de um parque nacional que protege corais. As lanchas saem de manhã e param para praia, almoço e snorkel.",
+    "en-US": "The archipelago has about 30 islands within a national park that protects coral. Speedboats leave in the morning and stop for beach time, lunch and snorkeling.",
+    "es-ES": "El archipiélago tiene unas 30 islas y es parte de un parque nacional que protege corales. Las lanchas salen por la mañana y paran para playa, almuerzo y esnórquel."
+   },
+   "tips": {
+    "pt-BR": [
+     "O mar fica agitado à tarde: volte cedo",
+     "Use protetor solar que não agrida os corais"
+    ],
+    "en-US": [
+     "The sea gets rough in the afternoon: return early",
+     "Use reef-safe sunscreen"
+    ],
+    "es-ES": [
+     "El mar se agita por la tarde: vuelve temprano",
+     "Usa protector solar que no dañe los corales"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 480,
+   "duration_max_minutes": 600,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "convento-de-la-popa"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "palacio-da-inquisicao",
+   "name": {
+    "pt-BR": "Palácio da Inquisição",
+    "en-US": "Palace of the Inquisition",
+    "es-ES": "Palacio de la Inquisición"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Centro amurallado",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Casarão colonial que conta o tribunal da Inquisição e a cidade.",
+    "en-US": "A colonial mansion on the Inquisition tribunal and the city.",
+    "es-ES": "Casona colonial que cuenta el tribunal de la Inquisición y la ciudad."
+   },
+   "about": {
+    "pt-BR": "O prédio do século 18 foi sede do tribunal da Inquisição e hoje é o museu histórico da cidade. O portal barroco dá para a Plaza de Bolívar, boa para descansar na sombra.",
+    "en-US": "The 18th-century building housed the Inquisition tribunal and is now the city's history museum. Its Baroque doorway faces Plaza de Bolívar, a good shady stop.",
+    "es-ES": "El edificio del siglo XVIII fue sede del tribunal de la Inquisición y hoy es el museo histórico de la ciudad. Su portada barroca da a la Plaza de Bolívar, buena para descansar a la sombra."
+   },
+   "tips": {
+    "pt-BR": [
+     "Entre no meio do dia, quando o calor aperta",
+     "Depois, siga a pé pela cidade murada"
+    ],
+    "en-US": [
+     "Go in at midday, when the heat peaks",
+     "Then keep walking through the walled city"
+    ],
+    "es-ES": [
+     "Entra a mediodía, cuando aprieta el calor",
+     "Después, sigue a pie por la ciudad amurallada"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "castelo-de-san-felipe-de-barajas"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "las-bovedas-e-as-muralhas",
+   "name": {
+    "pt-BR": "Las Bóvedas e as muralhas",
+    "en-US": "Las Bóvedas and the city walls",
+    "es-ES": "Las Bóvedas y las murallas"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "San Diego",
+   "categories": [
+    "history",
+    "shopping",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Celas antigas viraram lojas, e em cima delas se anda na muralha.",
+    "en-US": "Old vaults turned into shops, with the city wall walk above.",
+    "es-ES": "Antiguas bóvedas convertidas en tiendas, con la muralla para caminar encima."
+   },
+   "about": {
+    "pt-BR": "São mais de 20 abóbadas construídas na muralha no fim do período colonial, usadas como depósito e prisão. Hoje vendem artesanato, e dali você segue pelo alto do muro vendo o mar.",
+    "en-US": "More than 20 vaults built into the wall at the end of the colonial era served as stores and a prison. They now sell crafts, and from here you can follow the top of the wall above the sea.",
+    "es-ES": "Son más de 20 bóvedas construidas en la muralla al final de la época colonial, usadas como depósito y cárcel. Hoy venden artesanías, y desde ahí sigues por lo alto del muro mirando el mar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Caminhe na muralha no fim da tarde",
+     "Pechinche com simpatia nas lojas"
+    ],
+    "en-US": [
+     "Walk the wall in the late afternoon",
+     "Haggle with a smile in the shops"
+    ],
+    "es-ES": [
+     "Camina por la muralla al final de la tarde",
+     "Regatea con simpatía en las tiendas"
+    ]
+   },
+   "lat": 10.429,
+   "lng": -75.5458,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "palacio-da-inquisicao"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "high",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "convento-de-la-popa",
+   "name": {
+    "pt-BR": "Convento de La Popa",
+    "en-US": "La Popa Convent",
+    "es-ES": "Convento de La Popa"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "La Popa",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O ponto mais alto da cidade, com um pátio florido no convento.",
+    "en-US": "The highest point in the city, with a flower-filled convent courtyard.",
+    "es-ES": "El punto más alto de la ciudad, con un patio florido en el convento."
+   },
+   "about": {
+    "pt-BR": "O convento foi fundado no século 17 no alto do morro e cuida da imagem da Virgem da Candelária. Do terraço se vê a cidade murada, o porto e os prédios de Bocagrande.",
+    "en-US": "Founded in the 17th century on the hilltop, the convent keeps the image of the Virgin of Candelaria. The terrace overlooks the walled city, the port and Bocagrande.",
+    "es-ES": "El convento se fundó en el siglo XVII en lo alto del cerro y custodia la imagen de la Virgen de la Candelaria. Desde la terraza se ven la ciudad amurallada, el puerto y Bocagrande."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba de táxi, não a pé",
+     "Combine o preço da corrida com espera"
+    ],
+    "en-US": [
+     "Go up by taxi, not on foot",
+     "Agree on a round-trip fare with waiting time"
+    ],
+    "es-ES": [
+     "Sube en taxi, no a pie",
+     "Acuerda la carrera con espera incluida"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "castelo-de-san-felipe-de-barajas"
+   ],
+   "popularity": 78,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bora.app/schemas/events/identity/otp_requested.v1.json",
+  "title": "identity.otp_requested.v1",
+  "description": "Alguém pediu um código de login. Consumido por notifications (fila email.otp).",
+  "type": "object",
+  "required": [
+    "email",
+    "locale",
+    "expires_at",
+    "secret"
+  ],
+  "properties": {
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "locale": {
+      "enum": [
+        "pt-BR",
+        "en-US",
+        "es-ES"
+      ]
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "secret": {
+      "type": "object",
+      "description": "Apagado do outbox depois de publicado.",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "pattern": "^[0-9]{6}$"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bora.app/schemas/events/identity/interests_changed.v1.json",
+  "title": "identity.interests_changed.v1",
+  "description": "A pessoa escolheu ou mudou os interesses, na ordem de preferência.",
+  "type": "object",
+  "required": [
+    "user_id",
+    "interests"
+  ],
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "interests": {
+      "type": "array",
+      "minItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "beaches",
+          "nature",
+          "museums",
+          "food",
+          "viewpoints",
+          "history",
+          "street_art",
+          "nightlife",
+          "adventure",
+          "shopping"
+        ]
+      }
+    }
+  }
+}

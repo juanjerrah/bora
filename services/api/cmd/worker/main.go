@@ -1,22 +1,26 @@
 // Comando worker roda os trabalhos em segundo plano: publicar o outbox,
 // consumir eventos e, mais tarde, a carga de catálogo por IA.
-// Na Fase 1 ele só declara a topologia no RabbitMQ e expõe health check.
 package main
 
 import (
 	"context"
 	"fmt"
+	"log/slog"
 	"net/http"
 	"os"
 	"os/signal"
+	"sync"
 	"syscall"
 	"time"
 
+	"bora/services/api/cmd/worker/wiring"
 	"bora/services/api/internal/platform/config"
 	"bora/services/api/internal/platform/health"
 	"bora/services/api/internal/platform/httpx"
 	"bora/services/api/internal/platform/logging"
 	"bora/services/api/internal/platform/messaging"
+	"bora/services/api/internal/platform/module"
+	"bora/services/api/internal/platform/outbox"
 	"bora/services/api/internal/platform/postgres"
 )
 
@@ -45,7 +49,29 @@ func run() error {
 	mq := messaging.New(cfg.RabbitMQURL)
 	defer mq.Close()
 
-	go declareWithRetry(ctx, mq, log)
+	subs := wiring.Subscriptions(module.Deps{Log: log, DB: db}, cfg)
+	relay := &outbox.Relay{
+		DB: db, Pub: messaging.NewPublisher(mq), Modules: wiring.OutboxModules(),
+		Interval: 500 * time.Millisecond, Log: log,
+	}
+	var wg sync.WaitGroup
+	defer wg.Wait()
+	wg.Add(1)
+	go func() {
+		defer wg.Done()
+		// As filas precisam existir antes da primeira publicação: evento sem fila se perde.
+		if !declareWithRetry(ctx, mq, subs, log) {
+			return
+		}
+		for _, s := range subs {
+			wg.Add(1)
+			go func() {
+				defer wg.Done()
+				mq.Consume(ctx, s, log)
+			}()
+		}
+		relay.Run(ctx)
+	}()
 
 	reg := health.NewRegistry(cfg.Version)
 	reg.Add(postgres.Checker(db), mq.Checker())
@@ -54,28 +80,38 @@ func run() error {
 	return httpx.Serve(ctx, cfg.HTTPAddr, mux, cfg.ShutdownTimeout, log)
 }
 
-// declareWithRetry tenta declarar a exchange até o RabbitMQ responder.
-func declareWithRetry(ctx context.Context, mq *messaging.Conn, log interface {
-	Info(string, ...any)
-	Warn(string, ...any)
-}) {
+// declareWithRetry tenta declarar a exchange e as filas até o RabbitMQ responder.
+// Devolve false se ctx for cancelado antes.
+func declareWithRetry(ctx context.Context, mq *messaging.Conn, subs []messaging.Subscription, log *slog.Logger) bool {
 	backoff := time.Second
 	for {
-		cctx, cancel := context.WithTimeout(ctx, 5*time.Second)
-		err := mq.DeclareTopology(cctx)
-		cancel()
+		err := declare(ctx, mq, subs)
 		if err == nil {
-			log.Info("topologia declarada", "exchange", messaging.EventsExchange)
-			return
+			log.Info("topologia declarada", "exchange", messaging.EventsExchange, "queues", len(subs))
+			return true
 		}
 		log.Warn("rabbitmq indisponível, tentando de novo", "error", err, "em", backoff)
 		select {
 		case <-ctx.Done():
-			return
+			return false
 		case <-time.After(backoff):
 		}
 		if backoff < 30*time.Second {
 			backoff *= 2
 		}
 	}
+}
+
+func declare(ctx context.Context, mq *messaging.Conn, subs []messaging.Subscription) error {
+	ctx, cancel := context.WithTimeout(ctx, 5*time.Second)
+	defer cancel()
+	if err := mq.DeclareTopology(ctx); err != nil {
+		return err
+	}
+	for _, s := range subs {
+		if err := mq.DeclareSubscription(ctx, s); err != nil {
+			return err
+		}
+	}
+	return nil
 }

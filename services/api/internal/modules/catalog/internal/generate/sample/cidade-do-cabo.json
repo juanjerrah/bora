@@ -1,0 +1,707 @@
+{
+ "tagline": {
+  "pt-BR": "Montanha e mar",
+  "en-US": "Mountain and sea",
+  "es-ES": "Montaña y mar"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 17,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 17,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 15,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 13,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 11,
+   "temp_max_c": 20,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 9,
+   "temp_max_c": 18,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 8,
+   "temp_max_c": 17,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 8,
+   "temp_max_c": 18,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 9,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 11,
+   "temp_max_c": 22,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 13,
+   "temp_max_c": 24,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 15,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Table Mountain",
+   "wikipedia_title": "Table Mountain"
+  },
+  {
+   "name": "Ilha Robben",
+   "wikipedia_title": "Robben Island"
+  },
+  {
+   "name": "Cabo da Boa Esperança",
+   "wikipedia_title": "Cape of Good Hope"
+  },
+  {
+   "name": "Boulders Beach",
+   "wikipedia_title": "Boulders Beach"
+  },
+  {
+   "name": "Jardim Botânico Kirstenbosch",
+   "wikipedia_title": "Kirstenbosch National Botanical Garden"
+  }
+ ],
+ "details": [
+  {
+   "slug": "table-mountain",
+   "name": {
+    "pt-BR": "Table Mountain",
+    "en-US": "Table Mountain",
+    "es-ES": "Montaña de la Mesa"
+   },
+   "kind": {
+    "pt-BR": "Montanha",
+    "en-US": "Mountain",
+    "es-ES": "Montaña"
+   },
+   "neighborhood": "Table Mountain National Park",
+   "categories": [
+    "viewpoints",
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "O topo plano acima da cidade, de teleférico ou por trilha.",
+    "en-US": "The flat summit above the city, by cable car or on foot.",
+    "es-ES": "La cima plana sobre la ciudad, en teleférico o por sendero."
+   },
+   "about": {
+    "pt-BR": "A montanha passa dos mil metros, e as cabines do teleférico giram durante a subida. Lá em cima há trilhas leves entre plantas que só existem nesta região.",
+    "en-US": "The mountain rises over 1,000 meters, and the cable cars rotate as they climb. Up top there are easy paths among plants found only in this region.",
+    "es-ES": "La montaña supera los mil metros, y las cabinas del teleférico giran al subir. Arriba hay senderos fáciles entre plantas que solo existen en esta región."
+   },
+   "tips": {
+    "pt-BR": [
+     "Céu limpo? Vá na hora: a nuvem chega rápido",
+     "A subida a pé pede água e companhia"
+    ],
+    "en-US": [
+     "Clear sky? Go right away: clouds roll in fast",
+     "Hiking up calls for water and company"
+    ],
+    "es-ES": [
+     "¿Cielo despejado? Ve ya: la nube llega rápido",
+     "Subir a pie exige agua y compañía"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cabo-da-boa-esperanca"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "ilha-robben",
+   "name": {
+    "pt-BR": "Ilha Robben",
+    "en-US": "Robben Island",
+    "es-ES": "Isla Robben"
+   },
+   "kind": {
+    "pt-BR": "Ilha",
+    "en-US": "Island",
+    "es-ES": "Isla"
+   },
+   "neighborhood": "Table Bay",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "A prisão onde Nelson Mandela passou 18 anos.",
+    "en-US": "The prison where Nelson Mandela spent 18 years.",
+    "es-ES": "La prisión donde Nelson Mandela pasó 18 años."
+   },
+   "about": {
+    "pt-BR": "A ilha é Patrimônio Mundial da Unesco. Parte da visita costuma ser guiada por ex-presos políticos, que mostram as celas e contam a rotina do lugar.",
+    "en-US": "The island is a UNESCO World Heritage Site. Part of the visit is usually led by former political prisoners, who show the cells and describe daily life.",
+    "es-ES": "La isla es Patrimonio Mundial de la Unesco. Parte de la visita suele guiarla un ex preso político, que muestra las celdas y cuenta la vida diaria."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve antes e confirme o barco no dia",
+     "O mar balança: previna o enjoo"
+    ],
+    "en-US": [
+     "Book ahead and confirm the boat that day",
+     "The crossing can be rough: prepare for seasickness"
+    ],
+    "es-ES": [
+     "Reserva antes y confirma el barco ese día",
+     "El mar se mueve: prevé el mareo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 210,
+   "duration_max_minutes": 270,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "boulders-beach"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "cabo-da-boa-esperanca",
+   "name": {
+    "pt-BR": "Cabo da Boa Esperança",
+    "en-US": "Cape of Good Hope",
+    "es-ES": "Cabo de Buena Esperanza"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Península do Cabo",
+   "categories": [
+    "nature",
+    "viewpoints",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Falésias, farol e babuínos na ponta da península.",
+    "en-US": "Cliffs, a lighthouse and baboons at the tip of the peninsula.",
+    "es-ES": "Acantilados, un faro y babuinos en la punta de la península."
+   },
+   "about": {
+    "pt-BR": "Bartolomeu Dias contornou o cabo em 1488 e abriu caminho para a Índia. A estrada pela península passa por Chapman's Peak, e o farol de Cape Point tem a vista mais ampla.",
+    "en-US": "Bartolomeu Dias rounded the cape in 1488, opening the way to India. The peninsula road takes in Chapman's Peak, and the Cape Point lighthouse has the widest view.",
+    "es-ES": "Bartolomeu Dias rodeó el cabo en 1488 y abrió el camino a la India. La carretera de la península pasa por Chapman's Peak, y el faro de Cape Point tiene la vista más amplia."
+   },
+   "tips": {
+    "pt-BR": [
+     "Feche o carro: os babuínos procuram comida",
+     "Pare nos pinguins de Boulders no caminho"
+    ],
+    "en-US": [
+     "Lock the car: baboons look for food",
+     "Stop at the Boulders penguins on the way"
+    ],
+    "es-ES": [
+     "Cierra el coche: los babuinos buscan comida",
+     "Para en los pingüinos de Boulders de camino"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 420,
+   "duration_max_minutes": 540,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "boulders-beach"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "boulders-beach",
+   "name": {
+    "pt-BR": "Boulders Beach",
+    "en-US": "Boulders Beach",
+    "es-ES": "Boulders Beach"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Simon's Town",
+   "categories": [
+    "nature",
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Uma colônia de pinguins africanos entre pedras de granito.",
+    "en-US": "A colony of African penguins among granite boulders.",
+    "es-ES": "Una colonia de pingüinos africanos entre rocas de granito."
+   },
+   "about": {
+    "pt-BR": "Os pinguins se instalaram ali nos anos 1980 e vivem soltos na praia. Passarelas de madeira levam perto dos ninhos sem incomodar, e há uma enseada para banho.",
+    "en-US": "The penguins settled here in the 1980s and roam free on the beach. Boardwalks take you near the nests without disturbing them, and there's a cove for swimming.",
+    "es-ES": "Los pingüinos se instalaron aquí en los años ochenta y viven libres en la playa. Pasarelas de madera llevan cerca de los nidos sin molestar, y hay una cala para bañarse."
+   },
+   "tips": {
+    "pt-BR": [
+     "Não toque nem alimente: eles bicam",
+     "A água é gelada, mesmo no verão"
+    ],
+    "en-US": [
+     "Don't touch or feed them: they bite",
+     "The water is freezing, even in summer"
+    ],
+    "es-ES": [
+     "No los toques ni alimentes: pican",
+     "El agua está helada, incluso en verano"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cabo-da-boa-esperanca"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "jardim-botanico-kirstenbosch",
+   "name": {
+    "pt-BR": "Jardim Botânico Kirstenbosch",
+    "en-US": "Kirstenbosch Botanical Garden",
+    "es-ES": "Jardín Botánico Kirstenbosch"
+   },
+   "kind": {
+    "pt-BR": "Jardim",
+    "en-US": "Garden",
+    "es-ES": "Jardín"
+   },
+   "neighborhood": "Newlands",
+   "categories": [
+    "nature",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Flora sul-africana ao pé da montanha e uma passarela nas copas.",
+    "en-US": "South African flora at the mountain's foot and a treetop walkway.",
+    "es-ES": "Flora sudafricana al pie de la montaña y una pasarela entre copas."
+   },
+   "about": {
+    "pt-BR": "Criado em 1913 para proteger as plantas nativas, fica na encosta leste da Table Mountain. No verão, há concertos ao ar livre no gramado no fim do domingo.",
+    "en-US": "Founded in 1913 to protect native plants, it lies on the eastern slopes of Table Mountain. In summer there are open-air concerts on the lawn on Sunday evenings.",
+    "es-ES": "Creado en 1913 para proteger las plantas nativas, está en la ladera este de la Montaña de la Mesa. En verano hay conciertos al aire libre en el césped los domingos por la tarde."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve um lanche para o gramado",
+     "As próteas florescem mais no inverno e na primavera"
+    ],
+    "en-US": [
+     "Pack a picnic for the lawn",
+     "Proteas bloom most in winter and spring"
+    ],
+    "es-ES": [
+     "Lleva un pícnic para el césped",
+     "Las proteas florecen más en invierno y primavera"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "table-mountain"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

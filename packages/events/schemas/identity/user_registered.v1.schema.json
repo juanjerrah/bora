@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bora.app/schemas/events/identity/user_registered.v1.json",
+  "title": "identity.user_registered.v1",
+  "description": "Uma conta nasceu. Se havia conta anônima, o id é o mesmo dela.",
+  "type": "object",
+  "required": [
+    "user_id",
+    "provider"
+  ],
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "provider": {
+      "enum": [
+        "email",
+        "google",
+        "apple"
+      ]
+    }
+  }
+}

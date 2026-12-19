@@ -1,0 +1,701 @@
+{
+ "tagline": {
+  "pt-BR": "Ilha de praias",
+  "en-US": "Island of beaches",
+  "es-ES": "Isla de playas"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 22,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 22,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 21,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 15,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 13,
+   "temp_max_c": 21,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 13,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 14,
+   "temp_max_c": 21,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 15,
+   "temp_max_c": 21,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 17,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 19,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Lagoa da Conceição",
+   "wikipedia_title": "Lagoa da Conceição"
+  },
+  {
+   "name": "Ilha do Campeche",
+   "wikipedia_title": "Campeche Island"
+  },
+  {
+   "name": "Praia Mole",
+   "wikipedia_title": "Mole Beach"
+  },
+  {
+   "name": "Santo Antônio de Lisboa",
+   "wikipedia_title": "Santo Antônio de Lisboa, Florianópolis"
+  },
+  {
+   "name": "Ponte Hercílio Luz",
+   "wikipedia_title": "Hercílio Luz Bridge"
+  }
+ ],
+ "details": [
+  {
+   "slug": "lagoa-da-conceicao",
+   "name": {
+    "pt-BR": "Lagoa da Conceição",
+    "en-US": "Lagoa da Conceição",
+    "es-ES": "Lagoa da Conceição"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Lagoa da Conceição",
+   "categories": [
+    "nature",
+    "nightlife",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Água calma, esportes a vela e os bares mais movimentados da ilha.",
+    "en-US": "Calm water, sailing sports and the island's busiest bars.",
+    "es-ES": "Agua tranquila, deportes de vela y los bares más animados de la isla."
+   },
+   "about": {
+    "pt-BR": "A lagoa fica no meio da ilha, entre morros e dunas. De dia, o movimento é de caiaque, stand up e kitesurf; à noite, o centrinho concentra bares e restaurantes.",
+    "en-US": "The lagoon sits mid-island between hills and dunes. By day it's kayaks, paddleboards and kitesurfing; at night the little center fills its bars and restaurants.",
+    "es-ES": "La laguna está en medio de la isla, entre cerros y dunas. De día hay kayak, paddle surf y kitesurf; de noche el centrito reúne bares y restaurantes."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pegue o barco até a Costa da Lagoa",
+     "No verão, conte com trânsito na chegada"
+    ],
+    "en-US": [
+     "Take the boat to Costa da Lagoa",
+     "In summer, expect traffic on the way in"
+    ],
+    "es-ES": [
+     "Toma el barco a Costa da Lagoa",
+     "En verano, cuenta con tráfico al llegar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "ilha-do-campeche"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "ilha-do-campeche",
+   "name": {
+    "pt-BR": "Ilha do Campeche",
+    "en-US": "Campeche Island",
+    "es-ES": "Isla de Campeche"
+   },
+   "kind": {
+    "pt-BR": "Ilha",
+    "en-US": "Island",
+    "es-ES": "Isla"
+   },
+   "neighborhood": "Campeche",
+   "categories": [
+    "beaches",
+    "adventure",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Mar transparente, trilhas e gravuras rupestres a um passeio de barco.",
+    "en-US": "Clear water, trails and rock carvings a boat ride away.",
+    "es-ES": "Mar transparente, senderos y grabados rupestres a un paseo en barco."
+   },
+   "about": {
+    "pt-BR": "A ilha é patrimônio protegido e tem limite de visitantes por dia. Além da praia de areia clara, há trilhas com guia até as inscrições na pedra.",
+    "en-US": "The island is a protected heritage site with a daily visitor limit. Beyond the pale sand beach, guided trails lead to carvings in the rock.",
+    "es-ES": "La isla es patrimonio protegido y tiene un límite diario de visitantes. Además de la playa de arena clara, hay senderos con guía hasta los grabados en la piedra."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve o barco: as vagas são limitadas",
+     "Leve água, lanche e traga o lixo de volta"
+    ],
+    "en-US": [
+     "Book the boat: spots are limited",
+     "Bring water and snacks, and take your trash back"
+    ],
+    "es-ES": [
+     "Reserva el barco: hay plazas limitadas",
+     "Lleva agua y comida, y trae tu basura de vuelta"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 360,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-mole"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "praia-mole",
+   "name": {
+    "pt-BR": "Praia Mole",
+    "en-US": "Praia Mole",
+    "es-ES": "Playa Mole"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Leste da Ilha",
+   "categories": [
+    "beaches",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Areia fofa, ondas fortes e gente jovem entre dois costões.",
+    "en-US": "Soft sand, strong waves and a young crowd between two headlands.",
+    "es-ES": "Arena suave, olas fuertes y gente joven entre dos peñascos."
+   },
+   "about": {
+    "pt-BR": "É uma das praias de surfe mais conhecidas da ilha, com decks e bares na beira. Uma trilha curta sai dela para a Galheta, onde o nudismo é opcional.",
+    "en-US": "One of the island's best-known surf beaches has decks and bars along the sand. A short trail leads to Galheta, where nudity is optional.",
+    "es-ES": "Es una de las playas de surf más conocidas de la isla, con bares junto a la arena. Un sendero corto lleva a Galheta, donde el nudismo es opcional."
+   },
+   "tips": {
+    "pt-BR": [
+     "O mar puxa: entre perto dos guarda-vidas",
+     "Chegue cedo para achar vaga no verão"
+    ],
+    "en-US": [
+     "Currents are strong: swim near the lifeguards",
+     "Arrive early for parking in summer"
+    ],
+    "es-ES": [
+     "Hay corrientes: báñate cerca de los socorristas",
+     "Llega temprano para estacionar en verano"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "ilha-do-campeche"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "santo-antonio-de-lisboa",
+   "name": {
+    "pt-BR": "Santo Antônio de Lisboa",
+    "en-US": "Santo Antônio de Lisboa",
+    "es-ES": "Santo Antônio de Lisboa"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Santo Antônio de Lisboa",
+   "categories": [
+    "food",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Vila açoriana com ostras frescas e pôr do sol sobre a baía.",
+    "en-US": "An Azorean village with fresh oysters and sunset over the bay.",
+    "es-ES": "Pueblo azoriano con ostras frescas y atardecer sobre la bahía."
+   },
+   "about": {
+    "pt-BR": "É um dos povoados mais antigos da ilha, com casario colorido e igreja do século 18. Os restaurantes ficam de frente para a água e servem ostras criadas ali mesmo.",
+    "en-US": "One of the island's oldest settlements has colorful houses and an 18th-century church. Restaurants face the water and serve oysters farmed right there.",
+    "es-ES": "Es uno de los poblados más antiguos de la isla, con casas de colores e iglesia del siglo XVIII. Los restaurantes miran al agua y sirven ostras cultivadas allí mismo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue uma hora antes do pôr do sol",
+     "Peça ostras gratinadas e ao bafo para comparar"
+    ],
+    "en-US": [
+     "Arrive an hour before sunset",
+     "Order oysters baked and steamed to compare"
+    ],
+    "es-ES": [
+     "Llega una hora antes del atardecer",
+     "Pide ostras gratinadas y al vapor para comparar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "lagoa-da-conceicao"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "ponte-hercilio-luz",
+   "name": {
+    "pt-BR": "Ponte Hercílio Luz",
+    "en-US": "Hercílio Luz Bridge",
+    "es-ES": "Puente Hercílio Luz"
+   },
+   "kind": {
+    "pt-BR": "Ponte",
+    "en-US": "Bridge",
+    "es-ES": "Puente"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A ponte pênsil que virou símbolo da cidade, aberta para caminhar.",
+    "en-US": "The suspension bridge that became the city's symbol, open to walkers.",
+    "es-ES": "El puente colgante que es símbolo de la ciudad, abierto para caminar."
+   },
+   "about": {
+    "pt-BR": "Inaugurada em 1926, foi a primeira ligação fixa da ilha com o continente. Ficou décadas fechada e reabriu em 2019, depois de uma longa restauração.",
+    "en-US": "Opened in 1926, it was the first fixed link between the island and the mainland. It was closed for decades and reopened in 2019 after a long restoration.",
+    "es-ES": "Inaugurado en 1926, fue el primer enlace fijo de la isla con el continente. Estuvo décadas cerrado y reabrió en 2019 tras una larga restauración."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá no fim da tarde, quando as luzes acendem",
+     "A melhor foto é do parque na cabeceira da ilha"
+    ],
+    "en-US": [
+     "Go at dusk, when the lights come on",
+     "The best photo is from the park on the island side"
+    ],
+    "es-ES": [
+     "Ve al atardecer, cuando se encienden las luces",
+     "La mejor foto es desde el parque del lado de la isla"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "santo-antonio-de-lisboa"
+   ],
+   "popularity": 76,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

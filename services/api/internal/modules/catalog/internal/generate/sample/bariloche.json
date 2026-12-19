@@ -1,0 +1,698 @@
+{
+ "tagline": {
+  "pt-BR": "Lagos e neve",
+  "en-US": "Lakes and snow",
+  "es-ES": "Lagos y nieve"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 7,
+   "temp_max_c": 22,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Dias longos e secos, bons para trilhas e lagos",
+    "en-US": "Long, dry days, good for hikes and lakes",
+    "es-ES": "Días largos y secos, buenos para senderos y lagos"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 6,
+   "temp_max_c": 22,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Dias longos e secos, bons para trilhas e lagos",
+    "en-US": "Long, dry days, good for hikes and lakes",
+    "es-ES": "Días largos y secos, buenos para senderos y lagos"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 4,
+   "temp_max_c": 19,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 2,
+   "temp_max_c": 14,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 0,
+   "temp_max_c": 10,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": -1,
+   "temp_max_c": 7,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Muito frio e bastante chuva ou neve; agasalhe-se bem",
+    "en-US": "Very cold with plenty of rain or snow; bundle up",
+    "es-ES": "Mucho frío y bastante lluvia o nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": -2,
+   "temp_max_c": 6,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temporada de neve; vista camadas e bota impermeável",
+    "en-US": "Snow season; wear layers and waterproof boots",
+    "es-ES": "Temporada de nieve; usa capas y botas impermeables"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": -1,
+   "temp_max_c": 8,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temporada de neve; vista camadas e bota impermeável",
+    "en-US": "Snow season; wear layers and waterproof boots",
+    "es-ES": "Temporada de nieve; usa capas y botas impermeables"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 0,
+   "temp_max_c": 11,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 2,
+   "temp_max_c": 14,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 4,
+   "temp_max_c": 17,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 6,
+   "temp_max_c": 20,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura amena e pouca chuva; leve um casaco",
+    "en-US": "Mild temperatures and little rain; bring a jacket",
+    "es-ES": "Temperatura suave y poca lluvia; lleva una chaqueta"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Cerro Catedral",
+   "wikipedia_title": "Cerro Catedral"
+  },
+  {
+   "name": "Lago Nahuel Huapi",
+   "wikipedia_title": "Nahuel Huapi Lake"
+  },
+  {
+   "name": "Cerro Otto",
+   "wikipedia_title": "Cerro Otto"
+  },
+  {
+   "name": "Llao Llao e Circuito Chico",
+   "wikipedia_title": "Llao Llao Hotel"
+  },
+  {
+   "name": "Cerro Tronador",
+   "wikipedia_title": "Tronador"
+  }
+ ],
+ "details": [
+  {
+   "slug": "cerro-catedral",
+   "name": {
+    "pt-BR": "Cerro Catedral",
+    "en-US": "Cerro Catedral",
+    "es-ES": "Cerro Catedral"
+   },
+   "kind": {
+    "pt-BR": "Montanha",
+    "en-US": "Mountain",
+    "es-ES": "Montaña"
+   },
+   "neighborhood": "Villa Catedral",
+   "categories": [
+    "adventure",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Esqui no inverno, trilhas e vista dos lagos no verão.",
+    "en-US": "Skiing in winter, hikes and lake views in summer.",
+    "es-ES": "Esquí en invierno, senderos y vistas a los lagos en verano."
+   },
+   "about": {
+    "pt-BR": "É o centro de esqui mais conhecido da região, a cerca de 19 km da cidade. Sem neve, os teleféricos levam a mirantes e ao começo de trilhas.",
+    "en-US": "This is the area's best-known ski resort, about 19 km from town. Without snow, the lifts lead to viewpoints and trailheads.",
+    "es-ES": "Es el centro de esquí más conocido de la zona, a unos 19 km de la ciudad. Sin nieve, las telesillas llevan a miradores y al inicio de senderos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Na neve, alugue o equipamento com antecedência",
+     "Confira o vento: ele pode parar os teleféricos"
+    ],
+    "en-US": [
+     "In snow season, rent gear ahead",
+     "Check the wind: it can stop the lifts"
+    ],
+    "es-ES": [
+     "Con nieve, alquila el equipo con antelación",
+     "Mira el viento: puede parar las telesillas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cerro-otto"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "lago-nahuel-huapi",
+   "name": {
+    "pt-BR": "Lago Nahuel Huapi",
+    "en-US": "Nahuel Huapi Lake",
+    "es-ES": "Lago Nahuel Huapi"
+   },
+   "kind": {
+    "pt-BR": "Lago",
+    "en-US": "Lake",
+    "es-ES": "Lago"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "O lago azul que desenha a cidade, para ver da margem ou de barco.",
+    "en-US": "The blue lake that shapes the town, from the shore or by boat.",
+    "es-ES": "El lago azul que da forma a la ciudad, desde la orilla o en barco."
+   },
+   "about": {
+    "pt-BR": "De origem glacial, o lago tem braços, ilhas e montanhas em volta. Os barcos saem para a ilha Victoria e o bosque de Arrayanes, e a margem rende paradas o dia todo.",
+    "en-US": "The glacial lake has arms, islands and mountains all around. Boats head to Victoria Island and the Arrayanes forest, and the shore is full of places to stop.",
+    "es-ES": "De origen glaciar, el lago tiene brazos, islas y montañas alrededor. Los barcos van a la isla Victoria y al bosque de Arrayanes, y la orilla está llena de paradas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve corta-vento mesmo no verão",
+     "Se for de barco, reserve antes na alta temporada"
+    ],
+    "en-US": [
+     "Bring a windbreaker even in summer",
+     "Book boat trips ahead in high season"
+    ],
+    "es-ES": [
+     "Lleva cortavientos incluso en verano",
+     "Reserva el barco antes en temporada alta"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "llao-llao-e-circuito-chico"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "cerro-otto",
+   "name": {
+    "pt-BR": "Cerro Otto",
+    "en-US": "Cerro Otto",
+    "es-ES": "Cerro Otto"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "",
+   "categories": [
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Teleférico até uma confeitaria giratória com vista dos lagos.",
+    "en-US": "A cable car to a revolving café with lake views.",
+    "es-ES": "Teleférico hasta una confitería giratoria con vista a los lagos."
+   },
+   "about": {
+    "pt-BR": "O morro fica a uns 5 km do centro e é a vista mais fácil de encaixar na viagem. No alto, a confeitaria gira devagar enquanto você toma um café.",
+    "en-US": "The hill is about 5 km from downtown and the easiest view to fit into a trip. At the top, the café turns slowly while you have a drink.",
+    "es-ES": "El cerro está a unos 5 km del centro y es la vista más fácil de encajar en el viaje. Arriba, la confitería gira despacio mientras tomas un café."
+   },
+   "tips": {
+    "pt-BR": [
+     "Espere um dia de céu aberto",
+     "No alto faz mais frio que na cidade"
+    ],
+    "en-US": [
+     "Wait for a clear day",
+     "It's colder at the top than in town"
+    ],
+    "es-ES": [
+     "Espera un día despejado",
+     "Arriba hace más frío que en la ciudad"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cerro-catedral"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "llao-llao-e-circuito-chico",
+   "name": {
+    "pt-BR": "Llao Llao e Circuito Chico",
+    "en-US": "Llao Llao and Circuito Chico",
+    "es-ES": "Llao Llao y Circuito Chico"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Llao Llao",
+   "categories": [
+    "viewpoints",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "A estrada dos mirantes, com o hotel de madeira entre dois lagos.",
+    "en-US": "The road of viewpoints, with the timber hotel between two lakes.",
+    "es-ES": "La ruta de los miradores, con el hotel de madera entre dos lagos."
+   },
+   "about": {
+    "pt-BR": "O hotel Llao Llao é o cartão-postal de um circuito curto por estrada, cheio de paradas. Dá para fazer de carro, ônibus ou bicicleta, com trilhas leves no caminho.",
+    "en-US": "The Llao Llao hotel is the postcard of a short road loop full of stops. You can do it by car, bus or bike, with easy trails along the way.",
+    "es-ES": "El hotel Llao Llao es la postal de un circuito corto por carretera, lleno de paradas. Se puede hacer en auto, autobús o bicicleta, con senderos fáciles en el camino."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pare no mirante Punto Panorámico",
+     "De bicicleta, conte com subidas e vento"
+    ],
+    "en-US": [
+     "Stop at the Punto Panorámico lookout",
+     "By bike, expect hills and wind"
+    ],
+    "es-ES": [
+     "Para en el Punto Panorámico",
+     "En bicicleta, cuenta con subidas y viento"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "lago-nahuel-huapi"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "cerro-tronador",
+   "name": {
+    "pt-BR": "Cerro Tronador",
+    "en-US": "Mount Tronador",
+    "es-ES": "Cerro Tronador"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Parque Nacional Nahuel Huapi",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Bate-volta até o vulcão dos glaciares, por estrada de terra e lagos.",
+    "en-US": "A day trip to the glacier-covered volcano, past lakes on a dirt road.",
+    "es-ES": "Excursión al volcán de los glaciares, por camino de tierra y lagos."
+   },
+   "about": {
+    "pt-BR": "O Tronador é um vulcão extinto coberto de gelo, e o nome vem do barulho das quedas de gelo. No caminho há lagos, cachoeiras e o Ventisquero Negro, um glaciar escuro de sedimentos.",
+    "en-US": "Tronador is an extinct volcano covered in ice, named for the thunder of falling ice. On the way you pass lakes, waterfalls and the Ventisquero Negro, a glacier darkened by sediment.",
+    "es-ES": "El Tronador es un volcán extinto cubierto de hielo, y su nombre viene del estruendo de los desprendimientos. En el camino hay lagos, cascadas y el Ventisquero Negro, un glaciar oscuro por los sedimentos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve comida e água: há pouca estrutura",
+     "A estrada tem horários de ida e de volta"
+    ],
+    "en-US": [
+     "Bring food and water: services are scarce",
+     "The road has set hours for each direction"
+    ],
+    "es-ES": [
+     "Lleva comida y agua: hay pocos servicios",
+     "El camino tiene horarios de ida y de vuelta"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 540,
+   "duration_max_minutes": 660,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "lago-nahuel-huapi"
+   ],
+   "popularity": 74,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

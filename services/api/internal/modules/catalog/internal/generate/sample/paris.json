@@ -1,0 +1,704 @@
+{
+ "tagline": {
+  "pt-BR": "Arte e cafés",
+  "en-US": "Art and cafés",
+  "es-ES": "Arte y cafés"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 3,
+   "temp_max_c": 8,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias curtos; bom para museus",
+    "en-US": "Cold with short days; good for museums",
+    "es-ES": "Frío y días cortos; bueno para museos"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 3,
+   "temp_max_c": 9,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias curtos; bom para museus",
+    "en-US": "Cold with short days; good for museums",
+    "es-ES": "Frío y días cortos; bueno para museos"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 5,
+   "temp_max_c": 13,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Começa a esquentar, com chuva leve",
+    "en-US": "Starting to warm, with light rain",
+    "es-ES": "Empieza a templar, con lluvia ligera"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 7,
+   "temp_max_c": 16,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Começa a esquentar, com chuva leve",
+    "en-US": "Starting to warm, with light rain",
+    "es-ES": "Empieza a templar, con lluvia ligera"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 11,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Dias longos e temperatura agradável",
+    "en-US": "Long days and pleasant temperatures",
+    "es-ES": "Días largos y temperatura agradable"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 14,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Dias longos e temperatura agradável",
+    "en-US": "Long days and pleasant temperatures",
+    "es-ES": "Días largos y temperatura agradable"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 16,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Verão cheio de gente, com ondas de calor",
+    "en-US": "Busy summer, with the odd heatwave",
+    "es-ES": "Verano con mucha gente y olas de calor"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 16,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Verão cheio de gente, com ondas de calor",
+    "en-US": "Busy summer, with the odd heatwave",
+    "es-ES": "Verano con mucha gente y olas de calor"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 13,
+   "temp_max_c": 22,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Menos filas e parques com cor de outono",
+    "en-US": "Fewer queues and autumn colour in the parks",
+    "es-ES": "Menos colas y parques con colores de otoño"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 10,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Menos filas e parques com cor de outono",
+    "en-US": "Fewer queues and autumn colour in the parks",
+    "es-ES": "Menos colas y parques con colores de otoño"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 6,
+   "temp_max_c": 11,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Menos filas e parques com cor de outono",
+    "en-US": "Fewer queues and autumn colour in the parks",
+    "es-ES": "Menos colas y parques con colores de otoño"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 3,
+   "temp_max_c": 8,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias curtos; bom para museus",
+    "en-US": "Cold with short days; good for museums",
+    "es-ES": "Frío y días cortos; bueno para museos"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Torre Eiffel",
+   "wikipedia_title": "Eiffel Tower"
+  },
+  {
+   "name": "Museu do Louvre",
+   "wikipedia_title": "Louvre"
+  },
+  {
+   "name": "Museu de Orsay",
+   "wikipedia_title": "Musée d'Orsay"
+  },
+  {
+   "name": "Montmartre",
+   "wikipedia_title": "Montmartre"
+  },
+  {
+   "name": "Arco do Triunfo",
+   "wikipedia_title": "Arc de Triomphe"
+  }
+ ],
+ "details": [
+  {
+   "slug": "torre-eiffel",
+   "name": {
+    "pt-BR": "Torre Eiffel",
+    "en-US": "Eiffel Tower",
+    "es-ES": "Torre Eiffel"
+   },
+   "kind": {
+    "pt-BR": "Monumento",
+    "en-US": "Monument",
+    "es-ES": "Monumento"
+   },
+   "neighborhood": "7º arrondissement",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A torre de ferro de 1889, com a cidade inteira vista do alto.",
+    "en-US": "The 1889 iron tower, with the whole city seen from above.",
+    "es-ES": "La torre de hierro de 1889, con toda la ciudad vista desde arriba."
+   },
+   "about": {
+    "pt-BR": "Foi erguida para a Exposição Universal de 1889 e deveria ser temporária. Dá para subir de escada até o segundo andar ou de elevador até o topo.",
+    "en-US": "Built for the 1889 World's Fair, it was meant to be temporary. You can climb the stairs to the second floor or ride the lift to the top.",
+    "es-ES": "Se levantó para la Exposición Universal de 1889 y debía ser temporal. Puedes subir por las escaleras al segundo piso o en ascensor hasta la cima."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve o horário de subida com antecedência",
+     "Do Trocadéro você a vê inteira"
+    ],
+    "en-US": [
+     "Book your time slot in advance",
+     "See all of it from Trocadéro"
+    ],
+    "es-ES": [
+     "Reserva la hora de subida con antelación",
+     "Desde Trocadéro la ves entera"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "arco-do-triunfo"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museu-do-louvre",
+   "name": {
+    "pt-BR": "Museu do Louvre",
+    "en-US": "Louvre Museum",
+    "es-ES": "Museo del Louvre"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "1º arrondissement",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Da Mona Lisa às antiguidades egípcias, num antigo palácio real.",
+    "en-US": "From the Mona Lisa to Egyptian antiquities, in a former royal palace.",
+    "es-ES": "De la Mona Lisa a las antigüedades egipcias, en un antiguo palacio real."
+   },
+   "about": {
+    "pt-BR": "O antigo palácio dos reis virou museu em 1793 e guarda um dos maiores acervos do mundo. Escolha duas ou três alas: ver tudo num dia não é possível.",
+    "en-US": "The former royal palace became a museum in 1793 and holds one of the world's largest collections. Pick two or three wings: you can't see it all in a day.",
+    "es-ES": "El antiguo palacio real es museo desde 1793 y guarda una de las mayores colecciones del mundo. Elige dos o tres alas: verlo todo en un día es imposible."
+   },
+   "tips": {
+    "pt-BR": [
+     "Marque o horário antes de ir",
+     "Comece pelas alas longe da Mona Lisa"
+    ],
+    "en-US": [
+     "Reserve a time slot before you go",
+     "Start with wings away from the Mona Lisa"
+    ],
+    "es-ES": [
+     "Reserva hora antes de ir",
+     "Empieza por las alas lejos de la Mona Lisa"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Abre até mais tarde só em alguns dias",
+      "en-US": "It stays open late only on some days",
+      "es-ES": "Solo abre hasta tarde algunos días"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-de-orsay"
+   ],
+   "popularity": 99,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museu-de-orsay",
+   "name": {
+    "pt-BR": "Museu de Orsay",
+    "en-US": "Musée d'Orsay",
+    "es-ES": "Museo de Orsay"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "7º arrondissement",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Impressionistas numa antiga estação de trem à beira do Sena.",
+    "en-US": "Impressionists in a former railway station by the Seine.",
+    "es-ES": "Impresionistas en una antigua estación de tren junto al Sena."
+   },
+   "about": {
+    "pt-BR": "A estação de 1900 virou museu em 1986 e reúne Monet, Van Gogh, Degas e Renoir. É menor que o Louvre e cabe bem numa manhã.",
+    "en-US": "The 1900 station became a museum in 1986 and gathers Monet, Van Gogh, Degas and Renoir. It's smaller than the Louvre and fits a morning well.",
+    "es-ES": "La estación de 1900 es museo desde 1986 y reúne a Monet, Van Gogh, Degas y Renoir. Es menor que el Louvre y cabe en una mañana."
+   },
+   "tips": {
+    "pt-BR": [
+     "Comece pelo último andar, dos impressionistas",
+     "Veja a cidade através do relógio gigante"
+    ],
+    "en-US": [
+     "Start on the top floor with the Impressionists",
+     "Look at the city through the giant clock"
+    ],
+    "es-ES": [
+     "Empieza por la última planta, la impresionista",
+     "Mira la ciudad a través del reloj gigante"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-do-louvre"
+   ],
+   "popularity": 93,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "montmartre",
+   "name": {
+    "pt-BR": "Montmartre",
+    "en-US": "Montmartre",
+    "es-ES": "Montmartre"
+   },
+   "kind": {
+    "pt-BR": "Passeio a pé",
+    "en-US": "Walk",
+    "es-ES": "Paseo a pie"
+   },
+   "neighborhood": "18º arrondissement",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Ladeiras, ateliês e a vista da escadaria da Sacré-Cœur.",
+    "en-US": "Hills, studios and the view from the Sacré-Cœur steps.",
+    "es-ES": "Cuestas, talleres y la vista desde la escalinata del Sacré-Cœur."
+   },
+   "about": {
+    "pt-BR": "O morro foi bairro de artistas como Picasso e Toulouse-Lautrec. Saia da praça principal: as ruas de trás são as que ainda parecem uma vila.",
+    "en-US": "The hill was home to artists such as Picasso and Toulouse-Lautrec. Leave the main square: the back streets still feel like a village.",
+    "es-ES": "La colina fue barrio de artistas como Picasso y Toulouse-Lautrec. Sal de la plaza principal: las calles de atrás aún parecen un pueblo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba cedo ou no fim da tarde",
+     "Cuidado com os bolsos perto da escadaria"
+    ],
+    "en-US": [
+     "Go up early or in the late afternoon",
+     "Watch your pockets near the steps"
+    ],
+    "es-ES": [
+     "Sube temprano o al final de la tarde",
+     "Cuida los bolsillos cerca de la escalinata"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "torre-eiffel"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "arco-do-triunfo",
+   "name": {
+    "pt-BR": "Arco do Triunfo",
+    "en-US": "Arc de Triomphe",
+    "es-ES": "Arco del Triunfo"
+   },
+   "kind": {
+    "pt-BR": "Monumento",
+    "en-US": "Monument",
+    "es-ES": "Monumento"
+   },
+   "neighborhood": "8º arrondissement",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Suba ao terraço para ver doze avenidas saírem da mesma praça.",
+    "en-US": "Climb to the terrace to see twelve avenues leave one square.",
+    "es-ES": "Sube a la terraza para ver doce avenidas salir de la misma plaza."
+   },
+   "about": {
+    "pt-BR": "Napoleão encomendou o arco em 1806, e ele só ficou pronto trinta anos depois. Do terraço você vê a Champs-Élysées de um lado e La Défense do outro.",
+    "en-US": "Napoleon commissioned the arch in 1806, and it was finished only thirty years later. From the terrace you see the Champs-Élysées on one side and La Défense on the other.",
+    "es-ES": "Napoleón encargó el arco en 1806 y se terminó treinta años después. Desde la terraza ves los Campos Elíseos a un lado y La Défense al otro."
+   },
+   "tips": {
+    "pt-BR": [
+     "Use a passagem subterrânea; não cruze a rotatória",
+     "No pôr do sol a torre aparece ao fundo"
+    ],
+    "en-US": [
+     "Use the underpass; don't cross the roundabout",
+     "At sunset the tower stands in the background"
+    ],
+    "es-ES": [
+     "Usa el paso subterráneo; no cruces la rotonda",
+     "Al atardecer la torre aparece al fondo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "torre-eiffel"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  }
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Termas e Danúbio",
+  "en-US": "Baths and the Danube",
+  "es-ES": "Termas y Danubio"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": -2,
+   "temp_max_c": 3,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": -1,
+   "temp_max_c": 6,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 3,
+   "temp_max_c": 11,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 7,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 12,
+   "temp_max_c": 22,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 15,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 17,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 17,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 12,
+   "temp_max_c": 22,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 7,
+   "temp_max_c": 16,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 3,
+   "temp_max_c": 9,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": -1,
+   "temp_max_c": 4,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Parlamento de Budapeste",
+   "wikipedia_title": "Hungarian Parliament Building"
+  },
+  {
+   "name": "Termas Széchenyi",
+   "wikipedia_title": "Széchenyi thermal bath"
+  },
+  {
+   "name": "Bastião dos Pescadores",
+   "wikipedia_title": "Fisherman's Bastion"
+  },
+  {
+   "name": "Mercado Central de Budapeste",
+   "wikipedia_title": "Great Market Hall"
+  },
+  {
+   "name": "Szimpla Kert",
+   "wikipedia_title": "Szimpla Kert"
+  }
+ ],
+ "details": [
+  {
+   "slug": "parlamento-de-budapeste",
+   "name": {
+    "pt-BR": "Parlamento de Budapeste",
+    "en-US": "Hungarian Parliament Building",
+    "es-ES": "Parlamento de Budapest"
+   },
+   "kind": {
+    "pt-BR": "Monumento",
+    "en-US": "Monument",
+    "es-ES": "Monumento"
+   },
+   "neighborhood": "Lipótváros",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Fachada neogótica à beira do Danúbio e a coroa húngara dentro.",
+    "en-US": "A neo-Gothic facade on the Danube, with the Hungarian crown inside.",
+    "es-ES": "Fachada neogótica junto al Danubio y la corona húngara dentro."
+   },
+   "about": {
+    "pt-BR": "O prédio foi terminado em 1904 e é um dos maiores parlamentos do mundo. A visita guiada passa pela escadaria, pela cúpula e pela Santa Coroa.",
+    "en-US": "Completed in 1904, it's one of the world's largest parliament buildings. Guided tours cover the staircase, the dome and the Holy Crown.",
+    "es-ES": "El edificio se terminó en 1904 y es uno de los parlamentos más grandes del mundo. La visita guiada pasa por la escalinata, la cúpula y la Santa Corona."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve a visita no seu idioma com antecedência",
+     "Veja iluminado do outro lado do rio"
+    ],
+    "en-US": [
+     "Book the tour in your language ahead",
+     "See it lit up from across the river"
+    ],
+    "es-ES": [
+     "Reserva la visita en tu idioma con antelación",
+     "Míralo iluminado desde la otra orilla"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "bastiao-dos-pescadores"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "termas-szechenyi",
+   "name": {
+    "pt-BR": "Termas Széchenyi",
+    "en-US": "Széchenyi Thermal Bath",
+    "es-ES": "Baños Széchenyi"
+   },
+   "kind": {
+    "pt-BR": "Banho termal",
+    "en-US": "Thermal bath",
+    "es-ES": "Baño termal"
+   },
+   "neighborhood": "Városliget",
+   "categories": [
+    "nature",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Piscinas de água quente ao ar livre, até com neve em volta.",
+    "en-US": "Outdoor hot pools, even with snow around them.",
+    "es-ES": "Piscinas de agua caliente al aire libre, incluso con nieve alrededor."
+   },
+   "about": {
+    "pt-BR": "O palácio amarelo abriu em 1913 no parque da cidade e é um dos maiores banhos termais da Europa. Há piscinas cobertas e externas, e quem joga xadrez dentro d'água é morador.",
+    "en-US": "The yellow palace opened in 1913 in City Park and is one of Europe's largest thermal baths. There are indoor and outdoor pools, and the chess players in the water are locals.",
+    "es-ES": "El palacio amarillo abrió en 1913 en el parque de la ciudad y es uno de los baños termales más grandes de Europa. Hay piscinas cubiertas y al aire libre, y quienes juegan al ajedrez en el agua son vecinos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve chinelo, toalha e touca para nadar",
+     "Vá cedo num dia de semana"
+    ],
+    "en-US": [
+     "Bring flip-flops, a towel and a swim cap",
+     "Go early on a weekday"
+    ],
+    "es-ES": [
+     "Lleva chanclas, toalla y gorro para nadar",
+     "Ve temprano entre semana"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "szimpla-kert"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "bastiao-dos-pescadores",
+   "name": {
+    "pt-BR": "Bastião dos Pescadores",
+    "en-US": "Fisherman's Bastion",
+    "es-ES": "Bastión de los Pescadores"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Colina do Castelo",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Torres brancas de conto de fadas com o Parlamento em frente.",
+    "en-US": "Fairy-tale white towers facing the Parliament.",
+    "es-ES": "Torres blancas de cuento con el Parlamento enfrente."
+   },
+   "about": {
+    "pt-BR": "Parece medieval, mas foi construído por volta de 1900 como mirante. Fica ao lado da igreja de Matias, no alto de Buda, e enquadra o Danúbio e Peste.",
+    "en-US": "It looks medieval but was built around 1900 as a viewing terrace. It stands next to Matthias Church, up in Buda, framing the Danube and Pest.",
+    "es-ES": "Parece medieval, pero se construyó hacia 1900 como mirador. Está junto a la iglesia de Matías, en lo alto de Buda, y enmarca el Danubio y Pest."
+   },
+   "tips": {
+    "pt-BR": [
+     "Ao nascer do sol quase não há gente",
+     "Junte com o Castelo de Buda, a pé"
+    ],
+    "en-US": [
+     "At sunrise there's hardly anyone",
+     "Pair it with Buda Castle on foot"
+    ],
+    "es-ES": [
+     "Al amanecer casi no hay gente",
+     "Combínalo con el Castillo de Buda a pie"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "parlamento-de-budapeste"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "mercado-central-de-budapeste",
+   "name": {
+    "pt-BR": "Mercado Central de Budapeste",
+    "en-US": "Great Market Hall",
+    "es-ES": "Mercado Central de Budapest"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Ferencváros",
+   "categories": [
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Páprica, embutidos e lángos quentinho sob um telhado colorido.",
+    "en-US": "Paprika, cured meats and hot lángos under a colorful roof.",
+    "es-ES": "Páprika, embutidos y lángos caliente bajo un tejado de colores."
+   },
+   "about": {
+    "pt-BR": "Aberto em 1897, é o maior mercado coberto da cidade. No térreo ficam as bancas de comida; em cima, lanches típicos e lembranças.",
+    "en-US": "Opened in 1897, it's the city's largest indoor market. Food stalls fill the ground floor; upstairs there are local snacks and souvenirs.",
+    "es-ES": "Abierto en 1897, es el mercado cubierto más grande de la ciudad. Abajo están los puestos de comida; arriba, platos típicos y recuerdos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Coma o lángos no andar de cima",
+     "Aos domingos costuma estar fechado"
+    ],
+    "en-US": [
+     "Eat your lángos upstairs",
+     "It's usually closed on Sundays"
+    ],
+    "es-ES": [
+     "Come el lángos en la planta de arriba",
+     "Los domingos suele estar cerrado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "szimpla-kert"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "szimpla-kert",
+   "name": {
+    "pt-BR": "Szimpla Kert",
+    "en-US": "Szimpla Kert",
+    "es-ES": "Szimpla Kert"
+   },
+   "kind": {
+    "pt-BR": "Bar",
+    "en-US": "Bar",
+    "es-ES": "Bar"
+   },
+   "neighborhood": "Bairro judeu",
+   "categories": [
+    "nightlife",
+    "street_art"
+   ],
+   "description": {
+    "pt-BR": "O bar em ruínas que começou a moda, cheio de móveis achados na rua.",
+    "en-US": "The ruin bar that started it all, full of salvaged furniture.",
+    "es-ES": "El bar en ruinas que inició la moda, lleno de muebles rescatados."
+   },
+   "about": {
+    "pt-BR": "Um prédio abandonado no antigo bairro judeu virou um labirinto de salas, plantas e luzes. Tem música, pátio e até banheira que serve de sofá.",
+    "en-US": "An abandoned building in the old Jewish quarter became a maze of rooms, plants and lights. There's music, a courtyard and even a bathtub for a sofa.",
+    "es-ES": "Un edificio abandonado en el antiguo barrio judío se volvió un laberinto de salas, plantas y luces. Hay música, patio y hasta una bañera que sirve de sofá."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue antes das dez da noite para achar lugar",
+     "Em geral há feira de produtores no domingo de manhã"
+    ],
+    "en-US": [
+     "Arrive before ten at night to find a seat",
+     "There's usually a farmers' market on Sunday mornings"
+    ],
+    "es-ES": [
+     "Llega antes de las diez de la noche para hallar sitio",
+     "Suele haber mercado de productores el domingo por la mañana"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Só ganha vida à noite",
+      "en-US": "It only comes alive at night",
+      "es-ES": "Solo cobra vida de noche"
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "mercado-central-de-budapeste"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

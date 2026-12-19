@@ -1,0 +1,702 @@
+{
+ "tagline": {
+  "pt-BR": "Arte e tapas",
+  "en-US": "Art and tapas",
+  "es-ES": "Arte y tapas"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 0,
+   "temp_max_c": 10,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 2,
+   "temp_max_c": 12,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 4,
+   "temp_max_c": 16,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 7,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 11,
+   "temp_max_c": 24,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 16,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 19,
+   "temp_max_c": 34,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 19,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 15,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 10,
+   "temp_max_c": 21,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 5,
+   "temp_max_c": 14,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 2,
+   "temp_max_c": 10,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Museu do Prado",
+   "wikipedia_title": "Museo del Prado"
+  },
+  {
+   "name": "Parque do Retiro",
+   "wikipedia_title": "Buen Retiro Park"
+  },
+  {
+   "name": "Palácio Real de Madri",
+   "wikipedia_title": "Royal Palace of Madrid"
+  },
+  {
+   "name": "Plaza Mayor",
+   "wikipedia_title": "Plaza Mayor, Madrid"
+  },
+  {
+   "name": "Museu Reina Sofía",
+   "wikipedia_title": "Museo Reina Sofía"
+  }
+ ],
+ "details": [
+  {
+   "slug": "museu-do-prado",
+   "name": {
+    "pt-BR": "Museu do Prado",
+    "en-US": "Prado Museum",
+    "es-ES": "Museo del Prado"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Retiro",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Velázquez, Goya e Bosch numa das grandes coleções da Europa.",
+    "en-US": "Velázquez, Goya and Bosch in one of Europe's great collections.",
+    "es-ES": "Velázquez, Goya y El Bosco en una de las grandes colecciones de Europa."
+   },
+   "about": {
+    "pt-BR": "O museu abriu em 1819 com as obras da coleção real. \"As meninas\", as pinturas negras de Goya e \"O jardim das delícias\" são as paradas que quase todo mundo faz.",
+    "en-US": "The museum opened in 1819 with works from the royal collection. \"Las Meninas\", Goya's Black Paintings and \"The Garden of Earthly Delights\" are the stops almost everyone makes.",
+    "es-ES": "El museo abrió en 1819 con obras de la colección real. \"Las meninas\", las pinturas negras de Goya y \"El jardín de las delicias\" son las paradas de casi todos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Escolha dez obras antes de entrar",
+     "Compre online para evitar a fila maior"
+    ],
+    "en-US": [
+     "Pick ten works before you go in",
+     "Buy online to skip the longest line"
+    ],
+    "es-ES": [
+     "Elige diez obras antes de entrar",
+     "Compra en línea para evitar la fila más larga"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "parque-do-retiro"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "parque-do-retiro",
+   "name": {
+    "pt-BR": "Parque do Retiro",
+    "en-US": "El Retiro Park",
+    "es-ES": "Parque del Retiro"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Retiro",
+   "categories": [
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "O jardim da corte que virou parque, com barquinhos no lago.",
+    "en-US": "The court garden turned public park, with rowboats on the lake.",
+    "es-ES": "El jardín de la corte convertido en parque, con barcas en el estanque."
+   },
+   "about": {
+    "pt-BR": "Pertenceu à monarquia até o século 19, quando foi aberto ao público. Tem lago, roseiral e o Palácio de Cristal, e no domingo enche de música e gente.",
+    "en-US": "It belonged to the monarchy until the 19th century, when it opened to the public. There's a lake, a rose garden and the Crystal Palace, and Sundays bring music and crowds.",
+    "es-ES": "Perteneció a la monarquía hasta el siglo XIX, cuando se abrió al público. Tiene estanque, rosaleda y el Palacio de Cristal, y los domingos se llena de música y gente."
+   },
+   "tips": {
+    "pt-BR": [
+     "Alugue um barquinho fora do fim de semana",
+     "O roseiral floresce em maio e junho"
+    ],
+    "en-US": [
+     "Rent a rowboat on a weekday",
+     "The rose garden blooms in May and June"
+    ],
+    "es-ES": [
+     "Alquila una barca entre semana",
+     "La rosaleda florece en mayo y junio"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-do-prado"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "palacio-real-de-madri",
+   "name": {
+    "pt-BR": "Palácio Real de Madri",
+    "en-US": "Royal Palace of Madrid",
+    "es-ES": "Palacio Real de Madrid"
+   },
+   "kind": {
+    "pt-BR": "Palácio",
+    "en-US": "Palace",
+    "es-ES": "Palacio"
+   },
+   "neighborhood": "Palacio",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Um dos maiores palácios da Europa, com salões e armaria.",
+    "en-US": "One of Europe's largest palaces, with state rooms and an armory.",
+    "es-ES": "Uno de los palacios más grandes de Europa, con salones y armería."
+   },
+   "about": {
+    "pt-BR": "Foi construído no século 18, no lugar do antigo alcácer que pegou fogo. A família real não mora ali, mas usa o palácio em cerimônias; a visita passa pelo trono e pela escadaria.",
+    "en-US": "It was built in the 18th century where the old Alcázar burned down. The royal family doesn't live here but uses it for ceremonies; visits include the throne room and grand staircase.",
+    "es-ES": "Se construyó en el siglo XVIII donde estaba el antiguo alcázar, que se incendió. La familia real no vive allí, pero lo usa en ceremonias; la visita incluye el trono y la escalera."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confira se não há cerimônia no dia",
+     "Veja o pôr do sol no Templo de Debod, ali perto"
+    ],
+    "en-US": [
+     "Check there's no ceremony that day",
+     "Catch sunset at the nearby Temple of Debod"
+    ],
+    "es-ES": [
+     "Comprueba que no haya ceremonia ese día",
+     "Mira el atardecer en el Templo de Debod, muy cerca"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-do-prado"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "plaza-mayor",
+   "name": {
+    "pt-BR": "Plaza Mayor",
+    "en-US": "Plaza Mayor",
+    "es-ES": "Plaza Mayor"
+   },
+   "kind": {
+    "pt-BR": "Praça",
+    "en-US": "Square",
+    "es-ES": "Plaza"
+   },
+   "neighborhood": "Sol",
+   "categories": [
+    "history",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "A praça porticada do século 17, ponto de partida do centro.",
+    "en-US": "The arcaded 17th-century square, a starting point for the center.",
+    "es-ES": "La plaza porticada del siglo XVII, punto de partida del centro."
+   },
+   "about": {
+    "pt-BR": "Já teve mercado, touradas e julgamentos, e hoje tem cafés sob os arcos. Das portas saem as ruas mais antigas e, a um passo, fica o Mercado de San Miguel.",
+    "en-US": "It has hosted markets, bullfights and trials, and now has cafés under the arches. Old streets lead out from its gates, and Mercado de San Miguel is steps away.",
+    "es-ES": "Tuvo mercado, corridas de toros y juicios, y hoy tiene cafés bajo los arcos. De sus puertas salen las calles más antiguas y al lado está el Mercado de San Miguel."
+   },
+   "tips": {
+    "pt-BR": [
+     "Prove o sanduíche de lula nos bares em volta",
+     "Para jantar, siga até La Latina"
+    ],
+    "en-US": [
+     "Try a fried squid sandwich at a nearby bar",
+     "For dinner, head on to La Latina"
+    ],
+    "es-ES": [
+     "Prueba el bocadillo de calamares en los bares de alrededor",
+     "Para cenar, sigue hasta La Latina"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "museu-reina-sofia"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museu-reina-sofia",
+   "name": {
+    "pt-BR": "Museu Reina Sofía",
+    "en-US": "Reina Sofía Museum",
+    "es-ES": "Museo Reina Sofía"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Atocha",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "A casa da \"Guernica\", de Picasso, com Dalí e Miró por perto.",
+    "en-US": "Home of Picasso's \"Guernica\", with Dalí and Miró close by.",
+    "es-ES": "La casa del \"Guernica\" de Picasso, con Dalí y Miró cerca."
+   },
+   "about": {
+    "pt-BR": "O museu de arte moderna ocupa um antigo hospital, com uma ampliação de Jean Nouvel. A sala da \"Guernica\" mostra também os estudos que Picasso fez para o quadro.",
+    "en-US": "The modern art museum occupies a former hospital, with an extension by Jean Nouvel. The \"Guernica\" room also shows the studies Picasso made for it.",
+    "es-ES": "El museo de arte moderno ocupa un antiguo hospital, con una ampliación de Jean Nouvel. La sala del \"Guernica\" muestra también los bocetos que hizo Picasso."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá direto à \"Guernica\" e volte com calma",
+     "Veja os dias em que abre até a noite"
+    ],
+    "en-US": [
+     "Go straight to \"Guernica\", then take your time",
+     "Check which days it opens late"
+    ],
+    "es-ES": [
+     "Ve directo al \"Guernica\" y vuelve con calma",
+     "Mira qué días abre hasta la noche"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "museu-do-prado"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

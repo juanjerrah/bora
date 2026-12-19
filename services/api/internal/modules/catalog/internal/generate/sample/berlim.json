@@ -1,0 +1,704 @@
+{
+ "tagline": {
+  "pt-BR": "História e noite",
+  "en-US": "History and nightlife",
+  "es-ES": "Historia y noche"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": -1,
+   "temp_max_c": 3,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 0,
+   "temp_max_c": 5,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 2,
+   "temp_max_c": 9,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 5,
+   "temp_max_c": 15,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Frio e tempo mais seco; vista camadas",
+    "en-US": "Cold and fairly dry; dress in layers",
+    "es-ES": "Frío y tiempo más seco; vístete por capas"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 10,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 13,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 15,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 15,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 11,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 7,
+   "temp_max_c": 14,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 3,
+   "temp_max_c": 8,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 0,
+   "temp_max_c": 4,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Portão de Brandemburgo",
+   "wikipedia_title": "Brandenburg Gate"
+  },
+  {
+   "name": "Reichstag",
+   "wikipedia_title": "Reichstag building"
+  },
+  {
+   "name": "Ilha dos Museus",
+   "wikipedia_title": "Museum Island"
+  },
+  {
+   "name": "East Side Gallery",
+   "wikipedia_title": "East Side Gallery"
+  },
+  {
+   "name": "Tempelhofer Feld",
+   "wikipedia_title": "Tempelhofer Feld"
+  }
+ ],
+ "details": [
+  {
+   "slug": "portao-de-brandemburgo",
+   "name": {
+    "pt-BR": "Portão de Brandemburgo",
+    "en-US": "Brandenburg Gate",
+    "es-ES": "Puerta de Brandeburgo"
+   },
+   "kind": {
+    "pt-BR": "Monumento",
+    "en-US": "Monument",
+    "es-ES": "Monumento"
+   },
+   "neighborhood": "Mitte",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O portão que já foi fronteira e hoje é o símbolo da cidade unida.",
+    "en-US": "The gate that was once a border and now stands for a united city.",
+    "es-ES": "La puerta que fue frontera y hoy es símbolo de la ciudad unida."
+   },
+   "about": {
+    "pt-BR": "Foi concluído em 1791 e, durante a Guerra Fria, ficou isolado junto ao Muro. A praça Pariser Platz fica na frente, e o Memorial do Holocausto está a poucos minutos a pé.",
+    "en-US": "Completed in 1791, it stood cut off beside the Wall during the Cold War. Pariser Platz lies in front, and the Holocaust Memorial is a few minutes' walk away.",
+    "es-ES": "Se terminó en 1791 y, durante la Guerra Fría, quedó aislada junto al Muro. Delante está la Pariser Platz, y el Memorial del Holocausto queda a pocos minutos a pie."
+   },
+   "tips": {
+    "pt-BR": [
+     "Passe também à noite, quando fica iluminado",
+     "Siga a pé pelo Tiergarten"
+    ],
+    "en-US": [
+     "Come back at night, when it's lit",
+     "Carry on through the Tiergarten on foot"
+    ],
+    "es-ES": [
+     "Vuelve de noche, cuando está iluminada",
+     "Sigue a pie por el Tiergarten"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "reichstag"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "reichstag",
+   "name": {
+    "pt-BR": "Reichstag",
+    "en-US": "Reichstag Building",
+    "es-ES": "Reichstag"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Tiergarten",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O parlamento com cúpula de vidro que você sobe em espiral.",
+    "en-US": "The parliament with a glass dome you climb in a spiral.",
+    "es-ES": "El parlamento con una cúpula de vidrio que se sube en espiral."
+   },
+   "about": {
+    "pt-BR": "A cúpula de Norman Foster abriu em 1999 sobre o prédio histórico do parlamento alemão. A rampa dá a volta por dentro e termina com a cidade em todos os lados.",
+    "en-US": "Norman Foster's dome opened in 1999 above the historic German parliament building. The ramp winds around the inside and ends with the city on every side.",
+    "es-ES": "La cúpula de Norman Foster abrió en 1999 sobre el edificio histórico del parlamento alemán. La rampa gira por dentro y termina con la ciudad por todos lados."
+   },
+   "tips": {
+    "pt-BR": [
+     "Registre-se antes e leve documento com foto",
+     "Escolha o horário perto do pôr do sol"
+    ],
+    "en-US": [
+     "Register in advance and bring photo ID",
+     "Choose a slot close to sunset"
+    ],
+    "es-ES": [
+     "Regístrate antes y lleva documento con foto",
+     "Elige la hora cerca del atardecer"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "portao-de-brandemburgo"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "ilha-dos-museus",
+   "name": {
+    "pt-BR": "Ilha dos Museus",
+    "en-US": "Museum Island",
+    "es-ES": "Isla de los Museos"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Mitte",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Cinco museus lado a lado, do busto de Nefertiti à pintura alemã.",
+    "en-US": "Five museums side by side, from Nefertiti's bust to German painting.",
+    "es-ES": "Cinco museos juntos, del busto de Nefertiti a la pintura alemana."
+   },
+   "about": {
+    "pt-BR": "O conjunto no rio Spree é Patrimônio Mundial da Unesco. O Neues Museum guarda a Nefertiti e a Alte Nationalgalerie, a pintura do século 19; o Pergamon passa por uma longa reforma.",
+    "en-US": "The ensemble on the Spree is a UNESCO World Heritage Site. The Neues Museum has Nefertiti and the Alte Nationalgalerie 19th-century painting; the Pergamon is under long renovation.",
+    "es-ES": "El conjunto en el río Spree es Patrimonio Mundial de la Unesco. El Neues Museum guarda a Nefertiti y la Alte Nationalgalerie, pintura del siglo XIX; el Pergamon está en una larga reforma."
+   },
+   "tips": {
+    "pt-BR": [
+     "Escolha dois museus por visita",
+     "Confira o que está fechado para obras"
+    ],
+    "en-US": [
+     "Pick two museums per visit",
+     "Check what's closed for renovation"
+    ],
+    "es-ES": [
+     "Elige dos museos por visita",
+     "Mira qué está cerrado por obras"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "portao-de-brandemburgo"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "east-side-gallery",
+   "name": {
+    "pt-BR": "East Side Gallery",
+    "en-US": "East Side Gallery",
+    "es-ES": "East Side Gallery"
+   },
+   "kind": {
+    "pt-BR": "Arte urbana",
+    "en-US": "Street art",
+    "es-ES": "Arte urbano"
+   },
+   "neighborhood": "Friedrichshain",
+   "categories": [
+    "street_art",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O trecho mais longo do Muro, coberto por murais.",
+    "en-US": "The longest surviving stretch of the Wall, covered in murals.",
+    "es-ES": "El tramo más largo del Muro, cubierto de murales."
+   },
+   "about": {
+    "pt-BR": "São pouco mais de 1,3 km de muro pintados por artistas de vários países em 1990, depois da queda. O beijo entre Brejnev e Honecker é o mural mais fotografado.",
+    "en-US": "Artists from many countries painted about 1.3 km of wall in 1990, after it fell. The kiss between Brezhnev and Honecker is the most photographed mural.",
+    "es-ES": "Artistas de varios países pintaron algo más de 1,3 km de muro en 1990, tras la caída. El beso entre Brézhnev y Honecker es el mural más fotografiado."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá cedo para fotografar sem grupos",
+     "Termine na ponte Oberbaum, ali ao lado"
+    ],
+    "en-US": [
+     "Go early for photos without the crowds",
+     "Finish at the nearby Oberbaum Bridge"
+    ],
+    "es-ES": [
+     "Ve temprano para hacer fotos sin grupos",
+     "Termina en el puente Oberbaum, al lado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "tempelhofer-feld"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "tempelhofer-feld",
+   "name": {
+    "pt-BR": "Tempelhofer Feld",
+    "en-US": "Tempelhofer Feld",
+    "es-ES": "Tempelhofer Feld"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Tempelhof",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Um aeroporto desativado onde você pedala na pista de pouso.",
+    "en-US": "A closed airport where you can cycle down the runway.",
+    "es-ES": "Un aeropuerto cerrado donde puedes pedalear por la pista."
+   },
+   "about": {
+    "pt-BR": "O aeroporto do bloqueio de Berlim fechou em 2008 e virou um parque enorme e plano. Os moradores levam patins, pipa e churrasqueira e ficam até o sol baixar.",
+    "en-US": "The Berlin Airlift airport closed in 2008 and became a huge, flat park. Locals bring skates, kites and barbecues and stay until the sun goes down.",
+    "es-ES": "El aeropuerto del bloqueo de Berlín cerró en 2008 y se convirtió en un parque enorme y plano. Los vecinos llevan patines, cometas y parrillas y se quedan hasta el atardecer."
+   },
+   "tips": {
+    "pt-BR": [
+     "Alugue uma bicicleta antes de entrar",
+     "Venta bastante: leve um casaco"
+    ],
+    "en-US": [
+     "Rent a bike before you go in",
+     "It's windy: bring a jacket"
+    ],
+    "es-ES": [
+     "Alquila una bici antes de entrar",
+     "Hace viento: lleva una chaqueta"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "east-side-gallery"
+   ],
+   "popularity": 76,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

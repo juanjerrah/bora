@@ -1,0 +1,704 @@
+{
+ "tagline": {
+  "pt-BR": "Astecas e tacos",
+  "en-US": "Aztecs and tacos",
+  "es-ES": "Aztecas y tacos"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 7,
+   "temp_max_c": 22,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 8,
+   "temp_max_c": 24,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 10,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 12,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 13,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 14,
+   "temp_max_c": 25,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 13,
+   "temp_max_c": 24,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 13,
+   "temp_max_c": 24,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 13,
+   "temp_max_c": 23,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 11,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 9,
+   "temp_max_c": 22,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 7,
+   "temp_max_c": 22,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Museu Nacional de Antropologia",
+   "wikipedia_title": "National Museum of Anthropology (Mexico)"
+  },
+  {
+   "name": "Teotihuacán",
+   "wikipedia_title": "Teotihuacan"
+  },
+  {
+   "name": "Zócalo",
+   "wikipedia_title": "Zócalo"
+  },
+  {
+   "name": "Museu Frida Kahlo",
+   "wikipedia_title": "Frida Kahlo Museum"
+  },
+  {
+   "name": "Canais de Xochimilco",
+   "wikipedia_title": "Xochimilco"
+  }
+ ],
+ "details": [
+  {
+   "slug": "museu-nacional-de-antropologia",
+   "name": {
+    "pt-BR": "Museu Nacional de Antropologia",
+    "en-US": "National Museum of Anthropology",
+    "es-ES": "Museo Nacional de Antropología"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Chapultepec",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A Pedra do Sol e salas inteiras de cada povo do México antigo.",
+    "en-US": "The Sun Stone and whole halls for each ancient Mexican people.",
+    "es-ES": "La Piedra del Sol y salas enteras de cada pueblo del México antiguo."
+   },
+   "about": {
+    "pt-BR": "O prédio de 1964 se organiza em volta de um pátio com uma cobertura que parece flutuar. A sala mexica, com a Pedra do Sol, é a mais procurada; a maia tem uma réplica da tumba de Pakal.",
+    "en-US": "The 1964 building wraps around a courtyard with a roof that seems to float. The Mexica hall, with the Sun Stone, is the most popular; the Maya one has a replica of Pakal's tomb.",
+    "es-ES": "El edificio de 1964 se organiza en torno a un patio con un techo que parece flotar. La sala mexica, con la Piedra del Sol, es la más visitada; la maya tiene una réplica de la tumba de Pakal."
+   },
+   "tips": {
+    "pt-BR": [
+     "Comece pela sala mexica, no fundo do pátio",
+     "Não tente ver tudo: escolha três salas"
+    ],
+    "en-US": [
+     "Start with the Mexica hall at the far end",
+     "Don't try to see it all: pick three halls"
+    ],
+    "es-ES": [
+     "Empieza por la sala mexica, al fondo del patio",
+     "No intentes verlo todo: elige tres salas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "teotihuacan"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "teotihuacan",
+   "name": {
+    "pt-BR": "Teotihuacán",
+    "en-US": "Teotihuacan",
+    "es-ES": "Teotihuacán"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "San Juan Teotihuacán",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "As pirâmides do Sol e da Lua, a cerca de uma hora da capital.",
+    "en-US": "The Pyramids of the Sun and Moon, about an hour from the capital.",
+    "es-ES": "Las pirámides del Sol y de la Luna, a cerca de una hora de la capital."
+   },
+   "about": {
+    "pt-BR": "A cidade foi uma das maiores do mundo antigo, e ninguém sabe ao certo quem a construiu. Você anda pela Calçada dos Mortos entre as pirâmides; há também voos de balão ao amanhecer.",
+    "en-US": "It was one of the largest cities of the ancient world, and no one is sure who built it. Walk the Avenue of the Dead between the pyramids; hot-air balloons fly at dawn.",
+    "es-ES": "Fue una de las ciudades más grandes del mundo antiguo, y nadie sabe con certeza quién la construyó. Caminas por la Calzada de los Muertos entre las pirámides; también hay globos al amanecer."
+   },
+   "tips": {
+    "pt-BR": [
+     "Saia cedo para fugir do sol e dos grupos",
+     "Leve água, chapéu e tênis"
+    ],
+    "en-US": [
+     "Leave early to beat sun and groups",
+     "Bring water, a hat and sneakers"
+    ],
+    "es-ES": [
+     "Sal temprano para evitar el sol y los grupos",
+     "Lleva agua, sombrero y zapatillas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 480,
+   "best_time": "early_morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-nacional-de-antropologia"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "zocalo",
+   "name": {
+    "pt-BR": "Zócalo",
+    "en-US": "Zócalo",
+    "es-ES": "Zócalo"
+   },
+   "kind": {
+    "pt-BR": "Praça",
+    "en-US": "Square",
+    "es-ES": "Plaza"
+   },
+   "neighborhood": "Centro Histórico",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A praça central, com a catedral e o Templo Maior asteca ao lado.",
+    "en-US": "The main square, with the cathedral and the Aztec Templo Mayor beside it.",
+    "es-ES": "La plaza central, con la catedral y el Templo Mayor mexica al lado."
+   },
+   "about": {
+    "pt-BR": "Uma das maiores praças do mundo, ela fica sobre o centro de Tenochtitlán. Em volta estão a catedral, o Palácio Nacional e as ruínas do Templo Maior, com museu próprio.",
+    "en-US": "One of the world's largest squares, it lies over the heart of Tenochtitlan. Around it are the cathedral, the National Palace and the Templo Mayor ruins, with their own museum.",
+    "es-ES": "Una de las plazas más grandes del mundo, está sobre el centro de Tenochtitlan. Alrededor están la catedral, el Palacio Nacional y las ruinas del Templo Mayor, con museo propio."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba num terraço em volta para ver a praça",
+     "Visite o Templo Maior antes do almoço"
+    ],
+    "en-US": [
+     "Go up to a rooftop café to see the square",
+     "Visit the Templo Mayor before lunch"
+    ],
+    "es-ES": [
+     "Sube a una terraza cercana para ver la plaza",
+     "Visita el Templo Mayor antes del almuerzo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "canais-de-xochimilco"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museu-frida-kahlo",
+   "name": {
+    "pt-BR": "Museu Frida Kahlo",
+    "en-US": "Frida Kahlo Museum",
+    "es-ES": "Museo Frida Kahlo"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Coyoacán",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "A Casa Azul, onde Frida nasceu, pintou e morreu.",
+    "en-US": "The Blue House, where Frida was born, painted and died.",
+    "es-ES": "La Casa Azul, donde Frida nació, pintó y murió."
+   },
+   "about": {
+    "pt-BR": "A casa guarda o ateliê, a cama com espelho e os vestidos da artista. São poucas telas: o passeio é pela vida dela, e o bairro de Coyoacán completa a tarde.",
+    "en-US": "The house keeps the artist's studio, her bed with its mirror and her dresses. There are few paintings: it's about her life, and the Coyoacán neighborhood rounds out the visit.",
+    "es-ES": "La casa guarda el estudio, la cama con espejo y los vestidos de la artista. Hay pocos cuadros: el recorrido es por su vida, y el barrio de Coyoacán completa la visita."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre online com bastante antecedência",
+     "Depois, coma no mercado de Coyoacán"
+    ],
+    "en-US": [
+     "Buy online well ahead",
+     "Eat at Coyoacán market afterwards"
+    ],
+    "es-ES": [
+     "Compra en línea con bastante antelación",
+     "Después, come en el mercado de Coyoacán"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-nacional-de-antropologia"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "canais-de-xochimilco",
+   "name": {
+    "pt-BR": "Canais de Xochimilco",
+    "en-US": "Xochimilco canals",
+    "es-ES": "Canales de Xochimilco"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "Xochimilco",
+   "categories": [
+    "history",
+    "nature",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Barcos coloridos, mariachis e comida nos canais antigos.",
+    "en-US": "Painted boats, mariachis and food on the old canals.",
+    "es-ES": "Trajineras de colores, mariachis y comida en los canales antiguos."
+   },
+   "about": {
+    "pt-BR": "Os canais são o que resta do sistema de lagos e ilhas de cultivo, as chinampas, de antes dos espanhóis. As trajineras levam grupos, com música e petiscos vendidos de barco em barco.",
+    "en-US": "The canals are what remains of the lakes and farmed islands, the chinampas, from before the Spanish. Trajineras carry groups, with music and snacks sold boat to boat.",
+    "es-ES": "Los canales son lo que queda del sistema de lagos e islas de cultivo, las chinampas, de antes de los españoles. Las trajineras llevan grupos, con música y antojitos de barca en barca."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá em grupo: o barco é cobrado inteiro",
+     "No domingo é festa; na semana, sossego"
+    ],
+    "en-US": [
+     "Go with a group: you pay for the whole boat",
+     "Sundays are a party; weekdays are calm"
+    ],
+    "es-ES": [
+     "Ve en grupo: se paga la barca entera",
+     "El domingo es fiesta; entre semana, calma"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-frida-kahlo"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

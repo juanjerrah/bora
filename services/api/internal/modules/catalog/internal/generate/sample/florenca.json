@@ -1,0 +1,702 @@
+{
+ "tagline": {
+  "pt-BR": "Arte renascentista",
+  "en-US": "Renaissance art",
+  "es-ES": "Arte renacentista"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 2,
+   "temp_max_c": 11,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 2,
+   "temp_max_c": 13,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 5,
+   "temp_max_c": 16,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 8,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 12,
+   "temp_max_c": 24,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 16,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 18,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 18,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 15,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 11,
+   "temp_max_c": 21,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura amena e chuva frequente; tenha um plano coberto",
+    "en-US": "Mild temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura suave y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 6,
+   "temp_max_c": 15,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 3,
+   "temp_max_c": 11,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Catedral de Florença",
+   "wikipedia_title": "Florence Cathedral"
+  },
+  {
+   "name": "Galeria Uffizi",
+   "wikipedia_title": "Uffizi"
+  },
+  {
+   "name": "Galeria da Academia",
+   "wikipedia_title": "Galleria dell'Accademia"
+  },
+  {
+   "name": "Ponte Vecchio",
+   "wikipedia_title": "Ponte Vecchio"
+  },
+  {
+   "name": "Piazzale Michelangelo",
+   "wikipedia_title": "Piazzale Michelangelo"
+  }
+ ],
+ "details": [
+  {
+   "slug": "catedral-de-florenca",
+   "name": {
+    "pt-BR": "Catedral de Florença",
+    "en-US": "Florence Cathedral",
+    "es-ES": "Catedral de Florencia"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Piazza del Duomo",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A cúpula de Brunelleschi, para ver de baixo ou subir por dentro.",
+    "en-US": "Brunelleschi's dome, from below or by climbing inside it.",
+    "es-ES": "La cúpula de Brunelleschi, desde abajo o subiendo por dentro."
+   },
+   "about": {
+    "pt-BR": "A cúpula ficou pronta em 1436 e até hoje é a maior já feita em alvenaria. São 463 degraus até o topo, passando rente aos afrescos do Juízo Final.",
+    "en-US": "The dome was finished in 1436 and is still the largest ever built in masonry. It's 463 steps to the top, passing right beside the Last Judgment frescoes.",
+    "es-ES": "La cúpula se terminó en 1436 y sigue siendo la mayor jamás hecha en mampostería. Son 463 escalones hasta arriba, pasando junto a los frescos del Juicio Final."
+   },
+   "tips": {
+    "pt-BR": [
+     "A subida à cúpula exige reserva com hora",
+     "O campanário tem a melhor vista da cúpula"
+    ],
+    "en-US": [
+     "Climbing the dome requires a timed booking",
+     "The bell tower has the best view of the dome"
+    ],
+    "es-ES": [
+     "Subir a la cúpula exige reserva con hora",
+     "El campanario tiene la mejor vista de la cúpula"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "ponte-vecchio"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "galeria-uffizi",
+   "name": {
+    "pt-BR": "Galeria Uffizi",
+    "en-US": "Uffizi Gallery",
+    "es-ES": "Galería Uffizi"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Piazza della Signoria",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Botticelli, Leonardo e Caravaggio nos corredores dos Médici.",
+    "en-US": "Botticelli, Leonardo and Caravaggio in the Medici corridors.",
+    "es-ES": "Botticelli, Leonardo y Caravaggio en los pasillos de los Médici."
+   },
+   "about": {
+    "pt-BR": "O prédio foi projetado por Vasari como escritórios, e daí vem o nome. \"O nascimento de Vênus\" e \"A primavera\" estão aqui, e das janelas se vê a Ponte Vecchio.",
+    "en-US": "Vasari designed the building as offices, hence the name. \"The Birth of Venus\" and \"Primavera\" are here, and the windows look onto Ponte Vecchio.",
+    "es-ES": "Vasari diseñó el edificio como oficinas, y de ahí el nombre. \"El nacimiento de Venus\" y \"La primavera\" están aquí, y desde las ventanas se ve el Ponte Vecchio."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve com semanas de antecedência na alta temporada",
+     "Comece pelo andar de cima"
+    ],
+    "en-US": [
+     "Book weeks ahead in high season",
+     "Start on the top floor"
+    ],
+    "es-ES": [
+     "Reserva con semanas de antelación en temporada alta",
+     "Empieza por la planta superior"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "galeria-da-academia"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "galeria-da-academia",
+   "name": {
+    "pt-BR": "Galeria da Academia",
+    "en-US": "Accademia Gallery",
+    "es-ES": "Galería de la Academia"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "San Marco",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "O Davi de Michelangelo, no fim de um corredor feito para ele.",
+    "en-US": "Michelangelo's David, at the end of a hall made for him.",
+    "es-ES": "El David de Miguel Ángel, al final de una sala hecha para él."
+   },
+   "about": {
+    "pt-BR": "A estátua tem mais de 5 metros e saiu da Piazza della Signoria em 1873 para ser protegida. No caminho estão os Escravos, figuras que parecem sair do bloco de mármore.",
+    "en-US": "The statue is over 5 meters tall and was moved from Piazza della Signoria in 1873 for protection. On the way are the Slaves, figures that seem to emerge from the marble.",
+    "es-ES": "La estatua mide más de 5 metros y salió de la Piazza della Signoria en 1873 para protegerla. En el camino están los Esclavos, figuras que parecen salir del mármol."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve: a fila sem ingresso é longa",
+     "Dê a volta na estátua: as costas também contam"
+    ],
+    "en-US": [
+     "Book ahead: the walk-up line is long",
+     "Walk all the way around the statue"
+    ],
+    "es-ES": [
+     "Reserva: la fila sin entrada es larga",
+     "Rodea la estatua: la espalda también cuenta"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "galeria-uffizi"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "ponte-vecchio",
+   "name": {
+    "pt-BR": "Ponte Vecchio",
+    "en-US": "Ponte Vecchio",
+    "es-ES": "Ponte Vecchio"
+   },
+   "kind": {
+    "pt-BR": "Ponte",
+    "en-US": "Bridge",
+    "es-ES": "Puente"
+   },
+   "neighborhood": "Oltrarno",
+   "categories": [
+    "history",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "A ponte medieval com joalherias penduradas sobre o Arno.",
+    "en-US": "The medieval bridge with jewelry shops hanging over the Arno.",
+    "es-ES": "El puente medieval con joyerías colgadas sobre el Arno."
+   },
+   "about": {
+    "pt-BR": "A ponte atual é de 1345 e foi a única da cidade poupada na Segunda Guerra. Antes eram açougues; os Médici mandaram trocar pelos ourives que seguem ali.",
+    "en-US": "The current bridge dates to 1345 and was the only one in the city spared in World War II. Butchers worked here until the Medici replaced them with goldsmiths, who remain.",
+    "es-ES": "El puente actual es de 1345 y fue el único de la ciudad que se salvó en la Segunda Guerra Mundial. Antes había carniceros; los Médici los cambiaron por los orfebres que siguen allí."
+   },
+   "tips": {
+    "pt-BR": [
+     "A melhor foto é da ponte Santa Trinita",
+     "Cruze e siga para os ateliês de Oltrarno"
+    ],
+    "en-US": [
+     "The best photo is from Santa Trinita bridge",
+     "Cross over to the workshops of Oltrarno"
+    ],
+    "es-ES": [
+     "La mejor foto es desde el puente Santa Trinita",
+     "Cruza y sigue a los talleres de Oltrarno"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "piazzale-michelangelo"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "piazzale-michelangelo",
+   "name": {
+    "pt-BR": "Piazzale Michelangelo",
+    "en-US": "Piazzale Michelangelo",
+    "es-ES": "Piazzale Michelangelo"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Oltrarno",
+   "categories": [
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "O terraço onde a cidade inteira fica dourada no fim do dia.",
+    "en-US": "The terrace where the whole city turns gold at day's end.",
+    "es-ES": "La terraza donde toda la ciudad se vuelve dorada al final del día."
+   },
+   "about": {
+    "pt-BR": "A praça foi criada no século 19 na colina ao sul do Arno. De lá se vê a cúpula, o Palazzo Vecchio e a ponte no mesmo quadro.",
+    "en-US": "The square was laid out in the 19th century on the hill south of the Arno. It takes in the dome, Palazzo Vecchio and the bridge in a single frame.",
+    "es-ES": "La plaza se creó en el siglo XIX en la colina al sur del Arno. Desde allí se ven la cúpula, el Palazzo Vecchio y el puente en el mismo cuadro."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba a pé pelo jardim das rosas",
+     "Um pouco acima, San Miniato é mais tranquila"
+    ],
+    "en-US": [
+     "Walk up through the rose garden",
+     "A bit higher, San Miniato is quieter"
+    ],
+    "es-ES": [
+     "Sube a pie por el jardín de las rosas",
+     "Un poco más arriba, San Miniato es más tranquila"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "ponte-vecchio"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

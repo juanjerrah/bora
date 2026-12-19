@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Templos e jardins",
+  "en-US": "Temples and gardens",
+  "es-ES": "Templos y jardines"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 1,
+   "temp_max_c": 9,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 2,
+   "temp_max_c": 10,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 4,
+   "temp_max_c": 14,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 9,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Cerejeiras em flor no começo do mês; reserve tudo antes",
+    "en-US": "Cherry blossoms early in the month; book ahead",
+    "es-ES": "Cerezos en flor a principios de mes; reserva todo antes"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 14,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 19,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 24,
+   "temp_max_c": 33,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito calor e chuva de vez em quando",
+    "en-US": "Very hot with occasional rain",
+    "es-ES": "Mucho calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 20,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 14,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 8,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Folhas vermelhas e cidade cheia; saia cedo",
+    "en-US": "Red leaves and big crowds; start early",
+    "es-ES": "Hojas rojas y mucha gente; sal temprano"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 3,
+   "temp_max_c": 12,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Fushimi Inari",
+   "wikipedia_title": "Fushimi Inari-taisha"
+  },
+  {
+   "name": "Templo Kinkaku-ji",
+   "wikipedia_title": "Kinkaku-ji"
+  },
+  {
+   "name": "Templo Kiyomizu-dera",
+   "wikipedia_title": "Kiyomizu-dera"
+  },
+  {
+   "name": "Arashiyama e o bosque de bambu",
+   "wikipedia_title": "Arashiyama"
+  },
+  {
+   "name": "Mercado Nishiki",
+   "wikipedia_title": "Nishiki Market"
+  }
+ ],
+ "details": [
+  {
+   "slug": "fushimi-inari",
+   "name": {
+    "pt-BR": "Fushimi Inari",
+    "en-US": "Fushimi Inari Shrine",
+    "es-ES": "Fushimi Inari"
+   },
+   "kind": {
+    "pt-BR": "Templo",
+    "en-US": "Temple",
+    "es-ES": "Templo"
+   },
+   "neighborhood": "Fushimi",
+   "categories": [
+    "history",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Milhares de portais vermelhos subindo a montanha.",
+    "en-US": "Thousands of vermilion gates climbing the mountain.",
+    "es-ES": "Miles de portales rojos que suben la montaña."
+   },
+   "about": {
+    "pt-BR": "O santuário é dedicado a Inari, divindade do arroz e dos negócios, e as raposas são suas mensageiras. Cada portal foi doado por uma pessoa ou empresa, e a trilha vai até o topo do monte.",
+    "en-US": "The shrine honors Inari, deity of rice and business, with foxes as messengers. Each gate was donated by a person or company, and the path runs to the top of the mountain.",
+    "es-ES": "El santuario honra a Inari, deidad del arroz y los negocios, con zorros como mensajeros. Cada portal fue donado por una persona o empresa, y el sendero llega a la cima del monte."
+   },
+   "tips": {
+    "pt-BR": [
+     "Antes das oito você anda quase sozinho",
+     "Suba além do primeiro trecho para fugir da multidão"
+    ],
+    "en-US": [
+     "Before eight you'll walk almost alone",
+     "Climb past the first stretch to lose the crowd"
+    ],
+    "es-ES": [
+     "Antes de las ocho caminas casi solo",
+     "Sube más allá del primer tramo para evitar la multitud"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "templo-kiyomizu-dera"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "templo-kinkaku-ji",
+   "name": {
+    "pt-BR": "Templo Kinkaku-ji",
+    "en-US": "Kinkaku-ji",
+    "es-ES": "Templo Kinkaku-ji"
+   },
+   "kind": {
+    "pt-BR": "Templo",
+    "en-US": "Temple",
+    "es-ES": "Templo"
+   },
+   "neighborhood": "Kita",
+   "categories": [
+    "history",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "O pavilhão coberto de ouro refletido no lago.",
+    "en-US": "The gold-leafed pavilion reflected in its pond.",
+    "es-ES": "El pabellón cubierto de oro reflejado en el estanque."
+   },
+   "about": {
+    "pt-BR": "Era a casa de repouso de um xogum e virou templo zen. O prédio foi incendiado por um monge em 1950 e refeito cinco anos depois, com as folhas de ouro que você vê hoje.",
+    "en-US": "Once a shogun's retirement villa, it became a Zen temple. A monk burned it down in 1950, and it was rebuilt five years later with the gold leaf you see today.",
+    "es-ES": "Era la villa de retiro de un sogún y se convirtió en templo zen. Un monje lo incendió en 1950 y se reconstruyó cinco años después, con el pan de oro que ves hoy."
+   },
+   "tips": {
+    "pt-BR": [
+     "Não se entra no pavilhão: o passeio é pelo jardim",
+     "Junte com o jardim de pedras de Ryoan-ji"
+    ],
+    "en-US": [
+     "You can't enter the pavilion: it's a garden walk",
+     "Pair it with the rock garden at Ryoan-ji"
+    ],
+    "es-ES": [
+     "No se entra al pabellón: se recorre el jardín",
+     "Combínalo con el jardín de piedras de Ryoan-ji"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "templo-kiyomizu-dera"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "templo-kiyomizu-dera",
+   "name": {
+    "pt-BR": "Templo Kiyomizu-dera",
+    "en-US": "Kiyomizu-dera",
+    "es-ES": "Templo Kiyomizu-dera"
+   },
+   "kind": {
+    "pt-BR": "Templo",
+    "en-US": "Temple",
+    "es-ES": "Templo"
+   },
+   "neighborhood": "Higashiyama",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Um terraço de madeira sobre a encosta, com a cidade ao fundo.",
+    "en-US": "A wooden terrace over the hillside, with the city beyond.",
+    "es-ES": "Una terraza de madera sobre la ladera, con la ciudad al fondo."
+   },
+   "about": {
+    "pt-BR": "O templo foi fundado no século 8, e o salão atual é de 1633. O nome vem da cascata de água pura que passa por ali, e o caminho de volta desce por ruas antigas de lojinhas.",
+    "en-US": "The temple was founded in the 8th century, and the main hall dates to 1633. It's named for the pure waterfall on the grounds, and the way back leads down old shop-lined lanes.",
+    "es-ES": "El templo se fundó en el siglo VIII, y la sala principal es de 1633. Su nombre viene de la cascada de agua pura, y el regreso baja por calles antiguas con tiendas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue na abertura, bem cedo",
+     "Desça por Sannenzaka e Ninenzaka"
+    ],
+    "en-US": [
+     "Arrive at opening, very early",
+     "Walk down Sannenzaka and Ninenzaka"
+    ],
+    "es-ES": [
+     "Llega a la apertura, muy temprano",
+     "Baja por Sannenzaka y Ninenzaka"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "fushimi-inari"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "arashiyama-e-o-bosque-de-bambu",
+   "name": {
+    "pt-BR": "Arashiyama e o bosque de bambu",
+    "en-US": "Arashiyama and the bamboo grove",
+    "es-ES": "Arashiyama y el bosque de bambú"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Arashiyama",
+   "categories": [
+    "nature",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Corredor de bambus, rio, ponte e templos na beira da montanha.",
+    "en-US": "A bamboo path, river, bridge and temples at the mountain's edge.",
+    "es-ES": "Un pasillo de bambú, río, puente y templos al pie de la montaña."
+   },
+   "about": {
+    "pt-BR": "O bosque é curto, então aproveite o bairro todo. O jardim do templo Tenryu-ji, a ponte Togetsukyo e o morro dos macacos preenchem uma manhã sem pressa.",
+    "en-US": "The grove is short, so make the most of the whole district. The Tenryu-ji garden, Togetsukyo Bridge and the monkey hill fill an easy morning.",
+    "es-ES": "El bosque es corto, así que aprovecha todo el barrio. El jardín del templo Tenryu-ji, el puente Togetsukyo y el monte de los monos llenan una mañana tranquila."
+   },
+   "tips": {
+    "pt-BR": [
+     "Comece pelo bambuzal, logo cedo",
+     "Alugue bicicleta para os templos mais ao norte"
+    ],
+    "en-US": [
+     "Start with the bamboo, first thing",
+     "Rent a bike for the temples farther north"
+    ],
+    "es-ES": [
+     "Empieza por el bambú, a primera hora",
+     "Alquila una bici para los templos del norte"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "fushimi-inari"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "mercado-nishiki",
+   "name": {
+    "pt-BR": "Mercado Nishiki",
+    "en-US": "Nishiki Market",
+    "es-ES": "Mercado Nishiki"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Nakagyō",
+   "categories": [
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Uma rua coberta de conservas, peixes, doces e espetinhos.",
+    "en-US": "A covered street of pickles, fish, sweets and skewers.",
+    "es-ES": "Una calle cubierta de encurtidos, pescados, dulces y brochetas."
+   },
+   "about": {
+    "pt-BR": "Chamado de cozinha de Quioto, o mercado tem mais de cem lojas num corredor estreito. É bom para provar sabores locais, como tofu, conservas e matcha.",
+    "en-US": "Known as Kyoto's kitchen, it packs over a hundred shops into a narrow arcade. It's good for local flavors such as tofu, pickles and matcha.",
+    "es-ES": "Conocido como la cocina de Kioto, reúne más de cien tiendas en un pasillo estrecho. Es bueno para probar sabores locales como tofu, encurtidos y matcha."
+   },
+   "tips": {
+    "pt-BR": [
+     "Coma parado em frente à loja, não andando",
+     "Vá antes das quatro: muita loja fecha cedo"
+    ],
+    "en-US": [
+     "Eat standing by the shop, not while walking",
+     "Go before four: many shops close early"
+    ],
+    "es-ES": [
+     "Come de pie junto a la tienda, no andando",
+     "Ve antes de las cuatro: muchas tiendas cierran pronto"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "midday",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "templo-kiyomizu-dera"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

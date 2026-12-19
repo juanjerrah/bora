@@ -4,6 +4,9 @@
 # para o .env da raiz não sobrepor o apps/mobile/.env do Expo.
 -include .env
 export BORA_ENV DATABASE_URL REDIS_URL RABBITMQ_URL LOG_LEVEL LOG_FORMAT
+export AUTH_SECRET OTP_PER_IP_HOUR GOOGLE_CLIENT_IDS APPLE_CLIENT_IDS
+export SMTP_ADDR SMTP_FROM SMTP_USERNAME SMTP_PASSWORD ADMIN_EMAILS
+export ANTHROPIC_API_KEY CATALOG_MODEL CATALOG_EFFORT CATALOG_USER_AGENT UNSPLASH_ACCESS_KEY PEXELS_API_KEY
 # Portas publicadas no host, caso 5432/6379 já estejam ocupadas.
 export POSTGRES_PORT REDIS_PORT
 
@@ -11,6 +14,7 @@ export POSTGRES_PORT REDIS_PORT
 API_ADDR    ?= $(or $(HTTP_ADDR),:8080)
 WORKER_ADDR ?= :8082
 DATABASE_URL ?= postgres://bora:bora@localhost:5432/bora?sslmode=disable
+REDIS_URL    ?= redis://localhost:6379/0
 
 API_DIR     := services/api
 PNPM        ?= $(shell command -v pnpm 2>/dev/null || echo corepack pnpm)
@@ -118,7 +122,7 @@ migrate-new: ## Cria migração: make migrate-new m=catalog n=add_city
 
 ##@ Rodar
 
-.PHONY: api worker dev mobile android ios
+.PHONY: api worker dev admin mobile android ios
 api: ## Roda a API (http://localhost:8080)
 	cd $(API_DIR) && HTTP_ADDR=$(API_ADDR) go run ./cmd/api
 
@@ -127,6 +131,9 @@ worker: ## Roda o worker (health em :8082)
 
 dev: up migrate ## Infra + migrações + API e worker juntos (Ctrl+C encerra)
 	$(MAKE) -j2 api worker
+
+admin: ## Painel do catálogo em http://localhost:5173 (precisa da API no ar)
+	$(PNPM) admin
 
 mobile: ## Inicia o Metro (dev build já instalado)
 	$(PNPM) mobile
@@ -139,12 +146,16 @@ ios: ## Gera e instala o dev build no iOS (só macOS)
 
 ##@ Build e qualidade
 
-.PHONY: build test test-race cover vet fmt lint lint-go lint-js typecheck check doctor client client-check clean
+.PHONY: build test test-integration test-race cover vet fmt lint lint-go lint-js typecheck check doctor client client-check clean
 build: ## Compila API e worker em services/api/bin
 	cd $(API_DIR) && CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o bin/ ./cmd/api ./cmd/worker
 
-test: ## Roda os testes Go (inclui as regras de arquitetura)
+test: ## Testes Go (inclui as regras de arquitetura) e do app
 	cd $(API_DIR) && go test ./...
+	$(PNPM) test
+
+test-integration: ## Testes com PostgreSQL e Redis de verdade (precisa de make up)
+	cd $(API_DIR) && BORA_TEST_DATABASE_URL="$(DATABASE_URL)" BORA_TEST_REDIS_URL="$(REDIS_URL)" go test -count=1 ./internal/modules/identity/ ./internal/modules/catalog/
 
 test-race: ## Testes Go com detector de corrida
 	cd $(API_DIR) && go test -race -count=1 ./...

@@ -1,0 +1,704 @@
+{
+ "tagline": {
+  "pt-BR": "Música e palácios",
+  "en-US": "Music and palaces",
+  "es-ES": "Música y palacios"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": -1,
+   "temp_max_c": 4,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 0,
+   "temp_max_c": 6,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito frio e pouca chuva; capriche no casaco",
+    "en-US": "Very cold with little rain or snow; bundle up",
+    "es-ES": "Mucho frío y poca precipitación; abrígate bien"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 3,
+   "temp_max_c": 11,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 7,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 11,
+   "temp_max_c": 21,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 15,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 16,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 16,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 12,
+   "temp_max_c": 21,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 7,
+   "temp_max_c": 15,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 3,
+   "temp_max_c": 8,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 0,
+   "temp_max_c": 4,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e feiras de Natal pela cidade",
+    "en-US": "Cold, with Christmas markets around the city",
+    "es-ES": "Frío y mercados navideños por la ciudad"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Palácio de Schönbrunn",
+   "wikipedia_title": "Schönbrunn Palace"
+  },
+  {
+   "name": "Catedral de Santo Estêvão",
+   "wikipedia_title": "St. Stephen's Cathedral, Vienna"
+  },
+  {
+   "name": "Palácio Belvedere",
+   "wikipedia_title": "Belvedere, Vienna"
+  },
+  {
+   "name": "Museu de História da Arte",
+   "wikipedia_title": "Kunsthistorisches Museum"
+  },
+  {
+   "name": "Naschmarkt",
+   "wikipedia_title": "Naschmarkt"
+  }
+ ],
+ "details": [
+  {
+   "slug": "palacio-de-schonbrunn",
+   "name": {
+    "pt-BR": "Palácio de Schönbrunn",
+    "en-US": "Schönbrunn Palace",
+    "es-ES": "Palacio de Schönbrunn"
+   },
+   "kind": {
+    "pt-BR": "Palácio",
+    "en-US": "Palace",
+    "es-ES": "Palacio"
+   },
+   "neighborhood": "Hietzing",
+   "categories": [
+    "history",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "O palácio de verão dos Habsburgo, com jardins que sobem a colina.",
+    "en-US": "The Habsburgs' summer palace, with gardens climbing the hill.",
+    "es-ES": "El palacio de verano de los Habsburgo, con jardines que suben la colina."
+   },
+   "about": {
+    "pt-BR": "Foi a residência de verão da família imperial e tem salões decorados no estilo rococó. Nos jardins há labirinto, fontes e a Gloriette, de onde se vê a cidade.",
+    "en-US": "It was the imperial family's summer residence, with Rococo state rooms. The gardens have a maze, fountains and the Gloriette, which looks over the city.",
+    "es-ES": "Fue la residencia de verano de la familia imperial y tiene salones rococó. En los jardines hay laberinto, fuentes y la Gloriette, con vista a la ciudad."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve a entrada com horário marcado",
+     "Suba até a Gloriette pela vista"
+    ],
+    "en-US": [
+     "Book a timed ticket",
+     "Walk up to the Gloriette for the view"
+    ],
+    "es-ES": [
+     "Reserva entrada con hora",
+     "Sube a la Gloriette por la vista"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "catedral-de-santo-estevao"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "catedral-de-santo-estevao",
+   "name": {
+    "pt-BR": "Catedral de Santo Estêvão",
+    "en-US": "St. Stephen's Cathedral",
+    "es-ES": "Catedral de San Esteban"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Innere Stadt",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A catedral gótica do telhado colorido, no coração do centro.",
+    "en-US": "The Gothic cathedral with the patterned roof, right in the center.",
+    "es-ES": "La catedral gótica del tejado de colores, en pleno centro."
+   },
+   "about": {
+    "pt-BR": "O telhado de azulejos em zigue-zague e a torre sul marcam o horizonte de Viena. Dá para entrar, descer às catacumbas com guia ou subir a torre.",
+    "en-US": "The zigzag tiled roof and south tower define Vienna's skyline. You can go inside, tour the catacombs with a guide or climb the tower.",
+    "es-ES": "El tejado de azulejos en zigzag y la torre sur marcan el perfil de Viena. Puedes entrar, bajar a las catacumbas con guía o subir a la torre."
+   },
+   "tips": {
+    "pt-BR": [
+     "A torre sul é só por escada",
+     "Evite o horário das missas para visitar"
+    ],
+    "en-US": [
+     "The south tower is stairs only",
+     "Avoid Mass times for sightseeing"
+    ],
+    "es-ES": [
+     "La torre sur es solo por escalera",
+     "Evita las horas de misa para visitar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "palacio-belvedere"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "palacio-belvedere",
+   "name": {
+    "pt-BR": "Palácio Belvedere",
+    "en-US": "Belvedere",
+    "es-ES": "Palacio Belvedere"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Landstraße",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Dois palácios barrocos e \"O beijo\", de Klimt.",
+    "en-US": "Two Baroque palaces and Klimt's \"The Kiss\".",
+    "es-ES": "Dos palacios barrocos y \"El beso\", de Klimt."
+   },
+   "about": {
+    "pt-BR": "O Belvedere superior guarda a coleção de Klimt, com \"O beijo\", ao lado de Schiele e outros austríacos. Os jardins ligam os dois palácios e são boa pausa.",
+    "en-US": "The Upper Belvedere holds the Klimt collection, including \"The Kiss\", alongside Schiele and other Austrians. The gardens linking the two palaces make a good break.",
+    "es-ES": "El Belvedere superior guarda la colección de Klimt, con \"El beso\", junto a Schiele y otros austriacos. Los jardines unen los dos palacios y sirven de pausa."
+   },
+   "tips": {
+    "pt-BR": [
+     "Se tiver pouco tempo, vá só ao Belvedere superior",
+     "Chegue na abertura para ver Klimt com calma"
+    ],
+    "en-US": [
+     "Short on time? Visit just the Upper Belvedere",
+     "Arrive at opening to see Klimt in peace"
+    ],
+    "es-ES": [
+     "Con poco tiempo, ve solo al Belvedere superior",
+     "Llega a la apertura para ver a Klimt con calma"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-de-historia-da-arte"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museu-de-historia-da-arte",
+   "name": {
+    "pt-BR": "Museu de História da Arte",
+    "en-US": "Kunsthistorisches Museum",
+    "es-ES": "Museo de Historia del Arte"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Maria-Theresien-Platz",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Bruegel, Vermeer e Caravaggio num palácio feito para ser museu.",
+    "en-US": "Bruegel, Vermeer and Caravaggio in a palace built as a museum.",
+    "es-ES": "Bruegel, Vermeer y Caravaggio en un palacio hecho para ser museo."
+   },
+   "about": {
+    "pt-BR": "As coleções dos Habsburgo vão do Egito antigo à pintura europeia. A sala de Bruegel é o destaque, e o café sob a cúpula vale a parada.",
+    "en-US": "The Habsburg collections run from ancient Egypt to European painting. The Bruegel room is the highlight, and the café under the dome is worth a stop.",
+    "es-ES": "Las colecciones de los Habsburgo van del Egipto antiguo a la pintura europea. La sala de Bruegel es lo más destacado, y el café bajo la cúpula merece una parada."
+   },
+   "tips": {
+    "pt-BR": [
+     "Comece pela pintura, no primeiro andar",
+     "Faça uma pausa no café da cúpula"
+    ],
+    "en-US": [
+     "Start with the picture gallery upstairs",
+     "Take a break in the café under the dome"
+    ],
+    "es-ES": [
+     "Empieza por la pintura, en el primer piso",
+     "Haz una pausa en el café de la cúpula"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "palacio-belvedere"
+   ],
+   "popularity": 85,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "naschmarkt",
+   "name": {
+    "pt-BR": "Naschmarkt",
+    "en-US": "Naschmarkt",
+    "es-ES": "Naschmarkt"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Mariahilf",
+   "categories": [
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "O mercado mais conhecido de Viena, bom para almoçar em pé ou sentado.",
+    "en-US": "Vienna's best-known market, good for lunch standing up or sitting down.",
+    "es-ES": "El mercado más conocido de Viena, bueno para almorzar de pie o sentado."
+   },
+   "about": {
+    "pt-BR": "São bancas e restaurantes em corredores compridos, com queijos, especiarias e cozinhas de vários países. Aos sábados, há um mercado de pulgas ao lado.",
+    "en-US": "Long aisles of stalls and restaurants sell cheese, spices and food from many countries. On Saturdays there's a flea market next to it.",
+    "es-ES": "Son puestos y restaurantes en pasillos largos, con quesos, especias y cocinas de varios países. Los sábados hay un mercado de pulgas al lado."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá com fome e prove aos poucos",
+     "Aos domingos quase tudo fecha"
+    ],
+    "en-US": [
+     "Come hungry and taste as you go",
+     "Almost everything closes on Sundays"
+    ],
+    "es-ES": [
+     "Ve con hambre y prueba poco a poco",
+     "Los domingos casi todo cierra"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "midday",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [
+    "catedral-de-santo-estevao"
+   ],
+   "popularity": 78,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

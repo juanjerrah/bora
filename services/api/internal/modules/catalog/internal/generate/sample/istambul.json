@@ -1,0 +1,703 @@
+{
+ "tagline": {
+  "pt-BR": "Entre dois continentes",
+  "en-US": "Between two continents",
+  "es-ES": "Entre dos continentes"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 4,
+   "temp_max_c": 9,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 4,
+   "temp_max_c": 9,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 5,
+   "temp_max_c": 12,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 9,
+   "temp_max_c": 17,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 13,
+   "temp_max_c": 21,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 21,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 21,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 17,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 13,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 9,
+   "temp_max_c": 15,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 6,
+   "temp_max_c": 11,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Frio e bastante chuva; tenha um plano coberto",
+    "en-US": "Cold and plenty of rain; have an indoor plan",
+    "es-ES": "Frío y bastante lluvia; ten un plan bajo techo"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Santa Sofia",
+   "wikipedia_title": "Hagia Sophia"
+  },
+  {
+   "name": "Palácio Topkapi",
+   "wikipedia_title": "Topkapı Palace"
+  },
+  {
+   "name": "Grande Bazar",
+   "wikipedia_title": "Grand Bazaar, Istanbul"
+  },
+  {
+   "name": "Cisterna da Basílica",
+   "wikipedia_title": "Basilica Cistern"
+  },
+  {
+   "name": "Torre de Gálata",
+   "wikipedia_title": "Galata Tower"
+  }
+ ],
+ "details": [
+  {
+   "slug": "santa-sofia",
+   "name": {
+    "pt-BR": "Santa Sofia",
+    "en-US": "Hagia Sophia",
+    "es-ES": "Santa Sofía"
+   },
+   "kind": {
+    "pt-BR": "Mesquita",
+    "en-US": "Mosque",
+    "es-ES": "Mezquita"
+   },
+   "neighborhood": "Sultanahmet",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Igreja, mesquita, museu e mesquita de novo, sob uma cúpula enorme.",
+    "en-US": "Church, mosque, museum and mosque again, under a vast dome.",
+    "es-ES": "Iglesia, mezquita, museo y otra vez mezquita, bajo una cúpula enorme."
+   },
+   "about": {
+    "pt-BR": "Foi concluída em 537 no império de Justiniano e, por quase mil anos, foi a maior catedral do mundo. Mosaicos cristãos e caligrafia islâmica dividem o mesmo espaço.",
+    "en-US": "Completed in 537 under Justinian, it was the world's largest cathedral for almost a thousand years. Christian mosaics and Islamic calligraphy share the space.",
+    "es-ES": "Se terminó en 537 bajo Justiniano y durante casi mil años fue la catedral más grande del mundo. Mosaicos cristianos y caligrafía islámica comparten el espacio."
+   },
+   "tips": {
+    "pt-BR": [
+     "Evite os horários de oração",
+     "Cubra ombros, pernas e, para mulheres, o cabelo"
+    ],
+    "en-US": [
+     "Avoid prayer times",
+     "Cover shoulders and legs; women cover their hair"
+    ],
+    "es-ES": [
+     "Evita las horas de oración",
+     "Cubre hombros y piernas; las mujeres, el cabello"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "palacio-topkapi"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "palacio-topkapi",
+   "name": {
+    "pt-BR": "Palácio Topkapi",
+    "en-US": "Topkapı Palace",
+    "es-ES": "Palacio de Topkapi"
+   },
+   "kind": {
+    "pt-BR": "Palácio",
+    "en-US": "Palace",
+    "es-ES": "Palacio"
+   },
+   "neighborhood": "Sultanahmet",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "A casa dos sultões, com harém, tesouro e vista do Bósforo.",
+    "en-US": "The sultans' home, with harem, treasury and Bosphorus views.",
+    "es-ES": "La casa de los sultanes, con harén, tesoro y vista al Bósforo."
+   },
+   "about": {
+    "pt-BR": "Por cerca de quatro séculos, o império otomano foi governado daqui. Os pátios vão ficando mais reservados, até o harém e os terraços sobre o mar.",
+    "en-US": "For about four centuries the Ottoman empire was ruled from here. The courtyards grow more private, up to the harem and the terraces above the sea.",
+    "es-ES": "Durante unos cuatro siglos el imperio otomano se gobernó desde aquí. Los patios se vuelven más privados, hasta el harén y las terrazas sobre el mar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá ao harém primeiro",
+     "Confira o dia de fechamento na semana"
+    ],
+    "en-US": [
+     "See the harem first",
+     "Check the weekly closing day"
+    ],
+    "es-ES": [
+     "Ve primero al harén",
+     "Mira qué día cierra en la semana"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "santa-sofia"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "grande-bazar",
+   "name": {
+    "pt-BR": "Grande Bazar",
+    "en-US": "Grand Bazaar",
+    "es-ES": "Gran Bazar"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Beyazıt",
+   "categories": [
+    "shopping",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Labirinto coberto de tapetes, lâmpadas, joias e chá.",
+    "en-US": "A covered maze of carpets, lamps, jewelry and tea.",
+    "es-ES": "Laberinto cubierto de alfombras, lámparas, joyas y té."
+   },
+   "about": {
+    "pt-BR": "O mercado começou no século 15, logo depois da conquista otomana, e tem milhares de lojas. Pechinchar faz parte, e aceitar o chá não obriga a comprar.",
+    "en-US": "It began in the 15th century, soon after the Ottoman conquest, and has thousands of shops. Haggling is part of it, and accepting tea doesn't oblige you to buy.",
+    "es-ES": "Empezó en el siglo XV, poco después de la conquista otomana, y tiene miles de tiendas. Regatear es parte del juego, y aceptar el té no obliga a comprar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Aos domingos fica fechado",
+     "Pergunte o preço em três lojas antes de comprar"
+    ],
+    "en-US": [
+     "It's closed on Sundays",
+     "Ask prices at three shops before buying"
+    ],
+    "es-ES": [
+     "Los domingos está cerrado",
+     "Pregunta en tres tiendas antes de comprar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "torre-de-galata"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "cisterna-da-basilica",
+   "name": {
+    "pt-BR": "Cisterna da Basílica",
+    "en-US": "Basilica Cistern",
+    "es-ES": "Cisterna Basílica"
+   },
+   "kind": {
+    "pt-BR": "Monumento",
+    "en-US": "Monument",
+    "es-ES": "Monumento"
+   },
+   "neighborhood": "Sultanahmet",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Um reservatório subterrâneo com 336 colunas e duas Medusas.",
+    "en-US": "An underground reservoir with 336 columns and two Medusas.",
+    "es-ES": "Un depósito subterráneo con 336 columnas y dos Medusas."
+   },
+   "about": {
+    "pt-BR": "Foi construída no século 6 para abastecer o palácio bizantino. A luz baixa, a água rasa e as cabeças de Medusa usadas como base fazem dela um lugar de cinema.",
+    "en-US": "Built in the 6th century to supply the Byzantine palace, it has low light, shallow water and Medusa heads used as column bases, all rather cinematic.",
+    "es-ES": "Se construyó en el siglo VI para abastecer el palacio bizantino. La luz baja, el agua y las cabezas de Medusa usadas como base la hacen un lugar de cine."
+   },
+   "tips": {
+    "pt-BR": [
+     "Bom refúgio para o meio do dia quente",
+     "Procure as Medusas no fundo, uma delas de ponta-cabeça"
+    ],
+    "en-US": [
+     "A good escape on a hot day",
+     "Find the Medusas at the back, one upside down"
+    ],
+    "es-ES": [
+     "Buen refugio en un día caluroso",
+     "Busca las Medusas al fondo, una boca abajo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "santa-sofia"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "torre-de-galata",
+   "name": {
+    "pt-BR": "Torre de Gálata",
+    "en-US": "Galata Tower",
+    "es-ES": "Torre de Gálata"
+   },
+   "kind": {
+    "pt-BR": "Torre",
+    "en-US": "Tower",
+    "es-ES": "Torre"
+   },
+   "neighborhood": "Beyoğlu",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Torre genovesa com vista para o Corno de Ouro e as mesquitas.",
+    "en-US": "A Genoese tower overlooking the Golden Horn and the mosques.",
+    "es-ES": "Torre genovesa con vista al Cuerno de Oro y las mezquitas."
+   },
+   "about": {
+    "pt-BR": "Os genoveses a ergueram em 1348, quando tinham uma colônia ali. O bairro em volta, com cafés e ladeiras, leva até a avenida Istiklal.",
+    "en-US": "The Genoese built it in 1348, when they had a colony here. The surrounding streets, full of cafés and slopes, lead up to Istiklal Avenue.",
+    "es-ES": "Los genoveses la levantaron en 1348, cuando tenían una colonia allí. El barrio, con cafés y cuestas, lleva a la avenida Istiklal."
+   },
+   "tips": {
+    "pt-BR": [
+     "A fila cresce no pôr do sol: chegue antes",
+     "Desça a pé até a ponte de Gálata"
+    ],
+    "en-US": [
+     "Lines grow at sunset: come earlier",
+     "Walk down to the Galata Bridge"
+    ],
+    "es-ES": [
+     "La fila crece al atardecer: llega antes",
+     "Baja a pie al puente de Gálata"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "cisterna-da-basilica"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

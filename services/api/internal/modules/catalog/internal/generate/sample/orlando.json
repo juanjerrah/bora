@@ -1,0 +1,703 @@
+{
+ "tagline": {
+  "pt-BR": "Parques e diversão",
+  "en-US": "Parks and fun",
+  "es-ES": "Parques y diversión"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 10,
+   "temp_max_c": 22,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 11,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 14,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 16,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 20,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 33,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Muito calor e pancadas fortes; deixe a tarde flexível",
+    "en-US": "Very hot and heavy showers; keep afternoons flexible",
+    "es-ES": "Mucho calor y chubascos fuertes; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 24,
+   "temp_max_c": 33,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Muito calor e pancadas fortes; deixe a tarde flexível",
+    "en-US": "Very hot and heavy showers; keep afternoons flexible",
+    "es-ES": "Mucho calor y chubascos fuertes; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 24,
+   "temp_max_c": 33,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Muito calor e pancadas fortes; deixe a tarde flexível",
+    "en-US": "Very hot and heavy showers; keep afternoons flexible",
+    "es-ES": "Mucho calor y chubascos fuertes; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 19,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 15,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 12,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Magic Kingdom",
+   "wikipedia_title": "Magic Kingdom"
+  },
+  {
+   "name": "Islands of Adventure",
+   "wikipedia_title": "Universal Islands of Adventure"
+  },
+  {
+   "name": "Epcot",
+   "wikipedia_title": "Epcot"
+  },
+  {
+   "name": "Centro Espacial Kennedy",
+   "wikipedia_title": "Kennedy Space Center Visitor Complex"
+  },
+  {
+   "name": "Parque Lake Eola",
+   "wikipedia_title": "Lake Eola Park"
+  }
+ ],
+ "details": [
+  {
+   "slug": "magic-kingdom",
+   "name": {
+    "pt-BR": "Magic Kingdom",
+    "en-US": "Magic Kingdom",
+    "es-ES": "Magic Kingdom"
+   },
+   "kind": {
+    "pt-BR": "Parque temático",
+    "en-US": "Theme park",
+    "es-ES": "Parque temático"
+   },
+   "neighborhood": "Walt Disney World",
+   "categories": [
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "O parque do castelo da Cinderela, com fogos para fechar a noite.",
+    "en-US": "The Cinderella Castle park, with fireworks to end the night.",
+    "es-ES": "El parque del castillo de Cenicienta, con fuegos para cerrar la noche."
+   },
+   "about": {
+    "pt-BR": "Aberto em 1971, foi o primeiro parque da Disney na Flórida. É o mais clássico e o melhor para crianças pequenas, com brinquedos, desfiles e o show no castelo.",
+    "en-US": "Opened in 1971, it was Disney's first park in Florida. It's the most classic and best for small children, with rides, parades and the castle show.",
+    "es-ES": "Abierto en 1971, fue el primer parque de Disney en Florida. Es el más clásico y el mejor para niños pequeños, con atracciones, desfiles y el show del castillo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue antes da abertura dos portões",
+     "Faça as filas mais longas logo cedo"
+    ],
+    "en-US": [
+     "Arrive before the gates open",
+     "Do the busiest rides first thing"
+    ],
+    "es-ES": [
+     "Llega antes de que abran las puertas",
+     "Haz primero las atracciones con más fila"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 600,
+   "duration_max_minutes": 840,
+   "best_time": "early_morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "islands-of-adventure"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "islands-of-adventure",
+   "name": {
+    "pt-BR": "Islands of Adventure",
+    "en-US": "Universal Islands of Adventure",
+    "es-ES": "Islands of Adventure"
+   },
+   "kind": {
+    "pt-BR": "Parque temático",
+    "en-US": "Theme park",
+    "es-ES": "Parque temático"
+   },
+   "neighborhood": "Universal Orlando",
+   "categories": [
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Hogsmeade, Jurassic World e as montanhas-russas mais fortes.",
+    "en-US": "Hogsmeade, Jurassic World and the biggest roller coasters.",
+    "es-ES": "Hogsmeade, Jurassic World y las montañas rusas más fuertes."
+   },
+   "about": {
+    "pt-BR": "O parque abriu em 1999 e é o preferido de quem quer adrenalina. A área de Harry Potter liga com o parque vizinho pelo Expresso de Hogwarts, com ingresso para os dois.",
+    "en-US": "Opened in 1999, it's the favorite for thrill-seekers. The Harry Potter area connects to the neighboring park by the Hogwarts Express, with a two-park ticket.",
+    "es-ES": "Abrió en 1999 y es el favorito de quien busca adrenalina. El área de Harry Potter se conecta con el parque vecino por el Expreso de Hogwarts, con entrada para ambos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Comece pela área de Harry Potter",
+     "Guarde os pertences nos armários antes das filas"
+    ],
+    "en-US": [
+     "Start with the Harry Potter area",
+     "Use the lockers before lining up"
+    ],
+    "es-ES": [
+     "Empieza por el área de Harry Potter",
+     "Deja tus cosas en los casilleros antes de la fila"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 540,
+   "duration_max_minutes": 720,
+   "best_time": "early_morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "magic-kingdom"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "epcot",
+   "name": {
+    "pt-BR": "Epcot",
+    "en-US": "Epcot",
+    "es-ES": "Epcot"
+   },
+   "kind": {
+    "pt-BR": "Parque temático",
+    "en-US": "Theme park",
+    "es-ES": "Parque temático"
+   },
+   "neighborhood": "Walt Disney World",
+   "categories": [
+    "adventure",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Ciência de um lado, 11 países e suas comidas do outro.",
+    "en-US": "Science on one side, 11 countries and their food on the other.",
+    "es-ES": "Ciencia de un lado, 11 países y su comida del otro."
+   },
+   "about": {
+    "pt-BR": "A esfera prateada marca a entrada do parque, aberto em 1982. Em volta do lago, cada pavilhão representa um país, e é aqui que os adultos costumam se divertir mais.",
+    "en-US": "The silver sphere marks the entrance to the park, opened in 1982. Around the lake each pavilion stands for a country, and adults tend to enjoy this one most.",
+    "es-ES": "La esfera plateada marca la entrada del parque, abierto en 1982. Alrededor del lago cada pabellón representa un país, y es donde los adultos suelen disfrutar más."
+   },
+   "tips": {
+    "pt-BR": [
+     "Deixe os países para a tarde e jante por lá",
+     "Use tênis: a volta no lago é longa"
+    ],
+    "en-US": [
+     "Save the countries for the afternoon and eat there",
+     "Wear sneakers: the lake loop is long"
+    ],
+    "es-ES": [
+     "Deja los países para la tarde y cena allí",
+     "Usa zapatillas: la vuelta al lago es larga"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 480,
+   "duration_max_minutes": 660,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "magic-kingdom"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "centro-espacial-kennedy",
+   "name": {
+    "pt-BR": "Centro Espacial Kennedy",
+    "en-US": "Kennedy Space Center",
+    "es-ES": "Centro Espacial Kennedy"
+   },
+   "kind": {
+    "pt-BR": "Centro espacial",
+    "en-US": "Space center",
+    "es-ES": "Centro espacial"
+   },
+   "neighborhood": "Cabo Canaveral",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O ônibus espacial Atlantis e um foguete Saturno V de verdade.",
+    "en-US": "The space shuttle Atlantis and a real Saturn V rocket.",
+    "es-ES": "El transbordador Atlantis y un cohete Saturno V de verdad."
+   },
+   "about": {
+    "pt-BR": "Fica na costa, a cerca de uma hora de Orlando, e conta as missões da Nasa de perto. Com sorte, a visita coincide com um lançamento.",
+    "en-US": "On the coast about an hour from Orlando, it tells the story of NASA's missions up close. With luck, your visit coincides with a launch.",
+    "es-ES": "Está en la costa, a cerca de una hora de Orlando, y cuenta las misiones de la NASA de cerca. Con suerte, la visita coincide con un lanzamiento."
+   },
+   "tips": {
+    "pt-BR": [
+     "Veja o calendário de lançamentos antes",
+     "Faça cedo o passeio de ônibus incluído"
+    ],
+    "en-US": [
+     "Check the launch calendar first",
+     "Take the included bus tour early"
+    ],
+    "es-ES": [
+     "Mira antes el calendario de lanzamientos",
+     "Haz temprano el recorrido en autobús incluido"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 480,
+   "duration_max_minutes": 600,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "epcot"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "parque-lake-eola",
+   "name": {
+    "pt-BR": "Parque Lake Eola",
+    "en-US": "Lake Eola Park",
+    "es-ES": "Parque Lake Eola"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Downtown",
+   "categories": [
+    "nature",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Cisnes, pedalinho e o centro da cidade longe dos parques.",
+    "en-US": "Swans, pedal boats and downtown, far from the theme parks.",
+    "es-ES": "Cisnes, botes a pedal y el centro de la ciudad lejos de los parques."
+   },
+   "about": {
+    "pt-BR": "É onde os moradores caminham e se encontram, com uma fonte iluminada no meio do lago. Aos domingos há feira de produtores, e o bairro de Thornton Park tem bons restaurantes.",
+    "en-US": "This is where locals walk and meet, around a fountain that lights up at night. There's a Sunday farmers market, and nearby Thornton Park has good restaurants.",
+    "es-ES": "Es donde los vecinos caminan y se encuentran, con una fuente iluminada en el lago. Los domingos hay mercado de productores, y el barrio de Thornton Park tiene buenos restaurantes."
+   },
+   "tips": {
+    "pt-BR": [
+     "Bom plano para o dia de descanso dos parques",
+     "No domingo, vá pela feira"
+    ],
+    "en-US": [
+     "A good plan for a day off from the parks",
+     "Come on Sunday for the market"
+    ],
+    "es-ES": [
+     "Buen plan para descansar de los parques",
+     "El domingo, ve por el mercado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "epcot"
+   ],
+   "popularity": 74,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

@@ -1,0 +1,703 @@
+{
+ "tagline": {
+  "pt-BR": "Arte e gastronomia",
+  "en-US": "Art and food",
+  "es-ES": "Arte y gastronomía"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 19,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor com temporal no fim da tarde; leve guarda-chuva",
+    "en-US": "Warm, with late-day storms; pack an umbrella",
+    "es-ES": "Calor con tormenta por la tarde; lleva paraguas"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 20,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor com temporal no fim da tarde; leve guarda-chuva",
+    "en-US": "Warm, with late-day storms; pack an umbrella",
+    "es-ES": "Calor con tormenta por la tarde; lleva paraguas"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 19,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor com temporal no fim da tarde; leve guarda-chuva",
+    "en-US": "Warm, with late-day storms; pack an umbrella",
+    "es-ES": "Calor con tormenta por la tarde; lleva paraguas"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 17,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Dias amenos e chuva mais rara",
+    "en-US": "Mild days and less frequent rain",
+    "es-ES": "Días templados y lluvia menos frecuente"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 14,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Dias amenos e chuva mais rara",
+    "en-US": "Mild days and less frequent rain",
+    "es-ES": "Días templados y lluvia menos frecuente"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 13,
+   "temp_max_c": 23,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Seco e fresco, com noites frias",
+    "en-US": "Dry and cool, with cold nights",
+    "es-ES": "Seco y fresco, con noches frías"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 12,
+   "temp_max_c": 23,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Seco e fresco, com noites frias",
+    "en-US": "Dry and cool, with cold nights",
+    "es-ES": "Seco y fresco, con noches frías"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 13,
+   "temp_max_c": 24,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Seco e fresco, com noites frias",
+    "en-US": "Dry and cool, with cold nights",
+    "es-ES": "Seco y fresco, con noches frías"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 15,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "O tempo muda no mesmo dia; leve um casaco",
+    "en-US": "Weather shifts within a day; bring a jacket",
+    "es-ES": "El tiempo cambia en el mismo día; lleva chaqueta"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 16,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "O tempo muda no mesmo dia; leve um casaco",
+    "en-US": "Weather shifts within a day; bring a jacket",
+    "es-ES": "El tiempo cambia en el mismo día; lleva chaqueta"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 17,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "O tempo muda no mesmo dia; leve um casaco",
+    "en-US": "Weather shifts within a day; bring a jacket",
+    "es-ES": "El tiempo cambia en el mismo día; lleva chaqueta"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 19,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor com temporal no fim da tarde; leve guarda-chuva",
+    "en-US": "Warm, with late-day storms; pack an umbrella",
+    "es-ES": "Calor con tormenta por la tarde; lleva paraguas"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Avenida Paulista",
+   "wikipedia_title": "Paulista Avenue"
+  },
+  {
+   "name": "Museu de Arte de São Paulo",
+   "wikipedia_title": "São Paulo Museum of Art"
+  },
+  {
+   "name": "Parque Ibirapuera",
+   "wikipedia_title": "Ibirapuera Park"
+  },
+  {
+   "name": "Beco do Batman",
+   "wikipedia_title": "Beco do Batman"
+  },
+  {
+   "name": "Pinacoteca de São Paulo",
+   "wikipedia_title": "Pinacoteca do Estado de São Paulo"
+  }
+ ],
+ "details": [
+  {
+   "slug": "avenida-paulista",
+   "name": {
+    "pt-BR": "Avenida Paulista",
+    "en-US": "Paulista Avenue",
+    "es-ES": "Avenida Paulista"
+   },
+   "kind": {
+    "pt-BR": "Passeio a pé",
+    "en-US": "Walk",
+    "es-ES": "Paseo a pie"
+   },
+   "neighborhood": "Bela Vista",
+   "categories": [
+    "museums",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Centros culturais, livrarias e gente de todo tipo numa avenida só.",
+    "en-US": "Cultural centres, bookshops and every kind of person on one avenue.",
+    "es-ES": "Centros culturales, librerías y gente de todo tipo en una sola avenida."
+   },
+   "about": {
+    "pt-BR": "A avenida concentra museus e centros culturais a poucos passos um do outro. Aos domingos ela costuma fechar para carros e vira uma praça comprida.",
+    "en-US": "The avenue packs museums and cultural centres within steps of each other. On Sundays it usually closes to cars and becomes one long square.",
+    "es-ES": "La avenida reúne museos y centros culturales a pocos pasos. Los domingos suele cerrarse a los coches y se vuelve una plaza larga."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá no domingo para ver a avenida sem carros",
+     "Use o metrô: há três estações na avenida"
+    ],
+    "en-US": [
+     "Go on a Sunday to see it car-free",
+     "Take the metro: three stations serve it"
+    ],
+    "es-ES": [
+     "Ve un domingo para verla sin coches",
+     "Usa el metro: hay tres estaciones"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "museu-de-arte-de-sao-paulo"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "museu-de-arte-de-sao-paulo",
+   "name": {
+    "pt-BR": "Museu de Arte de São Paulo",
+    "en-US": "São Paulo Museum of Art",
+    "es-ES": "Museo de Arte de São Paulo"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Bela Vista",
+   "categories": [
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Pinturas em cavaletes de vidro num prédio suspenso sobre a Paulista.",
+    "en-US": "Paintings on glass easels in a building raised above Paulista.",
+    "es-ES": "Pinturas en caballetes de vidrio en un edificio suspendido sobre Paulista."
+   },
+   "about": {
+    "pt-BR": "O MASP ocupa o prédio de Lina Bo Bardi, erguido sobre um vão livre que virou praça. Nos cavaletes de vidro você vê os quadros de frente e também o verso.",
+    "en-US": "MASP sits in Lina Bo Bardi's building, lifted over an open span that became a square. On the glass easels you see paintings from the front and the back.",
+    "es-ES": "El MASP ocupa el edificio de Lina Bo Bardi, alzado sobre un espacio abierto que es plaza. En los caballetes de vidrio ves los cuadros por delante y por detrás."
+   },
+   "tips": {
+    "pt-BR": [
+     "Dê a volta nos cavaletes para ler as etiquetas",
+     "Compre o ingresso antes pela internet"
+    ],
+    "en-US": [
+     "Walk behind the easels to read the labels",
+     "Buy your ticket online beforehand"
+    ],
+    "es-ES": [
+     "Rodea los caballetes para leer las etiquetas",
+     "Compra la entrada antes por internet"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "pinacoteca-de-sao-paulo"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "parque-ibirapuera",
+   "name": {
+    "pt-BR": "Parque Ibirapuera",
+    "en-US": "Ibirapuera Park",
+    "es-ES": "Parque Ibirapuera"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Vila Mariana",
+   "categories": [
+    "nature",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Lago, sombra, bicicleta e museus com arquitetura de Niemeyer.",
+    "en-US": "A lake, shade, bikes and museums in Niemeyer buildings.",
+    "es-ES": "Lago, sombra, bicicletas y museos con arquitectura de Niemeyer."
+   },
+   "about": {
+    "pt-BR": "O parque abriu em 1954 e é onde a cidade corre, pedala e descansa. Os prédios de Oscar Niemeyer, ligados por uma marquise, abrigam museus e exposições.",
+    "en-US": "The park opened in 1954 and is where the city runs, cycles and rests. Oscar Niemeyer's buildings, linked by a canopy, house museums and exhibitions.",
+    "es-ES": "El parque abrió en 1954 y es donde la ciudad corre, pedalea y descansa. Los edificios de Oscar Niemeyer, unidos por una marquesina, albergan museos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Alugue uma bicicleta para dar a volta completa",
+     "Durante a semana é bem mais tranquilo"
+    ],
+    "en-US": [
+     "Rent a bike to do the full loop",
+     "Weekdays are much quieter"
+    ],
+    "es-ES": [
+     "Alquila una bicicleta para dar la vuelta completa",
+     "Entre semana es mucho más tranquilo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "avenida-paulista"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "beco-do-batman",
+   "name": {
+    "pt-BR": "Beco do Batman",
+    "en-US": "Batman Alley",
+    "es-ES": "Callejón de Batman"
+   },
+   "kind": {
+    "pt-BR": "Arte urbana",
+    "en-US": "Street art",
+    "es-ES": "Arte urbano"
+   },
+   "neighborhood": "Vila Madalena",
+   "categories": [
+    "street_art"
+   ],
+   "description": {
+    "pt-BR": "Vielas cobertas de grafite que mudam a cada visita.",
+    "en-US": "Alleys covered in graffiti that changes between visits.",
+    "es-ES": "Callejones cubiertos de grafiti que cambia en cada visita."
+   },
+   "about": {
+    "pt-BR": "As vielas da Vila Madalena viraram galeria a céu aberto nos anos 1980. Os murais são refeitos o tempo todo, então dificilmente você vê o mesmo muro duas vezes.",
+    "en-US": "These Vila Madalena alleys became an open-air gallery in the 1980s. Murals are repainted all the time, so you rarely see the same wall twice.",
+    "es-ES": "Estos callejones de Vila Madalena son una galería al aire libre desde los años 80. Los murales se rehacen todo el tiempo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Respeite as casas: ainda há moradores ali",
+     "Emende com um café na Vila Madalena"
+    ],
+    "en-US": [
+     "Be considerate: people still live here",
+     "Follow it with coffee in Vila Madalena"
+    ],
+    "es-ES": [
+     "Respeta las casas: aún vive gente allí",
+     "Sigue con un café en Vila Madalena"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "avenida-paulista"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "pinacoteca-de-sao-paulo",
+   "name": {
+    "pt-BR": "Pinacoteca de São Paulo",
+    "en-US": "Pinacoteca de São Paulo",
+    "es-ES": "Pinacoteca de São Paulo"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Luz",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Arte brasileira num prédio de tijolos aparentes ao lado do Parque da Luz.",
+    "en-US": "Brazilian art in a bare-brick building beside Luz Park.",
+    "es-ES": "Arte brasileño en un edificio de ladrillo visto junto al Parque da Luz."
+   },
+   "about": {
+    "pt-BR": "É o museu de arte mais antigo da cidade e o melhor lugar para entender a arte brasileira. O prédio, com passarelas de metal sobre os pátios, é parte do passeio.",
+    "en-US": "The city's oldest art museum is the best place to make sense of Brazilian art. The building, with metal walkways over its courtyards, is part of the visit.",
+    "es-ES": "Es el museo de arte más antiguo de la ciudad y el mejor lugar para entender el arte brasileño. El edificio, con pasarelas de metal, es parte del paseo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de metrô até a estação Luz",
+     "Visite também a Estação da Luz, em frente"
+    ],
+    "en-US": [
+     "Take the metro to Luz station",
+     "See Luz Station across the street too"
+    ],
+    "es-ES": [
+     "Ve en metro hasta la estación Luz",
+     "Visita también la Estação da Luz, enfrente"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-de-arte-de-sao-paulo"
+   ],
+   "popularity": 83,
+   "confidence": {
+    "geo": "high",
+    "duration": "high",
+    "best_time": "high",
+    "season": "high",
+    "period_fit": "high",
+    "texts": "high"
+   }
+  }
+ ]
+}

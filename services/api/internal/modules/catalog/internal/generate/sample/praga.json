@@ -1,0 +1,706 @@
+{
+ "tagline": {
+  "pt-BR": "Pontes e torres",
+  "en-US": "Bridges and spires",
+  "es-ES": "Puentes y torres"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": -3,
+   "temp_max_c": 2,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": -2,
+   "temp_max_c": 4,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 1,
+   "temp_max_c": 9,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 4,
+   "temp_max_c": 15,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 9,
+   "temp_max_c": 19,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 12,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 14,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 14,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 10,
+   "temp_max_c": 20,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura amena e alguma chuva; leve um casaco impermeável",
+    "en-US": "Mild temperatures with some rain; pack a waterproof jacket",
+    "es-ES": "Temperatura suave y algo de lluvia; lleva una chaqueta impermeable"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 6,
+   "temp_max_c": 13,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e dias úmidos; bom para museus e cafés",
+    "en-US": "Cold and damp days; good for museums and cafés",
+    "es-ES": "Frío y días húmedos; bueno para museos y cafés"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 2,
+   "temp_max_c": 7,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito frio com chance de neve; capriche no casaco",
+    "en-US": "Very cold with a chance of snow; bundle up",
+    "es-ES": "Mucho frío con posibilidad de nieve; abrígate bien"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": -2,
+   "temp_max_c": 3,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Frio e mercados de Natal nas praças",
+    "en-US": "Cold, with Christmas markets in the squares",
+    "es-ES": "Frío y mercados navideños en las plazas"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Ponte Carlos",
+   "wikipedia_title": "Charles Bridge"
+  },
+  {
+   "name": "Castelo de Praga",
+   "wikipedia_title": "Prague Castle"
+  },
+  {
+   "name": "Praça da Cidade Velha",
+   "wikipedia_title": "Old Town Square"
+  },
+  {
+   "name": "Bairro judeu Josefov",
+   "wikipedia_title": "Josefov"
+  },
+  {
+   "name": "Colina de Petřín",
+   "wikipedia_title": "Petřín"
+  }
+ ],
+ "details": [
+  {
+   "slug": "ponte-carlos",
+   "name": {
+    "pt-BR": "Ponte Carlos",
+    "en-US": "Charles Bridge",
+    "es-ES": "Puente de Carlos"
+   },
+   "kind": {
+    "pt-BR": "Ponte",
+    "en-US": "Bridge",
+    "es-ES": "Puente"
+   },
+   "neighborhood": "Malá Strana",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A ponte de pedra com estátuas e o castelo no fundo.",
+    "en-US": "The stone bridge lined with statues, with the castle beyond.",
+    "es-ES": "El puente de piedra con estatuas y el castillo al fondo."
+   },
+   "about": {
+    "pt-BR": "Começou a ser construída em 1357, no reinado de Carlos IV, e liga a Cidade Velha a Malá Strana. São 30 estátuas no caminho e uma torre em cada ponta, que dá para subir.",
+    "en-US": "Begun in 1357 under Charles IV, it links the Old Town to Malá Strana. Thirty statues line the way, and you can climb the tower at either end.",
+    "es-ES": "Empezó a construirse en 1357, bajo Carlos IV, y une la Ciudad Vieja con Malá Strana. Hay 30 estatuas en el camino y torres en los extremos a las que se puede subir."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá ao nascer do sol para ter a ponte quase vazia",
+     "Suba a torre do lado da Cidade Velha"
+    ],
+    "en-US": [
+     "Go at sunrise to have it almost to yourself",
+     "Climb the tower on the Old Town side"
+    ],
+    "es-ES": [
+     "Ve al amanecer para tenerlo casi vacío",
+     "Sube a la torre del lado de la Ciudad Vieja"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "praca-da-cidade-velha"
+   ],
+   "popularity": 100,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "castelo-de-praga",
+   "name": {
+    "pt-BR": "Castelo de Praga",
+    "en-US": "Prague Castle",
+    "es-ES": "Castillo de Praga"
+   },
+   "kind": {
+    "pt-BR": "Castelo",
+    "en-US": "Castle",
+    "es-ES": "Castillo"
+   },
+   "neighborhood": "Hradčany",
+   "categories": [
+    "history",
+    "museums",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Uma cidade dentro do castelo, com catedral, palácios e vista.",
+    "en-US": "A city within a castle, with a cathedral, palaces and views.",
+    "es-ES": "Una ciudad dentro del castillo, con catedral, palacios y vistas."
+   },
+   "about": {
+    "pt-BR": "O conjunto existe desde o século 9 e é a sede da presidência tcheca. A Catedral de São Vito e seus vitrais são o ponto alto, e a Viela Dourada mostra casinhas onde Kafka escreveu.",
+    "en-US": "The complex dates to the 9th century and houses the Czech presidency. St. Vitus Cathedral and its stained glass are the highlight, and Golden Lane has the tiny houses where Kafka wrote.",
+    "es-ES": "El conjunto existe desde el siglo IX y es sede de la presidencia checa. La catedral de San Vito y sus vitrales son lo más destacado, y el Callejón del Oro guarda casitas donde escribió Kafka."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue cedo: há revista na entrada",
+     "Desça a pé pelos jardins ou por Malá Strana"
+    ],
+    "en-US": [
+     "Arrive early: there's a security check",
+     "Walk down through the gardens or Malá Strana"
+    ],
+    "es-ES": [
+     "Llega temprano: hay control en la entrada",
+     "Baja a pie por los jardines o Malá Strana"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "ponte-carlos"
+   ],
+   "popularity": 98,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "praca-da-cidade-velha",
+   "name": {
+    "pt-BR": "Praça da Cidade Velha",
+    "en-US": "Old Town Square",
+    "es-ES": "Plaza de la Ciudad Vieja"
+   },
+   "kind": {
+    "pt-BR": "Praça",
+    "en-US": "Square",
+    "es-ES": "Plaza"
+   },
+   "neighborhood": "Staré Město",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "O relógio astronômico, torres góticas e fachadas coloridas.",
+    "en-US": "The astronomical clock, Gothic towers and colorful facades.",
+    "es-ES": "El reloj astronómico, torres góticas y fachadas de colores."
+   },
+   "about": {
+    "pt-BR": "Em volta da praça estão a igreja de Týn, com suas torres gêmeas, e a antiga prefeitura. O relógio é de 1410 e, de hora em hora, os apóstolos desfilam nas janelinhas.",
+    "en-US": "Around the square stand the twin-spired Týn Church and the Old Town Hall. The clock dates to 1410, and every hour the apostles parade past its little windows.",
+    "es-ES": "Alrededor de la plaza están la iglesia de Týn, con sus torres gemelas, y el antiguo ayuntamiento. El reloj es de 1410 y cada hora los apóstoles desfilan por las ventanitas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba a torre da prefeitura para ver a praça do alto",
+     "Coma fora da praça: sai mais em conta"
+    ],
+    "en-US": [
+     "Climb the town hall tower to see the square from above",
+     "Eat a few streets away for better value"
+    ],
+    "es-ES": [
+     "Sube a la torre del ayuntamiento para ver la plaza desde arriba",
+     "Come fuera de la plaza: sale más barato"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "ponte-carlos"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "bairro-judeu-josefov",
+   "name": {
+    "pt-BR": "Bairro judeu Josefov",
+    "en-US": "Josefov, the Jewish Quarter",
+    "es-ES": "Barrio judío Josefov"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Josefov",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Sinagogas, museu e um cemitério com lápides empilhadas.",
+    "en-US": "Synagogues, a museum and a cemetery of crowded headstones.",
+    "es-ES": "Sinagogas, museo y un cementerio de lápidas apretadas."
+   },
+   "about": {
+    "pt-BR": "O antigo gueto guarda seis sinagogas, entre elas a Velha-Nova, do século 13. Na Sinagoga Pinkas, as paredes trazem os nomes de judeus tchecos mortos no Holocausto.",
+    "en-US": "The former ghetto keeps six synagogues, among them the 13th-century Old-New Synagogue. In the Pinkas Synagogue, the walls carry the names of Czech Jews killed in the Holocaust.",
+    "es-ES": "El antiguo gueto conserva seis sinagogas, entre ellas la Vieja-Nueva, del siglo XIII. En la sinagoga Pinkas, las paredes llevan los nombres de judíos checos asesinados en el Holocausto."
+   },
+   "tips": {
+    "pt-BR": [
+     "Um ingresso cobre vários prédios",
+     "Fecha aos sábados e feriados judaicos"
+    ],
+    "en-US": [
+     "One ticket covers several buildings",
+     "Closed on Saturdays and Jewish holidays"
+    ],
+    "es-ES": [
+     "Una entrada cubre varios edificios",
+     "Cierra los sábados y fiestas judías"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praca-da-cidade-velha"
+   ],
+   "popularity": 86,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "colina-de-petrin",
+   "name": {
+    "pt-BR": "Colina de Petřín",
+    "en-US": "Petřín Hill",
+    "es-ES": "Colina de Petřín"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Malá Strana",
+   "categories": [
+    "nature",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Pomares, jardins e uma torre que lembra a Eiffel.",
+    "en-US": "Orchards, gardens and a tower that recalls the Eiffel.",
+    "es-ES": "Huertos, jardines y una torre que recuerda a la Eiffel."
+   },
+   "about": {
+    "pt-BR": "O morro verde fica ao lado do castelo e é onde os moradores vão descansar. A torre de observação, de 1891, tem pouco mais de 60 metros e vista para a cidade toda.",
+    "en-US": "The green hill next to the castle is where locals go to unwind. The 1891 lookout tower is just over 60 meters tall and takes in the whole city.",
+    "es-ES": "La colina verde junto al castillo es donde descansan los vecinos. La torre mirador, de 1891, mide algo más de 60 metros y abarca toda la ciudad."
+   },
+   "tips": {
+    "pt-BR": [
+     "Se o funicular estiver parado, suba a pé com calma",
+     "Na primavera, as árvores frutíferas florescem"
+    ],
+    "en-US": [
+     "If the funicular is closed, take the slow walk up",
+     "The fruit trees bloom in spring"
+    ],
+    "es-ES": [
+     "Si el funicular no funciona, sube a pie con calma",
+     "En primavera florecen los frutales"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "castelo-de-praga"
+   ],
+   "popularity": 78,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}

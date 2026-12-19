@@ -1,0 +1,706 @@
+{
+ "tagline": {
+  "pt-BR": "Rios e frevo",
+  "en-US": "Rivers and frevo",
+  "es-ES": "Ríos y frevo"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Recife Antigo",
+   "wikipedia_title": "Recife Antigo"
+  },
+  {
+   "name": "Olinda",
+   "wikipedia_title": "Olinda"
+  },
+  {
+   "name": "Instituto Ricardo Brennand",
+   "wikipedia_title": "Ricardo Brennand Institute"
+  },
+  {
+   "name": "Porto de Galinhas",
+   "wikipedia_title": "Porto de Galinhas"
+  },
+  {
+   "name": "Praia de Boa Viagem",
+   "wikipedia_title": "Boa Viagem, Recife"
+  }
+ ],
+ "details": [
+  {
+   "slug": "recife-antigo",
+   "name": {
+    "pt-BR": "Recife Antigo",
+    "en-US": "Recife Antigo",
+    "es-ES": "Recife Antigo"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Bairro do Recife",
+   "categories": [
+    "history",
+    "museums",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "O Marco Zero, ruas coloridas e museus na ilha onde a cidade começou.",
+    "en-US": "Marco Zero square, colorful streets and museums where the city began.",
+    "es-ES": "El Marco Zero, calles de colores y museos en la isla donde empezó la ciudad."
+   },
+   "about": {
+    "pt-BR": "O centro histórico fica numa ilha ligada por pontes. Na rua do Bom Jesus funcionou a Kahal Zur Israel, considerada a primeira sinagoga das Américas, e ali perto ficam museus sobre o frevo e o sertão.",
+    "en-US": "The historic center sits on an island linked by bridges. Rua do Bom Jesus was home to Kahal Zur Israel, regarded as the first synagogue in the Americas, and museums on frevo and the backlands are nearby.",
+    "es-ES": "El centro histórico está en una isla unida por puentes. En la calle Bom Jesus funcionó Kahal Zur Israel, considerada la primera sinagoga de América, y cerca hay museos sobre el frevo y el sertão."
+   },
+   "tips": {
+    "pt-BR": [
+     "No domingo há feirinha na rua do Bom Jesus",
+     "Do Marco Zero sai barco para o Parque das Esculturas"
+    ],
+    "en-US": [
+     "There's a Sunday street market on Rua do Bom Jesus",
+     "Boats cross from Marco Zero to the sculpture park"
+    ],
+    "es-ES": [
+     "El domingo hay feria en la calle Bom Jesus",
+     "Del Marco Zero sale un barco al Parque de las Esculturas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "instituto-ricardo-brennand"
+   ],
+   "popularity": 94,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "olinda",
+   "name": {
+    "pt-BR": "Olinda",
+    "en-US": "Olinda",
+    "es-ES": "Olinda"
+   },
+   "kind": {
+    "pt-BR": "Cidade vizinha",
+    "en-US": "Nearby town",
+    "es-ES": "Ciudad vecina"
+   },
+   "neighborhood": "Olinda",
+   "categories": [
+    "history",
+    "street_art",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Ladeiras, igrejas e ateliês com o mar e o Recife ao fundo.",
+    "en-US": "Steep lanes, churches and studios, with the sea and Recife beyond.",
+    "es-ES": "Cuestas, iglesias y talleres con el mar y Recife al fondo."
+   },
+   "about": {
+    "pt-BR": "O centro histórico é Patrimônio Mundial da Unesco e se conhece a pé, subindo e descendo. Do Alto da Sé você vê os telhados, o mar e os prédios do Recife.",
+    "en-US": "The historic center is a UNESCO World Heritage Site, best explored on foot, up and down. From Alto da Sé you see rooftops, the sea and Recife's towers.",
+    "es-ES": "El centro histórico es Patrimonio Mundial de la Unesco y se conoce a pie, subiendo y bajando. Desde el Alto da Sé se ven los tejados, el mar y los edificios de Recife."
+   },
+   "tips": {
+    "pt-BR": [
+     "Use tênis: as ladeiras são de pedra",
+     "Prove a tapioca no Alto da Sé"
+    ],
+    "en-US": [
+     "Wear sneakers: the lanes are steep stone",
+     "Try the tapioca at Alto da Sé"
+    ],
+    "es-ES": [
+     "Usa zapatillas: las cuestas son de piedra",
+     "Prueba la tapioca en el Alto da Sé"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [
+    "recife-antigo"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "instituto-ricardo-brennand",
+   "name": {
+    "pt-BR": "Instituto Ricardo Brennand",
+    "en-US": "Ricardo Brennand Institute",
+    "es-ES": "Instituto Ricardo Brennand"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Várzea",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Um castelo com armaduras, pinturas holandesas e jardins de esculturas.",
+    "en-US": "A castle with armor, Dutch paintings and sculpture gardens.",
+    "es-ES": "Un castillo con armaduras, pinturas holandesas y jardines de esculturas."
+   },
+   "about": {
+    "pt-BR": "O colecionador reuniu armas brancas, armaduras e obras sobre o Brasil holandês, com destaque para Frans Post. Tudo fica num conjunto de prédios em estilo medieval no meio da mata.",
+    "en-US": "The collector gathered blades, armor and works on Dutch Brazil, notably by Frans Post. It's all in medieval-style buildings surrounded by forest.",
+    "es-ES": "El coleccionista reunió armas blancas, armaduras y obras sobre el Brasil holandés, sobre todo de Frans Post. Todo está en edificios de estilo medieval en medio del bosque."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de carro: fica longe da orla",
+     "Confira os dias de abertura antes de sair"
+    ],
+    "en-US": [
+     "Go by car: it's far from the beach",
+     "Check opening days before heading out"
+    ],
+    "es-ES": [
+     "Ve en coche: está lejos de la playa",
+     "Mira los días de apertura antes de salir"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "recife-antigo"
+   ],
+   "popularity": 90,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "porto-de-galinhas",
+   "name": {
+    "pt-BR": "Porto de Galinhas",
+    "en-US": "Porto de Galinhas",
+    "es-ES": "Porto de Galinhas"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Ipojuca",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Piscinas naturais cheias de peixes, de jangada, a uma hora e pouco.",
+    "en-US": "Natural pools full of fish, by raft, a little over an hour away.",
+    "es-ES": "Piscinas naturales llenas de peces, en jangada, a poco más de una hora."
+   },
+   "about": {
+    "pt-BR": "Na maré baixa, os arrecifes formam piscinas mornas perto da praia, e as jangadas levam até elas. Dá para estender até Muro Alto ou Maracaípe.",
+    "en-US": "At low tide the reefs form warm pools close to the beach, and sailing rafts take you out. You can carry on to Muro Alto or Maracaípe.",
+    "es-ES": "Con marea baja los arrecifes forman piscinas tibias cerca de la playa, y las jangadas te llevan. Puedes seguir hasta Muro Alto o Maracaípe."
+   },
+   "tips": {
+    "pt-BR": [
+     "Veja a tábua de marés antes de marcar o dia",
+     "Não pise nos corais nem alimente os peixes"
+    ],
+    "en-US": [
+     "Check the tide table before picking a day",
+     "Don't step on coral or feed the fish"
+    ],
+    "es-ES": [
+     "Consulta la tabla de mareas antes de elegir el día",
+     "No pises los corales ni alimentes a los peces"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 540,
+   "duration_max_minutes": 660,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-boa-viagem"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  },
+  {
+   "slug": "praia-de-boa-viagem",
+   "name": {
+    "pt-BR": "Praia de Boa Viagem",
+    "en-US": "Boa Viagem Beach",
+    "es-ES": "Playa de Boa Viagem"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Boa Viagem",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "A praia urbana do Recife, com arrecifes que seguram o mar.",
+    "en-US": "Recife's city beach, with reefs that hold back the sea.",
+    "es-ES": "La playa urbana de Recife, con arrecifes que frenan el mar."
+   },
+   "about": {
+    "pt-BR": "São quilômetros de orla com coqueiros, ciclovia e barracas. Na maré baixa formam-se piscinas junto aos arrecifes, e é ali que se entra na água.",
+    "en-US": "Miles of seafront with palms, a bike path and stalls. At low tide, pools form by the reefs, and that's where people get in the water.",
+    "es-ES": "Kilómetros de paseo con cocoteros, ciclovía y puestos. Con marea baja se forman piscinas junto a los arrecifes, y ahí es donde se baña la gente."
+   },
+   "tips": {
+    "pt-BR": [
+     "Respeite as placas de tubarão: não passe dos arrecifes",
+     "Entre na água só na maré baixa"
+    ],
+    "en-US": [
+     "Heed the shark signs: never go past the reefs",
+     "Only get in at low tide"
+    ],
+    "es-ES": [
+     "Respeta los avisos de tiburones: no pases los arrecifes",
+     "Báñate solo con marea baja"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "porto-de-galinhas"
+   ],
+   "popularity": 78,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "high",
+    "period_fit": "medium",
+    "texts": "high"
+   }
+  }
+ ]
+}
