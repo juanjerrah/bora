@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: Bora API
-  version: 0.3.0
+  version: 0.4.0
   description: |
     API REST do Bora. Este arquivo é a fonte do cliente TypeScript
     (packages/api-client). Cada módulo acrescenta as suas rotas sob /v1/<módulo>.
@@ -16,6 +16,10 @@ tags:
     description: Cidades e passeios publicados (leitura aberta, sem login)
   - name: catalog-admin
     description: Carga e revisão do catálogo (só administradores)
+  - name: discover
+    description: Baralho do swipe. Aceita conta anônima
+  - name: itinerary
+    description: Roteiro, um por destino. Conta anônima recebe 403 account_required
 paths:
   /healthz:
     get:
@@ -514,6 +518,203 @@ paths:
         "401": { $ref: "#/components/responses/Unauthorized" }
         "403": { $ref: "#/components/responses/AdminRequired" }
         "404": { $ref: "#/components/responses/NotFound" }
+  /v1/discover/decks/{destination_id}:
+    get:
+      tags: [discover]
+      operationId: getDeck
+      summary: O baralho da pessoa num destino (P-08)
+      description: |
+        Ordem por interesses em comum e, no empate, por popularidade. Pulados não voltam e
+        adicionados somem. Vêm até 20 passeios; peça de novo quando estiverem no fim.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/DestinationId" }
+        - { $ref: "#/components/parameters/Lang" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Deck" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/discover/decks/{destination_id}/restart:
+    post:
+      tags: [discover]
+      operationId: restartDeck
+      summary: Trazer os pulados de volta ao baralho
+      description: O roteiro fica como está.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/DestinationId" }
+      responses:
+        "204": { description: Feito }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/discover/swipes/{place_id}:
+    get:
+      tags: [discover]
+      operationId: getSwipe
+      summary: A decisão da pessoa sobre um passeio
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/PlaceId" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/SwipeState" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "404": { $ref: "#/components/responses/NotFound" }
+    put:
+      tags: [discover]
+      operationId: decideSwipe
+      summary: Adicionar ao roteiro ou pular
+      description: Adicionar põe o passeio em "Ainda sem dia"; pular o tira do roteiro, se estiver lá. Repetir é seguro.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/PlaceId" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/SwipeRequest" }
+      responses:
+        "204": { description: Gravado }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "404": { $ref: "#/components/responses/NotFound" }
+    delete:
+      tags: [discover]
+      operationId: undoSwipe
+      summary: Desfazer a decisão
+      description: O passeio volta ao baralho e, se tinha sido adicionado, sai do roteiro. Repetir é seguro.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/PlaceId" }
+      responses:
+        "204": { description: Desfeito }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/itinerary/itineraries:
+    get:
+      tags: [itinerary]
+      operationId: listItineraries
+      summary: Roteiros com ao menos um passeio, do mexido mais recentemente ao mais antigo
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Lang" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ItineraryList" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+  /v1/itinerary/itineraries/{destination_id}:
+    get:
+      tags: [itinerary]
+      operationId: getItinerary
+      summary: O roteiro da pessoa num destino
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/DestinationId" }
+        - { $ref: "#/components/parameters/Lang" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Itinerary" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/itinerary/itineraries/{destination_id}/days:
+    post:
+      tags: [itinerary]
+      operationId: addItineraryDay
+      summary: Acrescentar um dia no fim (até 14)
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/DestinationId" }
+        - { $ref: "#/components/parameters/Lang" }
+      responses:
+        "200":
+          description: O roteiro como ficou
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Itinerary" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/itinerary/itineraries/{destination_id}/days/{day}:
+    delete:
+      tags: [itinerary]
+      operationId: removeItineraryDay
+      summary: Tirar um dia
+      description: Os passeios do dia voltam para "Ainda sem dia" e os dias seguintes recuam um.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/DestinationId" }
+        - { name: day, in: path, required: true, schema: { type: integer, minimum: 1, maximum: 14 } }
+        - { $ref: "#/components/parameters/Lang" }
+      responses:
+        "200":
+          description: O roteiro como ficou
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Itinerary" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/itinerary/itineraries/{destination_id}/items/{place_id}:
+    put:
+      tags: [itinerary]
+      operationId: moveItineraryItem
+      summary: Pôr um passeio num dia, período ou posição
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/DestinationId" }
+        - { $ref: "#/components/parameters/PlaceId" }
+        - { $ref: "#/components/parameters/Lang" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ItineraryMove" }
+      responses:
+        "200":
+          description: O roteiro como ficou
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Itinerary" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+    delete:
+      tags: [itinerary]
+      operationId: removeItineraryItem
+      summary: Tirar um passeio do roteiro
+      description: No baralho, ele passa a contar como pulado.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/DestinationId" }
+        - { $ref: "#/components/parameters/PlaceId" }
+        - { $ref: "#/components/parameters/Lang" }
+      responses:
+        "200":
+          description: O roteiro como ficou
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Itinerary" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
 components:
   parameters:
     Lang:
@@ -523,6 +724,16 @@ components:
       schema: { $ref: "#/components/schemas/Locale" }
     Id:
       name: id
+      in: path
+      required: true
+      schema: { type: string, format: uuid }
+    DestinationId:
+      name: destination_id
+      in: path
+      required: true
+      schema: { type: string, format: uuid }
+    PlaceId:
+      name: place_id
       in: path
       required: true
       schema: { type: string, format: uuid }
@@ -788,6 +999,68 @@ components:
       required: [places]
       properties:
         places: { type: array, items: { $ref: "#/components/schemas/NearbyPlace" } }
+    Deck:
+      type: object
+      required: [total, seen, added, skipped, places]
+      properties:
+        total: { type: integer, description: Passeios publicados no destino }
+        seen: { type: integer, description: Quantos deles já foram decididos }
+        added: { type: integer, description: Passeios no roteiro do destino }
+        skipped: { type: integer, description: Pulados que "Recomeçar" traz de volta }
+        places: { type: array, maxItems: 20, items: { $ref: "#/components/schemas/Place" } }
+    SwipeDecision: { type: string, enum: [add, skip] }
+    SwipeRequest:
+      type: object
+      required: [decision]
+      properties:
+        decision: { $ref: "#/components/schemas/SwipeDecision" }
+    SwipeState:
+      type: object
+      required: [decision]
+      properties:
+        decision:
+          oneOf: [{ $ref: "#/components/schemas/SwipeDecision" }, { type: "null" }]
+          description: add se está no roteiro, skip se foi pulado, null se ainda não foi visto
+    DayPeriod: { type: string, enum: [morning, afternoon, sunset, night] }
+    ItinerarySummary:
+      type: object
+      required: [id, destination, days, places_count, unscheduled_count]
+      properties:
+        id: { type: string, format: uuid }
+        destination: { $ref: "#/components/schemas/Destination" }
+        days: { type: integer }
+        places_count: { type: integer }
+        unscheduled_count: { type: integer, description: Passeios ainda sem dia }
+    ItineraryList:
+      type: object
+      required: [itineraries]
+      properties:
+        itineraries: { type: array, items: { $ref: "#/components/schemas/ItinerarySummary" } }
+    ItineraryItem:
+      type: object
+      required: [day, period, place]
+      properties:
+        day: { type: [integer, "null"], description: Começa em 1; null é "Ainda sem dia" }
+        period: { oneOf: [{ $ref: "#/components/schemas/DayPeriod" }, { type: "null" }], description: null só quando não há dia }
+        place: { $ref: "#/components/schemas/Place" }
+    Itinerary:
+      type: object
+      required: [id, destination, days, items]
+      properties:
+        id: { type: string, format: uuid }
+        destination: { $ref: "#/components/schemas/Destination" }
+        days: { type: integer, minimum: 1, maximum: 14 }
+        items:
+          type: array
+          description: Os itens de um mesmo dia vêm na ordem; os dias podem vir intercalados
+          items: { $ref: "#/components/schemas/ItineraryItem" }
+    ItineraryMove:
+      type: object
+      required: [day]
+      properties:
+        day: { type: [integer, "null"], minimum: 1, maximum: 14, description: O dia seguinte ao último é criado; null volta para "Ainda sem dia" }
+        period: { $ref: "#/components/schemas/DayPeriod" }
+        index: { type: integer, minimum: 0, description: "Posição dentro do dia, contando de 0. O período se ajusta aos vizinhos" }
     LocalizedText: { type: object, required: [pt-BR, en-US, es-ES], properties: { pt-BR: { type: string }, en-US: { type: string }, es-ES: { type: string } } }
     LocalizedList: { type: object, required: [pt-BR, en-US, es-ES], properties: { pt-BR: { type: array, items: { type: string } }, en-US: { type: array, items: { type: string } }, es-ES: { type: array, items: { type: string } } } }
     IngestJob:

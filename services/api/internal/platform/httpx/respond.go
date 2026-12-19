@@ -6,6 +6,7 @@ import (
 	"io"
 	"net"
 	"net/http"
+	"regexp"
 )
 
 // maxBody limita o corpo JSON das requisições.
@@ -68,4 +69,21 @@ func ClientIP(r *http.Request) string {
 		return r.RemoteAddr
 	}
 	return host
+}
+
+// NotFound responde 404 com o código padrão.
+func NotFound(w http.ResponseWriter) {
+	ErrorCode(w, http.StatusNotFound, "not_found", "Não encontrado")
+}
+
+var uuidRe = regexp.MustCompile(`^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$`)
+
+// PathUUID lê um id do caminho. Se não for um UUID, já responde 404 e devolve false.
+func PathUUID(w http.ResponseWriter, r *http.Request, name string) (string, bool) {
+	id := r.PathValue(name)
+	if !uuidRe.MatchString(id) {
+		NotFound(w)
+		return "", false
+	}
+	return id, true
 }

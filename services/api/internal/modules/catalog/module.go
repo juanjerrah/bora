@@ -8,9 +8,11 @@ package catalog
 import (
 	"context"
 	"encoding/json"
+	"errors"
 	"net/http"
 
 	"bora/services/api/internal/modules/catalog/internal/app"
+	"bora/services/api/internal/modules/catalog/internal/domain"
 	"bora/services/api/internal/modules/catalog/internal/generate"
 	"bora/services/api/internal/modules/catalog/internal/httpapi"
 	"bora/services/api/internal/modules/catalog/internal/infra"
@@ -71,4 +73,63 @@ func (m *Module) subscriptions(gen generate.Generator, facts app.Facts) []messag
 		{Queue: "catalog.ingest", Events: []string{infra.EventTaskQueued}, Workers: 4, Prefetch: 1, Handle: handle},
 		{Queue: "catalog.photos", Events: []string{infra.EventPhotosQueued}, Workers: 2, Prefetch: 1, Handle: handle},
 	}
+}
+
+// Place é o que outros módulos podem saber de um passeio. Eles declaram a própria porta e
+// cmd/*/wiring a liga a este módulo.
+type Place struct {
+	ID, DestinationID string
+	Categories        []string
+	Popularity        int
+	BestTime          string
+	// View é o passeio como a API pública o mostra (esquema Place do OpenAPI).
+	View any
+}
+
+func toPlaces(list []domain.Place, lang string) []Place {
+	out := make([]Place, len(list))
+	for i, p := range list {
+		out[i] = Place{
+			ID: p.ID, DestinationID: p.DestinationID, Categories: p.Categories, Popularity: p.Popularity,
+			BestTime: p.BestTime, View: httpapi.PlaceView(p, lang),
+		}
+	}
+	return out
+}
+
+// LivePlaces lista os passeios publicados de uma cidade, do mais para o menos popular.
+func (m *Module) LivePlaces(ctx context.Context, destinationID, lang string) ([]Place, error) {
+	// P-22: uma cidade tem até 60 passeios; a folga cobre o que entrar pelo painel.
+	list, _, err := m.store.Places(ctx, destinationID, 500, 0)
+	return toPlaces(list, lang), err
+}
+
+// LivePlace busca um passeio publicado; o segundo valor é false se ele não existe ou saiu do ar.
+func (m *Module) LivePlace(ctx context.Context, id string) (Place, bool, error) {
+	p, err := m.store.Place(ctx, id)
+	if errors.Is(err, app.ErrNotFound) {
+		return Place{}, false, nil
+	}
+	if err != nil {
+		return Place{}, false, err
+	}
+	return toPlaces([]domain.Place{p}, "")[0], true, nil
+}
+
+// PlacesByID busca passeios em lote, publicados ou não: quem já guardou um passeio continua
+// vendo o nome dele depois que sai do ar.
+func (m *Module) PlacesByID(ctx context.Context, ids []string, lang string) ([]Place, error) {
+	list, err := m.store.PlacesByID(ctx, ids)
+	return toPlaces(list, lang), err
+}
+
+// DestinationViews busca cidades em lote, por id, como a API pública as mostra (esquema
+// Destination do OpenAPI). Vale também para cidade que saiu do ar.
+func (m *Module) DestinationViews(ctx context.Context, ids []string, lang string) (map[string]any, error) {
+	list, err := m.store.DestinationsByID(ctx, ids)
+	out := make(map[string]any, len(list))
+	for _, d := range list {
+		out[d.ID] = httpapi.DestinationView(d, lang)
+	}
+	return out, err
 }

@@ -23,11 +23,13 @@ import (
 // também quem confere os tokens de acesso.
 func Modules(deps module.Deps, cfg config.Config) ([]module.Module, authn.Verifier) {
 	id := identity.New(deps, cfg.Auth)
+	cat := catalog.New(deps, cfg.Catalog)
+	itin := itinerary.New(deps, itineraryCatalog{cat})
 	return []module.Module{
 		id,
-		catalog.New(deps, cfg.Catalog),
-		discover.New(deps),
-		itinerary.New(deps),
+		cat,
+		discover.New(deps, discover.Ports{Catalog: deckCatalog{cat}, Interests: id, Itinerary: itin}),
+		itin,
 		refine.New(deps),
 		reviews.New(deps),
 		rewards.New(deps),

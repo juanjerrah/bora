@@ -30,6 +30,9 @@ func Subscriptions(deps module.Deps, cfg config.Config) []messaging.Subscription
 	for _, m := range []module.Subscriber{
 		notifications.New(deps, cfg.SMTP),
 		catalog.New(deps, cfg.Catalog),
+		// As portas só servem às rotas, que o worker não tem.
+		discover.New(deps, discover.Ports{}),
+		itinerary.New(deps, nil),
 	} {
 		subs = append(subs, m.Subscriptions()...)
 	}

@@ -1,0 +1,373 @@
+package wiring
+
+import (
+	"bytes"
+	"context"
+	"crypto/rand"
+	"encoding/hex"
+	"encoding/json"
+	"fmt"
+	"log/slog"
+	"net/http"
+	"net/http/httptest"
+	"os"
+	"path/filepath"
+	"slices"
+	"strings"
+	"sync"
+	"testing"
+
+	"github.com/jackc/pgx/v5/pgxpool"
+
+	"bora/services/api/internal/platform/authn"
+	"bora/services/api/internal/platform/config"
+	"bora/services/api/internal/platform/events"
+	"bora/services/api/internal/platform/module"
+)
+
+// Baralho e roteiro juntos, com os módulos ligados como na API. Roda com `make test-integration`,
+// num banco temporário apagado no fim.
+
+type env struct {
+	t    *testing.T
+	db   *pgxpool.Pool
+	h    http.Handler
+	mods []module.Module
+}
+
+// tokens aceita o id da conta como token; o prefixo "anon:" marca a conta anônima.
+type tokens struct{}
+
+func (tokens) VerifyAccess(token string) (authn.Principal, error) {
+	id, anon := strings.CutPrefix(token, "anon:")
+	return authn.Principal{UserID: id, Anonymous: anon}, nil
+}
+
+func setup(t *testing.T) *env {
+	t.Helper()
+	dbURL := os.Getenv("BORA_TEST_DATABASE_URL")
+	if dbURL == "" {
+		t.Skip("defina BORA_TEST_DATABASE_URL (make test-integration)")
+	}
+	ctx := context.Background()
+	admin, err := pgxpool.New(ctx, dbURL)
+	if err != nil {
+		t.Fatal(err)
+	}
+	b := make([]byte, 6)
+	_, _ = rand.Read(b)
+	name := "bora_test_" + hex.EncodeToString(b)
+	if _, err := admin.Exec(ctx, "CREATE DATABASE "+name); err != nil {
+		t.Fatal(err)
+	}
+	cfg, err := pgxpool.ParseConfig(dbURL)
+	if err != nil {
+		t.Fatal(err)
+	}
+	cfg.ConnConfig.Database = name
+	db, err := pgxpool.NewWithConfig(ctx, cfg)
+	if err != nil {
+		t.Fatal(err)
+	}
+	t.Cleanup(func() {
+		db.Close()
+		if _, err := admin.Exec(ctx, "DROP DATABASE "+name+" WITH (FORCE)"); err != nil {
+			t.Errorf("apagar %s: %v", name, err)
+		}
+		admin.Close()
+	})
+	const root = "../../../internal/"
+	files := []string{root + "platform/migrations/00001_extensions.sql"}
+	for _, m := range []string{"identity", "catalog", "discover", "itinerary"} {
+		found, _ := filepath.Glob(root + "modules/" + m + "/migrations/*.sql")
+		slices.Sort(found)
+		files = append(files, found...)
+	}
+	for _, f := range files {
+		raw, err := os.ReadFile(f)
+		if err != nil {
+			t.Fatal(err)
+		}
+		up, _, _ := strings.Cut(string(raw), "-- +goose Down")
+		if _, err := db.Exec(ctx, up); err != nil {
+			t.Fatalf("%s: %v", f, err)
+		}
+	}
+	mods, _ := Modules(module.Deps{Log: slog.New(slog.DiscardHandler), DB: db}, config.Config{})
+	mux := http.NewServeMux()
+	Routes(mux, mods)
+	return &env{t: t, db: db, mods: mods, h: authn.Middleware(tokens{})(mux)}
+}
+
+func (e *env) scan(sql string, args ...any) string {
+	e.t.Helper()
+	var s string
+	if err := e.db.QueryRow(context.Background(), sql, args...).Scan(&s); err != nil {
+		e.t.Fatalf("%s: %v", sql, err)
+	}
+	return s
+}
+
+func (e *env) user(interests ...string) string {
+	return e.scan(`INSERT INTO identity.users (anonymous, interests) VALUES (true, $1) RETURNING id::text`, append([]string{}, interests...))
+}
+
+func (e *env) place(city, slug string, popularity int, bestTime string, categories ...string) string {
+	return e.scan(`INSERT INTO catalog.places (destination_id, slug, status, name, categories, geo, duration_min, duration_max,
+			best_time, season_months, period_fit, popularity)
+		VALUES ($1, $2, 'approved', jsonb_build_object('pt-BR', $2::text, 'en-US', $2::text || ' en'), $3,
+			ST_MakePoint(-43.2, -22.9)::geography, 60, 120, $4, '{1}', '{}', $5) RETURNING id::text`,
+		city, slug, categories, bestTime, popularity)
+}
+
+func (e *env) do(method, path, token string, body any, status int, out any) {
+	e.t.Helper()
+	raw, _ := json.Marshal(body)
+	req := httptest.NewRequest(method, "/v1"+path, bytes.NewReader(raw))
+	if token != "" {
+		req.Header.Set("Authorization", "Bearer "+token)
+	}
+	rec := httptest.NewRecorder()
+	e.h.ServeHTTP(rec, req)
+	if rec.Code != status {
+		e.t.Fatalf("%s %s: %d, quero %d: %s", method, path, rec.Code, status, rec.Body)
+	}
+	if out != nil {
+		if err := json.Unmarshal(rec.Body.Bytes(), out); err != nil {
+			e.t.Fatalf("%s %s: %v", method, path, err)
+		}
+	}
+}
+
+// deck resume o baralho: "total/vistos/roteiro/pulados: nomes".
+func (e *env) deck(city, token string) string {
+	e.t.Helper()
+	var d struct {
+		Total, Seen, Added, Skipped int
+		Places                      []struct{ Name string }
+	}
+	e.do("GET", "/discover/decks/"+city+"?lang=pt-BR", token, nil, 200, &d)
+	names := []string{}
+	for _, p := range d.Places {
+		names = append(names, p.Name)
+	}
+	return fmt.Sprintf("%d/%d/%d/%d: %s", d.Total, d.Seen, d.Added, d.Skipped, strings.Join(names, " "))
+}
+
+type itineraryBody struct {
+	Days        int
+	Destination struct{ Name string }
+	Items       []struct {
+		Day    *int
+		Period *string
+		Place  struct{ Name string }
+	}
+}
+
+func (it itineraryBody) String() string {
+	out := fmt.Sprintf("%s %dd:", it.Destination.Name, it.Days)
+	for _, i := range it.Items {
+		out += " " + i.Place.Name
+		if i.Day != nil {
+			out += fmt.Sprintf("@%d/%s", *i.Day, *i.Period)
+		}
+	}
+	return out
+}
+
+func (e *env) itinerary(city, token string) string {
+	e.t.Helper()
+	var it itineraryBody
+	e.do("GET", "/itinerary/itineraries/"+city+"?lang=pt-BR", token, nil, 200, &it)
+	return it.String()
+}
+
+func (e *env) want(got, want string) {
+	e.t.Helper()
+	if got != want {
+		e.t.Errorf("\ntenho %s\nquero %s", got, want)
+	}
+}
+
+func TestBaralhoERoteiro(t *testing.T) {
+	e := setup(t)
+	city := e.scan(`UPDATE catalog.destinations SET status = 'approved' WHERE slug = 'rio-de-janeiro' RETURNING id::text`)
+	cristo := e.place(city, "cristo", 98, "early_morning", "viewpoints", "history")
+	ipanema := e.place(city, "ipanema", 92, "sunset", "beaches")
+	museu := e.place(city, "museu", 70, "any", "museums", "history")
+	const nobody = "00000000-0000-0000-0000-0000000000ff"
+	swipe := func(place, token, decision string) {
+		e.t.Helper()
+		e.do("PUT", "/discover/swipes/"+place, token, map[string]string{"decision": decision}, 204, nil)
+	}
+
+	t.Run("ordem, decisões e desfazer", func(t *testing.T) {
+		e.t = t
+		ana := e.user("museums", "history", "food")
+		e.want(e.deck(city, ana), "3/0/0/0: museu cristo ipanema")
+		e.want(e.deck(city, e.user()), "3/0/0/0: cristo ipanema museu")
+
+		swipe(museu, ana, "add")
+		swipe(museu, ana, "add") // repetir não duplica
+		swipe(cristo, ana, "skip")
+		e.want(e.deck(city, ana), "3/2/1/1: ipanema")
+		e.want(e.itinerary(city, ana), "Rio de Janeiro 1d: museu")
+		var d struct{ Decision *string }
+		for place, want := range map[string]string{museu: "add", cristo: "skip", ipanema: ""} {
+			e.do("GET", "/discover/swipes/"+place, ana, nil, 200, &d)
+			if (d.Decision == nil) != (want == "") || d.Decision != nil && *d.Decision != want {
+				t.Errorf("%s: %v, quero %q", place, d.Decision, want)
+			}
+		}
+
+		e.do("DELETE", "/discover/swipes/"+museu, ana, nil, 204, nil)
+		e.do("DELETE", "/discover/swipes/"+museu, ana, nil, 204, nil)
+		e.want(e.deck(city, ana), "3/1/0/1: museu ipanema")
+		e.want(e.itinerary(city, ana), "Rio de Janeiro 1d:")
+
+		swipe(museu, ana, "add")
+		e.do("POST", "/discover/decks/"+city+"/restart", ana, nil, 204, nil)
+		e.want(e.deck(city, ana), "3/1/1/0: cristo ipanema")
+		// Sem nada no roteiro, recomeçar também traz todos.
+		e.do("DELETE", "/discover/swipes/"+museu, ana, nil, 204, nil)
+		swipe(cristo, ana, "skip")
+		e.do("POST", "/discover/decks/"+city+"/restart", ana, nil, 204, nil)
+		e.want(e.deck(city, ana), "3/0/0/0: museu cristo ipanema")
+	})
+
+	t.Run("dias, períodos e lista", func(t *testing.T) {
+		e.t = t
+		ana := e.user()
+		base := "/itinerary/itineraries/" + city
+		e.do("GET", base, ana, nil, 404, nil)
+		for _, p := range []string{cristo, ipanema, museu} {
+			swipe(p, ana, "add")
+		}
+		var it itineraryBody
+		e.do("PUT", base+"/items/"+ipanema+"?lang=pt-BR", ana, map[string]any{"day": 1}, 200, &it)
+		e.want(it.String(), "Rio de Janeiro 1d: cristo museu ipanema@1/sunset")
+		e.do("PUT", base+"/items/"+cristo+"?lang=pt-BR", ana, map[string]any{"day": 1, "index": 1}, 200, &it)
+		e.want(it.String(), "Rio de Janeiro 1d: museu ipanema@1/sunset cristo@1/sunset")
+		e.do("PUT", base+"/items/"+museu+"?lang=pt-BR", ana, map[string]any{"day": 2, "period": "night"}, 200, &it)
+		e.want(e.itinerary(city, ana), "Rio de Janeiro 2d: ipanema@1/sunset cristo@1/sunset museu@2/night")
+		e.do("DELETE", base+"/days/1?lang=pt-BR", ana, nil, 200, &it)
+		e.want(it.String(), "Rio de Janeiro 1d: ipanema cristo museu@1/night")
+		e.do("POST", base+"/days?lang=pt-BR", ana, nil, 200, &it)
+		if it.Days != 2 {
+			t.Errorf("%d dias", it.Days)
+		}
+
+		var list struct {
+			Itineraries []struct {
+				Days             int
+				PlacesCount      int `json:"places_count"`
+				UnscheduledCount int `json:"unscheduled_count"`
+			}
+		}
+		e.do("GET", "/itinerary/itineraries", ana, nil, 200, &list)
+		if len(list.Itineraries) != 1 || list.Itineraries[0].PlacesCount != 3 || list.Itineraries[0].UnscheduledCount != 2 {
+			t.Errorf("%+v", list)
+		}
+		// Tirado do roteiro, o passeio conta como pulado; a lista vazia some.
+		for _, p := range []string{cristo, ipanema, museu} {
+			e.do("DELETE", base+"/items/"+p, ana, nil, 200, nil)
+		}
+		e.want(e.deck(city, ana), "3/3/0/3: ")
+		e.do("GET", "/itinerary/itineraries", ana, nil, 200, &list)
+		if len(list.Itineraries) != 0 {
+			t.Errorf("%+v", list)
+		}
+
+		for _, bad := range []map[string]any{{"day": 0}, {"day": 9}, {"day": 1, "period": "lunch"}} {
+			swipe(cristo, ana, "add")
+			e.do("PUT", base+"/items/"+cristo, ana, bad, 400, nil)
+		}
+		e.do("PUT", base+"/items/"+nobody, ana, map[string]any{"day": 1}, 404, nil)
+		e.do("DELETE", base+"/days/7", ana, nil, 404, nil)
+	})
+
+	t.Run("quem pode o quê", func(t *testing.T) {
+		e.t = t
+		anon := "anon:" + e.user()
+		swipe(cristo, anon, "add")
+		e.want(e.deck(city, anon), "3/1/1/0: ipanema museu")
+		e.do("GET", "/itinerary/itineraries", anon, nil, 403, nil)
+		e.do("GET", "/itinerary/itineraries/"+city, anon, nil, 403, nil)
+		e.do("GET", "/discover/decks/"+city, "", nil, 401, nil)
+		e.do("GET", "/discover/decks/"+nobody, anon, nil, 404, nil)
+		e.do("GET", "/discover/decks/rio", anon, nil, 404, nil)
+		e.do("PUT", "/discover/swipes/"+nobody, anon, map[string]string{"decision": "add"}, 404, nil)
+		e.do("PUT", "/discover/swipes/"+cristo, anon, map[string]string{"decision": "maybe"}, 400, nil)
+	})
+
+	t.Run("a conta anônima se une à conta", func(t *testing.T) {
+		e.t = t
+		ana, anon := e.user(), e.user()
+		other := e.scan(`UPDATE catalog.destinations SET status = 'approved' WHERE slug = 'paris' RETURNING id::text`)
+		louvre := e.place(other, "louvre", 99, "morning", "museums")
+		swipe(cristo, ana, "add")
+		e.do("PUT", "/itinerary/itineraries/"+city+"/items/"+cristo, ana, map[string]any{"day": 2 - 1}, 200, nil)
+		swipe(cristo, "anon:"+anon, "add")
+		swipe(museu, "anon:"+anon, "add")
+		swipe(ipanema, "anon:"+anon, "skip")
+		swipe(louvre, "anon:"+anon, "add")
+
+		payload, _ := json.Marshal(map[string]string{"from_user_id": anon, "to_user_id": ana})
+		for range 2 { // a entrega é "pelo menos uma vez"
+			handled := 0
+			for _, m := range e.mods {
+				sub, ok := m.(module.Subscriber)
+				if !ok {
+					continue
+				}
+				for _, s := range sub.Subscriptions() {
+					if slices.Contains(s.Events, "identity.anonymous_merged.v1") {
+						handled++
+						if err := s.Handle(context.Background(), events.Envelope{Payload: payload}); err != nil {
+							t.Fatal(err)
+						}
+					}
+				}
+			}
+			if handled != 2 {
+				t.Fatalf("%d filas consomem a união, quero 2", handled)
+			}
+		}
+		e.want(e.itinerary(city, ana), "Rio de Janeiro 1d: cristo@1/morning museu")
+		e.want(e.itinerary(other, ana), "Paris 1d: louvre")
+		e.want(e.deck(city, ana), "3/3/2/1: ")
+		e.want(e.deck(city, "anon:"+anon), "3/0/0/0: cristo ipanema museu")
+	})
+
+	t.Run("swipes ao mesmo tempo não se perdem", func(t *testing.T) {
+		e.t = t
+		ana := e.user()
+		var wg sync.WaitGroup
+		for _, p := range []string{cristo, ipanema, museu} {
+			wg.Add(1)
+			go func() {
+				defer wg.Done()
+				req := httptest.NewRequest("PUT", "/v1/discover/swipes/"+p, strings.NewReader(`{"decision":"add"}`))
+				req.Header.Set("Authorization", "Bearer "+ana)
+				rec := httptest.NewRecorder()
+				e.h.ServeHTTP(rec, req)
+				if rec.Code != 204 {
+					t.Errorf("%d: %s", rec.Code, rec.Body)
+				}
+			}()
+		}
+		wg.Wait()
+		e.want(e.deck(city, ana), "3/3/3/0: ")
+	})
+
+	t.Run("passeio fora do ar some do baralho e fica no roteiro", func(t *testing.T) {
+		e.t = t
+		ana := e.user()
+		swipe(ipanema, ana, "add")
+		if _, err := e.db.Exec(context.Background(), `UPDATE catalog.places SET status = 'rejected' WHERE id = $1`, ipanema); err != nil {
+			t.Fatal(err)
+		}
+		e.want(e.deck(city, ana), "2/0/1/0: cristo museu")
+		e.want(e.itinerary(city, ana), "Rio de Janeiro 1d: ipanema")
+	})
+}

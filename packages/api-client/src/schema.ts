@@ -459,6 +459,164 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/discover/decks/{destination_id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * O baralho da pessoa num destino (P-08)
+         * @description Ordem por interesses em comum e, no empate, por popularidade. Pulados não voltam e
+         *     adicionados somem. Vêm até 20 passeios; peça de novo quando estiverem no fim.
+         */
+        get: operations["getDeck"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/discover/decks/{destination_id}/restart": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Trazer os pulados de volta ao baralho
+         * @description O roteiro fica como está.
+         */
+        post: operations["restartDeck"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/discover/swipes/{place_id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** A decisão da pessoa sobre um passeio */
+        get: operations["getSwipe"];
+        /**
+         * Adicionar ao roteiro ou pular
+         * @description Adicionar põe o passeio em "Ainda sem dia"; pular o tira do roteiro, se estiver lá. Repetir é seguro.
+         */
+        put: operations["decideSwipe"];
+        post?: never;
+        /**
+         * Desfazer a decisão
+         * @description O passeio volta ao baralho e, se tinha sido adicionado, sai do roteiro. Repetir é seguro.
+         */
+        delete: operations["undoSwipe"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/itinerary/itineraries": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Roteiros com ao menos um passeio, do mexido mais recentemente ao mais antigo */
+        get: operations["listItineraries"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/itinerary/itineraries/{destination_id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** O roteiro da pessoa num destino */
+        get: operations["getItinerary"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/itinerary/itineraries/{destination_id}/days": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Acrescentar um dia no fim (até 14) */
+        post: operations["addItineraryDay"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/itinerary/itineraries/{destination_id}/days/{day}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        /**
+         * Tirar um dia
+         * @description Os passeios do dia voltam para "Ainda sem dia" e os dias seguintes recuam um.
+         */
+        delete: operations["removeItineraryDay"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/itinerary/itineraries/{destination_id}/items/{place_id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Pôr um passeio num dia, período ou posição */
+        put: operations["moveItineraryItem"];
+        post?: never;
+        /**
+         * Tirar um passeio do roteiro
+         * @description No baralho, ele passa a contar como pulado.
+         */
+        delete: operations["removeItineraryItem"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
@@ -633,6 +791,62 @@ export interface components {
         };
         NearbyPlaces: {
             places: components["schemas"]["NearbyPlace"][];
+        };
+        Deck: {
+            /** @description Passeios publicados no destino */
+            total: number;
+            /** @description Quantos deles já foram decididos */
+            seen: number;
+            /** @description Passeios no roteiro do destino */
+            added: number;
+            /** @description Pulados que "Recomeçar" traz de volta */
+            skipped: number;
+            places: components["schemas"]["Place"][];
+        };
+        /** @enum {string} */
+        SwipeDecision: "add" | "skip";
+        SwipeRequest: {
+            decision: components["schemas"]["SwipeDecision"];
+        };
+        SwipeState: {
+            /** @description add se está no roteiro, skip se foi pulado, null se ainda não foi visto */
+            decision: components["schemas"]["SwipeDecision"] | null;
+        };
+        /** @enum {string} */
+        DayPeriod: "morning" | "afternoon" | "sunset" | "night";
+        ItinerarySummary: {
+            /** Format: uuid */
+            id: string;
+            destination: components["schemas"]["Destination"];
+            days: number;
+            places_count: number;
+            /** @description Passeios ainda sem dia */
+            unscheduled_count: number;
+        };
+        ItineraryList: {
+            itineraries: components["schemas"]["ItinerarySummary"][];
+        };
+        ItineraryItem: {
+            /** @description Começa em 1; null é "Ainda sem dia" */
+            day: number | null;
+            /** @description null só quando não há dia */
+            period: components["schemas"]["DayPeriod"] | null;
+            place: components["schemas"]["Place"];
+        };
+        Itinerary: {
+            /** Format: uuid */
+            id: string;
+            destination: components["schemas"]["Destination"];
+            days: number;
+            /** @description Os itens de um mesmo dia vêm na ordem; os dias podem vir intercalados */
+            items: components["schemas"]["ItineraryItem"][];
+        };
+        ItineraryMove: {
+            /** @description O dia seguinte ao último é criado; null volta para "Ainda sem dia" */
+            day: number | null;
+            period?: components["schemas"]["DayPeriod"];
+            /** @description Posição dentro do dia, contando de 0. O período se ajusta aos vizinhos */
+            index?: number;
         };
         LocalizedText: {
             "pt-BR": string;
@@ -891,6 +1105,8 @@ export interface components {
         /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
         Lang: components["schemas"]["Locale"];
         Id: string;
+        DestinationId: string;
+        PlaceId: string;
         Limit: number;
         Offset: number;
     };
@@ -1635,6 +1851,303 @@ export interface operations {
             400: components["responses"]["BadRequest"];
             401: components["responses"]["Unauthorized"];
             403: components["responses"]["AdminRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    getDeck: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path: {
+                destination_id: components["parameters"]["DestinationId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Deck"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    restartDeck: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                destination_id: components["parameters"]["DestinationId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Feito */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            401: components["responses"]["Unauthorized"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    getSwipe: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                place_id: components["parameters"]["PlaceId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SwipeState"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    decideSwipe: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                place_id: components["parameters"]["PlaceId"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SwipeRequest"];
+            };
+        };
+        responses: {
+            /** @description Gravado */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    undoSwipe: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                place_id: components["parameters"]["PlaceId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Desfeito */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            401: components["responses"]["Unauthorized"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    listItineraries: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ItineraryList"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+        };
+    };
+    getItinerary: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path: {
+                destination_id: components["parameters"]["DestinationId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Itinerary"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    addItineraryDay: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path: {
+                destination_id: components["parameters"]["DestinationId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description O roteiro como ficou */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Itinerary"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    removeItineraryDay: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path: {
+                destination_id: components["parameters"]["DestinationId"];
+                day: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description O roteiro como ficou */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Itinerary"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    moveItineraryItem: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path: {
+                destination_id: components["parameters"]["DestinationId"];
+                place_id: components["parameters"]["PlaceId"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ItineraryMove"];
+            };
+        };
+        responses: {
+            /** @description O roteiro como ficou */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Itinerary"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    removeItineraryItem: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path: {
+                destination_id: components["parameters"]["DestinationId"];
+                place_id: components["parameters"]["PlaceId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description O roteiro como ficou */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Itinerary"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
             404: components["responses"]["NotFound"];
         };
     };

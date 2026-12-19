@@ -162,12 +162,20 @@ func mapList[A, B any](in []A, f func(A) B) []B {
 }
 
 // lang lê ?lang=; valor ausente ou desconhecido vira inglês, o padrão do produto (P-14).
-func lang(r *http.Request) string {
-	if l := r.URL.Query().Get("lang"); slices.Contains(domain.Langs, l) {
+func lang(r *http.Request) string { return supported(r.URL.Query().Get("lang")) }
+
+func supported(l string) string {
+	if slices.Contains(domain.Langs, l) {
 		return l
 	}
 	return domain.EN
 }
+
+// PlaceView monta o passeio para outro módulo devolver dentro da própria resposta.
+func PlaceView(p domain.Place, lang string) any { return toPlace(p, supported(lang)) }
+
+// DestinationView faz o mesmo com a cidade.
+func DestinationView(d domain.Destination, lang string) any { return toDestination(d, supported(lang)) }
 
 func (h *Handler) home(w http.ResponseWriter, r *http.Request) {
 	code, ok := countryCode(w, r)

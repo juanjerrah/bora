@@ -155,7 +155,7 @@ test: ## Testes Go (inclui as regras de arquitetura) e do app
 	$(PNPM) test
 
 test-integration: ## Testes com PostgreSQL e Redis de verdade (precisa de make up)
-	cd $(API_DIR) && BORA_TEST_DATABASE_URL="$(DATABASE_URL)" BORA_TEST_REDIS_URL="$(REDIS_URL)" go test -count=1 ./internal/modules/identity/ ./internal/modules/catalog/
+	cd $(API_DIR) && BORA_TEST_DATABASE_URL="$(DATABASE_URL)" BORA_TEST_REDIS_URL="$(REDIS_URL)" go test -count=1 ./internal/modules/identity/ ./internal/modules/catalog/ ./cmd/api/wiring/
 
 test-race: ## Testes Go com detector de corrida
 	cd $(API_DIR) && go test -race -count=1 ./...

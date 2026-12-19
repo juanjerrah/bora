@@ -120,6 +120,13 @@ func (s *Store) Destination(ctx context.Context, id string) (domain.Destination,
 		WHERE d.id = $1 AND `+visible, id))
 }
 
+// DestinationsByID busca destinos em lote, publicados ou não.
+func (s *Store) DestinationsByID(ctx context.Context, ids []string) ([]domain.Destination, error) {
+	return s.destinations(ctx, `SELECT `+destinationColumns+`, coalesce(l.places_count, 0)
+		FROM catalog.destinations d LEFT JOIN catalog.live_cities l ON l.id = d.id`+destinationJoins+`
+		WHERE d.id = ANY($1::uuid[])`, ids)
+}
+
 // visible espera o LEFT JOIN de live_cities como l.
 const visible = `(l.id IS NOT NULL
 	OR d.kind = 'region' AND EXISTS (SELECT 1 FROM catalog.live_cities x WHERE x.parent_id = d.id)
@@ -205,6 +212,14 @@ func (s *Store) Places(ctx context.Context, destinationID string, limit, offset 
 		FROM catalog.places p JOIN catalog.destinations d ON d.id = p.destination_id
 		WHERE p.destination_id = $1 AND `+livePlace+`
 		ORDER BY p.popularity DESC, p.slug LIMIT $2 OFFSET $3`, destinationID, limit, offset)
+}
+
+// PlacesByID busca passeios em lote, publicados ou não.
+func (s *Store) PlacesByID(ctx context.Context, ids []string) ([]domain.Place, error) {
+	list, _, err := s.page(ctx, `SELECT `+placeColumns+`, 0
+		FROM catalog.places p JOIN catalog.destinations d ON d.id = p.destination_id
+		WHERE p.id = ANY($1::uuid[])`, ids)
+	return list, err
 }
 
 // Place devolve um passeio publicado.

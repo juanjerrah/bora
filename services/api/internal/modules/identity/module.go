@@ -6,8 +6,10 @@
 package identity
 
 import (
+	"context"
 	"crypto/hmac"
 	"crypto/sha256"
+	"errors"
 	"net/http"
 
 	"bora/services/api/internal/modules/identity/internal/app"
@@ -26,6 +28,7 @@ const Name = "identity"
 type Module struct {
 	http   *httpapi.Handler
 	access infra.Access
+	users  *infra.Users
 }
 
 // New cria o módulo com as dependências entregues pela raiz de composição.
@@ -47,8 +50,9 @@ func New(deps module.Deps, cfg config.Auth) *Module {
 			deps.Log.Warn("ADMIN_EMAILS tem um e-mail inválido; ignorado")
 		}
 	}
+	users := &infra.Users{DB: deps.DB, Module: Name}
 	svc := &app.Service{
-		Users:        &infra.Users{DB: deps.DB, Module: Name},
+		Users:        users,
 		Ephemeral:    &infra.Ephemeral{Redis: deps.Cache},
 		Access:       access,
 		Providers:    providers,
@@ -56,7 +60,7 @@ func New(deps module.Deps, cfg config.Auth) *Module {
 		OTPPerIPHour: cfg.OTPPerIPHour,
 		Admins:       admins,
 	}
-	return &Module{http: &httpapi.Handler{Svc: svc, Log: deps.Log}, access: access}
+	return &Module{http: &httpapi.Handler{Svc: svc, Log: deps.Log}, access: access, users: users}
 }
 
 // Name devolve o nome do módulo.
@@ -73,4 +77,14 @@ func deriveKey(secret, purpose string) []byte {
 	m := hmac.New(sha256.New, []byte(secret))
 	m.Write([]byte("bora/identity/" + purpose))
 	return m.Sum(nil)
+}
+
+// Interests devolve os interesses da conta, na ordem de preferência. Conta sem interesses
+// (anônima) ou que não existe mais devolve uma lista vazia. É porta para outros módulos.
+func (m *Module) Interests(ctx context.Context, userID string) ([]string, error) {
+	u, err := m.users.ByID(ctx, userID)
+	if errors.Is(err, app.ErrUserNotFound) {
+		return nil, nil
+	}
+	return u.Interests, err
 }
