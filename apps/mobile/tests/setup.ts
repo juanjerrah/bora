@@ -32,3 +32,20 @@ jest.mock('expo-location', () => {
     reverseGeocodeAsync: jest.fn(async () => [{ isoCountryCode: device.country }]),
   };
 });
+
+jest.mock('react-native-worklets', () => jest.requireActual('react-native-worklets/src/mock'));
+jest.mock('react-native-reanimated', () => jest.requireActual('react-native-reanimated/mock'));
+
+/** Mapa sem a parte nativa: os pinos viram botões com o nome do passeio. */
+jest.mock('react-native-maps', () => {
+  const React = jest.requireActual<typeof import('react')>('react');
+  const { Pressable, View } = jest.requireActual<typeof import('react-native')>('react-native');
+  const MapView = ({ children, ref }: { children?: React.ReactNode; ref?: React.Ref<unknown> }) => {
+    React.useImperativeHandle(ref, () => ({ fitToCoordinates: jest.fn(), animateCamera: jest.fn(), animateToRegion: jest.fn() }));
+    return React.createElement(View, null, children);
+  };
+  const Marker = ({ children, onPress, accessibilityLabel }: { children?: React.ReactNode; onPress?: () => void; accessibilityLabel?: string }) =>
+    React.createElement(Pressable, { accessibilityRole: 'button', accessibilityLabel: `Pino ${accessibilityLabel}`, onPress }, children);
+  const Polyline = ({ coordinates }: { coordinates: unknown[] }) => React.createElement(View, { testID: `rota-${coordinates.length}` });
+  return { __esModule: true, default: MapView, Marker, Polyline };
+});

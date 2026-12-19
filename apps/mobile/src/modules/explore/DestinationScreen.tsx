@@ -1,23 +1,25 @@
 import type { Place } from '@bora/api-client';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { ActivityIndicator, FlatList, Pressable, StyleSheet, View } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { colors, radius, screenPadding, Skeleton, spacing, Text } from '@bora/ui';
+import { Button, colors, radius, screenPadding, Skeleton, spacing, Text } from '@bora/ui';
 
 import { BackButton } from '@/shared/BackButton';
+import { useDestination } from '@/shared/catalog';
 import { formatDuration } from '@/shared/format';
 import { useTranslation } from '@/shared/i18n';
 import { LoadError } from '@/shared/LoadError';
 import { PlacePhoto } from '@/shared/PlacePhoto';
 
 import { whereIs } from './links';
-import { useDestination, usePlaces } from './queries';
+import { usePlaces } from './queries';
 
-/** Cidade com os passeios publicados. Na Fase 4, o baralho do swipe entra por aqui. */
+/** Cidade com os passeios publicados e a entrada do baralho. */
 export function DestinationScreen() {
   const { t } = useTranslation();
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const { id } = useLocalSearchParams<{ id: string }>();
   const city = useDestination(id);
   const places = usePlaces(id);
@@ -72,6 +74,17 @@ export function DestinationScreen() {
         }
         ListFooterComponent={places.isFetchingNextPage ? <ActivityIndicator color={colors.primary} /> : undefined}
       />
+      {places.data?.length && !error ? (
+        <View style={[styles.footer, { paddingBottom: insets.bottom + spacing.md }]}>
+          <Button
+            label={t('deck.start')}
+            icon="heart"
+            size="lg"
+            fullWidth
+            onPress={() => router.push({ pathname: '/descobrir/[id]', params: { id } })}
+          />
+        </View>
+      ) : null}
     </SafeAreaView>
   );
 }
@@ -108,6 +121,7 @@ const styles = StyleSheet.create({
   content: { paddingHorizontal: screenPadding, paddingBottom: spacing.xxxl },
   header: { gap: spacing.xs, marginTop: spacing.md },
   things: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline', marginTop: spacing.lg, marginBottom: spacing.xs },
+  footer: { paddingHorizontal: screenPadding, paddingTop: spacing.md, borderTopWidth: 1, borderTopColor: colors.border },
   skeleton: { gap: spacing.md, marginTop: spacing.lg },
   row: {
     flexDirection: 'row',

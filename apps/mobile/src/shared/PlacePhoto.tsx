@@ -1,5 +1,5 @@
 import type { Photo } from '@bora/api-client';
-import { Image } from 'expo-image';
+import { Image, type ImageProps } from 'expo-image';
 import { type StyleProp, StyleSheet, View, type ViewStyle } from 'react-native';
 
 import { Horizon, tintFor, type TintName } from '@bora/ui';
@@ -9,13 +9,16 @@ import { appVersion } from './config';
 // A Wikimedia recusa (403) o User-Agent padrão do Android; este identifica o app.
 const headers = { 'User-Agent': `Bora/${appVersion}` };
 
+type Size = 'thumb' | 'full';
+const uriOf = (photo: Photo, size: Size) => (size === 'thumb' ? photo.thumb_url : photo.url);
+
 type Props = {
   photo?: Photo;
   /** Identificador do passeio ou cidade: define a cor da ilustração de fundo. */
   seed: string;
   /** Cor da ilustração, quando quem chama já escolheu. */
   tint?: TintName;
-  size?: 'thumb' | 'full';
+  size?: Size;
   label?: string;
   style?: StyleProp<ViewStyle>;
 };
@@ -25,19 +28,33 @@ export function PlacePhoto({ photo, seed, tint, size = 'thumb', label, style }: 
   return (
     <View style={[styles.box, style]}>
       <Horizon tint={tint ?? tintFor(seed)} style={StyleSheet.absoluteFill} />
-      {photo ? (
-        <Image
-          source={{ uri: size === 'thumb' ? photo.thumb_url : photo.url, headers }}
-          style={StyleSheet.absoluteFill}
-          contentFit="cover"
-          transition={200}
-          recyclingKey={photo.id}
-          accessible={!!label}
-          accessibilityLabel={label}
-        />
-      ) : null}
+      {photo ? <PhotoImage photo={photo} size={size} label={label} /> : null}
     </View>
   );
+}
+
+type PhotoImageProps = { photo: Photo; size: Size; label?: string } & Pick<ImageProps, 'priority' | 'onLoad' | 'onError'>;
+
+/** Só a foto, sem a ilustração, ocupando todo o espaço de quem a contém. */
+export function PhotoImage({ photo, size, label, ...rest }: PhotoImageProps) {
+  return (
+    <Image
+      source={{ uri: uriOf(photo, size), headers }}
+      style={StyleSheet.absoluteFill}
+      contentFit="cover"
+      transition={200}
+      recyclingKey={photo.id}
+      accessible={!!label}
+      accessibilityLabel={label}
+      {...rest}
+    />
+  );
+}
+
+/** Baixa as fotos para o cache do aparelho. Uma falha não importa: a foto é buscada de novo ao ser mostrada. */
+export function prefetchPhotos(photos: Photo[], size: Size) {
+  if (!photos.length) return;
+  Image.prefetch(photos.map((p) => uriOf(p, size)), { cachePolicy: 'disk', headers }).catch(() => undefined);
 }
 
 const styles = StyleSheet.create({ box: { overflow: 'hidden' } });

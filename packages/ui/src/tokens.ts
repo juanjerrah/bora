@@ -28,6 +28,11 @@ export const colors = {
   dangerSurface: '#FFF8EB',
 } as const;
 
+/** Cor de cada dia no mapa do roteiro, todas com contraste para texto branco. Depois da última, repete. */
+export const dayColors = ['#0F766E', '#4C5BB5', '#A8326B', '#B3401F', '#2B6CB0', '#6B3FA0', '#3F6212'] as const;
+/** Passeio "Ainda sem dia" no mapa. */
+export const unscheduledColor = '#9A5B07';
+
 /** Pares fundo/relevo usados nos cards de cidade e passeio (ilustração enquanto não há foto). */
 export const tints = {
   mint: { tint: '#DCEFEA', tone: '#8CC9BD' },

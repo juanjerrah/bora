@@ -1,9 +1,10 @@
+import type { PlaceDetail, SwipeDecision } from '@bora/api-client';
 import { useQuery } from '@tanstack/react-query';
-import { useLocalSearchParams } from 'expo-router';
+import { useLocalSearchParams, useRouter } from 'expo-router';
 import { ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { Chip, colors, Icon, type IconName, radius, screenPadding, Skeleton, spacing, Text } from '@bora/ui';
+import { Button, Chip, colors, Icon, type IconName, radius, screenPadding, Skeleton, spacing, Text } from '@bora/ui';
 
 import { BackButton } from '@/shared/BackButton';
 import { ApiError, call } from '@/shared/api/call';
@@ -13,6 +14,7 @@ import { useTranslation } from '@/shared/i18n';
 import { useLanguage } from '@/shared/i18n/useLanguage';
 import { LoadError } from '@/shared/LoadError';
 
+import { decide, useDecision } from './deck';
 import { Gallery, galleryHeight } from './Gallery';
 
 const sheetOverlap = 28;
@@ -25,15 +27,15 @@ function usePlace(id: string) {
   });
 }
 
-/** Detalhes do passeio (RF-24). Pular e Adicionar chegam com o baralho, na Fase 4. */
+/** Detalhes do passeio (RF-24), com Pular e Adicionar. */
 export function PlaceScreen() {
   const { t, i18n } = useTranslation();
   const insets = useSafeAreaInsets();
-  const { id } = useLocalSearchParams<{ id: string }>();
+  const { id, from } = useLocalSearchParams<{ id: string; from?: string }>();
   const { data: place, error, refetch } = usePlace(id);
   return (
     <View style={styles.screen}>
-      <ScrollView contentContainerStyle={{ paddingBottom: insets.bottom + spacing.xxxl }}>
+      <ScrollView contentContainerStyle={styles.content}>
         <Gallery photos={place?.photos ?? []} seed={id} bottomInset={sheetOverlap} />
         <View style={styles.sheet}>
           {place ? (
@@ -116,6 +118,45 @@ export function PlaceScreen() {
       <View style={[styles.back, { top: insets.top + spacing.sm }]}>
         <BackButton floating />
       </View>
+      {place ? <Actions place={place} fromDeck={from === 'deck'} /> : null}
+    </View>
+  );
+}
+
+/** Pular e Adicionar. Vindo do baralho, decidir volta para ele; senão, a tela mostra como ficou. */
+function Actions({ place, fromDeck }: { place: PlaceDetail; fromDeck: boolean }) {
+  const { t } = useTranslation();
+  const router = useRouter();
+  const insets = useSafeAreaInsets();
+  const { data, isPending } = useDecision(place.id);
+  const added = data?.decision === 'add';
+  const choose = (decision: SwipeDecision, leave: boolean) => {
+    decide(place, decision);
+    if (leave && router.canGoBack()) router.back();
+  };
+  return (
+    <View style={[styles.actions, { paddingBottom: insets.bottom + spacing.md }]}>
+      {added ? (
+        <>
+          <Button label={t('deck.remove')} variant="secondary" size="lg" onPress={() => choose('skip', false)} />
+          <View style={styles.flex}>
+            <Button
+              label={t('deck.added')}
+              icon="check"
+              size="lg"
+              fullWidth
+              onPress={() => router.push({ pathname: '/roteiro/[id]', params: { id: place.destination_id } })}
+            />
+          </View>
+        </>
+      ) : (
+        <>
+          <Button label={t('deck.skipShort')} icon="close" variant="secondary" size="lg" disabled={isPending} onPress={() => choose('skip', true)} />
+          <View style={styles.flex}>
+            <Button label={t('deck.add')} icon="heart" size="lg" fullWidth disabled={isPending} onPress={() => choose('add', fromDeck)} />
+          </View>
+        </>
+      )}
     </View>
   );
 }
@@ -137,6 +178,16 @@ function Fact({ icon, label, value }: { icon: IconName; label: string; value: st
 const styles = StyleSheet.create({
   flex: { flex: 1 },
   screen: { flex: 1, backgroundColor: colors.surface },
+  content: { paddingBottom: spacing.xxxl },
+  actions: {
+    flexDirection: 'row',
+    gap: 10,
+    paddingHorizontal: screenPadding,
+    paddingTop: 14,
+    borderTopWidth: 1,
+    borderTopColor: colors.border,
+    backgroundColor: colors.surface,
+  },
   back: { position: 'absolute', left: spacing.lg },
   sheet: {
     marginTop: -sheetOverlap,

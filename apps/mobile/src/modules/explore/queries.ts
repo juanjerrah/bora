@@ -59,14 +59,6 @@ export function useDestinations(filter: DestinationFilter) {
   });
 }
 
-export function useDestination(id: string) {
-  const lang = useLanguage();
-  return useQuery({
-    queryKey: ['destination', lang, id],
-    queryFn: () => call(api.GET('/v1/catalog/destinations/{id}', { params: { path: { id }, query: { lang } } })),
-  });
-}
-
 const pageSize = 20;
 
 export function usePlaces(id: string) {
