@@ -78,20 +78,35 @@ func (m *Module) subscriptions(gen generate.Generator, facts app.Facts) []messag
 // Place é o que outros módulos podem saber de um passeio. Eles declaram a própria porta e
 // cmd/*/wiring a liga a este módulo.
 type Place struct {
-	ID, DestinationID string
-	Categories        []string
-	Popularity        int
-	BestTime          string
+	ID, DestinationID, Slug string
+	Categories              []string
+	Popularity              int
+	BestTime                string
+	// Atributos que o Refinar usa (P-21).
+	FullDay      bool
+	SeasonMonths []int
+	// PeriodFit tem as chaves full_day, morning, afternoon e night.
+	PeriodFit map[string]Fit
+	// Alternatives são slugs do mesmo destino.
+	Alternatives []string
 	// View é o passeio como a API pública o mostra (esquema Place do OpenAPI).
 	View any
 }
 
+// Fit diz se um passeio cabe num período (fits, adjust ou no) e, se não cabe bem, por quê.
+type Fit struct{ Status, Reason string }
+
 func toPlaces(list []domain.Place, lang string) []Place {
 	out := make([]Place, len(list))
 	for i, p := range list {
+		fits := make(map[string]Fit, len(p.PeriodFit))
+		for period, f := range p.PeriodFit {
+			fits[period] = Fit{Status: f.Status, Reason: f.Reason.In(lang)}
+		}
 		out[i] = Place{
-			ID: p.ID, DestinationID: p.DestinationID, Categories: p.Categories, Popularity: p.Popularity,
-			BestTime: p.BestTime, View: httpapi.PlaceView(p, lang),
+			ID: p.ID, DestinationID: p.DestinationID, Slug: p.Slug, Categories: p.Categories, Popularity: p.Popularity,
+			BestTime: p.BestTime, FullDay: p.FullDay, SeasonMonths: p.SeasonMonths, PeriodFit: fits,
+			Alternatives: p.Alternatives, View: httpapi.PlaceView(p, lang),
 		}
 	}
 	return out

@@ -10,13 +10,13 @@ import { Button, colors, dayColors, EmptyState, hitTarget, Icon, type IconName, 
 import { BackButton } from '@/shared/BackButton';
 import { mapsAvailable } from '@/shared/config';
 import { useTranslation } from '@/shared/i18n';
+import { useItinerary } from '@/shared/itinerary';
 import { LoadError } from '@/shared/LoadError';
 import { PlacePhoto } from '@/shared/PlacePhoto';
 import { useLocation } from '@/shared/useLocation';
 
 import { mapStyle } from './mapStyle';
 import { itemsOf } from './plan';
-import { useItinerary } from './queries';
 
 const colorOf = (day: number | null) => (day === null ? unscheduledColor : dayColors[(day - 1) % dayColors.length]!);
 const at = ({ place }: ItineraryItem) => ({ latitude: place.lat, longitude: place.lng });

@@ -119,3 +119,44 @@ func TestAddRemove(t *testing.T) {
 		t.Error(got)
 	}
 }
+
+func TestRefine(t *testing.T) {
+	trip := func(days int, changes ...Change) Trip {
+		return Trip{Month: 7, Days: days, FreeTime: "morning", Changes: changes}
+	}
+	const same = "1:a/morning 1:b/afternoon 1:c/night 2:d/morning 0:e 0:f"
+	tests := []struct {
+		name string
+		trip Trip
+		want string
+	}{
+		{"só os dados da viagem", trip(2), same},
+		{"mais dias", trip(5), same},
+		{"menos dias: os passeios voltam para sem dia", trip(1), "1:a/morning 1:b/afternoon 1:c/night 0:d 0:e 0:f"},
+		{"remover", trip(2, Change{Remove: "b"}), "1:a/morning 1:c/night 2:d/morning 0:e 0:f"},
+		{"adicionar entra sem dia", trip(2, Change{Add: "x"}), same + " 0:x"},
+		{"a troca herda o dia e o período", trip(2, Change{Remove: "b", Add: "x"}), "1:a/morning 1:x/afternoon 1:c/night 2:d/morning 0:e 0:f"},
+		{"trocar por um que já está no roteiro", trip(2, Change{Remove: "b", Add: "e"}), "1:a/morning 1:c/night 2:d/morning 0:e 0:f"},
+		{"trocar o que já saiu só adiciona", trip(2, Change{Remove: "z", Add: "x"}), same + " 0:x"},
+		{"mudanças em sequência", trip(2, Change{Remove: "a", Add: "x"}, Change{Remove: "x"}), "1:b/afternoon 1:c/night 2:d/morning 0:e 0:f"},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			it := sample()
+			for range 2 { // o app pode repetir o envio
+				if err := it.Refine(tt.trip); err != nil {
+					t.Fatal(err)
+				}
+			}
+			if got := show(it); got != tt.want || it.Days != tt.trip.Days || it.Month != 7 || it.FreeTime != "morning" {
+				t.Errorf("\ntenho %s (%+v)\nquero %s", got, it, tt.want)
+			}
+		})
+	}
+	for _, bad := range []Trip{{0, 2, "morning", nil}, {13, 2, "morning", nil}, {1, 0, "morning", nil}, {1, 15, "morning", nil}, {1, 2, "sunset", nil}} {
+		it := sample()
+		if err := it.Refine(bad); !errors.Is(err, ErrInvalid) || show(it) != same || it.Month != 0 {
+			t.Errorf("%+v: %v", bad, err)
+		}
+	}
+}

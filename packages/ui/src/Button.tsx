@@ -46,7 +46,7 @@ export function Button({
       ) : (
         <View style={styles.row}>
           {icon ? <Icon name={icon} size={20} color={fg} /> : null}
-          <Text variant="bodyStrong" style={{ color: fg }}>
+          <Text variant="bodyStrong" align="center" style={[styles.label, { color: fg }]}>
             {label}
           </Text>
         </View>
@@ -66,4 +66,5 @@ const styles = StyleSheet.create({
   off: { backgroundColor: colors.divider },
   dim: { opacity: 0.85 },
   row: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  label: { flexShrink: 1 },
 });

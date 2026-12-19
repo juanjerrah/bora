@@ -78,10 +78,13 @@ func NotFound(w http.ResponseWriter) {
 
 var uuidRe = regexp.MustCompile(`^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$`)
 
+// IsUUID diz se s é um UUID em minúsculas, o formato dos ids da API.
+func IsUUID(s string) bool { return uuidRe.MatchString(s) }
+
 // PathUUID lê um id do caminho. Se não for um UUID, já responde 404 e devolve false.
 func PathUUID(w http.ResponseWriter, r *http.Request, name string) (string, bool) {
 	id := r.PathValue(name)
-	if !uuidRe.MatchString(id) {
+	if !IsUUID(id) {
 		NotFound(w)
 		return "", false
 	}

@@ -21,6 +21,9 @@ const (
 // Periods são os períodos em ordem.
 var Periods = []string{Morning, Afternoon, Sunset, Night}
 
+// FreeTimes são os valores de tempo livre por dia (RF-41).
+var FreeTimes = []string{"full_day", "morning", "afternoon", "night"}
+
 // Erros do roteiro.
 var (
 	ErrInvalid  = errors.New("dados inválidos")
@@ -39,7 +42,21 @@ type Item struct {
 type Itinerary struct {
 	ID, DestinationID string
 	Days              int
-	Items             []Item
+	// Month e FreeTime vêm do Refinar; 0 e vazio se a pessoa ainda não refinou.
+	Month    int
+	FreeTime string
+	Items    []Item
+}
+
+// Change é uma mudança do Refinar: só Remove tira, só Add adiciona, e os dois trocam um passeio
+// por outro.
+type Change struct{ Remove, Add string }
+
+// Trip é a viagem como a pessoa a descreveu no Refinar, com as mudanças que ela aceitou.
+type Trip struct {
+	Month, Days int
+	FreeTime    string
+	Changes     []Change
 }
 
 // Move diz para onde vai um passeio. Period e Index são opcionais.
@@ -67,6 +84,46 @@ func (it *Itinerary) Add(placeID string) {
 // Remove tira o passeio do roteiro. Se ele não está, não faz nada.
 func (it *Itinerary) Remove(placeID string) {
 	it.Items = slices.DeleteFunc(it.Items, func(i Item) bool { return i.PlaceID == placeID })
+}
+
+// swap põe um passeio no lugar de outro, no mesmo dia e período.
+func (it *Itinerary) swap(from, to string) {
+	if at := it.find(from); at >= 0 && !it.Has(to) {
+		it.Items[at].PlaceID = to
+		return
+	}
+	it.Remove(from)
+	it.Add(to)
+}
+
+// Refine grava a viagem (RF-47). Se ela ficou mais curta, os passeios dos dias que saíram voltam
+// para "Ainda sem dia". Repetir não muda nada.
+func (it *Itinerary) Refine(t Trip) error {
+	switch {
+	case t.Month < 1 || t.Month > 12:
+		return fmt.Errorf("%w: o mês vai de 1 a 12", ErrInvalid)
+	case t.Days < 1 || t.Days > MaxDays:
+		return fmt.Errorf("%w: a viagem vai de 1 a %d dias", ErrInvalid, MaxDays)
+	case !slices.Contains(FreeTimes, t.FreeTime):
+		return fmt.Errorf("%w: tempo livre desconhecido", ErrInvalid)
+	}
+	for _, c := range t.Changes {
+		switch {
+		case c.Remove != "" && c.Add != "":
+			it.swap(c.Remove, c.Add)
+		case c.Remove != "":
+			it.Remove(c.Remove)
+		case c.Add != "":
+			it.Add(c.Add)
+		}
+	}
+	for i := range it.Items {
+		if item := &it.Items[i]; item.Day > t.Days {
+			item.Day, item.Period = 0, ""
+		}
+	}
+	it.Month, it.Days, it.FreeTime = t.Month, t.Days, t.FreeTime
+	return nil
 }
 
 // Move põe o passeio num dia. O dia seguinte ao último é criado na hora. Sem período, vale o

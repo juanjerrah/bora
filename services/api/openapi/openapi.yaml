@@ -631,6 +631,33 @@ paths:
         "401": { $ref: "#/components/responses/Unauthorized" }
         "403": { $ref: "#/components/responses/AccountRequired" }
         "404": { $ref: "#/components/responses/NotFound" }
+  /v1/itinerary/itineraries/{destination_id}/trip:
+    put:
+      tags: [itinerary]
+      operationId: refineItinerary
+      summary: Gravar a viagem descrita no Refinar (RF-47)
+      description: |
+        Grava mês, dias e tempo livre e aplica as mudanças aceitas, na ordem. Se a viagem ficou mais
+        curta, os passeios dos dias que saíram voltam para "Ainda sem dia". Repetir não muda nada.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/DestinationId" }
+        - { $ref: "#/components/parameters/Lang" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/Trip" }
+      responses:
+        "200":
+          description: O roteiro como ficou
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Itinerary" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
   /v1/itinerary/itineraries/{destination_id}/days:
     post:
       tags: [itinerary]
@@ -712,6 +739,33 @@ paths:
           content:
             application/json:
               schema: { $ref: "#/components/schemas/Itinerary" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/refine/itineraries/{destination_id}:
+    get:
+      tags: [refine]
+      operationId: analyzeItinerary
+      summary: Analisar o roteiro para uma viagem, sem gravar nada (RF-42 a RF-46)
+      description: |
+        remove e add são mudanças que a pessoa ainda não aplicou: a análise é feita como se já
+        valessem. Sem passeios no roteiro, responde 404.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/DestinationId" }
+        - { name: month, in: query, required: true, schema: { type: integer, minimum: 1, maximum: 12 } }
+        - { name: days, in: query, required: true, schema: { type: integer, minimum: 1, maximum: 14 } }
+        - { name: free_time, in: query, required: true, schema: { $ref: "#/components/schemas/FreeTime" } }
+        - { name: remove, in: query, schema: { type: array, items: { type: string, format: uuid } } }
+        - { name: add, in: query, schema: { type: array, items: { type: string, format: uuid } } }
+        - { $ref: "#/components/parameters/Lang" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Analysis" }
+        "400": { $ref: "#/components/responses/BadRequest" }
         "401": { $ref: "#/components/responses/Unauthorized" }
         "403": { $ref: "#/components/responses/AccountRequired" }
         "404": { $ref: "#/components/responses/NotFound" }
@@ -1045,11 +1099,13 @@ components:
         place: { $ref: "#/components/schemas/Place" }
     Itinerary:
       type: object
-      required: [id, destination, days, items]
+      required: [id, destination, days, month, free_time, items]
       properties:
         id: { type: string, format: uuid }
         destination: { $ref: "#/components/schemas/Destination" }
         days: { type: integer, minimum: 1, maximum: 14 }
+        month: { type: [integer, "null"], minimum: 1, maximum: 12, description: Mês da viagem; null se ela ainda não foi refinada }
+        free_time: { oneOf: [{ $ref: "#/components/schemas/FreeTime" }, { type: "null" }], description: null só quando não há mês }
         items:
           type: array
           description: Os itens de um mesmo dia vêm na ordem; os dias podem vir intercalados
@@ -1061,6 +1117,48 @@ components:
         day: { type: [integer, "null"], minimum: 1, maximum: 14, description: O dia seguinte ao último é criado; null volta para "Ainda sem dia" }
         period: { $ref: "#/components/schemas/DayPeriod" }
         index: { type: integer, minimum: 0, description: "Posição dentro do dia, contando de 0. O período se ajusta aos vizinhos" }
+    FreeTime: { type: string, enum: [full_day, morning, afternoon, night], description: Tempo livre por dia de viagem }
+    Trip:
+      type: object
+      required: [month, days, free_time, changes]
+      properties:
+        month: { type: integer, minimum: 1, maximum: 12 }
+        days: { type: integer, minimum: 1, maximum: 14 }
+        free_time: { $ref: "#/components/schemas/FreeTime" }
+        changes: { type: array, items: { $ref: "#/components/schemas/TripChange" } }
+    TripChange:
+      type: object
+      description: Só remove tira o passeio; só add o põe em "Ainda sem dia"; os dois trocam um pelo outro, no mesmo dia
+      properties:
+        remove: { type: string, format: uuid }
+        add: { type: string, format: uuid }
+    AnalysisItem:
+      type: object
+      required: [place, status, reason, reason_text, season_months, suggested_month, alternative]
+      properties:
+        place: { $ref: "#/components/schemas/Place" }
+        status: { type: string, enum: [fits, adjust, "no"], description: Combina, Ajustar ou Não faz sentido }
+        reason: { type: string, enum: [out_of_season, needs_full_day, takes_full_day, poor_period, good_fit] }
+        reason_text: { type: string, description: Motivo escrito no catálogo; vazio se não há, e aí vale o texto do reason }
+        season_months: { type: array, items: { type: integer } }
+        suggested_month: { type: [integer, "null"], description: Mês para onde mudar a viagem; só quando está fora da temporada }
+        alternative: { oneOf: [{ $ref: "#/components/schemas/Place" }, { type: "null" }], description: Troca para o que não faz sentido }
+    Analysis:
+      type: object
+      required: [items, capacity, suggestions]
+      properties:
+        items: { type: array, items: { $ref: "#/components/schemas/AnalysisItem" } }
+        capacity:
+          type: object
+          required: [days_needed, free_days]
+          properties:
+            days_needed: { type: integer, description: Dias que os passeios que fazem sentido pedem }
+            free_days: { type: integer, description: Dias que sobram na viagem; negativo são os que faltam }
+        suggestions:
+          type: array
+          maxItems: 3
+          description: O que combina com a viagem e cabe nos dias livres
+          items: { $ref: "#/components/schemas/Place" }
     LocalizedText: { type: object, required: [pt-BR, en-US, es-ES], properties: { pt-BR: { type: string }, en-US: { type: string }, es-ES: { type: string } } }
     LocalizedList: { type: object, required: [pt-BR, en-US, es-ES], properties: { pt-BR: { type: array, items: { type: string } }, en-US: { type: array, items: { type: string } }, es-ES: { type: array, items: { type: string } } } }
     IngestJob:

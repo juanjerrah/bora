@@ -28,6 +28,9 @@ export const colors = {
 
   danger: '#8A3B0B',
   dangerSurface: '#FFF8EB',
+  /** Selo "Ajustar" e contorno dos alertas */
+  dangerSoft: '#FEF3C7',
+  dangerBorder: '#F3D9A4',
 } as const;
 
 /** Cor de cada dia no mapa do roteiro, todas com contraste para texto branco. Depois da última, repete. */

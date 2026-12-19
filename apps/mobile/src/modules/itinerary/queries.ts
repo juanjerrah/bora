@@ -1,9 +1,10 @@
 import type { Itinerary, ItineraryMove } from '@bora/api-client';
 import { useMutation, useQuery } from '@tanstack/react-query';
 
-import { ApiError, call } from '@/shared/api/call';
+import { call } from '@/shared/api/call';
 import { queryClient } from '@/shared/api/queryClient';
 import { useLanguage } from '@/shared/i18n/useLanguage';
+import { storeItinerary, useItineraryKey } from '@/shared/itinerary';
 import { authApi } from '@/shared/session';
 import { refreshUserData, useUserKey, writesSettled } from '@/shared/userData';
 
@@ -21,24 +22,6 @@ export function useItineraries() {
   });
 }
 
-/** Roteiro de um destino. Quem ainda não escolheu nada recebe null. */
-export function useItinerary(destinationId: string) {
-  const lang = useLanguage();
-  return useQuery({
-    queryKey: useUserKey('itinerary', destinationId, lang),
-    queryFn: async (): Promise<Itinerary | null> => {
-      await writesSettled();
-      const params = { path: { destination_id: destinationId }, query: { lang } };
-      try {
-        return await call(authApi.GET('/v1/itinerary/itineraries/{destination_id}', { params }));
-      } catch (e) {
-        if (e instanceof ApiError && e.status === 404) return null;
-        throw e;
-      }
-    },
-  });
-}
-
 export type ItineraryChange =
   | ({ type: 'move'; placeId: string } & ItineraryMove)
   | { type: 'remove'; placeId: string }
@@ -48,7 +31,7 @@ export type ItineraryChange =
 /** Muda o roteiro, uma mudança por vez. A resposta da API já é o roteiro como ficou. */
 export function useChangeItinerary(destinationId: string) {
   const lang = useLanguage();
-  const key = useUserKey('itinerary', destinationId, lang);
+  const key = useItineraryKey(destinationId);
   return useMutation({
     scope: { id: `itinerary-${destinationId}` },
     mutationFn: (c: ItineraryChange): Promise<Itinerary> => {
@@ -82,8 +65,7 @@ export function useChangeItinerary(destinationId: string) {
       queryClient.setQueryData<Itinerary | null>(key, (it) => it && { ...it, items: reorder(it.items, placeId, index) });
     },
     onSuccess: (it, c) => {
-      queryClient.setQueryData(key, it);
-      void queryClient.invalidateQueries({ queryKey: key.slice(0, 3).concat('list') });
+      storeItinerary(key, it);
       if (c.type === 'remove') void refreshUserData('deck', 'swipe');
     },
     onError: () => queryClient.invalidateQueries({ queryKey: key }),

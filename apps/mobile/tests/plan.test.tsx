@@ -49,7 +49,9 @@ function deckNow(): Deck {
   };
 }
 const item = (place: Place, day: number | null, period: DayPeriod | null): ItineraryItem => ({ place, day, period });
-const itinerary = (days: number, ...items: ItineraryItem[]): Itinerary => ({ id: 'i1', destination: rio, days, items });
+const itinerary = (days: number, ...items: ItineraryItem[]): Itinerary => ({
+  id: 'i1', destination: rio, days, month: null, free_time: null, items,
+});
 
 beforeEach(() => {
   fakeApi.reset();

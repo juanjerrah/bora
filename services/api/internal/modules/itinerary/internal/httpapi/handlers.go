@@ -24,6 +24,7 @@ func (h *Handler) Register(mux *http.ServeMux) {
 	const base = "/v1/itinerary/itineraries"
 	mux.HandleFunc("GET "+base, authn.RequireAccount(h.list))
 	mux.HandleFunc("GET "+base+"/{destination_id}", authn.RequireAccount(h.get))
+	mux.HandleFunc("PUT "+base+"/{destination_id}/trip", authn.RequireAccount(h.refine))
 	mux.HandleFunc("POST "+base+"/{destination_id}/days", authn.RequireAccount(h.addDay))
 	mux.HandleFunc("DELETE "+base+"/{destination_id}/days/{day}", authn.RequireAccount(h.removeDay))
 	mux.HandleFunc("PUT "+base+"/{destination_id}/items/{place_id}", authn.RequireAccount(h.moveItem))
@@ -48,11 +49,16 @@ type itineraryDTO struct {
 	ID          string    `json:"id"`
 	Destination any       `json:"destination"`
 	Days        int       `json:"days"`
+	Month       *int      `json:"month"`
+	FreeTime    *string   `json:"free_time"`
 	Items       []itemDTO `json:"items"`
 }
 
 func toDTO(v app.View) itineraryDTO {
 	out := itineraryDTO{ID: v.ID, Destination: v.Destination, Days: v.Days, Items: make([]itemDTO, len(v.Items))}
+	if v.Month > 0 {
+		out.Month, out.FreeTime = &v.Month, &v.FreeTime
+	}
 	for i, item := range v.Items {
 		out.Items[i].Place = item.Place
 		if item.Day > 0 {
@@ -110,6 +116,37 @@ func (h *Handler) change(w http.ResponseWriter, r *http.Request, change func(*do
 		return
 	}
 	v, err := h.Svc.Change(r.Context(), userID(r), destinationID, lang(r), change)
+	h.respond(w, r, v, err)
+}
+
+func (h *Handler) refine(w http.ResponseWriter, r *http.Request) {
+	destinationID, ok := httpx.PathUUID(w, r, "destination_id")
+	if !ok {
+		return
+	}
+	var body struct {
+		Month    int    `json:"month"`
+		Days     int    `json:"days"`
+		FreeTime string `json:"free_time"`
+		Changes  []struct {
+			Remove string `json:"remove"`
+			Add    string `json:"add"`
+		} `json:"changes"`
+	}
+	if !httpx.Decode(w, r, &body) {
+		return
+	}
+	t := domain.Trip{Month: body.Month, Days: body.Days, FreeTime: body.FreeTime, Changes: make([]domain.Change, len(body.Changes))}
+	for i, c := range body.Changes {
+		for _, id := range []string{c.Remove, c.Add} {
+			if id != "" && !httpx.IsUUID(id) {
+				h.fail(w, r, domain.ErrInvalid)
+				return
+			}
+		}
+		t.Changes[i] = domain.Change(c)
+	}
+	v, err := h.Svc.Refine(r.Context(), userID(r), destinationID, lang(r), t)
 	h.respond(w, r, v, err)
 }
 

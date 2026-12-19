@@ -9,12 +9,13 @@ import { Button, colors, EmptyState, hitTarget, Icon, radius, screenPadding, sha
 
 import { BackButton } from '@/shared/BackButton';
 import { useTranslation } from '@/shared/i18n';
+import { useItinerary } from '@/shared/itinerary';
 import { LoadError } from '@/shared/LoadError';
 
 import { DaySheet } from './DaySheet';
 import { PlaceLine } from './PlaceLine';
 import { itemsOf, maxDays } from './plan';
-import { type ItineraryChange, useChangeItinerary, useItinerary } from './queries';
+import { type ItineraryChange, useChangeItinerary } from './queries';
 import { ReorderList } from './ReorderList';
 
 /** Meu roteiro num destino: dias, períodos e "Ainda sem dia" (RF-30 e RF-31). */
@@ -93,6 +94,8 @@ function Plan({ itinerary, onDiscover }: { itinerary: Itinerary; onDiscover: () 
 
   return (
     <>
+      <RefineCard itinerary={itinerary} onPress={() => router.push({ pathname: '/roteiro/[id]/refinar', params: { id: destination.id } })} />
+
       <View style={styles.tabs} accessibilityRole="tablist">
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.tabList}>
           {Array.from({ length: days }, (_, i) => i + 1).map((d) => (
@@ -202,6 +205,34 @@ function Plan({ itinerary, onDiscover }: { itinerary: Itinerary; onDiscover: () 
   );
 }
 
+/** Convite ao Refinar; depois de refinado, mostra a viagem gravada. */
+function RefineCard({ itinerary: { month, days, free_time }, onPress }: { itinerary: Itinerary; onPress: () => void }) {
+  const { t } = useTranslation();
+  const about =
+    month && free_time
+      ? `${t('refine.trip', { count: days, month: t(`months.${month}`) })} · ${t(`freeTimes.${free_time}`)}`
+      : t('refine.invite');
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={`${t('refine.title')}: ${about}`}
+      onPress={onPress}
+      style={({ pressed }) => [styles.refine, pressed && styles.dim]}
+    >
+      <View style={styles.refineIcon}>
+        <Icon name="sliders" size={22} color={colors.primary} />
+      </View>
+      <View style={styles.flex}>
+        <Text variant="bodyStrong">{t('refine.title')}</Text>
+        <Text variant="caption" color="inkSecondary">
+          {about}
+        </Text>
+      </View>
+      <Icon name="chevronRight" size={20} strokeWidth={2.2} color={colors.primary} />
+    </Pressable>
+  );
+}
+
 type HandleProps = { name: string; onPress: () => void; onUp?: () => void; onDown?: () => void };
 
 /** Alça do passeio: arrastar reordena, tocar abre "Escolher dia". O leitor de tela ganha ações. */
@@ -232,6 +263,17 @@ const styles = StyleSheet.create({
   bar: { paddingHorizontal: spacing.sm, paddingTop: spacing.sm },
   content: { gap: spacing.xl, paddingHorizontal: screenPadding, paddingTop: spacing.sm, paddingBottom: spacing.xxxl },
   list: { gap: spacing.md },
+  refine: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.md,
+    padding: 14,
+    borderRadius: radius.lg,
+    borderWidth: 1,
+    borderColor: colors.infoBorder,
+    backgroundColor: colors.infoSurface,
+  },
+  refineIcon: { width: hitTarget, height: hitTarget, borderRadius: radius.pill, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.surface },
   tabs: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs, padding: spacing.xs, borderRadius: radius.lg, backgroundColor: colors.surfaceAlt },
   tabList: { flexGrow: 1, gap: spacing.xs },
   tab: { flexGrow: 1, minWidth: 76, height: hitTarget, alignItems: 'center', justifyContent: 'center', paddingHorizontal: spacing.md, borderRadius: radius.sm },

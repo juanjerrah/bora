@@ -559,6 +559,27 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/itinerary/itineraries/{destination_id}/trip": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /**
+         * Gravar a viagem descrita no Refinar (RF-47)
+         * @description Grava mês, dias e tempo livre e aplica as mudanças aceitas, na ordem. Se a viagem ficou mais
+         *     curta, os passeios dos dias que saíram voltam para "Ainda sem dia". Repetir não muda nada.
+         */
+        put: operations["refineItinerary"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/itinerary/itineraries/{destination_id}/days": {
         parameters: {
             query?: never;
@@ -612,6 +633,27 @@ export interface paths {
          * @description No baralho, ele passa a contar como pulado.
          */
         delete: operations["removeItineraryItem"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/refine/itineraries/{destination_id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Analisar o roteiro para uma viagem, sem gravar nada (RF-42 a RF-46)
+         * @description remove e add são mudanças que a pessoa ainda não aplicou: a análise é feita como se já
+         *     valessem. Sem passeios no roteiro, responde 404.
+         */
+        get: operations["analyzeItinerary"];
+        put?: never;
+        post?: never;
+        delete?: never;
         options?: never;
         head?: never;
         patch?: never;
@@ -838,6 +880,10 @@ export interface components {
             id: string;
             destination: components["schemas"]["Destination"];
             days: number;
+            /** @description Mês da viagem; null se ela ainda não foi refinada */
+            month: number | null;
+            /** @description null só quando não há mês */
+            free_time: components["schemas"]["FreeTime"] | null;
             /** @description Os itens de um mesmo dia vêm na ordem; os dias podem vir intercalados */
             items: components["schemas"]["ItineraryItem"][];
         };
@@ -847,6 +893,52 @@ export interface components {
             period?: components["schemas"]["DayPeriod"];
             /** @description Posição dentro do dia, contando de 0. O período se ajusta aos vizinhos */
             index?: number;
+        };
+        /**
+         * @description Tempo livre por dia de viagem
+         * @enum {string}
+         */
+        FreeTime: "full_day" | "morning" | "afternoon" | "night";
+        Trip: {
+            month: number;
+            days: number;
+            free_time: components["schemas"]["FreeTime"];
+            changes: components["schemas"]["TripChange"][];
+        };
+        /** @description Só remove tira o passeio; só add o põe em "Ainda sem dia"; os dois trocam um pelo outro, no mesmo dia */
+        TripChange: {
+            /** Format: uuid */
+            remove?: string;
+            /** Format: uuid */
+            add?: string;
+        };
+        AnalysisItem: {
+            place: components["schemas"]["Place"];
+            /**
+             * @description Combina
+             * @enum {string}
+             */
+            status: "fits" | "adjust" | "no";
+            /** @enum {string} */
+            reason: "out_of_season" | "needs_full_day" | "takes_full_day" | "poor_period" | "good_fit";
+            /** @description Motivo escrito no catálogo; vazio se não há */
+            reason_text: string;
+            season_months: number[];
+            /** @description Mês para onde mudar a viagem; só quando está fora da temporada */
+            suggested_month: number | null;
+            /** @description Troca para o que não faz sentido */
+            alternative: components["schemas"]["Place"] | null;
+        };
+        Analysis: {
+            items: components["schemas"]["AnalysisItem"][];
+            capacity: {
+                /** @description Dias que os passeios que fazem sentido pedem */
+                days_needed: number;
+                /** @description Dias que sobram na viagem; negativo são os que faltam */
+                free_days: number;
+            };
+            /** @description O que combina com a viagem e cabe nos dias livres */
+            suggestions: components["schemas"]["Place"][];
         };
         LocalizedText: {
             "pt-BR": string;
@@ -2029,6 +2121,39 @@ export interface operations {
             404: components["responses"]["NotFound"];
         };
     };
+    refineItinerary: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path: {
+                destination_id: components["parameters"]["DestinationId"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["Trip"];
+            };
+        };
+        responses: {
+            /** @description O roteiro como ficou */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Itinerary"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
     addItineraryDay: {
         parameters: {
             query?: {
@@ -2146,6 +2271,40 @@ export interface operations {
                     "application/json": components["schemas"]["Itinerary"];
                 };
             };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    analyzeItinerary: {
+        parameters: {
+            query: {
+                month: number;
+                days: number;
+                free_time: components["schemas"]["FreeTime"];
+                remove?: string[];
+                add?: string[];
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path: {
+                destination_id: components["parameters"]["DestinationId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Analysis"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
             401: components["responses"]["Unauthorized"];
             403: components["responses"]["AccountRequired"];
             404: components["responses"]["NotFound"];

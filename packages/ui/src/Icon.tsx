@@ -86,6 +86,21 @@ const glyphs = {
   chevronRight: <Path d="m9 6 6 6-6 6" />,
   chevronLeft: <Path d="m15 6-6 6 6 6" />,
   plus: <Path d="M12 5v14M5 12h14" />,
+  minus: <Path d="M5 12h14" />,
+  alert: (
+    <>
+      <Path d="M12 3 2 20h20z" />
+      <Path d="M12 10v4M12 17h.01" />
+    </>
+  ),
+  exclamation: <Path d="M12 6v7M12 17h.01" />,
+  sliders: (
+    <>
+      <Path d="M4 7h10M18 7h2M4 17h4M12 17h8" />
+      <Circle cx="16" cy="7" r="2" />
+      <Circle cx="10" cy="17" r="2" />
+    </>
+  ),
   grip: <Path d="M9 6h.01M9 12h.01M9 18h.01M15 6h.01M15 12h.01M15 18h.01" />,
   arrowLeft: <Path d="M19 12H5M11 18l-6-6 6-6" />,
 } as const;

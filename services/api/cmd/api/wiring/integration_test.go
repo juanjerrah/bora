@@ -371,3 +371,130 @@ func TestBaralhoERoteiro(t *testing.T) {
 		e.want(e.itinerary(city, ana), "Rio de Janeiro 1d: ipanema")
 	})
 }
+
+type analysisBody struct {
+	Items []struct {
+		Place          struct{ Name string }
+		Status, Reason string
+		ReasonText     string `json:"reason_text"`
+		SuggestedMonth *int   `json:"suggested_month"`
+		Alternative    *struct{ Name string }
+	}
+	Capacity struct {
+		DaysNeeded int `json:"days_needed"`
+		FreeDays   int `json:"free_days"`
+	}
+	Suggestions []struct{ Name string }
+}
+
+// analysis resume a análise: "precisa/sobra nome=status:motivo(texto)→mês|troca ... + sugestões".
+func (e *env) analysis(city, token, query string) string {
+	e.t.Helper()
+	var a analysisBody
+	e.do("GET", "/refine/itineraries/"+city+"?lang=pt-BR&"+query, token, nil, 200, &a)
+	out := fmt.Sprintf("%d/%d", a.Capacity.DaysNeeded, a.Capacity.FreeDays)
+	for _, i := range a.Items {
+		out += fmt.Sprintf(" %s=%s:%s", i.Place.Name, i.Status, i.Reason)
+		if i.ReasonText != "" {
+			out += "(" + i.ReasonText + ")"
+		}
+		if i.SuggestedMonth != nil {
+			out += fmt.Sprintf("→%d", *i.SuggestedMonth)
+		}
+		if i.Alternative != nil {
+			out += "|" + i.Alternative.Name
+		}
+	}
+	out += " +"
+	for _, p := range a.Suggestions {
+		out += " " + p.Name
+	}
+	return out
+}
+
+func TestRefinar(t *testing.T) {
+	e := setup(t)
+	city := e.scan(`UPDATE catalog.destinations SET status = 'approved' WHERE slug = 'santiago' RETURNING id::text`)
+	set := func(id, sql string) {
+		e.t.Helper()
+		if _, err := e.db.Exec(context.Background(), `UPDATE catalog.places SET `+sql+` WHERE id = $1`, id); err != nil {
+			t.Fatal(err)
+		}
+	}
+	const allYear = `season_months = '{1,2,3,4,5,6,7,8,9,10,11,12}'`
+	neve := e.place(city, "neve", 90, "morning", "adventure")
+	set(neve, `full_day = true, season_months = '{6,7,8,9}', alternatives = '{trilha}'`)
+	trilha := e.place(city, "trilha", 60, "morning", "nature")
+	set(trilha, `full_day = true, season_months = '{11,12,1,2,3}'`)
+	vinicola := e.place(city, "vinicola", 80, "afternoon", "food")
+	set(vinicola, allYear+`, period_fit = '{"full_day": {"status": "adjust", "reason": {"pt-BR": "meio dia"}},
+		"night": {"status": "no", "reason": {"pt-BR": "fecha cedo", "en-US": "closes early"}}}'`)
+	mercado := e.place(city, "mercado", 70, "midday", "food")
+	set(mercado, allYear)
+	paris := e.scan(`SELECT id::text FROM catalog.destinations WHERE slug = 'paris'`)
+	louvre := e.place(paris, "louvre", 99, "morning", "museums")
+
+	ana := e.user()
+	const january, july = "month=1&days=3&free_time=full_day", "month=7&days=3&free_time=full_day"
+	base, trip := "/refine/itineraries/"+city, "/itinerary/itineraries/"+city+"/trip"
+	e.do("GET", base+"?"+january, ana, nil, 404, nil) // nada a refinar ainda
+	e.do("PUT", trip, ana, map[string]any{"month": 1, "days": 3, "free_time": "full_day"}, 404, nil)
+	for _, p := range []string{neve, vinicola} {
+		e.do("PUT", "/discover/swipes/"+p, ana, map[string]string{"decision": "add"}, 204, nil)
+	}
+	e.do("PUT", "/itinerary/itineraries/"+city+"/items/"+neve, ana, map[string]any{"day": 1}, 200, nil)
+
+	e.want(e.analysis(city, ana, january), "1/2 vinicola=fits:good_fit(meio dia) neve=no:out_of_season→7|trilha + trilha mercado")
+	e.want(e.analysis(city, ana, july), "2/1 vinicola=fits:good_fit(meio dia) neve=fits:takes_full_day + mercado")
+	e.want(e.analysis(city, ana, "month=7&days=1&free_time=night"),
+		"0/1 vinicola=no:poor_period(fecha cedo) neve=no:needs_full_day + mercado")
+	// As mudanças ainda não aplicadas entram na conta, sem repetir nem trazer passeio de outra cidade.
+	e.want(e.analysis(city, ana, january+"&remove="+neve+"&add="+trilha+"&add="+vinicola+"&add="+louvre),
+		"2/1 vinicola=fits:good_fit(meio dia) trilha=fits:takes_full_day + mercado")
+	// O que a pessoa pulou no baralho fica por último.
+	e.do("PUT", "/discover/swipes/"+trilha, ana, map[string]string{"decision": "skip"}, 204, nil)
+	e.want(e.analysis(city, ana, january), "1/2 vinicola=fits:good_fit(meio dia) neve=no:out_of_season→7|trilha + mercado trilha")
+
+	var it struct {
+		itineraryBody
+		Month    *int
+		FreeTime *string `json:"free_time"`
+	}
+	get := func() string {
+		e.t.Helper()
+		e.do("GET", "/itinerary/itineraries/"+city+"?lang=pt-BR", ana, nil, 200, &it)
+		if it.Month == nil || it.FreeTime == nil {
+			return it.String() + " sem viagem"
+		}
+		return fmt.Sprintf("%s mês %d %s", it, *it.Month, *it.FreeTime)
+	}
+	e.want(get(), "Santiago 1d: vinicola neve@1/morning sem viagem")
+	body := map[string]any{"month": 1, "days": 3, "free_time": "full_day", "changes": []map[string]string{
+		{"remove": neve, "add": trilha}, {"add": mercado},
+	}}
+	for range 2 { // repetir o envio não muda nada
+		e.do("PUT", trip, ana, body, 200, nil)
+		e.want(get(), "Santiago 3d: vinicola trilha@1/morning mercado mês 1 full_day")
+	}
+	// Mexer no roteiro depois não apaga a viagem.
+	e.do("PUT", "/itinerary/itineraries/"+city+"/items/"+trilha, ana, map[string]any{"day": 3}, 200, nil)
+	e.want(get(), "Santiago 3d: vinicola mercado trilha@3/morning mês 1 full_day")
+	e.do("PUT", trip, ana, map[string]any{"month": 2, "days": 1, "free_time": "morning", "changes": []any{}}, 200, nil)
+	e.want(get(), "Santiago 1d: vinicola mercado trilha mês 2 morning")
+
+	for _, q := range []string{"", "month=13&days=3&free_time=full_day", "month=1&days=15&free_time=full_day", "month=1&days=3&free_time=sunset", "month=x&days=3&free_time=night"} {
+		e.do("GET", base+"?"+q, ana, nil, 400, nil)
+	}
+	for _, bad := range []map[string]any{
+		{"month": 0, "days": 3, "free_time": "full_day"},
+		{"month": 1, "days": 3, "free_time": "full_day", "changes": []map[string]string{{"add": louvre}}},
+		{"month": 1, "days": 3, "free_time": "full_day", "changes": []map[string]string{{"remove": "neve"}}},
+	} {
+		e.do("PUT", trip, ana, bad, 400, nil)
+	}
+	e.want(get(), "Santiago 1d: vinicola mercado trilha mês 2 morning")
+	e.do("GET", base+"?"+january, "anon:"+ana, nil, 403, nil)
+	e.do("PUT", trip, "anon:"+ana, body, 403, nil)
+	e.do("GET", base+"?"+january, "", nil, 401, nil)
+	e.do("GET", "/refine/itineraries/santiago?"+january, ana, nil, 404, nil)
+}

@@ -3,13 +3,15 @@ package app
 
 import (
 	"context"
+	"fmt"
+	"slices"
 
 	"bora/services/api/internal/modules/itinerary/internal/domain"
 )
 
 // Place é o que o roteiro precisa saber de um passeio.
 type Place struct {
-	ID, BestTime string
+	ID, DestinationID, BestTime string
 	// View é o passeio no formato da API pública, repassado como veio.
 	View any
 }
@@ -108,6 +110,27 @@ func (s *Service) MoveItem(ctx context.Context, userID, destinationID, placeID, 
 	return s.Change(ctx, userID, destinationID, lang, func(it *domain.Itinerary) error {
 		return it.Move(placeID, m, places[0].BestTime)
 	})
+}
+
+// Refine grava a viagem descrita no Refinar e as mudanças que a pessoa aceitou (RF-47).
+func (s *Service) Refine(ctx context.Context, userID, destinationID, lang string, t domain.Trip) (View, error) {
+	var added []string
+	for _, c := range t.Changes {
+		if c.Add != "" && !slices.Contains(added, c.Add) {
+			added = append(added, c.Add)
+		}
+	}
+	if len(added) > 0 {
+		places, err := s.Catalog.PlacesByID(ctx, added, lang)
+		if err != nil {
+			return View{}, err
+		}
+		places = slices.DeleteFunc(places, func(p Place) bool { return p.DestinationID != destinationID })
+		if len(places) < len(added) {
+			return View{}, fmt.Errorf("%w: passeio de outro destino", domain.ErrInvalid)
+		}
+	}
+	return s.Change(ctx, userID, destinationID, lang, func(it *domain.Itinerary) error { return it.Refine(t) })
 }
 
 func (s *Service) view(ctx context.Context, it domain.Itinerary, lang string) (View, error) {

@@ -50,6 +50,11 @@ func (m *Module) RegisterRoutes(mux *http.ServeMux) {
 	h.Register(mux)
 }
 
+// Seen lista os passeios do destino que a pessoa já decidiu no baralho.
+func (m *Module) Seen(ctx context.Context, userID, destinationID string) (map[string]bool, error) {
+	return m.store.Seen(ctx, userID, destinationID)
+}
+
 // Subscriptions liga a fila que une as decisões da conta anônima à conta (P-07).
 func (m *Module) Subscriptions() []messaging.Subscription {
 	return []messaging.Subscription{{

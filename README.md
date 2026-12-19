@@ -133,11 +133,26 @@ make admin      # http://localhost:5173 — entre com o e-mail de ADMIN_EMAILS
 
 Gestos, animações e mapa têm parte nativa: um dev build gerado antes deles não abre o app atual.
 
+## Refinar
+
+A pessoa diz o mês, os dias e o tempo livre por dia; a API responde o que combina, o que pede ajuste e o
+que não faz sentido, com trocas e sugestões (P-21). Sem IA na hora: são regras sobre os atributos do catálogo.
+
+- **Regras** em `internal/modules/refine/internal/domain`, sem banco nem rede, com testes de tabela. Pesam
+  nesta ordem: temporada, dia inteiro, encaixe no período.
+- **Capacidade:** passeio de dia inteiro ocupa um dia; os demais, meio. Com só manhãs, tardes ou noites
+  livres, cabe um por dia. O que não faz sentido não conta.
+- **Com o dia inteiro livre**, o `adjust` do catálogo ("ocupa só parte do dia") vira "Combina", e o texto
+  segue como motivo.
+- **Sugestões:** só o que combina e cabe nos dias livres; o que a pessoa pulou no baralho vai para o fim.
+- `GET /v1/refine/itineraries/{destination_id}` só analisa. Quem grava é o roteiro, em
+  `PUT /v1/itinerary/itineraries/{destination_id}/trip`; até lá as trocas ficam no app e dá para desfazer.
+
 ## Testes
 
 ```bash
 make test               # Go e app, sem infraestrutura
-make test-integration   # login, catálogo, baralho e roteiro com PostgreSQL e Redis de verdade (precisa de make up)
+make test-integration   # login, catálogo, baralho, roteiro e Refinar com PostgreSQL e Redis de verdade (precisa de make up)
 ```
 
 ## Migrações

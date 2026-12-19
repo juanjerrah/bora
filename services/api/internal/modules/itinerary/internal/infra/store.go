@@ -21,6 +21,7 @@ type querier interface {
 // read lê roteiros com os itens, na ordem. where e suffix completam o SELECT de itineraries i.
 func read(ctx context.Context, db querier, where, suffix string, args ...any) ([]domain.Itinerary, error) {
 	rows, err := db.Query(ctx, `SELECT i.id::text, i.destination_id::text, i.days,
+			coalesce(i.month, 0), coalesce(i.free_time, ''),
 			(SELECT coalesce(jsonb_agg(jsonb_build_object('PlaceID', t.place_id, 'Day', coalesce(t.day, 0),
 				'Period', coalesce(t.period, '')) ORDER BY t.position), '[]')
 			FROM itinerary.itinerary_items t WHERE t.itinerary_id = i.id)
@@ -30,7 +31,7 @@ func read(ctx context.Context, db querier, where, suffix string, args ...any) ([
 	}
 	return pgx.CollectRows(rows, func(row pgx.CollectableRow) (domain.Itinerary, error) {
 		var it domain.Itinerary
-		err := row.Scan(&it.ID, &it.DestinationID, &it.Days, &it.Items)
+		err := row.Scan(&it.ID, &it.DestinationID, &it.Days, &it.Month, &it.FreeTime, &it.Items)
 		return it, err
 	})
 }
@@ -98,7 +99,8 @@ func apply(ctx context.Context, tx pgx.Tx, userID, destinationID string, change 
 
 // save regrava os itens: são poucas dezenas, e a ordem de quase todos muda junto.
 func save(ctx context.Context, tx pgx.Tx, it domain.Itinerary) error {
-	if _, err := tx.Exec(ctx, `UPDATE itinerary.itineraries SET days = $2, updated_at = now() WHERE id = $1`, it.ID, it.Days); err != nil {
+	if _, err := tx.Exec(ctx, `UPDATE itinerary.itineraries SET days = $2, month = nullif($3::smallint, 0),
+		free_time = nullif($4, ''), updated_at = now() WHERE id = $1`, it.ID, it.Days, it.Month, it.FreeTime); err != nil {
 		return err
 	}
 	if _, err := tx.Exec(ctx, `DELETE FROM itinerary.itinerary_items WHERE itinerary_id = $1`, it.ID); err != nil {
