@@ -1,7 +1,9 @@
 import type { Deck, DayPeriod, Destination, Itinerary, ItineraryItem, Place } from '@bora/api-client';
 import { act, fireEvent, screen, waitFor } from '@testing-library/react-native';
+import * as Location from 'expo-location';
 import { screen as routerScreen } from 'expo-router/testing-library';
 import { Alert, Linking } from 'react-native';
+import * as Maps from 'react-native-maps';
 
 import { applySwipe, applyUndo, type LocalDeck } from '@/modules/discover/deck';
 import { reorder } from '@/modules/itinerary/plan';
@@ -10,6 +12,8 @@ import { queryClient } from '@/shared/api/queryClient';
 import { anonymousUser, fakeApi, makeSession, makeUser, problem } from './fakeApi';
 import { openApp, store } from './openApp';
 
+const device = (Location as unknown as { __device: { granted: boolean; canAskAgain: boolean } }).__device;
+const animateCamera = (Maps as unknown as { __animateCamera: jest.Mock }).__animateCamera;
 const path = () => (routerScreen as unknown as { getPathname(): string }).getPathname();
 const button = (name: string | RegExp) => screen.findByRole('button', { name });
 const press = async (name: string | RegExp) => fireEvent.press(await button(name));
@@ -52,6 +56,7 @@ beforeEach(() => {
   queryClient.clear();
   store.clear();
   decisions = {};
+  Object.assign(device, { granted: false, canAskAgain: true });
   fakeApi.routes['GET /v1/catalog/destinations/rio'] = () => ({ status: 200, body: { ...rio, climate: [] } });
   fakeApi.routes['GET /v1/discover/decks/rio'] = () => ({ status: 200, body: deckNow() });
   fakeApi.routes['GET /v1/itinerary/itineraries'] = () => ({ status: 200, body: { itineraries: [] } });
@@ -257,6 +262,30 @@ test('mapa: pinos por dia, filtro, próximo ponto e como chegar', async () => {
   expect(screen.getByText('Museu')).toBeTruthy();
   await press('Como chegar');
   expect(open).toHaveBeenCalledWith(expect.stringContaining('-22.9,-43.2'));
+});
+
+test('mapa: "Minha localização" pede a permissão, mostra o ponto e centraliza nele', async () => {
+  fakeApi.routes['GET /v1/itinerary/itineraries/rio'] = () => ({ status: 200, body: itinerary(1, item(cristo, 1, 'morning')) });
+  await openApp(makeUser(), '/roteiro/rio/mapa');
+  await button('Pino Cristo');
+  expect(screen.queryByTestId('minha-localizacao')).toBeNull();
+  animateCamera.mockClear();
+  await press('Minha localização');
+  expect(await screen.findByTestId('minha-localizacao')).toBeTruthy();
+  await waitFor(() => expect(animateCamera).toHaveBeenCalledWith({ center: { latitude: -22.95, longitude: -43.2 } }, expect.anything()));
+});
+
+test('mapa: com a localização bloqueada, o botão leva aos ajustes', async () => {
+  device.canAskAgain = false;
+  fakeApi.routes['GET /v1/itinerary/itineraries/rio'] = () => ({ status: 200, body: itinerary(1, item(cristo, 1, 'morning')) });
+  const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => undefined);
+  const settings = jest.spyOn(Linking, 'openSettings').mockResolvedValue(undefined);
+  await openApp(makeUser(), '/roteiro/rio/mapa');
+  await press('Minha localização');
+  await waitFor(() => expect(alert).toHaveBeenCalled());
+  alert.mock.calls.at(-1)![2]!.find((b) => b.text === 'Abrir ajustes')!.onPress!();
+  expect(settings).toHaveBeenCalled();
+  expect(screen.queryByTestId('minha-localizacao')).toBeNull();
 });
 
 test('regras locais do baralho e da ordem do dia', () => {

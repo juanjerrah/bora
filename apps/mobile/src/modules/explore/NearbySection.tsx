@@ -8,9 +8,9 @@ import { formatDistance } from '@/shared/format';
 import { useTranslation } from '@/shared/i18n';
 import { LoadError } from '@/shared/LoadError';
 import { PlacePhoto } from '@/shared/PlacePhoto';
+import type { Position } from '@/shared/useLocation';
 
 import { useNearby } from './queries';
-import type { Position } from './useLocation';
 
 /** "Perto de você": passeios por distância em linha reta, com o tempo estimado (RF-12, P-03). */
 export function NearbySection({ position, onRetry }: { position?: Position; onRetry: () => void }) {

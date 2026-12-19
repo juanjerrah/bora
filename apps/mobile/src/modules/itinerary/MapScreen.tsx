@@ -1,7 +1,7 @@
 import type { Itinerary, ItineraryItem } from '@bora/api-client';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
-import { Linking, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, Alert, Linking, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import MapView, { Marker, Polyline } from 'react-native-maps';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -12,6 +12,7 @@ import { mapsAvailable } from '@/shared/config';
 import { useTranslation } from '@/shared/i18n';
 import { LoadError } from '@/shared/LoadError';
 import { PlacePhoto } from '@/shared/PlacePhoto';
+import { useLocation } from '@/shared/useLocation';
 
 import { mapStyle } from './mapStyle';
 import { itemsOf } from './plan';
@@ -50,6 +51,8 @@ function ItineraryMap({ itinerary: { destination, days, items } }: { itinerary: 
   const map = useRef<MapView>(null);
   const [filter, setFilter] = useState<Filter>('all');
   const [selectedId, setSelectedId] = useState<string>();
+  const { state: location, locate } = useLocation();
+  const [locating, setLocating] = useState(false);
 
   const dayList = Array.from({ length: days }, (_, i) => i + 1).filter((d) => itemsOf(items, d).length);
   const noDay = itemsOf(items, null);
@@ -74,6 +77,20 @@ function ItineraryMap({ itinerary: { destination, days, items } }: { itinerary: 
     setSelectedId(undefined);
     fit(f === 'all' ? pins : pins.filter((p) => p.item.day === f));
   };
+  const goToMe = async () => {
+    setLocating(true);
+    const { permission, position } = await locate().finally(() => setLocating(false));
+    if (position) {
+      map.current?.animateCamera({ center: { latitude: position.lat, longitude: position.lng } }, { duration: 300 });
+    } else if (permission === 'granted') {
+      Alert.alert(t('explore.nearFailed'));
+    } else if (permission === 'blocked') {
+      Alert.alert(t('map.myLocation'), t('explore.inviteBlocked'), [
+        { text: t('explore.notNow'), style: 'cancel' },
+        { text: t('explore.openSettings'), onPress: () => void Linking.openSettings() },
+      ]);
+    }
+  };
 
   const first = at(pins[0]!.item);
   return (
@@ -88,6 +105,8 @@ function ItineraryMap({ itinerary: { destination, days, items } }: { itinerary: 
         toolbarEnabled={false}
         showsCompass={false}
         showsPointsOfInterests={false}
+        showsUserLocation={location?.permission === 'granted'}
+        showsMyLocationButton={false}
       >
         {dayList
           .filter((d) => (filter === 'all' || filter === d) && itemsOf(items, d).length > 1)
@@ -120,6 +139,7 @@ function ItineraryMap({ itinerary: { destination, days, items } }: { itinerary: 
         </ScrollView>
         <View style={styles.tools} pointerEvents="box-none">
           <Tool icon="navigation" label={t('map.fit')} onPress={() => fit()} />
+          <Tool icon="locate" label={t('map.myLocation')} busy={locating} onPress={() => void goToMe()} />
         </View>
       </View>
 
@@ -225,10 +245,17 @@ function FilterChip({ label, dot, on, onPress }: { label: string; dot?: string; 
   );
 }
 
-function Tool({ icon, label, onPress }: { icon: IconName; label: string; onPress: () => void }) {
+function Tool({ icon, label, busy = false, onPress }: { icon: IconName; label: string; busy?: boolean; onPress: () => void }) {
   return (
-    <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress} style={({ pressed }) => [styles.tool, pressed && styles.pressed]}>
-      <Icon name={icon} size={20} strokeWidth={2.4} />
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      accessibilityState={{ busy }}
+      disabled={busy}
+      onPress={onPress}
+      style={({ pressed }) => [styles.tool, pressed && styles.pressed]}
+    >
+      {busy ? <ActivityIndicator color={colors.ink} /> : <Icon name={icon} size={20} strokeWidth={2.4} />}
     </Pressable>
   );
 }
@@ -253,7 +280,7 @@ const styles = StyleSheet.create({
   chipOn: { backgroundColor: colors.ink },
   chipText: { fontSize: 14 },
   dot: { width: 12, height: 12, borderRadius: radius.pill, borderWidth: 2, borderColor: colors.surface },
-  tools: { alignItems: 'flex-end' },
+  tools: { alignItems: 'flex-end', gap: spacing.sm },
   tool: { width: hitTarget, height: hitTarget, alignItems: 'center', justifyContent: 'center', borderRadius: radius.md, backgroundColor: colors.surface, boxShadow: shadows.soft },
   card: { position: 'absolute', left: spacing.md, right: spacing.md, gap: spacing.md, padding: 14, borderRadius: radius.xxl - 4, backgroundColor: colors.surface, boxShadow: shadows.card },
   row: { flexDirection: 'row', gap: spacing.sm },

@@ -40,12 +40,13 @@ jest.mock('react-native-reanimated', () => jest.requireActual('react-native-rean
 jest.mock('react-native-maps', () => {
   const React = jest.requireActual<typeof import('react')>('react');
   const { Pressable, View } = jest.requireActual<typeof import('react-native')>('react-native');
-  const MapView = ({ children, ref }: { children?: React.ReactNode; ref?: React.Ref<unknown> }) => {
-    React.useImperativeHandle(ref, () => ({ fitToCoordinates: jest.fn(), animateCamera: jest.fn() }));
-    return React.createElement(View, null, children);
+  const animateCamera = jest.fn();
+  const MapView = ({ children, ref, showsUserLocation }: { children?: React.ReactNode; ref?: React.Ref<unknown>; showsUserLocation?: boolean }) => {
+    React.useImperativeHandle(ref, () => ({ fitToCoordinates: jest.fn(), animateCamera }));
+    return React.createElement(View, null, children, showsUserLocation ? React.createElement(View, { testID: 'minha-localizacao' }) : null);
   };
   const Marker = ({ children, onPress, accessibilityLabel }: { children?: React.ReactNode; onPress?: () => void; accessibilityLabel?: string }) =>
     React.createElement(Pressable, { accessibilityRole: 'button', accessibilityLabel: `Pino ${accessibilityLabel}`, onPress }, children);
   const Polyline = ({ coordinates }: { coordinates: unknown[] }) => React.createElement(View, { testID: `rota-${coordinates.length}` });
-  return { __esModule: true, default: MapView, Marker, Polyline };
+  return { __esModule: true, __animateCamera: animateCamera, default: MapView, Marker, Polyline };
 });

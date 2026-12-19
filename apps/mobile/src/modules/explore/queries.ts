@@ -3,8 +3,7 @@ import { keepPreviousData, useInfiniteQuery, useQuery } from '@tanstack/react-qu
 import { call } from '@/shared/api/call';
 import { api } from '@/shared/api/client';
 import { useLanguage } from '@/shared/i18n/useLanguage';
-
-import type { Position } from './useLocation';
+import type { Position } from '@/shared/useLocation';
 
 export function useHome(country: string | undefined) {
   const lang = useLanguage();

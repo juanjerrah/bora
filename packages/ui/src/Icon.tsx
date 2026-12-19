@@ -36,6 +36,13 @@ const glyphs = {
     </>
   ),
   navigation: <Path d="M3 11 21 3l-8 18-2-8z" />,
+  locate: (
+    <>
+      <Circle cx="12" cy="12" r="7" />
+      <Circle cx="12" cy="12" r="2" />
+      <Path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+    </>
+  ),
   heart: <Path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" />,
   close: <Path d="M6 6l12 12M18 6 6 18" />,
   undo: (

@@ -13,18 +13,23 @@ type State = { permission: 'ask' | 'blocked' | 'granted'; position?: Position; c
 
 const key = ['location'];
 
+/** A última posição conhecida, se ainda serve, ou uma nova. Vazio com GPS desligado ou sem sinal. */
+async function findPosition(lastKnown: Location.LocationLastKnownOptions): Promise<Position | undefined> {
+  const found =
+    (await Location.getLastKnownPositionAsync(lastKnown).catch(() => null)) ??
+    (await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Balanced }).catch(() => null));
+  return found ? { lat: found.coords.latitude, lng: found.coords.longitude } : undefined;
+}
+
 async function read(): Promise<State> {
   const { granted, canAskAgain } = await Location.getForegroundPermissionsAsync();
   if (!granted) return { permission: canAskAgain ? 'ask' : 'blocked' };
-  const found =
-    (await Location.getLastKnownPositionAsync({ maxAge: 10 * 60_000, requiredAccuracy: 1000 }).catch(() => null)) ??
-    (await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Balanced }).catch(() => null));
-  if (!found) return { permission: 'granted' }; // GPS desligado ou sem sinal
-  const { latitude, longitude } = found.coords;
-  const address = await Location.reverseGeocodeAsync({ latitude, longitude }).catch(() => []);
+  const position = await findPosition({ maxAge: 10 * 60_000, requiredAccuracy: 1000 });
+  if (!position) return { permission: 'granted' };
+  const address = await Location.reverseGeocodeAsync({ latitude: position.lat, longitude: position.lng }).catch(() => []);
   return {
     permission: 'granted',
-    position: { lat: latitude, lng: longitude },
+    position,
     country: address[0]?.isoCountryCode?.toUpperCase() || undefined,
   };
 }
@@ -46,6 +51,19 @@ export function useLocation() {
     },
     onSettled: () => client.invalidateQueries({ queryKey: key }),
   });
+  /** Onde a pessoa está agora, pedindo a permissão se ainda der. Recusar o pedido devolve 'ask'. */
+  const locate = async (): Promise<State> => {
+    const before = await Location.getForegroundPermissionsAsync();
+    if (!before.granted) {
+      if (!before.canAskAgain) return { permission: 'blocked' };
+      const { granted } = await Location.requestForegroundPermissionsAsync();
+      // Quem usa a permissão na tela não precisa esperar o GPS responder.
+      if (granted) client.setQueryData<State>(key, { permission: 'granted' });
+      void client.invalidateQueries({ queryKey: key });
+      if (!granted) return { permission: 'ask' };
+    }
+    return { permission: 'granted', position: await findPosition({ maxAge: 30_000, requiredAccuracy: 100 }) };
+  };
   return {
     checking: query.isPending,
     state: query.data,
@@ -53,6 +71,7 @@ export function useLocation() {
     country: query.data?.country ?? getLocales()[0]?.regionCode?.toUpperCase() ?? undefined,
     allow: () => allow.mutate(),
     allowing: allow.isPending,
+    locate,
     retry: () => void query.refetch(),
   };
 }

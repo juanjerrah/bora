@@ -35,7 +35,7 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "O Bora usa sua localização para mostrar passeios perto de você.",
+          "locationWhenInUsePermission": "O Bora usa sua localização para mostrar passeios perto de você e onde você está no mapa.",
           "locationAlwaysPermission": false,
           "locationAlwaysAndWhenInUsePermission": false
         }

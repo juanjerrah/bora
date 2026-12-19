@@ -8,6 +8,7 @@ import { useTranslation } from '@/shared/i18n';
 import { LoadError } from '@/shared/LoadError';
 import { Screen } from '@/shared/Screen';
 import { useSession } from '@/shared/session';
+import { useLocation } from '@/shared/useLocation';
 
 import { ApiStatusPill } from './ApiStatusPill';
 import { CityCard } from './CityCard';
@@ -16,7 +17,6 @@ import { LocationInvite } from './LocationInvite';
 import { destinationHref } from './links';
 import { NearbySection } from './NearbySection';
 import { useHome } from './queries';
-import { useLocation } from './useLocation';
 
 const worldShown = 5;
 
