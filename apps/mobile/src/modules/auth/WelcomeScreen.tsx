@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { Button, colors, spacing, Text } from '@bora/ui';
+import { BoraLogo, Button, colors, spacing, Text } from '@bora/ui';
 
 import { privacyUrl, termsUrl } from '@/shared/config';
 import { useTranslation } from '@/shared/i18n';
@@ -50,9 +50,7 @@ export function WelcomeScreen() {
   return (
     <SafeAreaView style={styles.safe}>
       <ScrollView contentContainerStyle={styles.content}>
-        <Text variant="title" style={styles.logo}>
-          bora
-        </Text>
+        <BoraLogo height={32} />
         <WelcomeArt />
         <View style={styles.copy}>
           <Text variant="display" accessibilityRole="header">
@@ -81,7 +79,6 @@ export function WelcomeScreen() {
 const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: colors.surface },
   content: { flexGrow: 1, paddingHorizontal: spacing.xxl, paddingVertical: spacing.xl, gap: spacing.lg },
-  logo: { color: colors.primary },
   copy: { gap: 10 },
   actions: { gap: spacing.xs },
   legal: { fontFamily: 'PlusJakartaSans_400Regular', paddingHorizontal: spacing.sm, lineHeight: 18 },

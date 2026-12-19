@@ -47,7 +47,7 @@ function Header({ email }: { email: string }) {
   );
   return (
     <header className="top">
-      <strong className="logo">bora</strong>
+      <img className="logo" src="/bora-logo-cor.svg" alt="Bora" />
       <nav>
         {link('cidades', 'Cidades')}
         {link('passeios', 'Revisão')}

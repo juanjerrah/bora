@@ -1,4 +1,7 @@
 {
+  "brand": {
+    "tagline": "Roteiros de viagem, um passeio por vez."
+  },
   "common": {
     "back": "Voltar",
     "save": "Salvar",

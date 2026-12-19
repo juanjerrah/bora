@@ -1,4 +1,6 @@
 export * from './tokens';
+export { BoraLogo, BoraSymbol, type BoraLogoVariant } from './brand/BoraLogo';
+export { BoraSplash } from './brand/BoraSplash';
 export { Text, type TextProps } from './Text';
 export { TextField, type TextFieldProps } from './TextField';
 export { Icon, type IconName, type IconProps } from './Icon';

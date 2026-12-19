@@ -7,6 +7,8 @@
 export const colors = {
   primary: '#0F766E',
   primarySoft: '#E3F3F0',
+  /** Menta: card de trás do logo e ilustrações. Nunca em texto. */
+  brandMint: '#8CC9BD',
   onPrimary: '#FFFFFF',
 
   ink: '#15201F',

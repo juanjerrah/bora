@@ -25,7 +25,7 @@ export function Login() {
   return (
     <main className="center">
       <form className="card login" onSubmit={submit}>
-        <strong className="logo">bora</strong>
+        <img className="logo" src="/bora-logo-cor.svg" alt="Bora" />
         <h1>Painel do catálogo</h1>
         {sent ? (
           <Field label={`Código enviado para ${email.trim()}`}>

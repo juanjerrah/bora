@@ -5,7 +5,7 @@
     "scheme": "bora",
     "version": "0.1.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/icone-app/ios-1024.png",
     "userInterfaceStyle": "light",
     "backgroundColor": "#FFFFFF",
     "ios": {
@@ -16,15 +16,13 @@
     "android": {
       "package": "app.bora.mobile",
       "adaptiveIcon": {
-        "backgroundColor": "#E3F3F0",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#0F766E",
+        "foregroundImage": "./assets/icone-app/android-adaptativo-frente-1024.png"
       },
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/icone-app/favicon-48.png"
     },
     "plugins": [
       "expo-router",
@@ -45,9 +43,9 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#FFFFFF",
-          "image": "./assets/icon.png",
-          "imageWidth": 120
+          "backgroundColor": "#0F766E",
+          "image": "./assets/splash/splash-transparente-1024.png",
+          "imageWidth": 200
         }
       ]
     ],

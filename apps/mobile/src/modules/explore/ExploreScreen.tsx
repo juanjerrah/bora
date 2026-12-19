@@ -2,7 +2,7 @@ import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
-import { Chip, colors, EmptyState, hitTarget, Icon, radius, screenPadding, Skeleton, spacing, Text, tintAt } from '@bora/ui';
+import { BoraLogo, Chip, colors, EmptyState, hitTarget, Icon, radius, screenPadding, Skeleton, spacing, Text, tintAt } from '@bora/ui';
 
 import { useTranslation } from '@/shared/i18n';
 import { LoadError } from '@/shared/LoadError';
@@ -44,9 +44,7 @@ export function ExploreScreen() {
         ) : (
           <View />
         )}
-        <Text variant="heading" style={styles.logo}>
-          bora
-        </Text>
+        <BoraLogo height={24} />
       </View>
 
       <View>
@@ -157,7 +155,6 @@ function HomeSkeleton() {
 const styles = StyleSheet.create({
   flex: { flex: 1 },
   top: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', minHeight: 32 },
-  logo: { fontSize: 20, fontFamily: 'PlusJakartaSans_800ExtraBold', letterSpacing: -0.5, color: colors.primary },
   greeting: { marginBottom: spacing.xs },
   search: {
     flexDirection: 'row',

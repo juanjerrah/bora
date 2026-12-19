@@ -1,4 +1,7 @@
 {
+  "brand": {
+    "tagline": "Itinerarios de viaje, un paseo a la vez."
+  },
   "common": {
     "back": "Volver",
     "save": "Guardar",
