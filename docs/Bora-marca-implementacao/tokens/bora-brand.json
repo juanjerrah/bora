@@ -1,0 +1,228 @@
+{
+  "name": "Bora · marca",
+  "version": "1.0.0",
+  "color": {
+    "brand": {
+      "value": "#0F766E",
+      "name": "Petróleo",
+      "usage": "Cor principal: logo, ação principal, fundos de marca. Texto branco sobre ela 5,4:1.",
+      "status_no_packages_ui": "existente"
+    },
+    "brand-deep": {
+      "value": "#0F5F58",
+      "name": "Petróleo escuro",
+      "usage": "Texto sobre fundos claros de marca, estado pressionado.",
+      "status_no_packages_ui": "existente"
+    },
+    "brand-mint": {
+      "value": "#8CC9BD",
+      "name": "Menta",
+      "usage": "Card de trás do logo e ilustrações. Nunca para texto.",
+      "status_no_packages_ui": "novo"
+    },
+    "brand-soft": {
+      "value": "#E3F3F0",
+      "name": "Menta clara",
+      "usage": "Fundos suaves, selos e chips.",
+      "status_no_packages_ui": "existente"
+    },
+    "sun": {
+      "value": "#FF7A50",
+      "name": "Sol",
+      "usage": "Destaque de marca só em formas (pontos, carimbos, detalhes). Texto sobre ele em ink (6,5:1). Nunca texto sobre branco (2,6:1).",
+      "status_no_packages_ui": "novo"
+    },
+    "sun-text": {
+      "value": "#B4451F",
+      "name": "Sol texto",
+      "usage": "Quando o laranja precisa ser texto (5,5:1 sobre branco).",
+      "status_no_packages_ui": "novo"
+    },
+    "ink": {
+      "value": "#15201F",
+      "name": "Tinta",
+      "usage": "Texto principal e logo em uma cor.",
+      "status_no_packages_ui": "existente"
+    },
+    "surface-muted": {
+      "value": "#F4F7F6",
+      "name": "Névoa",
+      "usage": "Fundo neutro de painéis.",
+      "status_no_packages_ui": "existente"
+    },
+    "surface": {
+      "value": "#FFFFFF",
+      "name": "Branco",
+      "usage": "Fundo base.",
+      "status_no_packages_ui": "existente"
+    }
+  },
+  "font": {
+    "family": "Plus Jakarta Sans",
+    "weights": [
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
+    "expo": "@expo-google-fonts/plus-jakarta-sans"
+  },
+  "type": {
+    "display": {
+      "size": 56,
+      "lineHeight": 60,
+      "weight": 800,
+      "letterSpacingEm": -0.02
+    },
+    "title": {
+      "size": 28,
+      "lineHeight": 34,
+      "weight": 800,
+      "letterSpacingEm": -0.02
+    },
+    "subtitle": {
+      "size": 18,
+      "lineHeight": 24,
+      "weight": 700,
+      "letterSpacingEm": 0
+    },
+    "body": {
+      "size": 15,
+      "lineHeight": 22,
+      "weight": 400,
+      "letterSpacingEm": 0
+    },
+    "caption": {
+      "size": 13,
+      "lineHeight": 18,
+      "weight": 600,
+      "letterSpacingEm": 0
+    }
+  },
+  "logo": {
+    "minHeightPx": 24,
+    "minHeightMm": 8,
+    "symbolMinPx": 20,
+    "clearSpace": "altura do x (altura do o) em volta de todo o logo"
+  },
+  "tagline": {
+    "pt-BR": "Roteiros de viagem, um passeio por vez."
+  },
+  "splashAnimation": {
+    "totalMs": 2600,
+    "steps": [
+      {
+        "id": "cards",
+        "what": "card (frente + trás + b) entra da direita como swipe",
+        "delayMs": 200,
+        "durationMs": 950,
+        "easing": [
+          0.3,
+          0.6,
+          0.25,
+          1
+        ],
+        "from": {
+          "translateX": "fora da tela à direita (5200 u)",
+          "translateY": "-700 u",
+          "rotateDeg": 26
+        },
+        "via": {
+          "at": 0.68,
+          "translateX": "-260 u",
+          "rotateDeg": -6
+        },
+        "to": {
+          "translateX": 0,
+          "translateY": 0,
+          "rotateDeg": 0
+        }
+      },
+      {
+        "id": "backCard",
+        "what": "card de trás encaixa",
+        "delayMs": 650,
+        "durationMs": 700,
+        "easing": [
+          0.2,
+          0.8,
+          0.2,
+          1
+        ],
+        "from": {
+          "translateX": "+600 u",
+          "opacity": 0
+        },
+        "to": {
+          "translateX": 0,
+          "opacity": 1
+        }
+      },
+      {
+        "id": "bGlyph",
+        "what": "o b aparece no card",
+        "delayMs": 900,
+        "durationMs": 420,
+        "easing": [
+          0.3,
+          1.6,
+          0.5,
+          1
+        ],
+        "from": {
+          "scale": 0.3,
+          "opacity": 0
+        },
+        "to": {
+          "scale": 1,
+          "opacity": 1
+        }
+      },
+      {
+        "id": "letters",
+        "what": "o, r, a saem de trás do card",
+        "delayMs": [
+          1250,
+          1380,
+          1510
+        ],
+        "durationMs": 560,
+        "easing": [
+          0.2,
+          0.9,
+          0.25,
+          1.15
+        ],
+        "from": {
+          "translateX": "-520 u",
+          "scale": 0.55,
+          "opacity": 0
+        },
+        "opacityFullAt": 0.35,
+        "to": {
+          "translateX": 0,
+          "scale": 1,
+          "opacity": 1
+        }
+      },
+      {
+        "id": "tagline",
+        "what": "frase sobe e aparece",
+        "delayMs": 2050,
+        "durationMs": 600,
+        "easing": "ease-out",
+        "from": {
+          "translateY": 12,
+          "opacity": 0
+        },
+        "to": {
+          "translateY": 0,
+          "opacity": 1
+        }
+      }
+    ],
+    "units": "\"u\" = unidades do desenho do logo (logo-geometry.ts); multiplique pela escala do logo na tela",
+    "reducedMotion": "mostrar o estado final direto"
+  }
+}

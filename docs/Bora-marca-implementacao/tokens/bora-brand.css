@@ -1,0 +1,17 @@
+:root {
+  --bora-brand: #0F766E; /* Petróleo */
+  --bora-brand-deep: #0F5F58; /* Petróleo escuro */
+  --bora-brand-mint: #8CC9BD; /* Menta */
+  --bora-brand-soft: #E3F3F0; /* Menta clara */
+  --bora-sun: #FF7A50; /* Sol */
+  --bora-sun-text: #B4451F; /* Sol texto */
+  --bora-ink: #15201F; /* Tinta */
+  --bora-surface-muted: #F4F7F6; /* Névoa */
+  --bora-surface: #FFFFFF; /* Branco */
+  --bora-font: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --bora-type-display: 800 56px/60px var(--bora-font);
+  --bora-type-title: 800 28px/34px var(--bora-font);
+  --bora-type-subtitle: 700 18px/24px var(--bora-font);
+  --bora-type-body: 400 15px/22px var(--bora-font);
+  --bora-type-caption: 600 13px/18px var(--bora-font);
+}
