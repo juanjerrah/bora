@@ -6,7 +6,7 @@ e a infraestrutura local.
 ```
 apps/
   mobile/          App Expo (dev build, TypeScript, Expo Router)
-  admin/           Painel admin (próximas fases)
+  admin/           Painel do catálogo (Vite + React): carga por IA e revisão
 services/
   api/             API REST e worker em Go
     cmd/api/         processo da API · cmd/api/wiring = raiz de composição
@@ -25,7 +25,7 @@ infra/
 
 ## Primeiros passos
 
-Precisa de: Node 22+, pnpm 10, Go 1.24+, Docker, e Android Studio ou Xcode para o dev build.
+Precisa de: Node 22+, pnpm 10, Go 1.25+, Docker, e Android Studio ou Xcode para o dev build.
 
 ```bash
 make setup      # pnpm install + go mod tidy (gera o go.sum — faça commit dele)
@@ -66,6 +66,63 @@ As regras quebram o build:
 | --- | --- | --- |
 | Go | `internal/archtest` (lê `go list` e as migrações SQL) | `go test ./...` |
 | App | `eslint-plugin-boundaries` (`apps/mobile/eslint.config.js`) | `pnpm lint` |
+
+## Login e sessão
+
+Sem senha: e-mail + código de 6 dígitos, Google ou Apple. Quem explora sem conta recebe uma conta
+anônima no servidor; ao entrar, ela vira a conta (mesmo id) ou é unida à que já existia, e o evento
+`identity.anonymous_merged.v1` avisa os outros módulos (P-07).
+
+- **Código:** a API grava `identity.otp_requested.v1` no outbox → o worker publica → a fila
+  `email.otp` envia. Em desenvolvimento o e-mail cai no MailHog (http://localhost:8025).
+- **Tokens:** acesso (JWT, 15 min) e refresh (30 dias, trocado a cada uso; reusar um token antigo
+  encerra a sessão). No app, `src/shared/session` guarda e renova; use `authApi` para chamar a API
+  como a pessoa logada.
+- **Rotas novas na API:** embrulhe com `authn.Require` (aceita conta anônima) ou
+  `authn.RequireAccount` (responde 403 `account_required`).
+- **Telas protegidas no app:** as regras ficam em `src/app/_layout.tsx` (`Stack.Protected`).
+
+Fora de `BORA_ENV=local`, a API só sobe com `AUTH_SECRET` próprio.
+
+Para ligar os provedores (variáveis em `.env.example`):
+
+- **Google:** crie no Google Cloud os client IDs Web, Android (com o SHA-1 do dev build) e iOS.
+  O Web vai em `GOOGLE_CLIENT_IDS` (API) e `EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID` (app). Precisa do dev
+  build: no Expo Go o botão não aparece.
+- **Apple:** ative "Sign in with Apple" no App ID `app.bora.mobile`. Só no iOS por enquanto.
+
+## Catálogo
+
+O catálogo (cidades, passeios e fotos) é carregado por IA e só aparece no app depois de revisado.
+
+```bash
+# no .env: ADMIN_EMAILS=voce@exemplo.com e, para a carga real, ANTHROPIC_API_KEY
+make dev        # API e worker, já com as 50 cidades cadastradas como rascunho
+make admin      # http://localhost:5173 — entre com o e-mail de ADMIN_EMAILS
+```
+
+1. Em **Cidades**, selecione e clique em **Carregar**. Para cada cidade o worker pede ao Claude a lista
+   de passeios, confere cada um na Wikipedia (texto, coordenada, Wikidata), pede os textos e atributos
+   em lotes de 8 e busca fotos livres no Wikimedia Commons (e no Unsplash e Pexels, se houver chave).
+2. Em **Revisão**, aprove, corrija ou rejeite. Os avisos apontam o que conferir (coordenada só da IA,
+   longe da cidade, sem foto, confiança baixa).
+3. Abra a cidade e marque **Aprovada para o app**. Ela aparece quando também tem um passeio aprovado.
+
+- **Sem `ANTHROPIC_API_KEY`** o worker usa a amostra do repositório: as 50 cidades, com 5 ou 6 passeios cada.
+- **Custo:** o painel mostra os tokens de cada carga. Comece por uma cidade para medir.
+- **Repetir a carga é seguro:** só acrescenta passeios que faltam e fotos a rascunhos sem foto.
+- **Prompts e esquemas** têm versão, em `internal/modules/catalog/internal/generate/prompts`.
+- **Wikimedia:** limita o ritmo dos pedidos; as fotos de uma cidade levam alguns minutos. Ponha um
+  contato do projeto em `CATALOG_USER_AGENT`, como eles pedem.
+- **Publicar o painel:** `pnpm --filter @bora/admin build` gera arquivos estáticos, que precisam ficar no
+  mesmo domínio da API (ela não libera CORS).
+
+## Testes
+
+```bash
+make test               # Go e app, sem infraestrutura
+make test-integration   # login e carga do catálogo com PostgreSQL e Redis de verdade (precisa de make up)
+```
 
 ## Migrações
 
