@@ -3,3 +3,4 @@
  * Fronteira pública do módulo — rotas em src/app importam só daqui.
  */
 export { ItineraryListScreen } from './ItineraryListScreen';
+export { ItinerarySignInScreen } from './ItinerarySignInScreen';

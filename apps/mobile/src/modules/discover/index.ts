@@ -1,5 +1,5 @@
 /**
- * Módulo discover: baralho do swipe, detalhes do passeio e galeria de fotos (P-02, P-08).
- * Ainda vazio na Fase 1. Fronteira pública do módulo — rotas em src/app importam só daqui.
+ * Módulo discover: detalhes do passeio e galeria de fotos (P-02); o baralho do swipe (P-08)
+ * chega na Fase 4. Fronteira pública do módulo — rotas em src/app importam só daqui.
  */
-export {};
+export { PlaceScreen } from './PlaceScreen';

@@ -6,6 +6,27 @@ export type { components, paths };
 export type Liveness = components['schemas']['Liveness'];
 export type Readiness = components['schemas']['Readiness'];
 export type Problem = components['schemas']['Problem'];
+export type Session = components['schemas']['Session'];
+export type User = components['schemas']['User'];
+export type Interest = components['schemas']['Interest'];
+export type Locale = components['schemas']['Locale'];
+export type FieldSource = components['schemas']['FieldSource'];
+export type Destination = components['schemas']['Destination'];
+export type DestinationDetail = components['schemas']['DestinationDetail'];
+export type Home = components['schemas']['Home'];
+export type Country = components['schemas']['Country'];
+export type Photo = components['schemas']['Photo'];
+export type Place = components['schemas']['Place'];
+export type PlaceDetail = components['schemas']['PlaceDetail'];
+export type NearbyPlace = components['schemas']['NearbyPlace'];
+export type BestTime = components['schemas']['BestTime'];
+export type AdminDestination = components['schemas']['AdminDestination'];
+export type DestinationEdit = components['schemas']['DestinationEdit'];
+export type AdminPlace = components['schemas']['AdminPlace'];
+export type PlaceEdit = components['schemas']['PlaceEdit'];
+export type IngestJob = components['schemas']['IngestJob'];
+export type LocalizedText = components['schemas']['LocalizedText'];
+export type ReviewStatus = components['schemas']['ReviewStatus'];
 
 export type BoraClient = Client<paths>;
 

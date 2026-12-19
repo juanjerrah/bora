@@ -1,4 +1,10 @@
 {
+  "common": {
+    "back": "Volver",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "retry": "Reintentar"
+  },
   "tabs": {
     "explore": "Explorar",
     "itineraries": "Rutas",
@@ -8,20 +14,46 @@
     "greeting": "Hola, viajero",
     "title": "¿A dónde vamos?",
     "searchPlaceholder": "Busca una ciudad o un país",
-    "comingSoonTitle": "Destinos en camino",
-    "comingSoonMessage": "El catálogo de ciudades y actividades llega en la próxima fase."
+    "greetingName": "Hola, {{name}}",
+    "youAreIn": "Estás {{place}}",
+    "nearTitle": "Cerca de ti",
+    "nearHelp": "Según tu ubicación actual",
+    "nearEmpty": "Todavía no tenemos planes cerca de donde estás.",
+    "nearFailed": "No pudimos encontrar tu ubicación ahora.",
+    "inviteTitle": "Descubre lo que tienes cerca",
+    "inviteMessage": "Activa tu ubicación para ver planes a pocos minutos de ti.",
+    "inviteBlocked": "La ubicación está bloqueada para Bora. Actívala en los ajustes del móvil.",
+    "allow": "Permitir ubicación",
+    "openSettings": "Abrir ajustes",
+    "notNow": "Ahora no",
+    "popular": "Populares {{place}}",
+    "world": "Las más visitadas del mundo",
+    "seeAll": "Ver todas",
+    "seeAllOf": "Ver todas: {{title}}",
+    "emptyTitle": "Destinos en camino",
+    "emptyMessage": "Todavía estamos preparando las primeras ciudades. Vuelve pronto."
   },
   "itinerary": {
     "title": "Rutas",
     "emptyTitle": "Aún no tienes rutas",
     "emptyMessage": "Elige un destino y desliza a la derecha las actividades que quieres hacer.",
-    "emptyAction": "Explorar destinos"
+    "emptyAction": "Explorar destinos",
+    "signInTitle": "Entra para ver tu ruta",
+    "signInMessage": "Entra para ver tus actividades, ajustar los días y llevarlo todo a cualquier móvil.",
+    "signInNote": "Lo que has elegido hasta ahora se une a tu cuenta cuando entras."
   },
   "profile": {
     "title": "Perfil",
     "language": "Idioma",
     "version": "Versión de la app",
-    "languageName": "Español (España)"
+    "languageName": "Español (España)",
+    "edit": "Editar nombre e intereses",
+    "guestTitle": "Estás sin cuenta",
+    "guestMessage": "Entra para guardar tus actividades y llevarlo todo a cualquier móvil.",
+    "signIn": "Entrar o crear cuenta",
+    "signOut": "Cerrar sesión",
+    "signOutTitle": "¿Cerrar sesión?",
+    "signOutMessage": "Tus datos quedan guardados. Solo tienes que entrar de nuevo con el mismo correo."
   },
   "dev": {
     "apiOnline": "API en línea",
@@ -32,5 +64,119 @@
   "notFound": {
     "title": "Página no encontrada",
     "action": "Volver al inicio"
+  },
+  "auth": {
+    "step": "{{step}} de {{total}}",
+    "withEmail": "Continuar con correo",
+    "withGoogle": "Continuar con Google",
+    "explore": "Explorar sin cuenta",
+    "keepExploring": "Seguir explorando",
+    "art": {
+      "category": "Mirador"
+    },
+    "welcome": {
+      "title": "Tu próxima ruta empieza con un gesto",
+      "subtitle": "Descubre actividades, desliza para elegir y organiza el viaje en minutos."
+    },
+    "legal": {
+      "before": "Al continuar, aceptas los",
+      "terms": "Términos de uso",
+      "and": "y la",
+      "privacy": "Política de privacidad"
+    },
+    "email": {
+      "title": "¿Cuál es tu correo?",
+      "subtitle": "Te enviaremos un código de 6 dígitos para entrar. Sin contraseñas que recordar.",
+      "label": "Correo",
+      "placeholder": "nombre@correo.com",
+      "invalid": "Revisa el correo: debe tener el formato nombre@correo.com.",
+      "hint": "Si ya tienes cuenta, entras directamente. Si no, creamos una al momento.",
+      "submit": "Enviar código"
+    },
+    "code": {
+      "title": "Introduce el código",
+      "subtitle": "Enviamos 6 dígitos a {{email}}.",
+      "changeEmail": "Cambiar correo",
+      "label": "Código de verificación",
+      "spam": "¿No llegó? Mira el spam.",
+      "resend": "Reenviar código",
+      "resendIn": "Reenviar en {{time}}",
+      "submit": "Confirmar"
+    },
+    "profile": {
+      "title": "¡Encantados! ¿Cómo te llamamos?",
+      "editTitle": "Editar perfil",
+      "name": "Tu nombre",
+      "interestsTitle": "¿Qué te gusta en un viaje?",
+      "interestsHelp": "Elige al menos 3. Las actividades aparecerán en este orden.",
+      "picked": "{{picked}} de {{min}} elegidos",
+      "ready": "{{count}} intereses elegidos",
+      "missingName": "Solo falta tu nombre",
+      "submit": "Empezar a explorar"
+    }
+  },
+  "interests": {
+    "beaches": "Playas",
+    "nature": "Naturaleza",
+    "museums": "Museos",
+    "food": "Gastronomía",
+    "viewpoints": "Miradores",
+    "history": "Historia",
+    "street_art": "Arte urbano",
+    "nightlife": "Vida nocturna",
+    "adventure": "Aventura",
+    "shopping": "Compras"
+  },
+  "errors": {
+    "offline": "Sin conexión con Bora. Revisa tu internet e inténtalo de nuevo.",
+    "rate_limited": "Demasiados intentos. Espera un poco e inténtalo de nuevo.",
+    "otp_invalid": "Código incorrecto. Revisa el correo e inténtalo de nuevo.",
+    "otp_expired": "Este código ya no es válido. Pide otro.",
+    "invalid_token": "No pudimos confirmar el acceso. Inténtalo de nuevo.",
+    "provider_unavailable": "Este acceso no está disponible ahora. Entra con tu correo.",
+    "unauthorized": "Tu sesión terminó. Inténtalo de nuevo.",
+    "generic": "Algo salió mal. Inténtalo de nuevo.",
+    "not_found": "No encontramos lo que buscas."
+  },
+  "search": {
+    "clear": "Borrar búsqueda",
+    "results": "Resultados",
+    "recent": "Búsquedas recientes",
+    "byCountry": "Explora por país",
+    "emptyTitle": "No encontramos “{{query}}”",
+    "emptyMessage": "Revisa la escritura o elige un país abajo.",
+    "city": "Ciudad",
+    "region": "Región",
+    "country": "País"
+  },
+  "destination": {
+    "places_one": "{{count}} plan",
+    "places_other": "{{count}} planes",
+    "things": "Qué hacer",
+    "none": "Aún no hay nada publicado aquí."
+  },
+  "place": {
+    "duration": "Duración",
+    "bestTime": "Mejor horario",
+    "about": "Acerca de",
+    "tips": "Consejos",
+    "fullDay": "Todo el día",
+    "photoOf": "Foto {{index}} de {{total}}",
+    "credit": "Foto: {{author}} · {{license}}",
+    "creditNoAuthor": "Foto: {{license}}",
+    "ratings_one": "{{count}} opinión",
+    "ratings_other": "{{count}} opiniones",
+    "gone": "Este plan ya no está disponible.",
+    "walk": "{{minutes}} min a pie",
+    "car": "{{minutes}} min en coche"
+  },
+  "bestTimes": {
+    "early_morning": "Primera hora",
+    "morning": "Mañana",
+    "midday": "Mediodía",
+    "afternoon": "Tarde",
+    "sunset": "Atardecer",
+    "night": "Noche",
+    "any": "Cualquier hora"
   }
 }

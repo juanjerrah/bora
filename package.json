@@ -7,6 +7,8 @@
   },
   "scripts": {
     "mobile": "pnpm --filter @bora/mobile start",
+    "admin": "pnpm --filter @bora/admin dev",
+    "test": "pnpm -r --if-present test",
     "lint": "pnpm -r --if-present lint",
     "typecheck": "pnpm -r --if-present typecheck",
     "api-client:generate": "pnpm --filter @bora/api-client generate",

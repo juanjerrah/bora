@@ -1,0 +1,169 @@
+import { useQuery } from '@tanstack/react-query';
+import { useLocalSearchParams } from 'expo-router';
+import { ScrollView, StyleSheet, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+
+import { Chip, colors, Icon, type IconName, radius, screenPadding, Skeleton, spacing, Text } from '@bora/ui';
+
+import { BackButton } from '@/shared/BackButton';
+import { ApiError, call } from '@/shared/api/call';
+import { api } from '@/shared/api/client';
+import { formatDuration } from '@/shared/format';
+import { useTranslation } from '@/shared/i18n';
+import { useLanguage } from '@/shared/i18n/useLanguage';
+import { LoadError } from '@/shared/LoadError';
+
+import { Gallery, galleryHeight } from './Gallery';
+
+const sheetOverlap = 28;
+
+function usePlace(id: string) {
+  const lang = useLanguage();
+  return useQuery({
+    queryKey: ['place', lang, id],
+    queryFn: () => call(api.GET('/v1/catalog/places/{id}', { params: { path: { id }, query: { lang } } })),
+  });
+}
+
+/** Detalhes do passeio (RF-24). Pular e Adicionar chegam com o baralho, na Fase 4. */
+export function PlaceScreen() {
+  const { t, i18n } = useTranslation();
+  const insets = useSafeAreaInsets();
+  const { id } = useLocalSearchParams<{ id: string }>();
+  const { data: place, error, refetch } = usePlace(id);
+  return (
+    <View style={styles.screen}>
+      <ScrollView contentContainerStyle={{ paddingBottom: insets.bottom + spacing.xxxl }}>
+        <Gallery photos={place?.photos ?? []} seed={id} bottomInset={sheetOverlap} />
+        <View style={styles.sheet}>
+          {place ? (
+            <>
+              <View style={styles.chips}>
+                {place.categories.map((c) => (
+                  <Chip key={c} label={t(`interests.${c}`)} tone="primary" />
+                ))}
+                {place.rating_avg !== null && place.rating_count > 0 ? (
+                  <View style={styles.rating}>
+                    <Icon name="star" size={16} color={colors.primary} />
+                    <Text variant="bodyStrong">{place.rating_avg.toLocaleString(i18n.language, { maximumFractionDigits: 1 })}</Text>
+                    <Text variant="caption" color="muted">
+                      {t('place.ratings', { count: place.rating_count })}
+                    </Text>
+                  </View>
+                ) : null}
+              </View>
+              <View style={styles.heading}>
+                <Text variant="title" accessibilityRole="header">
+                  {place.name}
+                </Text>
+                <View style={styles.where}>
+                  <Icon name="pin" size={16} strokeWidth={2.2} color={colors.muted} />
+                  <Text variant="bodySmall" color="muted" style={styles.flex}>
+                    {[place.neighborhood, place.destination_name].filter(Boolean).join(', ')}
+                  </Text>
+                </View>
+              </View>
+              <View style={styles.facts}>
+                <Fact
+                  icon="clock"
+                  label={t('place.duration')}
+                  value={place.full_day ? t('place.fullDay') : formatDuration(place.duration_min, place.duration_max)}
+                />
+                <Fact icon="sun" label={t('place.bestTime')} value={t(`bestTimes.${place.best_time}`)} />
+              </View>
+              <View style={styles.section}>
+                <Text variant="subheading" accessibilityRole="header">
+                  {t('place.about')}
+                </Text>
+                <Text color="inkSecondary">{place.about}</Text>
+              </View>
+              {place.tips.length ? (
+                <View style={styles.section}>
+                  <Text variant="subheading" accessibilityRole="header">
+                    {t('place.tips')}
+                  </Text>
+                  {place.tips.map((tip, i) => (
+                    <View key={tip} style={styles.tip}>
+                      <View style={styles.number}>
+                        <Text variant="micro" color="primary">
+                          {i + 1}
+                        </Text>
+                      </View>
+                      <Text color="inkSecondary" style={styles.flex}>
+                        {tip}
+                      </Text>
+                    </View>
+                  ))}
+                </View>
+              ) : null}
+            </>
+          ) : error instanceof ApiError && error.status === 404 ? (
+            <Text variant="subheading" align="center" style={styles.gone}>
+              {t('place.gone')}
+            </Text>
+          ) : error ? (
+            <LoadError error={error} onRetry={() => void refetch()} />
+          ) : (
+            <View style={styles.section}>
+              <Skeleton width={90} height={32} radius={radius.pill} />
+              <Skeleton width="70%" height={28} />
+              <Skeleton height={76} />
+              <Skeleton height={90} />
+            </View>
+          )}
+        </View>
+      </ScrollView>
+      <View style={[styles.back, { top: insets.top + spacing.sm }]}>
+        <BackButton floating />
+      </View>
+    </View>
+  );
+}
+
+function Fact({ icon, label, value }: { icon: IconName; label: string; value: string }) {
+  return (
+    <View style={styles.fact} accessible accessibilityLabel={`${label}: ${value}`}>
+      <Icon name={icon} size={20} strokeWidth={2.2} color={colors.primary} />
+      <View style={styles.flex}>
+        <Text variant="caption" color="muted">
+          {label}
+        </Text>
+        <Text variant="bodyStrong">{value}</Text>
+      </View>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  flex: { flex: 1 },
+  screen: { flex: 1, backgroundColor: colors.surface },
+  back: { position: 'absolute', left: spacing.lg },
+  sheet: {
+    marginTop: -sheetOverlap,
+    minHeight: galleryHeight,
+    padding: screenPadding,
+    paddingTop: spacing.xxl,
+    gap: spacing.xl,
+    borderTopLeftRadius: radius.xxl,
+    borderTopRightRadius: radius.xxl,
+    backgroundColor: colors.surface,
+  },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: spacing.sm },
+  rating: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs, marginLeft: 'auto' },
+  heading: { gap: spacing.xs },
+  where: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
+  facts: { flexDirection: 'row', gap: spacing.md },
+  fact: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    padding: 14,
+    borderRadius: radius.lg,
+    backgroundColor: colors.surfaceAlt,
+  },
+  section: { gap: spacing.md },
+  tip: { flexDirection: 'row', gap: spacing.md },
+  number: { width: 24, height: 24, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.primarySoft },
+  gone: { marginTop: spacing.xxxl },
+});

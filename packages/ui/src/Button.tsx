@@ -23,7 +23,8 @@ export function Button({
   disabled,
   ...rest
 }: ButtonProps) {
-  const fg = variant === 'primary' ? colors.onPrimary : variant === 'secondary' ? colors.inkSecondary : colors.primary;
+  const off = !!disabled && variant === 'primary';
+  const fg = off ? colors.muted : variant === 'primary' ? colors.onPrimary : variant === 'secondary' ? colors.inkSecondary : colors.primary;
   return (
     <Pressable
       accessibilityRole="button"
@@ -36,7 +37,8 @@ export function Button({
         size === 'lg' ? styles.lg : styles.md,
         styles[variant],
         fullWidth && styles.full,
-        (pressed || disabled) && styles.dim,
+        off && styles.off,
+        (pressed || (disabled && !off)) && styles.dim,
       ]}
     >
       {loading ? (
@@ -61,6 +63,7 @@ const styles = StyleSheet.create({
   secondary: { backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border },
   ghost: { backgroundColor: 'transparent', minHeight: hitTarget, paddingHorizontal: spacing.lg },
   full: { alignSelf: 'stretch' },
+  off: { backgroundColor: colors.divider },
   dim: { opacity: 0.85 },
   row: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
 });

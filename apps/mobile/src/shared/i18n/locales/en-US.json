@@ -1,4 +1,10 @@
 {
+  "common": {
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "retry": "Try again"
+  },
   "tabs": {
     "explore": "Explore",
     "itineraries": "Trips",
@@ -8,20 +14,46 @@
     "greeting": "Hi, traveler",
     "title": "Where to next?",
     "searchPlaceholder": "Search a city or country",
-    "comingSoonTitle": "Destinations on the way",
-    "comingSoonMessage": "The catalog of cities and things to do arrives in the next phase."
+    "greetingName": "Hi, {{name}}",
+    "youAreIn": "You're {{place}}",
+    "nearTitle": "Near you",
+    "nearHelp": "Based on your current location",
+    "nearEmpty": "We don't have places near you yet.",
+    "nearFailed": "We couldn't find your location right now.",
+    "inviteTitle": "Discover what's nearby",
+    "inviteMessage": "Share your location to see places just minutes from you.",
+    "inviteBlocked": "Location is blocked for Bora. Turn it on in your phone's settings.",
+    "allow": "Allow location",
+    "openSettings": "Open settings",
+    "notNow": "Not now",
+    "popular": "Popular {{place}}",
+    "world": "Most visited in the world",
+    "seeAll": "See all",
+    "seeAllOf": "See all: {{title}}",
+    "emptyTitle": "Destinations on the way",
+    "emptyMessage": "We're still preparing the first cities. Check back soon."
   },
   "itinerary": {
     "title": "Trips",
     "emptyTitle": "No trips yet",
     "emptyMessage": "Pick a destination and swipe right on the things you want to do.",
-    "emptyAction": "Explore destinations"
+    "emptyAction": "Explore destinations",
+    "signInTitle": "Sign in to see your trip",
+    "signInMessage": "Sign in to see what you picked, adjust the days and take it all to any phone.",
+    "signInNote": "What you've picked so far joins your account when you sign in."
   },
   "profile": {
     "title": "Profile",
     "language": "Language",
     "version": "App version",
-    "languageName": "English (US)"
+    "languageName": "English (US)",
+    "edit": "Edit name and interests",
+    "guestTitle": "You don't have an account yet",
+    "guestMessage": "Sign in to save what you pick and take it all to any phone.",
+    "signIn": "Sign in or create account",
+    "signOut": "Sign out",
+    "signOutTitle": "Sign out?",
+    "signOutMessage": "Your data stays saved. Just sign in again with the same email."
   },
   "dev": {
     "apiOnline": "API online",
@@ -32,5 +64,119 @@
   "notFound": {
     "title": "Page not found",
     "action": "Back to start"
+  },
+  "auth": {
+    "step": "{{step}} of {{total}}",
+    "withEmail": "Continue with email",
+    "withGoogle": "Continue with Google",
+    "explore": "Explore without an account",
+    "keepExploring": "Keep exploring",
+    "art": {
+      "category": "Viewpoint"
+    },
+    "welcome": {
+      "title": "Your next trip starts with a swipe",
+      "subtitle": "Discover things to do, swipe to choose and plan your trip in minutes."
+    },
+    "legal": {
+      "before": "By continuing, you accept the",
+      "terms": "Terms of use",
+      "and": "and the",
+      "privacy": "Privacy policy"
+    },
+    "email": {
+      "title": "What's your email?",
+      "subtitle": "We'll send you a 6-digit code to sign in. No password to remember.",
+      "label": "Email",
+      "placeholder": "name@email.com",
+      "invalid": "Check your email: it should look like name@email.com.",
+      "hint": "If you already have an account, you're in. If not, we create one right away.",
+      "submit": "Send code"
+    },
+    "code": {
+      "title": "Enter the code",
+      "subtitle": "We sent 6 digits to {{email}}.",
+      "changeEmail": "Change email",
+      "label": "Verification code",
+      "spam": "Didn't get it? Check your spam.",
+      "resend": "Resend code",
+      "resendIn": "Resend in {{time}}",
+      "submit": "Confirm"
+    },
+    "profile": {
+      "title": "Nice to meet you! What should we call you?",
+      "editTitle": "Edit profile",
+      "name": "Your name",
+      "interestsTitle": "What do you enjoy on a trip?",
+      "interestsHelp": "Pick at least 3. Things to do will show up in this order.",
+      "picked": "{{picked}} of {{min}} picked",
+      "ready": "{{count}} interests picked",
+      "missingName": "Just your name left",
+      "submit": "Start exploring"
+    }
+  },
+  "interests": {
+    "beaches": "Beaches",
+    "nature": "Nature",
+    "museums": "Museums",
+    "food": "Food",
+    "viewpoints": "Viewpoints",
+    "history": "History",
+    "street_art": "Street art",
+    "nightlife": "Nightlife",
+    "adventure": "Adventure",
+    "shopping": "Shopping"
+  },
+  "errors": {
+    "offline": "Can't reach Bora. Check your connection and try again.",
+    "rate_limited": "Too many attempts. Wait a bit and try again.",
+    "otp_invalid": "Wrong code. Check your email and try again.",
+    "otp_expired": "This code is no longer valid. Ask for a new one.",
+    "invalid_token": "We couldn't confirm your sign-in. Try again.",
+    "provider_unavailable": "This sign-in is unavailable right now. Use your email instead.",
+    "unauthorized": "Your session ended. Try again.",
+    "generic": "Something went wrong. Try again.",
+    "not_found": "We couldn't find what you're looking for."
+  },
+  "search": {
+    "clear": "Clear search",
+    "results": "Results",
+    "recent": "Recent searches",
+    "byCountry": "Explore by country",
+    "emptyTitle": "No results for “{{query}}”",
+    "emptyMessage": "Check the spelling or pick a country below.",
+    "city": "City",
+    "region": "State",
+    "country": "Country"
+  },
+  "destination": {
+    "places_one": "{{count}} place",
+    "places_other": "{{count}} places",
+    "things": "Things to do",
+    "none": "Nothing published here yet."
+  },
+  "place": {
+    "duration": "Duration",
+    "bestTime": "Best time",
+    "about": "About",
+    "tips": "Tips",
+    "fullDay": "Full day",
+    "photoOf": "Photo {{index}} of {{total}}",
+    "credit": "Photo: {{author}} · {{license}}",
+    "creditNoAuthor": "Photo: {{license}}",
+    "ratings_one": "{{count}} review",
+    "ratings_other": "{{count}} reviews",
+    "gone": "This place is no longer available.",
+    "walk": "{{minutes}} min walk",
+    "car": "{{minutes}} min by car"
+  },
+  "bestTimes": {
+    "early_morning": "Early morning",
+    "morning": "Morning",
+    "midday": "Midday",
+    "afternoon": "Afternoon",
+    "sunset": "Sunset",
+    "night": "Night",
+    "any": "Any time"
   }
 }

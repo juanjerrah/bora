@@ -10,7 +10,8 @@
     "backgroundColor": "#FFFFFF",
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "app.bora.mobile"
+      "bundleIdentifier": "app.bora.mobile",
+      "usesAppleSignIn": true
     },
     "android": {
       "package": "app.bora.mobile",
@@ -29,6 +30,18 @@
       "expo-router",
       "expo-localization",
       "expo-font",
+      "expo-secure-store",
+      "expo-apple-authentication",
+      "expo-web-browser",
+      "expo-image",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O Bora usa sua localização para mostrar passeios perto de você.",
+          "locationAlwaysPermission": false,
+          "locationAlwaysAndWhenInUsePermission": false
+        }
+      ],
       [
         "expo-splash-screen",
         {

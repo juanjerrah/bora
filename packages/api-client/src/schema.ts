@@ -38,10 +38,738 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/identity/anonymous": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Explorar sem conta (P-07) */
+        post: operations["startAnonymous"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/identity/otp": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Pedir o código de 6 dígitos por e-mail
+         * @description A resposta é a mesma para conta nova e existente.
+         */
+        post: operations["requestOtp"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/identity/otp/verify": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Confirmar o código e entrar
+         * @description Com o token de uma conta anônima, une os dados dela à conta (P-07). Erros 422 — otp_invalid ou otp_expired.
+         */
+        post: operations["verifyOtp"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/identity/google": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Entrar com o Google
+         * @description Aceita o token de uma conta anônima, como em otp/verify.
+         */
+        post: operations["signInWithGoogle"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/identity/apple": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Entrar com a Apple
+         * @description Aceita o token de uma conta anônima, como em otp/verify.
+         */
+        post: operations["signInWithApple"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/identity/refresh": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Trocar o token de refresh por um novo par
+         * @description O token anterior deixa de valer. Reusá-lo depois de 30 s encerra a sessão.
+         */
+        post: operations["refreshSession"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/identity/logout": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Sair da conta */
+        post: operations["logout"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/identity/me": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** A conta de quem chama */
+        get: operations["getMe"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        /**
+         * Mudar nome e interesses
+         * @description Campos ausentes ficam como estão. Conta anônima recebe 403 account_required.
+         */
+        patch: operations["updateMe"];
+        trace?: never;
+    };
+    "/v1/catalog/home": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Listas editoriais da tela Início (P-04) */
+        get: operations["getHome"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/nearby": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Passeios a até 50 km, do mais perto ao mais longe
+         * @description A posição só serve para responder; não é gravada. Distância em linha reta (P-03).
+         */
+        get: operations["listNearby"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/search": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Busca por cidade, estado ou país, com erro de digitação */
+        get: operations["searchDestinations"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/countries": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Países com cidade publicada e até 3 cidades de cada */
+        get: operations["listCountries"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/destinations": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Cidades publicadas
+         * @description Use um dos filtros world, country ou parent.
+         */
+        get: operations["listDestinations"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/destinations/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Um destino publicado */
+        get: operations["getDestination"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/destinations/{id}/places": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Passeios publicados de uma cidade, por popularidade */
+        get: operations["listPlaces"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/places/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Detalhes de um passeio */
+        get: operations["getPlace"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/admin/destinations": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Todas as cidades, com o estado da carga */
+        get: operations["adminListDestinations"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/admin/destinations/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Uma cidade */
+        get: operations["adminGetDestination"];
+        /** Salvar textos, ordem e estado da cidade */
+        put: operations["adminSaveDestination"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/admin/destinations/{id}/ingest": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Pedir a carga por IA da cidade (P-23)
+         * @description Repetir é seguro. A carga só acrescenta passeios que faltam e fotos a rascunhos sem foto.
+         */
+        post: operations["adminIngest"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/admin/places": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Fila de revisão */
+        get: operations["adminListPlaces"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/admin/places/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Um passeio, com fontes e avisos */
+        get: operations["adminGetPlace"];
+        /** Salvar os dados de um passeio */
+        put: operations["adminSavePlace"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/admin/places/{id}/status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Aprovar, rejeitar ou devolver para rascunho */
+        put: operations["adminReviewPlace"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/admin/places/{id}/photos": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Definir quais fotos ficam e em que ordem */
+        put: operations["adminSavePhotos"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
+        /** @enum {string} */
+        Interest: "beaches" | "nature" | "museums" | "food" | "viewpoints" | "history" | "street_art" | "nightlife" | "adventure" | "shopping";
+        /** @enum {string} */
+        Locale: "pt-BR" | "en-US" | "es-ES";
+        User: {
+            /** Format: uuid */
+            id: string;
+            anonymous: boolean;
+            /** @description Vazio até o cadastro */
+            name: string;
+            /** Format: email */
+            email: string | null;
+            interests: components["schemas"]["Interest"][];
+            /** @description Falta informar nome e 3 ou mais interesses */
+            needs_onboarding: boolean;
+            /** @description Pode usar o painel do catálogo */
+            admin: boolean;
+            /** Format: date-time */
+            created_at: string;
+        };
+        Session: {
+            access_token: string;
+            /** @description Validade do token de acesso em segundos */
+            expires_in: number;
+            refresh_token: string;
+            user: components["schemas"]["User"];
+        };
+        OtpRequest: {
+            /** Format: email */
+            email: string;
+            locale?: components["schemas"]["Locale"];
+        };
+        OtpSent: {
+            /** @description Segundos até liberar o reenvio */
+            resend_after: number;
+            /** @description Validade do código em segundos */
+            expires_in: number;
+        };
+        OtpVerify: {
+            /** Format: email */
+            email: string;
+            code: string;
+        };
+        IdTokenSignIn: {
+            id_token: string;
+            /** @description A Apple só entrega o nome ao app */
+            name?: string;
+        };
+        RefreshRequest: {
+            refresh_token: string;
+        };
+        ProfileUpdate: {
+            name?: string;
+            interests?: components["schemas"]["Interest"][];
+        };
+        /** @enum {string} */
+        BestTime: "early_morning" | "morning" | "midday" | "afternoon" | "sunset" | "night" | "any";
+        /** @enum {string} */
+        ReviewStatus: "draft" | "approved" | "rejected";
+        Destination: {
+            /** Format: uuid */
+            id: string;
+            /** @enum {string} */
+            kind: "country" | "region" | "city";
+            name: string;
+            country_code: string;
+            country_name: string;
+            /** @description Vazio quando não se aplica */
+            region_name: string;
+            region_code: string;
+            /** @description Sigla curta da cidade para o selo da lista */
+            code: string;
+            tagline: string;
+            /** @description Passeios publicados */
+            places_count: number;
+            /** @description Foto de um passeio da cidade; vazio se nenhum passeio publicado tem foto */
+            cover_photo: components["schemas"]["Photo"] | null;
+        };
+        DestinationList: {
+            destinations: components["schemas"]["Destination"][];
+        };
+        Climate: {
+            month: number;
+            temp_min_c: number;
+            temp_max_c: number;
+            /** @enum {string} */
+            rain: "low" | "medium" | "high";
+            text: string;
+        };
+        DestinationDetail: components["schemas"]["Destination"] & {
+            climate: components["schemas"]["Climate"][];
+        };
+        HomeCountry: {
+            code: string;
+            name: string;
+            /** @example no Brasil */
+            locative: string;
+        };
+        Home: {
+            country: components["schemas"]["HomeCountry"] | null;
+            popular: components["schemas"]["Destination"][];
+            world: components["schemas"]["Destination"][];
+        };
+        Country: {
+            /** Format: uuid */
+            id: string;
+            code: string;
+            name: string;
+            cities: string[];
+        };
+        CountryList: {
+            countries: components["schemas"]["Country"][];
+        };
+        Photo: {
+            /** Format: uuid */
+            id: string;
+            url: string;
+            thumb_url: string;
+            /** @description Página da foto na fonte */
+            page_url: string;
+            width: number;
+            height: number;
+            /** @enum {string} */
+            source: "wikimedia" | "unsplash" | "pexels";
+            author: string;
+            license: string;
+            license_url: string;
+            credit_required: boolean;
+        };
+        Place: {
+            /** Format: uuid */
+            id: string;
+            /** Format: uuid */
+            destination_id: string;
+            name: string;
+            /** @description Tipo do lugar em uma ou duas palavras */
+            kind: string;
+            neighborhood: string;
+            categories: components["schemas"]["Interest"][];
+            description: string;
+            /** @description Minutos */
+            duration_min: number;
+            /** @description Minutos */
+            duration_max: number;
+            best_time: components["schemas"]["BestTime"];
+            full_day: boolean;
+            lat: number;
+            lng: number;
+            photos: components["schemas"]["Photo"][];
+            rating_avg: number | null;
+            rating_count: number;
+        };
+        PlaceList: {
+            total: number;
+            places: components["schemas"]["Place"][];
+        };
+        PlaceDetail: components["schemas"]["Place"] & {
+            destination_name: string;
+            about: string;
+            tips: string[];
+            season_months: number[];
+        };
+        NearbyPlace: components["schemas"]["Place"] & {
+            distance_m: number;
+            /** @enum {string} */
+            travel_mode: "walk" | "car";
+            travel_minutes: number;
+        };
+        NearbyPlaces: {
+            places: components["schemas"]["NearbyPlace"][];
+        };
+        LocalizedText: {
+            "pt-BR": string;
+            "en-US": string;
+            "es-ES": string;
+        };
+        LocalizedList: {
+            "pt-BR": string[];
+            "en-US": string[];
+            "es-ES": string[];
+        };
+        IngestJob: {
+            /** Format: uuid */
+            id: string;
+            /** @enum {string} */
+            status: "running" | "done" | "failed";
+            target: number;
+            /** @description amostra quando não há chave do Claude */
+            model: string;
+            input_tokens: number;
+            output_tokens: number;
+            tasks_total: number;
+            tasks_done: number;
+            tasks_failed: number;
+            errors: string[];
+            /** Format: date-time */
+            created_at: string;
+            /** Format: date-time */
+            finished_at: string | null;
+        };
+        DestinationEdit: {
+            name: components["schemas"]["LocalizedText"];
+            tagline: components["schemas"]["LocalizedText"];
+            popularity: number;
+            country_rank: number | null;
+            world_rank: number | null;
+            /** @enum {string} */
+            status: "draft" | "approved";
+            /**
+             * Format: date-time
+             * @description O valor lido; se mudou
+             */
+            updated_at: string;
+        };
+        AdminClimate: {
+            month: number;
+            temp_min_c: number;
+            temp_max_c: number;
+            /** @enum {string} */
+            rain: "low" | "medium" | "high";
+            text: components["schemas"]["LocalizedText"];
+        };
+        AdminDestination: components["schemas"]["DestinationEdit"] & {
+            /** Format: uuid */
+            id: string;
+            slug: string;
+            country_name: string;
+            climate: components["schemas"]["AdminClimate"][];
+            drafts: number;
+            approved: number;
+            rejected: number;
+            last_job: components["schemas"]["IngestJob"] | null;
+        };
+        AdminDestinationList: {
+            destinations: components["schemas"]["AdminDestination"][];
+        };
+        IngestRequest: {
+            places: number;
+        };
+        PeriodFit: {
+            /** @enum {string} */
+            status: "fits" | "adjust" | "no";
+            reason: components["schemas"]["LocalizedText"];
+        };
+        PeriodFits: {
+            full_day: components["schemas"]["PeriodFit"];
+            morning: components["schemas"]["PeriodFit"];
+            afternoon: components["schemas"]["PeriodFit"];
+            night: components["schemas"]["PeriodFit"];
+        };
+        GeoPoint: {
+            lat: number;
+            lng: number;
+        };
+        PlaceEdit: {
+            name: components["schemas"]["LocalizedText"];
+            kind: components["schemas"]["LocalizedText"];
+            neighborhood: string;
+            categories: components["schemas"]["Interest"][];
+            description: components["schemas"]["LocalizedText"];
+            about: components["schemas"]["LocalizedText"];
+            tips: components["schemas"]["LocalizedList"];
+            geo: components["schemas"]["GeoPoint"] | null;
+            duration_min: number;
+            duration_max: number;
+            best_time: components["schemas"]["BestTime"];
+            full_day: boolean;
+            season_months: number[];
+            period_fit: components["schemas"]["PeriodFits"];
+            /** @description Slugs de passeios parecidos na mesma cidade */
+            alternatives: string[];
+            popularity: number;
+            /** Format: date-time */
+            updated_at: string;
+        };
+        FieldSource: {
+            source: string;
+            /** @enum {string} */
+            confidence: "high" | "medium" | "low";
+        };
+        AdminPlace: components["schemas"]["PlaceEdit"] & {
+            /** Format: uuid */
+            id: string;
+            /** Format: uuid */
+            destination_id: string;
+            destination_name: string;
+            slug: string;
+            status: components["schemas"]["ReviewStatus"];
+            wikipedia_title: string;
+            sources: {
+                [key: string]: components["schemas"]["FieldSource"];
+            };
+            translation_sample: boolean;
+            /** @description geo_missing, geo_unverified, far_from_city, no_photos, missing_translation ou low_confidence_<campo> */
+            warnings: string[];
+            photos: components["schemas"]["Photo"][];
+        };
+        AdminPlaceList: {
+            total: number;
+            places: components["schemas"]["AdminPlace"][];
+        };
+        ReviewRequest: {
+            status: components["schemas"]["ReviewStatus"];
+        };
+        PhotoOrder: {
+            photo_ids: string[];
+        };
         Liveness: {
             /** @enum {string} */
             status: "ok";
@@ -70,10 +798,102 @@ export interface components {
             title: string;
             status: number;
             detail?: string;
+            /** @description Código estável do erro */
+            code?: string;
         };
     };
-    responses: never;
-    parameters: never;
+    responses: {
+        /** @description Dados inválidos (invalid_request) */
+        BadRequest: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/problem+json": components["schemas"]["Problem"];
+            };
+        };
+        /** @description Sessão inválida ou expirada (unauthorized) */
+        Unauthorized: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/problem+json": components["schemas"]["Problem"];
+            };
+        };
+        /** @description Precisa de conta (account_required) */
+        AccountRequired: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/problem+json": components["schemas"]["Problem"];
+            };
+        };
+        /** @description Só administradores (admin_required) */
+        AdminRequired: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/problem+json": components["schemas"]["Problem"];
+            };
+        };
+        /** @description Não existe ou não está publicado (not_found) */
+        NotFound: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/problem+json": components["schemas"]["Problem"];
+            };
+        };
+        /** @description Mudou desde a leitura, ou já há carga em andamento (conflict, ingest_running) */
+        Conflict: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/problem+json": components["schemas"]["Problem"];
+            };
+        };
+        /** @description Código ou token recusado (otp_invalid, otp_expired, invalid_token) */
+        Rejected: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/problem+json": components["schemas"]["Problem"];
+            };
+        };
+        /** @description Login com o provedor desligado ou fora do ar (provider_unavailable) */
+        ProviderUnavailable: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/problem+json": components["schemas"]["Problem"];
+            };
+        };
+        /** @description Muitas tentativas (rate_limited) */
+        RateLimited: {
+            headers: {
+                /** @description Segundos até poder tentar de novo */
+                "Retry-After"?: number;
+                [name: string]: unknown;
+            };
+            content: {
+                "application/problem+json": components["schemas"]["Problem"];
+            };
+        };
+    };
+    parameters: {
+        /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+        Lang: components["schemas"]["Locale"];
+        Id: string;
+        Limit: number;
+        Offset: number;
+    };
     requestBodies: never;
     headers: never;
     pathItems: never;
@@ -127,6 +947,695 @@ export interface operations {
                     "application/json": components["schemas"]["Readiness"];
                 };
             };
+        };
+    };
+    startAnonymous: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Conta anônima criada */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Session"];
+                };
+            };
+            429: components["responses"]["RateLimited"];
+        };
+    };
+    requestOtp: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["OtpRequest"];
+            };
+        };
+        responses: {
+            /** @description Código a caminho */
+            202: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OtpSent"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            429: components["responses"]["RateLimited"];
+        };
+    };
+    verifyOtp: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["OtpVerify"];
+            };
+        };
+        responses: {
+            /** @description Sessão aberta */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Session"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            422: components["responses"]["Rejected"];
+        };
+    };
+    signInWithGoogle: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["IdTokenSignIn"];
+            };
+        };
+        responses: {
+            /** @description Sessão aberta */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Session"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            422: components["responses"]["Rejected"];
+            503: components["responses"]["ProviderUnavailable"];
+        };
+    };
+    signInWithApple: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["IdTokenSignIn"];
+            };
+        };
+        responses: {
+            /** @description Sessão aberta */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Session"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            422: components["responses"]["Rejected"];
+            503: components["responses"]["ProviderUnavailable"];
+        };
+    };
+    refreshSession: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["RefreshRequest"];
+            };
+        };
+        responses: {
+            /** @description Sessão renovada */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Session"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+        };
+    };
+    logout: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["RefreshRequest"];
+            };
+        };
+        responses: {
+            /** @description Sessão encerrada */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getMe: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["User"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+        };
+    };
+    updateMe: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ProfileUpdate"];
+            };
+        };
+        responses: {
+            /** @description Conta atualizada */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["User"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+        };
+    };
+    getHome: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+                /** @description País de onde a pessoa está */
+                country?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Home"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+        };
+    };
+    listNearby: {
+        parameters: {
+            query: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+                lat: number;
+                lng: number;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NearbyPlaces"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+        };
+    };
+    searchDestinations: {
+        parameters: {
+            query: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+                /** @description Com menos de 2 letras a lista vem vazia */
+                q: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DestinationList"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+        };
+    };
+    listCountries: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CountryList"];
+                };
+            };
+        };
+    };
+    listDestinations: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+                /** @description Mais visitadas do mundo */
+                world?: boolean;
+                country?: string;
+                /** @description Id do país ou do estado */
+                parent?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DestinationList"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+        };
+    };
+    getDestination: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DestinationDetail"];
+                };
+            };
+            404: components["responses"]["NotFound"];
+        };
+    };
+    listPlaces: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+                limit?: components["parameters"]["Limit"];
+                offset?: components["parameters"]["Offset"];
+            };
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PlaceList"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    getPlace: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PlaceDetail"];
+                };
+            };
+            404: components["responses"]["NotFound"];
+        };
+    };
+    adminListDestinations: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AdminDestinationList"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AdminRequired"];
+        };
+    };
+    adminGetDestination: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AdminDestination"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AdminRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    adminSaveDestination: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DestinationEdit"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AdminDestination"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AdminRequired"];
+            404: components["responses"]["NotFound"];
+            409: components["responses"]["Conflict"];
+        };
+    };
+    adminIngest: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["IngestRequest"];
+            };
+        };
+        responses: {
+            /** @description Carga na fila */
+            202: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AdminDestination"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AdminRequired"];
+            404: components["responses"]["NotFound"];
+            409: components["responses"]["Conflict"];
+        };
+    };
+    adminListPlaces: {
+        parameters: {
+            query?: {
+                destination?: string;
+                status?: components["schemas"]["ReviewStatus"];
+                /** @description Só a amostra de tradução (P-25) */
+                sample?: boolean;
+                limit?: components["parameters"]["Limit"];
+                offset?: components["parameters"]["Offset"];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AdminPlaceList"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AdminRequired"];
+        };
+    };
+    adminGetPlace: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AdminPlace"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AdminRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    adminSavePlace: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PlaceEdit"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AdminPlace"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AdminRequired"];
+            404: components["responses"]["NotFound"];
+            409: components["responses"]["Conflict"];
+        };
+    };
+    adminReviewPlace: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReviewRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AdminPlace"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AdminRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    adminSavePhotos: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PhotoOrder"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AdminPlace"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AdminRequired"];
+            404: components["responses"]["NotFound"];
         };
     };
 }

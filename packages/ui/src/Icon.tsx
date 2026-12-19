@@ -1,5 +1,5 @@
 import type { ColorValue } from 'react-native';
-import Svg, { Circle, Path } from 'react-native-svg';
+import Svg, { Circle, Path, Rect } from 'react-native-svg';
 
 import { colors } from './tokens';
 
@@ -62,6 +62,19 @@ const glyphs = {
       <Path d="M12 11v5M12 8h.01" />
     </>
   ),
+  mail: (
+    <>
+      <Rect x="3" y="5" width="18" height="14" rx="2" />
+      <Path d="m3 7 9 6 9-6" />
+    </>
+  ),
+  lock: (
+    <>
+      <Rect x="5" y="11" width="14" height="9" rx="2.5" />
+      <Path d="M8 11V8a4 4 0 0 1 8 0v3" />
+    </>
+  ),
+  star: <Path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-2.9-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z" />,
   check: <Path d="m5 12 5 5 9-10" />,
   chevronRight: <Path d="m9 6 6 6-6 6" />,
   arrowLeft: <Path d="M19 12H5M11 18l-6-6 6-6" />,

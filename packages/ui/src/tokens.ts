@@ -18,9 +18,14 @@ export const colors = {
   surfaceAlt: '#F4F7F6',
   border: '#E7ECEB',
   divider: '#EEF2F1',
+  /** Contorno de botão e chip sobre fundo branco */
+  outline: '#D5DDDB',
 
   infoSurface: '#F1F8F7',
   infoBorder: '#CFE7E2',
+
+  danger: '#8A3B0B',
+  dangerSurface: '#FFF8EB',
 } as const;
 
 /** Pares fundo/relevo usados nos cards de cidade e passeio (ilustração enquanto não há foto). */

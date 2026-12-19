@@ -1,4 +1,10 @@
 {
+  "common": {
+    "back": "Voltar",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "retry": "Tentar de novo"
+  },
   "tabs": {
     "explore": "Explorar",
     "itineraries": "Roteiros",
@@ -8,20 +14,46 @@
     "greeting": "Olá, viajante",
     "title": "Para onde vamos?",
     "searchPlaceholder": "Busque uma cidade ou país",
-    "comingSoonTitle": "Destinos a caminho",
-    "comingSoonMessage": "O catálogo de cidades e passeios chega na próxima fase."
+    "greetingName": "Olá, {{name}}",
+    "youAreIn": "Você está {{place}}",
+    "nearTitle": "Perto de você",
+    "nearHelp": "Com base na sua localização atual",
+    "nearEmpty": "Ainda não temos passeios perto de onde você está.",
+    "nearFailed": "Não deu para encontrar sua localização agora.",
+    "inviteTitle": "Descubra o que está perto",
+    "inviteMessage": "Libere sua localização para ver passeios a poucos minutos de você.",
+    "inviteBlocked": "A localização está bloqueada para o Bora. Libere nos ajustes do celular.",
+    "allow": "Permitir localização",
+    "openSettings": "Abrir ajustes",
+    "notNow": "Agora não",
+    "popular": "Populares {{place}}",
+    "world": "Mais visitadas do mundo",
+    "seeAll": "Ver todas",
+    "seeAllOf": "Ver todas: {{title}}",
+    "emptyTitle": "Destinos a caminho",
+    "emptyMessage": "Ainda estamos preparando as primeiras cidades. Volte em breve."
   },
   "itinerary": {
     "title": "Roteiros",
     "emptyTitle": "Nenhum roteiro ainda",
     "emptyMessage": "Escolha um destino e arraste para a direita os passeios que quer fazer.",
-    "emptyAction": "Explorar destinos"
+    "emptyAction": "Explorar destinos",
+    "signInTitle": "Entre para ver seu roteiro",
+    "signInMessage": "Entre para ver seus passeios, ajustar os dias e levar tudo para qualquer celular.",
+    "signInNote": "O que você escolheu até agora é unido à sua conta quando você entra."
   },
   "profile": {
     "title": "Perfil",
     "language": "Idioma",
     "version": "Versão do app",
-    "languageName": "Português (Brasil)"
+    "languageName": "Português (Brasil)",
+    "edit": "Editar nome e interesses",
+    "guestTitle": "Você está sem conta",
+    "guestMessage": "Entre para guardar seus passeios e levar tudo para qualquer celular.",
+    "signIn": "Entrar ou criar conta",
+    "signOut": "Sair da conta",
+    "signOutTitle": "Sair da conta?",
+    "signOutMessage": "Seus dados ficam guardados. É só entrar de novo com o mesmo e-mail."
   },
   "dev": {
     "apiOnline": "API online",
@@ -32,5 +64,119 @@
   "notFound": {
     "title": "Página não encontrada",
     "action": "Voltar ao início"
+  },
+  "auth": {
+    "step": "{{step}} de {{total}}",
+    "withEmail": "Continuar com e-mail",
+    "withGoogle": "Continuar com o Google",
+    "explore": "Explorar sem conta",
+    "keepExploring": "Continuar explorando",
+    "art": {
+      "category": "Mirante"
+    },
+    "welcome": {
+      "title": "Seu próximo roteiro começa com um arrasto",
+      "subtitle": "Descubra passeios, deslize para escolher e monte a viagem em minutos."
+    },
+    "legal": {
+      "before": "Ao continuar, você aceita os",
+      "terms": "Termos de uso",
+      "and": "e a",
+      "privacy": "Política de privacidade"
+    },
+    "email": {
+      "title": "Qual é o seu e-mail?",
+      "subtitle": "Vamos enviar um código de 6 dígitos para você entrar. Sem senha para lembrar.",
+      "label": "E-mail",
+      "placeholder": "nome@email.com",
+      "invalid": "Confira o e-mail: ele precisa ter o formato nome@email.com.",
+      "hint": "Se você já tem conta, entra direto. Se não, criamos uma na hora.",
+      "submit": "Enviar código"
+    },
+    "code": {
+      "title": "Digite o código",
+      "subtitle": "Enviamos 6 dígitos para {{email}}.",
+      "changeEmail": "Trocar e-mail",
+      "label": "Código de verificação",
+      "spam": "Não chegou? Veja o spam.",
+      "resend": "Reenviar código",
+      "resendIn": "Reenviar em {{time}}",
+      "submit": "Confirmar"
+    },
+    "profile": {
+      "title": "Prazer! Como podemos te chamar?",
+      "editTitle": "Editar perfil",
+      "name": "Seu nome",
+      "interestsTitle": "O que você curte numa viagem?",
+      "interestsHelp": "Escolha pelo menos 3. Os passeios do swipe vão aparecer nessa ordem.",
+      "picked": "{{picked}} de {{min}} escolhidos",
+      "ready": "{{count}} interesses escolhidos",
+      "missingName": "Falta só o seu nome",
+      "submit": "Começar a explorar"
+    }
+  },
+  "interests": {
+    "beaches": "Praias",
+    "nature": "Natureza",
+    "museums": "Museus",
+    "food": "Gastronomia",
+    "viewpoints": "Mirantes",
+    "history": "História",
+    "street_art": "Arte urbana",
+    "nightlife": "Vida noturna",
+    "adventure": "Aventura",
+    "shopping": "Compras"
+  },
+  "errors": {
+    "offline": "Sem conexão com o Bora. Confira a internet e tente de novo.",
+    "rate_limited": "Muitas tentativas. Espere um pouco e tente de novo.",
+    "otp_invalid": "Código incorreto. Confira o e-mail e tente de novo.",
+    "otp_expired": "Este código não vale mais. Peça outro.",
+    "invalid_token": "Não foi possível confirmar o login. Tente de novo.",
+    "provider_unavailable": "Este login está indisponível agora. Entre com o e-mail.",
+    "unauthorized": "Sua sessão terminou. Tente de novo.",
+    "generic": "Algo deu errado. Tente de novo.",
+    "not_found": "Não encontramos o que você procura."
+  },
+  "search": {
+    "clear": "Limpar busca",
+    "results": "Resultados",
+    "recent": "Buscas recentes",
+    "byCountry": "Explore por país",
+    "emptyTitle": "Não achamos “{{query}}”",
+    "emptyMessage": "Confira a escrita ou escolha um país abaixo.",
+    "city": "Cidade",
+    "region": "Estado",
+    "country": "País"
+  },
+  "destination": {
+    "places_one": "{{count}} passeio",
+    "places_other": "{{count}} passeios",
+    "things": "O que fazer",
+    "none": "Nada publicado aqui ainda."
+  },
+  "place": {
+    "duration": "Duração",
+    "bestTime": "Melhor horário",
+    "about": "Sobre",
+    "tips": "Dicas",
+    "fullDay": "Dia inteiro",
+    "photoOf": "Foto {{index}} de {{total}}",
+    "credit": "Foto: {{author}} · {{license}}",
+    "creditNoAuthor": "Foto: {{license}}",
+    "ratings_one": "{{count}} avaliação",
+    "ratings_other": "{{count}} avaliações",
+    "gone": "Este passeio não está mais disponível.",
+    "walk": "{{minutes}} min a pé",
+    "car": "{{minutes}} min de carro"
+  },
+  "bestTimes": {
+    "early_morning": "Começo da manhã",
+    "morning": "Manhã",
+    "midday": "Meio do dia",
+    "afternoon": "Tarde",
+    "sunset": "Pôr do sol",
+    "night": "Noite",
+    "any": "Qualquer hora"
   }
 }
