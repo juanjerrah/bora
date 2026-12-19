@@ -20,3 +20,23 @@ Ajustes conhecidos que ficaram para depois.
 - Passeio sem foto não entra na espera.
 - Vale para a primeira página. As seguintes (rolagem) podem ser pré-carregadas antes de entrar na lista.
 - O mesmo efeito pode acontecer nos cards de "Populares" e em "Perto de você". Decidir se entram no mesmo ajuste.
+
+## DT-02 · Guardar no aparelho as escolhas ainda não enviadas
+
+**Onde:** app, baralho e detalhes do passeio ([swipeQueue](../apps/mobile/src/modules/discover/swipeQueue.ts)).
+
+**O que acontece:** sem internet, as escolhas esperam numa fila em memória e são enviadas quando ela volta. Se o app for fechado antes disso, elas se perdem.
+
+**O que se espera:** a fila sobreviver ao fechamento do app.
+
+**Caminho sugerido:** gravar a fila no aparelho a cada mudança e retomá-la ao abrir, depois de restaurar a sessão. Cada item já leva a conta que o criou; guardar só o id e se ela era anônima.
+
+## DT-03 · Abrir o roteiro sem internet
+
+**Onde:** app, roteiro e mapa ([queries](../apps/mobile/src/modules/itinerary/queries.ts)).
+
+**O que acontece:** o roteiro só fica em memória. Abrir o app sem internet mostra o erro de conexão.
+
+**O que se espera:** o último roteiro carregado aparecer, só para leitura (RNF-09).
+
+**Caminho sugerido:** persistir no aparelho as leituras da área `itinerary` do TanStack Query, por conta, e apagá-las ao sair.

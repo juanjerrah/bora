@@ -117,11 +117,27 @@ make admin      # http://localhost:5173 — entre com o e-mail de ADMIN_EMAILS
 - **Publicar o painel:** `pnpm --filter @bora/admin build` gera arquivos estáticos, que precisam ficar no
   mesmo domínio da API (ela não libera CORS).
 
+## Descobrir e roteiro
+
+- **Baralho** (`discover`): um por destino, em lotes de 20. Vêm antes os passeios com mais categorias
+  entre os interesses da pessoa; no empate, os mais populares. As decisões do app vão para uma fila e
+  são enviadas uma a uma, na ordem; sem internet, esperam.
+- **Roteiro** (`itinerary`): um por destino. O que se adiciona entra em "Ainda sem dia"; mover para o dia
+  seguinte ao último cria esse dia (até 14).
+- **Entre os módulos:** adicionar e remover passam por portas ligadas em `cmd/api/wiring/ports.go`, para o
+  roteiro já estar certo na resposta. A união da conta anônima chega por evento, e é o worker que a faz.
+- **Sem conta** dá para usar o baralho. O roteiro e o mapa pedem login.
+- **Mapa no Android:** precisa de uma chave do Maps SDK for Android em `GOOGLE_MAPS_ANDROID_API_KEY`
+  (`apps/mobile/.env`), **antes** de gerar o dev build. Sem ela, a tela avisa que o mapa está
+  indisponível. No iOS usa o Apple Maps, sem chave.
+
+Gestos, animações e mapa têm parte nativa: um dev build gerado antes deles não abre o app atual.
+
 ## Testes
 
 ```bash
 make test               # Go e app, sem infraestrutura
-make test-integration   # login e carga do catálogo com PostgreSQL e Redis de verdade (precisa de make up)
+make test-integration   # login, catálogo, baralho e roteiro com PostgreSQL e Redis de verdade (precisa de make up)
 ```
 
 ## Migrações
