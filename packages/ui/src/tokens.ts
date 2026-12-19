@@ -35,6 +35,17 @@ export const dayColors = ['#0F766E', '#4C5BB5', '#A8326B', '#B3401F', '#2B6CB0',
 /** Passeio "Ainda sem dia" no mapa. */
 export const unscheduledColor = '#9A5B07';
 
+/** Fundo do mapa do roteiro. Ruas brancas e pinos precisam se destacar sobre todas elas. */
+export const mapColors = {
+  land: '#EADFC8',
+  /** Hospitais, escolas e outras quadras especiais */
+  block: '#DFD2B6',
+  forest: '#BFDBAE',
+  park: '#A3CC90',
+  water: '#7DB9E8',
+  waterText: '#1F4E79',
+} as const;
+
 /** Pares fundo/relevo usados nos cards de cidade e passeio (ilustração enquanto não há foto). */
 export const tints = {
   mint: { tint: '#DCEFEA', tone: '#8CC9BD' },

@@ -41,7 +41,7 @@ jest.mock('react-native-maps', () => {
   const React = jest.requireActual<typeof import('react')>('react');
   const { Pressable, View } = jest.requireActual<typeof import('react-native')>('react-native');
   const MapView = ({ children, ref }: { children?: React.ReactNode; ref?: React.Ref<unknown> }) => {
-    React.useImperativeHandle(ref, () => ({ fitToCoordinates: jest.fn(), animateCamera: jest.fn(), animateToRegion: jest.fn() }));
+    React.useImperativeHandle(ref, () => ({ fitToCoordinates: jest.fn(), animateCamera: jest.fn() }));
     return React.createElement(View, null, children);
   };
   const Marker = ({ children, onPress, accessibilityLabel }: { children?: React.ReactNode; onPress?: () => void; accessibilityLabel?: string }) =>

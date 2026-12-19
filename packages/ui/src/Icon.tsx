@@ -79,7 +79,6 @@ const glyphs = {
   chevronRight: <Path d="m9 6 6 6-6 6" />,
   chevronLeft: <Path d="m15 6-6 6 6 6" />,
   plus: <Path d="M12 5v14M5 12h14" />,
-  minus: <Path d="M5 12h14" />,
   grip: <Path d="M9 6h.01M9 12h.01M9 18h.01M15 6h.01M15 12h.01M15 18h.01" />,
   arrowLeft: <Path d="M19 12H5M11 18l-6-6 6-6" />,
 } as const;

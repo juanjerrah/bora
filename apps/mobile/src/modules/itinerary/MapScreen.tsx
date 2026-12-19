@@ -2,7 +2,7 @@ import type { Itinerary, ItineraryItem } from '@bora/api-client';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { Linking, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
-import MapView, { Marker, Polyline, type Region } from 'react-native-maps';
+import MapView, { Marker, Polyline } from 'react-native-maps';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Button, colors, dayColors, EmptyState, hitTarget, Icon, type IconName, radius, shadows, spacing, Text, unscheduledColor } from '@bora/ui';
@@ -13,6 +13,7 @@ import { useTranslation } from '@/shared/i18n';
 import { LoadError } from '@/shared/LoadError';
 import { PlacePhoto } from '@/shared/PlacePhoto';
 
+import { mapStyle } from './mapStyle';
 import { itemsOf } from './plan';
 import { useItinerary } from './queries';
 
@@ -47,7 +48,6 @@ function ItineraryMap({ itinerary: { destination, days, items } }: { itinerary: 
   const router = useRouter();
   const insets = useSafeAreaInsets();
   const map = useRef<MapView>(null);
-  const region = useRef<Region | null>(null);
   const [filter, setFilter] = useState<Filter>('all');
   const [selectedId, setSelectedId] = useState<string>();
 
@@ -74,10 +74,6 @@ function ItineraryMap({ itinerary: { destination, days, items } }: { itinerary: 
     setSelectedId(undefined);
     fit(f === 'all' ? pins : pins.filter((p) => p.item.day === f));
   };
-  const zoom = (factor: number) => {
-    const r = region.current;
-    if (r) map.current?.animateToRegion({ ...r, latitudeDelta: Math.min(r.latitudeDelta * factor, 90), longitudeDelta: Math.min(r.longitudeDelta * factor, 180) }, 250);
-  };
 
   const first = at(pins[0]!.item);
   return (
@@ -87,9 +83,8 @@ function ItineraryMap({ itinerary: { destination, days, items } }: { itinerary: 
         style={StyleSheet.absoluteFill}
         initialRegion={{ ...first, latitudeDelta: 0.15, longitudeDelta: 0.15 }}
         onMapReady={() => fit(shown, false)}
-        onRegionChangeComplete={(r) => {
-          region.current = r;
-        }}
+        userInterfaceStyle="light"
+        customMapStyle={mapStyle}
         toolbarEnabled={false}
         showsCompass={false}
         showsPointsOfInterests={false}
@@ -124,8 +119,6 @@ function ItineraryMap({ itinerary: { destination, days, items } }: { itinerary: 
           {noDay.length ? <FilterChip label={t('map.noDay')} dot={colorOf(null)} on={filter === null} onPress={() => pick(null)} /> : null}
         </ScrollView>
         <View style={styles.tools} pointerEvents="box-none">
-          <Tool icon="plus" label={t('map.zoomIn')} onPress={() => zoom(1 / 2)} />
-          <Tool icon="minus" label={t('map.zoomOut')} onPress={() => zoom(2)} />
           <Tool icon="navigation" label={t('map.fit')} onPress={() => fit()} />
         </View>
       </View>
@@ -260,7 +253,7 @@ const styles = StyleSheet.create({
   chipOn: { backgroundColor: colors.ink },
   chipText: { fontSize: 14 },
   dot: { width: 12, height: 12, borderRadius: radius.pill, borderWidth: 2, borderColor: colors.surface },
-  tools: { alignItems: 'flex-end', gap: spacing.sm },
+  tools: { alignItems: 'flex-end' },
   tool: { width: hitTarget, height: hitTarget, alignItems: 'center', justifyContent: 'center', borderRadius: radius.md, backgroundColor: colors.surface, boxShadow: shadows.soft },
   card: { position: 'absolute', left: spacing.md, right: spacing.md, gap: spacing.md, padding: 14, borderRadius: radius.xxl - 4, backgroundColor: colors.surface, boxShadow: shadows.card },
   row: { flexDirection: 'row', gap: spacing.sm },
