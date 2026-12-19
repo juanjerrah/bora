@@ -37,13 +37,16 @@ export const unscheduledColor = '#9A5B07';
 
 /** Fundo do mapa do roteiro. Ruas brancas e pinos precisam se destacar sobre todas elas. */
 export const mapColors = {
-  land: '#EADFC8',
+  land: '#DDE1E0',
   /** Hospitais, escolas e outras quadras especiais */
-  block: '#DFD2B6',
-  forest: '#BFDBAE',
+  block: '#D0D5D4',
+  /** Morros e vegetação natural */
+  relief: '#D0D5D4',
   park: '#A3CC90',
   water: '#7DB9E8',
   waterText: '#1F4E79',
+  highway: '#F8D3AE',
+  highwayEdge: '#E5B082',
 } as const;
 
 /** Pares fundo/relevo usados nos cards de cidade e passeio (ilustração enquanto não há foto). */

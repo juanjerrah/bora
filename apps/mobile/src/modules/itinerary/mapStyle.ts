@@ -6,7 +6,7 @@ const rule = (featureType: string, elementType: string, ...stylers: object[]): M
 const hidden = { visibility: 'off' };
 
 /**
- * Cores do Bora no Google Maps: terreno em areia, verde nas matas, água azul e ruas claras por cima.
+ * Cores do Bora no Google Maps: terreno, relevo e quadras em cinza, parques em verde, água azul, ruas brancas e rodovias em laranja claro.
  * Só vale no Android; o mapa da Apple não aceita estilo. Numa mesma regra, a última vence.
  */
 export const mapStyle: MapStyleElement[] = [
@@ -15,8 +15,8 @@ export const mapStyle: MapStyleElement[] = [
   rule('all', 'labels.text.stroke', { color: colors.surface }),
 
   rule('landscape', 'geometry', { color: mapColors.land }),
-  rule('landscape.natural.landcover', 'geometry', { color: mapColors.forest }),
-  rule('landscape.natural.terrain', 'geometry', { color: mapColors.forest }),
+  rule('landscape.natural.landcover', 'geometry', { color: mapColors.relief }),
+  rule('landscape.natural.terrain', 'geometry', { color: mapColors.relief }),
   rule('administrative', 'geometry.stroke', { color: colors.subtle }),
   rule('administrative.land_parcel', 'all', hidden),
   rule('administrative.locality', 'labels.text.fill', { color: colors.ink }),
@@ -30,8 +30,8 @@ export const mapStyle: MapStyleElement[] = [
 
   rule('road', 'geometry.fill', { color: colors.surface }),
   rule('road', 'geometry.stroke', { color: colors.outline }),
-  rule('road.highway', 'geometry.fill', { color: colors.outline }),
-  rule('road.highway', 'geometry.stroke', { color: colors.subtle }),
+  rule('road.highway', 'geometry.fill', { color: mapColors.highway }),
+  rule('road.highway', 'geometry.stroke', { color: mapColors.highwayEdge }),
 
   rule('water', 'geometry', { color: mapColors.water }),
   rule('water', 'labels.text.fill', { color: mapColors.waterText }),
