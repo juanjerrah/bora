@@ -3,6 +3,8 @@ import * as Location from 'expo-location';
 import { getLocales } from 'expo-localization';
 import { Linking } from 'react-native';
 
+import { usePreferences } from './preferences';
+
 export type Position = { lat: number; lng: number };
 
 /**
@@ -34,19 +36,26 @@ async function read(): Promise<State> {
   };
 }
 
-/** Localização só com o app aberto, e só depois de a pessoa permitir (RF-11). */
+/**
+ * Localização só com o app aberto, e só depois de a pessoa permitir (RF-11). Desligada nas
+ * preferências, `state` fica vazio e nada é lido do aparelho (RF-63).
+ */
 export function useLocation() {
   const client = useQueryClient();
+  const enabled = usePreferences((p) => p.location);
   const query = useQuery({
     queryKey: key,
     queryFn: read,
+    enabled,
     // Sem posição, confere de novo a cada volta ao app: a pessoa pode ter liberado nos ajustes.
     staleTime: (q) => (q.state.data?.position ? 5 * 60_000 : 0),
     retry: false,
   });
   const allow = useMutation({
     mutationFn: async () => {
-      if (query.data?.permission === 'blocked') await Linking.openSettings();
+      const { granted, canAskAgain } = await Location.getForegroundPermissionsAsync();
+      if (granted) return;
+      if (!canAskAgain) await Linking.openSettings();
       else await Location.requestForegroundPermissionsAsync();
     },
     onSettled: () => client.invalidateQueries({ queryKey: key }),
@@ -64,11 +73,13 @@ export function useLocation() {
     }
     return { permission: 'granted', position: await findPosition({ maxAge: 30_000, requiredAccuracy: 100 }) };
   };
+  const state = enabled ? query.data : undefined;
   return {
+    enabled,
     checking: query.isPending,
-    state: query.data,
+    state,
     /** País de onde a pessoa está ou, sem localização, o da região do aparelho. */
-    country: query.data?.country ?? getLocales()[0]?.regionCode?.toUpperCase() ?? undefined,
+    country: state?.country ?? getLocales()[0]?.regionCode?.toUpperCase() ?? undefined,
     allow: () => allow.mutate(),
     allowing: allow.isPending,
     locate,

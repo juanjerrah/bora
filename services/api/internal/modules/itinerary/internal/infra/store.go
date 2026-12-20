@@ -20,12 +20,13 @@ type querier interface {
 
 // read lê roteiros com os itens, na ordem. where e suffix completam o SELECT de itineraries i.
 func read(ctx context.Context, db querier, where, suffix string, args ...any) ([]domain.Itinerary, error) {
-	rows, err := db.Query(ctx, `SELECT i.id::text, i.destination_id::text, i.days,
-			coalesce(i.month, 0), coalesce(i.free_time, ''),
+	rows, err := db.Query(ctx, `SELECT i.id::text, i.city_id::text, i.days,
+			coalesce(tp.month, 0), coalesce(tp.free_time, ''),
 			(SELECT coalesce(jsonb_agg(jsonb_build_object('PlaceID', t.place_id, 'Day', coalesce(t.day, 0),
 				'Period', coalesce(t.period, '')) ORDER BY t.position), '[]')
 			FROM itinerary.itinerary_items t WHERE t.itinerary_id = i.id)
-		FROM itinerary.itineraries i WHERE `+where+` `+suffix, args...)
+		FROM itinerary.itineraries i LEFT JOIN itinerary.trip_preferences tp ON tp.itinerary_id = i.id
+		WHERE `+where+` `+suffix, args...)
 	if err != nil {
 		return nil, err
 	}
@@ -55,7 +56,7 @@ func (s *Store) List(ctx context.Context, userID string) ([]domain.Itinerary, er
 
 // Get devolve o roteiro da pessoa num destino.
 func (s *Store) Get(ctx context.Context, userID, destinationID string) (domain.Itinerary, error) {
-	return one(read(ctx, s.DB, `i.user_id = $1 AND i.destination_id = $2`, ``, userID, destinationID))
+	return one(read(ctx, s.DB, `i.user_id = $1 AND i.city_id = $2`, ``, userID, destinationID))
 }
 
 // Update aplica change com o roteiro travado: duas mudanças ao mesmo tempo entram uma por vez.
@@ -63,7 +64,7 @@ func (s *Store) Update(ctx context.Context, userID, destinationID string, change
 	var it domain.Itinerary
 	err := pgx.BeginFunc(ctx, s.DB, func(tx pgx.Tx) error {
 		// A trava vem antes da leitura: numa leitura só, os itens seriam os de antes da espera.
-		_, err := tx.Exec(ctx, `SELECT 1 FROM itinerary.itineraries WHERE user_id = $1 AND destination_id = $2 FOR UPDATE`, userID, destinationID)
+		_, err := tx.Exec(ctx, `SELECT 1 FROM itinerary.itineraries WHERE user_id = $1 AND city_id = $2 FOR UPDATE`, userID, destinationID)
 		if err != nil {
 			return err
 		}
@@ -76,8 +77,8 @@ func (s *Store) Update(ctx context.Context, userID, destinationID string, change
 // Upsert é o Update que cria o roteiro se ele não existe.
 func (s *Store) Upsert(ctx context.Context, userID, destinationID string, change func(*domain.Itinerary) error) error {
 	return pgx.BeginFunc(ctx, s.DB, func(tx pgx.Tx) error {
-		_, err := tx.Exec(ctx, `INSERT INTO itinerary.itineraries (user_id, destination_id) VALUES ($1, $2)
-			ON CONFLICT (user_id, destination_id) DO UPDATE SET updated_at = now()`, userID, destinationID)
+		_, err := tx.Exec(ctx, `INSERT INTO itinerary.itineraries (user_id, city_id) VALUES ($1, $2)
+			ON CONFLICT (user_id, city_id) DO UPDATE SET updated_at = now()`, userID, destinationID)
 		if err != nil {
 			return err
 		}
@@ -87,7 +88,7 @@ func (s *Store) Upsert(ctx context.Context, userID, destinationID string, change
 }
 
 func apply(ctx context.Context, tx pgx.Tx, userID, destinationID string, change func(*domain.Itinerary) error) (domain.Itinerary, error) {
-	it, err := one(read(ctx, tx, `i.user_id = $1 AND i.destination_id = $2`, ``, userID, destinationID))
+	it, err := one(read(ctx, tx, `i.user_id = $1 AND i.city_id = $2`, ``, userID, destinationID))
 	if err != nil {
 		return it, err
 	}
@@ -99,8 +100,18 @@ func apply(ctx context.Context, tx pgx.Tx, userID, destinationID string, change 
 
 // save regrava os itens: são poucas dezenas, e a ordem de quase todos muda junto.
 func save(ctx context.Context, tx pgx.Tx, it domain.Itinerary) error {
-	if _, err := tx.Exec(ctx, `UPDATE itinerary.itineraries SET days = $2, month = nullif($3::smallint, 0),
-		free_time = nullif($4, ''), updated_at = now() WHERE id = $1`, it.ID, it.Days, it.Month, it.FreeTime); err != nil {
+	if _, err := tx.Exec(ctx, `UPDATE itinerary.itineraries SET days = $2, updated_at = now() WHERE id = $1`,
+		it.ID, it.Days); err != nil {
+		return err
+	}
+	// A viagem do Refinar (RF-47): sem mês, ainda não foi descrita.
+	trip, args := `DELETE FROM itinerary.trip_preferences WHERE itinerary_id = $1`, []any{it.ID}
+	if it.Month != 0 || it.FreeTime != "" {
+		trip = `INSERT INTO itinerary.trip_preferences (itinerary_id, month, free_time) VALUES ($1, $2, $3)
+			ON CONFLICT (itinerary_id) DO UPDATE SET month = excluded.month, free_time = excluded.free_time, updated_at = now()`
+		args = append(args, it.Month, it.FreeTime)
+	}
+	if _, err := tx.Exec(ctx, trip, args...); err != nil {
 		return err
 	}
 	if _, err := tx.Exec(ctx, `DELETE FROM itinerary.itinerary_items WHERE itinerary_id = $1`, it.ID); err != nil {
@@ -149,4 +160,10 @@ func (s *Store) Merge(ctx context.Context, fromUserID, toUserID string) error {
 		}
 		return nil
 	})
+}
+
+// Purge apaga os roteiros da pessoa.
+func (s *Store) Purge(ctx context.Context, userID string) error {
+	_, err := s.DB.Exec(ctx, `DELETE FROM itinerary.itineraries WHERE user_id = $1`, userID)
+	return err
 }

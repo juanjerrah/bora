@@ -2,10 +2,10 @@ import { queryClient } from './api/queryClient';
 import { useSession } from './session';
 
 /**
- * Leituras que dependem de quem usa o app (baralho e roteiro). A chave leva o id da conta, para
+ * Leituras que dependem de quem usa o app (baralho, roteiro, avaliações). A chave leva o id da conta, para
  * uma nunca ver os dados da outra, e a área, para um módulo avisar o outro sem importá-lo.
  */
-export type UserArea = 'deck' | 'swipe' | 'itinerary';
+export type UserArea = 'deck' | 'swipe' | 'itinerary' | 'reviews' | 'rewards';
 
 export const userKey = (area: UserArea, ...rest: unknown[]) => ['me', area, useSession.getState().user?.id, ...rest];
 

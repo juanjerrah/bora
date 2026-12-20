@@ -139,7 +139,7 @@ func (e *env) do(method, path, token string, body any, status int, out any) {
 func (e *env) id(slug string) string {
 	e.t.Helper()
 	var id string
-	if err := e.db.QueryRow(context.Background(), `SELECT id::text FROM catalog.destinations WHERE slug = $1`, slug).Scan(&id); err != nil {
+	if err := e.db.QueryRow(context.Background(), `SELECT id::text FROM catalog.destination_rows WHERE slug = $1`, slug).Scan(&id); err != nil {
 		e.t.Fatal(slug, err)
 	}
 	return id
@@ -323,7 +323,7 @@ func TestCargaRevisaoELeitura(t *testing.T) {
 		t.Fatalf("capa automática: %+v", got)
 	}
 	marked := photos[0].(map[string]any)["url"].(string)
-	if _, err := e.db.Exec(context.Background(), `UPDATE catalog.destinations SET cover_photo_url = $2 WHERE id = $1`, rio, marked); err != nil {
+	if _, err := e.db.Exec(context.Background(), `UPDATE catalog.cities SET cover_photo_url = $2 WHERE id = $1`, rio, marked); err != nil {
 		t.Fatal(err)
 	}
 	e.do("GET", "/home?country=BR", "", nil, 200, &home)

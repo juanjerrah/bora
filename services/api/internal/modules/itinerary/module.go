@@ -51,8 +51,12 @@ func (m *Module) RegisterRoutes(mux *http.ServeMux) {
 	h.Register(mux)
 }
 
-// Subscriptions liga a fila que une os roteiros da conta anônima à conta (P-07).
+// Subscriptions liga as filas que unem os roteiros da conta anônima à conta (P-07) e que apagam os
+// de uma conta excluída (RF-64).
 func (m *Module) Subscriptions() []messaging.Subscription {
+	type deleted struct {
+		UserID string `json:"user_id"`
+	}
 	return []messaging.Subscription{{
 		Queue: "itinerary.merge", Events: []string{"identity.anonymous_merged.v1"},
 		Handle: func(ctx context.Context, e events.Envelope) error {
@@ -65,6 +69,9 @@ func (m *Module) Subscriptions() []messaging.Subscription {
 			}
 			return m.store.Merge(ctx, p.From, p.To)
 		},
+	}, {
+		Queue: "itinerary.purge", Events: []string{"identity.account_deleted.v1"},
+		Handle: messaging.Decoded(func(ctx context.Context, p deleted) error { return m.store.Purge(ctx, p.UserID) }),
 	}}
 }
 
@@ -100,4 +107,22 @@ func (m *Module) PlaceIDs(ctx context.Context, userID, destinationID string) ([]
 		ids[i] = item.PlaceID
 	}
 	return ids, err
+}
+
+// Size é o tamanho de um roteiro: quantos passeios tem e quantos ainda estão sem dia.
+type Size struct{ Places, Unscheduled int }
+
+// Sizes resume os roteiros da pessoa que têm ao menos um passeio.
+func (m *Module) Sizes(ctx context.Context, userID string) ([]Size, error) {
+	list, err := m.store.List(ctx, userID)
+	out := make([]Size, len(list))
+	for i, it := range list {
+		out[i].Places = len(it.Items)
+		for _, item := range it.Items {
+			if item.Day == 0 {
+				out[i].Unscheduled++
+			}
+		}
+	}
+	return out, err
 }

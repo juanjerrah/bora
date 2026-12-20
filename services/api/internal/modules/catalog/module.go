@@ -10,6 +10,7 @@ import (
 	"encoding/json"
 	"errors"
 	"net/http"
+	"time"
 
 	"bora/services/api/internal/modules/catalog/internal/app"
 	"bora/services/api/internal/modules/catalog/internal/domain"
@@ -55,7 +56,23 @@ func (m *Module) Subscriptions() []messaging.Subscription {
 		gen = generate.NewClaude(m.cfg.AnthropicAPIKey, m.cfg.Model, m.cfg.Effort)
 	}
 	m.deps.Log.Info("gerador do catálogo", "source", gen.Name())
-	return m.subscriptions(gen, sources.New(m.cfg.UserAgent, m.cfg.UnsplashKey, m.cfg.PexelsKey))
+	return append(m.subscriptions(gen, sources.New(m.cfg.UserAgent, m.cfg.UnsplashKey, m.cfg.PexelsKey)), m.ratings())
+}
+
+// ratings copia a nota de cada passeio, que é do módulo reviews, para as listas a mostrarem.
+func (m *Module) ratings() messaging.Subscription {
+	type payload struct {
+		PlaceID    string    `json:"place_id"`
+		Average    *float64  `json:"average"`
+		Count      int       `json:"count"`
+		ComputedAt time.Time `json:"computed_at"`
+	}
+	return messaging.Subscription{
+		Queue: "catalog.ratings", Events: []string{"reviews.stats_updated.v1"},
+		Handle: messaging.Decoded(func(ctx context.Context, p payload) error {
+			return m.store.SaveRating(ctx, p.PlaceID, p.Average, p.Count, p.ComputedAt)
+		}),
+	}
 }
 
 func (m *Module) subscriptions(gen generate.Generator, facts app.Facts) []messaging.Subscription {
@@ -145,6 +162,16 @@ func (m *Module) DestinationViews(ctx context.Context, ids []string, lang string
 	out := make(map[string]any, len(list))
 	for _, d := range list {
 		out[d.ID] = httpapi.DestinationView(d, lang)
+	}
+	return out, err
+}
+
+// CountryCodes devolve o país (ISO de 2 letras) de cada cidade.
+func (m *Module) CountryCodes(ctx context.Context, destinationIDs []string) (map[string]string, error) {
+	list, err := m.store.DestinationsByID(ctx, destinationIDs)
+	out := make(map[string]string, len(list))
+	for _, d := range list {
+		out[d.ID] = d.CountryCode
 	}
 	return out, err
 }

@@ -25,3 +25,9 @@ export function reorder(items: ItineraryItem[], placeId: string, index: number):
   day.splice(index, 0, { ...item, period });
   return [...items.filter((i) => i.day !== item.day), ...day];
 }
+
+/** Dá para já ter ido? O roteiro guarda só o mês, sem o ano (P-05): vale o mês atual e o anterior. */
+export function mayHaveGone(month: number | null, now = new Date()): boolean {
+  const current = now.getMonth() + 1;
+  return month === current || month === (current === 1 ? 12 : current - 1);
+}

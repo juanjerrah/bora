@@ -25,6 +25,8 @@ func Modules(deps module.Deps, cfg config.Config) ([]module.Module, authn.Verifi
 	id := identity.New(deps, cfg.Auth)
 	cat := catalog.New(deps, cfg.Catalog)
 	itin := itinerary.New(deps, itineraryCatalog{cat})
+	med := media.New(deps)
+	revs := reviews.New(deps, reviews.Ports{Catalog: reviewCatalog{cat}, Authors: id, Media: med})
 	disc := discover.New(deps, discover.Ports{Catalog: deckCatalog{cat}, Interests: id, Itinerary: itin})
 	return []module.Module{
 		id,
@@ -32,9 +34,9 @@ func Modules(deps module.Deps, cfg config.Config) ([]module.Module, authn.Verifi
 		disc,
 		itin,
 		refine.New(deps, refine.Ports{Catalog: refineCatalog{cat}, Itinerary: itin, Deck: disc}),
-		reviews.New(deps),
-		rewards.New(deps),
-		media.New(deps),
+		revs,
+		rewards.New(deps, activity{reviews: revs, itinerary: itin, catalog: cat}),
+		med,
 		notifications.New(deps, cfg.SMTP),
 	}, id.Verifier()
 }

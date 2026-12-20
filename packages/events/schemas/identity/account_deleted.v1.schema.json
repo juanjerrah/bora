@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bora.app/schemas/events/identity/account_deleted.v1.json",
+  "title": "identity.account_deleted.v1",
+  "description": "A pessoa excluiu a conta (RF-64). Quem guarda dados por user_id apaga os dela.",
+  "type": "object",
+  "required": [
+    "user_id"
+  ],
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "format": "uuid"
+    }
+  }
+}

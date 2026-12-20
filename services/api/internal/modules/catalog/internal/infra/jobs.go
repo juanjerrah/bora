@@ -34,8 +34,8 @@ func (s *Store) Claim(ctx context.Context, taskID string) (app.Task, bool, error
 			WHERE id = $1 AND status IN ('queued', 'running') RETURNING *)
 		SELECT t.job_id::text, t.kind, t.payload, t.attempts, j.target_places, d.id::text, d.slug, d.name, coalesce(c.name, '{}')
 		FROM claimed t JOIN catalog.ingest_jobs j ON j.id = t.job_id
-		JOIN catalog.destinations d ON d.id = j.destination_id
-		LEFT JOIN catalog.destinations c ON c.kind = 'country' AND c.country_code = d.country_code`, taskID).
+		JOIN catalog.cities d ON d.id = j.city_id
+		LEFT JOIN catalog.countries c ON c.code = d.country_code`, taskID).
 		Scan(&t.JobID, &t.Kind, &t.Payload, &t.Attempts, &t.Target, &t.City.ID, &t.City.Slug, &t.City.Name, &t.City.CountryName)
 	if errors.Is(err, pgx.ErrNoRows) {
 		return t, false, nil
@@ -59,13 +59,7 @@ func (s *Store) Finish(ctx context.Context, t app.Task, r app.Result) error {
 			return nil // outra entrega da mesma mensagem já terminou
 		}
 		if r.Outline != nil {
-			// Só preenche: a cidade já revisada fica como está.
-			_, err := tx.Exec(ctx, `UPDATE catalog.destinations SET
-					tagline = CASE WHEN tagline = '{}' THEN $2::jsonb ELSE tagline END,
-					climate = $3, sources = sources || jsonb_build_object('climate', $4::jsonb), updated_at = now()
-				WHERE id = $1 AND status = 'draft'`,
-				t.City.ID, r.Outline.Tagline, r.Outline.Climate, domain.Source{Source: r.Model, Confidence: "medium"})
-			if err != nil {
+			if err := saveOutline(ctx, tx, t.City.ID, r.Outline.Tagline, r.Outline.Climate, r.Model); err != nil {
 				return err
 			}
 		}
@@ -101,29 +95,39 @@ func (s *Store) Finish(ctx context.Context, t app.Task, r app.Result) error {
 // upsertDraft grava o passeio sem tocar no que uma pessoa já revisou ou editou; nesse caso
 // devolve id vazio.
 func upsertDraft(ctx context.Context, tx pgx.Tx, p domain.Place) (string, error) {
+	// A carga não renomeia um tipo que já existe: o nome dele pode ter sido revisado.
+	typeID, err := placeType(ctx, tx, p.Kind, false)
+	if err != nil {
+		return "", err
+	}
+	neighborhoodID, err := neighborhood(ctx, tx, p.DestinationID, p.Neighborhood)
+	if err != nil {
+		return "", err
+	}
 	lat, lng := coords(p.Geo)
 	var id string
-	err := tx.QueryRow(ctx, `INSERT INTO catalog.places AS p (destination_id, slug, name, kind, neighborhood, categories,
-			description, about, tips, geo, duration_min, duration_max, best_time, full_day, season_months, period_fit,
-			alternatives, popularity, wikipedia_title, wikidata_id, sources, translation_sample)
-		VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, ST_SetSRID(ST_MakePoint($10::float8, $11::float8), 4326)::geography,
-			$12, $13, $14, $15, $16, $17, $18, $19, $20, $21, $22, $23)
-		ON CONFLICT (destination_id, slug) DO UPDATE SET name = excluded.name, kind = excluded.kind,
-			neighborhood = excluded.neighborhood, categories = excluded.categories, description = excluded.description,
-			about = excluded.about, tips = excluded.tips, geo = excluded.geo, duration_min = excluded.duration_min,
-			duration_max = excluded.duration_max, best_time = excluded.best_time, full_day = excluded.full_day,
-			season_months = excluded.season_months, period_fit = excluded.period_fit, alternatives = excluded.alternatives,
-			popularity = excluded.popularity, wikipedia_title = excluded.wikipedia_title, wikidata_id = excluded.wikidata_id,
-			sources = excluded.sources, updated_at = now()
+	err = tx.QueryRow(ctx, `INSERT INTO catalog.places AS p (city_id, slug, name, place_type_id, neighborhood_id,
+			description, about, geo, duration_min, duration_max, best_time, full_day, popularity, wikipedia_title,
+			wikidata_id, translation_sample)
+		VALUES ($1, $2, $3, $4, $5, $6, $7, ST_SetSRID(ST_MakePoint($8::float8, $9::float8), 4326)::geography,
+			$10, $11, $12, $13, $14, $15, $16, $17)
+		ON CONFLICT (city_id, slug) DO UPDATE SET name = excluded.name, place_type_id = excluded.place_type_id,
+			neighborhood_id = excluded.neighborhood_id, description = excluded.description, about = excluded.about,
+			geo = excluded.geo, duration_min = excluded.duration_min, duration_max = excluded.duration_max,
+			best_time = excluded.best_time, full_day = excluded.full_day, popularity = excluded.popularity,
+			wikipedia_title = excluded.wikipedia_title, wikidata_id = excluded.wikidata_id, updated_at = now()
 		WHERE p.status = 'draft' AND p.edited_at IS NULL
 		RETURNING id::text`,
-		p.DestinationID, p.Slug, p.Name, p.Kind, p.Neighborhood, p.Categories, p.Description, p.About, p.Tips, lng, lat,
-		p.DurationMin, p.DurationMax, p.BestTime, p.FullDay, p.SeasonMonths, p.PeriodFit, list(p.Alternatives), p.Popularity,
-		p.WikipediaTitle, p.WikidataID, p.Sources, p.TranslationSample).Scan(&id)
+		p.DestinationID, p.Slug, p.Name, typeID, neighborhoodID, p.Description, p.About, lng, lat,
+		p.DurationMin, p.DurationMax, p.BestTime, p.FullDay, p.Popularity, p.WikipediaTitle, p.WikidataID,
+		p.TranslationSample).Scan(&id)
 	if errors.Is(err, pgx.ErrNoRows) {
 		return "", nil
 	}
-	return id, err
+	if err != nil {
+		return "", err
+	}
+	return id, saveDetails(ctx, tx, id, p)
 }
 
 // addPhotos só preenche passeio que ainda não tem foto nem passou por gente: quem revisou
@@ -142,10 +146,16 @@ func addPhotos(ctx context.Context, tx pgx.Tx, placeID string, photos []domain.P
 		return err
 	}
 	for i, f := range photos {
-		_, err := tx.Exec(ctx, `INSERT INTO catalog.place_photos
-				(place_id, position, url, thumb_url, page_url, width, height, source, author, license, license_url, credit_required)
-			VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12) ON CONFLICT (place_id, url) DO NOTHING`,
-			placeID, i+1, f.URL, f.ThumbURL, f.PageURL, f.Width, f.Height, f.Source, f.Author, f.License, f.LicenseURL, f.CreditRequired)
+		// Link e crédito são da licença: a primeira foto que a traz define os dois.
+		_, err := tx.Exec(ctx, `INSERT INTO catalog.licenses (code, url, credit_required) VALUES ($1, $2, $3)
+			ON CONFLICT (code) DO NOTHING`, f.License, f.LicenseURL, f.CreditRequired)
+		if err != nil {
+			return err
+		}
+		_, err = tx.Exec(ctx, `INSERT INTO catalog.place_photos
+				(place_id, position, url, thumb_url, page_url, width, height, source, author, license)
+			VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10) ON CONFLICT (place_id, url) DO NOTHING`,
+			placeID, i+1, f.URL, f.ThumbURL, f.PageURL, f.Width, f.Height, f.Source, f.Author, f.License)
 		if err != nil {
 			return err
 		}

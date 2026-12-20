@@ -60,6 +60,9 @@ func (s *statusRecorder) WriteHeader(code int) {
 	s.ResponseWriter.WriteHeader(code)
 }
 
+// Unwrap deixa o http.ResponseController chegar à conexão, para mudar prazos.
+func (s *statusRecorder) Unwrap() http.ResponseWriter { return s.ResponseWriter }
+
 // WithLogging registra método, rota, status e duração de cada requisição.
 func WithLogging(log *slog.Logger) Middleware {
 	return func(next http.Handler) http.Handler {

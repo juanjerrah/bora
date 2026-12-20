@@ -61,3 +61,5 @@ figcaption > span:first-child { overflow: hidden; text-overflow: ellipsis; white
 .photo-actions { display: flex; gap: 6px; margin-top: 4px; }
 .photo-actions button { padding: 3px 10px; }
 .fit { display: grid; grid-template-columns: 100px 140px 1fr; gap: 8px; align-items: center; margin-bottom: 6px; }
+.review-text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 12px; }
+.review-actions { display: flex; gap: 8px; margin-top: 12px; }

@@ -7,6 +7,8 @@ import (
 	"bora/services/api/internal/modules/discover"
 	"bora/services/api/internal/modules/itinerary"
 	"bora/services/api/internal/modules/refine"
+	"bora/services/api/internal/modules/reviews"
+	"bora/services/api/internal/modules/rewards"
 )
 
 // Adaptadores entre as portas de cada módulo e o catálogo: cada um declara só o que usa.
@@ -67,4 +69,68 @@ func (c refineCatalog) PlacesByID(ctx context.Context, ids []string, lang string
 func (c refineCatalog) LivePlaces(ctx context.Context, destinationID, lang string) ([]refine.Place, error) {
 	list, err := c.Module.LivePlaces(ctx, destinationID, lang)
 	return toRefinePlaces(list), err
+}
+
+type reviewCatalog struct{ *catalog.Module }
+
+func (c reviewCatalog) Live(ctx context.Context, placeID string) (bool, error) {
+	_, ok, err := c.LivePlace(ctx, placeID)
+	return ok, err
+}
+
+func (c reviewCatalog) PlaceViews(ctx context.Context, ids []string, lang string) (map[string]any, error) {
+	list, err := c.PlacesByID(ctx, ids, lang)
+	out := make(map[string]any, len(list))
+	for _, p := range list {
+		out[p.ID] = p.View
+	}
+	return out, err
+}
+
+// activity reúne o que a pessoa fez em cada módulo, para os pontos e as conquistas.
+type activity struct {
+	reviews   *reviews.Module
+	itinerary *itinerary.Module
+	catalog   *catalog.Module
+}
+
+func (a activity) Activity(ctx context.Context, userID string) (rewards.Activity, error) {
+	var out rewards.Activity
+	trips, err := a.itinerary.Sizes(ctx, userID)
+	if err != nil {
+		return out, err
+	}
+	for _, t := range trips {
+		out.Trips = append(out.Trips, rewards.Trip(t))
+	}
+	published, err := a.reviews.PublishedBy(ctx, userID)
+	if err != nil || len(published) == 0 {
+		return out, err
+	}
+	out.Reviews = len(published)
+	placeIDs := make([]string, len(published))
+	for i, r := range published {
+		placeIDs[i] = r.PlaceID
+		if r.WithPhotos {
+			out.WithPhotos++
+		}
+	}
+	places, err := a.catalog.PlacesByID(ctx, placeIDs, "")
+	if err != nil {
+		return out, err
+	}
+	destinationIDs := make([]string, len(places))
+	for i, p := range places {
+		destinationIDs[i] = p.DestinationID
+		if p.BestTime == "sunset" {
+			out.SunsetReviews++
+		}
+	}
+	codes, err := a.catalog.CountryCodes(ctx, destinationIDs)
+	countries := map[string]bool{}
+	for _, code := range codes {
+		countries[code] = true
+	}
+	out.Countries = len(countries)
+	return out, err
 }

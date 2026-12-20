@@ -21,9 +21,14 @@ const (
 	eventUserRegistered   = "identity.user_registered.v1"
 	eventAnonymousMerged  = "identity.anonymous_merged.v1"
 	eventInterestsChanged = "identity.interests_changed.v1"
+	eventAccountDeleted   = "identity.account_deleted.v1"
 )
 
-const userColumns = `id::text, anonymous, name, coalesce(email, ''), interests, created_at`
+// userColumns também serve de RETURNING. Os interesses vêm de user_interests, na ordem escolhida.
+const userColumns = `id::text, anonymous, name, coalesce(email, ''),
+	coalesce((SELECT array_agg(i.category_code ORDER BY i.position) FROM identity.user_interests i
+		WHERE i.user_id = users.id), '{}'),
+	created_at`
 
 // Users implementa app.Users no schema identity.
 type Users struct {
@@ -67,10 +72,21 @@ func (r *Users) UpdateProfile(ctx context.Context, id string, name *string, inte
 	var u domain.User
 	err := pgx.BeginFunc(ctx, r.DB, func(tx pgx.Tx) error {
 		var err error
-		u, err = scanUser(tx.QueryRow(ctx, `UPDATE identity.users
-			SET name = coalesce($2, name), interests = coalesce($3, interests), updated_at = now()
-			WHERE id = $1 RETURNING `+userColumns, id, name, interests))
+		u, err = scanUser(tx.QueryRow(ctx, `UPDATE identity.users SET name = coalesce($2, name), updated_at = now()
+			WHERE id = $1 RETURNING `+userColumns, id, name))
 		if err != nil || interests == nil {
+			return err
+		}
+		if _, err := tx.Exec(ctx, `DELETE FROM identity.user_interests WHERE user_id = $1`, id); err != nil {
+			return err
+		}
+		_, err = tx.Exec(ctx, `INSERT INTO identity.user_interests (user_id, category_code, position)
+			SELECT $1::uuid, c.code, min(c.n) FROM unnest($2::text[]) WITH ORDINALITY AS c (code, n) GROUP BY c.code`,
+			id, interests)
+		if err != nil {
+			return err
+		}
+		if u, err = scanUser(tx.QueryRow(ctx, `SELECT `+userColumns+` FROM identity.users WHERE id = $1`, id)); err != nil {
 			return err
 		}
 		return outbox.Write(ctx, tx, r.Module, eventInterestsChanged, map[string]any{"user_id": u.ID, "interests": u.Interests})
@@ -151,13 +167,21 @@ func (r *Users) register(ctx context.Context, tx pgx.Tx, id domain.ExternalIdent
 	var row pgx.Row
 	if anon != nil {
 		row = tx.QueryRow(ctx, `UPDATE identity.users
-			SET anonymous = false, email = $2, name = $3, terms_accepted_at = now(), updated_at = now()
+			SET anonymous = false, email = $2, name = $3, updated_at = now()
 			WHERE id = $1 RETURNING `+userColumns, anon.ID, email, id.Name)
 	} else {
-		row = tx.QueryRow(ctx, `INSERT INTO identity.users (anonymous, email, name, terms_accepted_at)
-			VALUES (false, $1, $2, now()) RETURNING `+userColumns, email, id.Name)
+		row = tx.QueryRow(ctx, `INSERT INTO identity.users (anonymous, email, name)
+			VALUES (false, $1, $2) RETURNING `+userColumns, email, id.Name)
 	}
 	u, err := scanUser(row)
+	if err != nil {
+		return domain.User{}, err
+	}
+	// Criar a conta é aceitar a versão em vigor dos Termos e da Política (RF-06).
+	_, err = tx.Exec(ctx, `INSERT INTO identity.user_consents (user_id, document_id)
+		SELECT $1::uuid, id FROM (SELECT DISTINCT ON (kind) id FROM identity.legal_documents
+			ORDER BY kind, published_at DESC) d
+		ON CONFLICT (user_id, document_id) DO NOTHING`, u.ID)
 	if err != nil {
 		return domain.User{}, err
 	}
@@ -171,4 +195,38 @@ func (r *Users) merge(ctx context.Context, tx pgx.Tx, anon, into domain.User) (d
 		return domain.User{}, err
 	}
 	return into, outbox.Write(ctx, tx, r.Module, eventAnonymousMerged, map[string]any{"from_user_id": anon.ID, "to_user_id": into.ID})
+}
+
+// Delete apaga a conta e as formas de entrar nela. O mesmo e-mail pode abrir outra conta depois.
+func (r *Users) Delete(ctx context.Context, id string) error {
+	return pgx.BeginFunc(ctx, r.DB, func(tx pgx.Tx) error {
+		u, err := scanUser(tx.QueryRow(ctx, `DELETE FROM identity.users WHERE id = $1 RETURNING `+userColumns, id))
+		if err != nil {
+			return err
+		}
+		// Os pedidos de código já enviados guardam o e-mail da pessoa.
+		if u.Email != "" {
+			_, err := tx.Exec(ctx, `DELETE FROM identity.outbox
+				WHERE published_at IS NOT NULL AND name = $1 AND payload ->> 'email' = $2`, eventOTPRequested, u.Email)
+			if err != nil {
+				return err
+			}
+		}
+		return outbox.Write(ctx, tx, r.Module, eventAccountDeleted, map[string]any{"user_id": u.ID})
+	})
+}
+
+// Names busca o nome de várias contas. As que não existem ficam de fora.
+func (r *Users) Names(ctx context.Context, ids []string) (map[string]string, error) {
+	rows, err := r.DB.Query(ctx, `SELECT id::text, name FROM identity.users WHERE id = ANY($1::uuid[])`, ids)
+	if err != nil {
+		return nil, err
+	}
+	out := make(map[string]string, len(ids))
+	var id, name string
+	_, err = pgx.ForEachRow(rows, []any{&id, &name}, func() error {
+		out[id] = name
+		return nil
+	})
+	return out, err
 }

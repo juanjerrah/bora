@@ -33,6 +33,9 @@ func Subscriptions(deps module.Deps, cfg config.Config) []messaging.Subscription
 		// As portas só servem às rotas, que o worker não tem.
 		discover.New(deps, discover.Ports{}),
 		itinerary.New(deps, nil),
+		reviews.New(deps, reviews.Ports{}),
+		rewards.New(deps, nil),
+		media.New(deps),
 	} {
 		subs = append(subs, m.Subscriptions()...)
 	}

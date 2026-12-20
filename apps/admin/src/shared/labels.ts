@@ -1,4 +1,4 @@
-import type { BestTime, Interest, Locale, ReviewStatus } from '@bora/api-client';
+import type { BestTime, Interest, Locale, ReportReason, ReviewStatus, ReviewTag } from '@bora/api-client';
 
 export const locales: Record<Locale, string> = { 'pt-BR': 'Português', 'en-US': 'Inglês', 'es-ES': 'Espanhol' };
 
@@ -32,6 +32,28 @@ export const fits = { fits: 'Encaixa', adjust: 'Com ajuste', no: 'Não encaixa' 
 export const confidences = { high: 'alta', medium: 'média', low: 'baixa' } as const;
 export const months = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
 export const rains = { low: 'pouca', medium: 'média', high: 'muita' } as const;
+
+export const reviewTags: Record<ReviewTag, string> = {
+  great_view: 'Vista incrível',
+  worth_it: 'Vale a visita',
+  good_photos: 'Bom para fotos',
+  easy_access: 'Fácil de chegar',
+  short_lines: 'Pouca fila',
+  kid_friendly: 'Bom com crianças',
+  long_lines: 'Fila longa',
+  crowded: 'Muito cheio',
+  overpriced: 'Caro pelo que oferece',
+  hard_access: 'Difícil de chegar',
+  little_info: 'Pouca informação',
+  poorly_kept: 'Mal conservado',
+};
+
+export const reportReasons: Record<ReportReason, string> = {
+  offensive: 'Ofensiva',
+  spam: 'Propaganda ou golpe',
+  privacy: 'Expõe alguém',
+  other: 'Outro motivo',
+};
 
 const fields: Record<string, string> = {
   geo: 'coordenada',

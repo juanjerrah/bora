@@ -399,6 +399,27 @@ func TestIntegracao(t *testing.T) {
 		e.do("POST", "/google", "", `{"id_token":"x"}`, 503, "provider_unavailable", nil)
 	})
 
+	t.Run("excluir a conta apaga o e-mail, derruba a sessão e libera um cadastro novo", func(t *testing.T) {
+		e.t = t
+		email := newEmail()
+		s := e.signIn(email, "")
+		if _, err := e.db.Exec(context.Background(), `UPDATE identity.outbox SET published_at = now(), payload = payload - 'secret' WHERE payload ->> 'email' = $1`, email); err != nil {
+			t.Fatal(err)
+		}
+		e.do("DELETE", "/me", s.AccessToken, "", 204, "", nil)
+		e.do("GET", "/me", s.AccessToken, "", 401, "unauthorized", nil)
+		e.do("POST", "/refresh", "", refreshBody(s.RefreshToken), 401, "unauthorized", nil)
+		if n := e.count(`SELECT count(*) FROM identity.outbox WHERE payload ->> 'email' = $1`, email); n != 0 {
+			t.Errorf("%d eventos ainda guardam o e-mail", n)
+		}
+		if n := e.count(`SELECT count(*) FROM identity.outbox WHERE name = 'identity.account_deleted.v1' AND payload ->> 'user_id' = $1`, s.User.ID); n != 1 {
+			t.Errorf("%d avisos de exclusão, quero 1", n)
+		}
+		if again := e.signIn(email, ""); again.User.ID == s.User.ID {
+			t.Error("a conta nova reaproveitou a antiga")
+		}
+	})
+
 	t.Run("o relay publica uma vez e apaga o código", func(t *testing.T) {
 		e.t = t
 		email := newEmail()

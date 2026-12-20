@@ -20,3 +20,16 @@ export function formatDuration(min: number, max: number): string {
   if (min >= 60 && min % 60 === 0 && max % 60 === 0) return `${min / 60}–${max / 60} h`;
   return `${oneDuration(min)}–${oneDuration(max)}`;
 }
+
+/** "4,3". */
+export const formatRating = (n: number, lang: string) => n.toLocaleString(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+
+/** Há quanto tempo, como chave de tradução: o Hermes não tem Intl.RelativeTimeFormat. */
+export function timeAgo(date: string, now = Date.now()): { key: string; count: number } {
+  const days = Math.max(0, Math.floor((now - Date.parse(date)) / 86_400_000));
+  if (days < 1) return { key: 'ago.today', count: 0 };
+  if (days < 7) return { key: 'ago.days', count: days };
+  if (days < 30) return { key: 'ago.weeks', count: Math.floor(days / 7) };
+  if (days < 365) return { key: 'ago.months', count: Math.floor(days / 30) };
+  return { key: 'ago.years', count: Math.floor(days / 365) };
+}

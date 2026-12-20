@@ -39,6 +39,16 @@ export type PlaceEdit = components['schemas']['PlaceEdit'];
 export type IngestJob = components['schemas']['IngestJob'];
 export type LocalizedText = components['schemas']['LocalizedText'];
 export type ReviewStatus = components['schemas']['ReviewStatus'];
+export type UserPhoto = components['schemas']['UserPhoto'];
+export type Review = components['schemas']['Review'];
+export type ReviewTag = components['schemas']['ReviewTag'];
+export type ReviewDraft = components['schemas']['ReviewDraft'];
+export type ReviewPage = components['schemas']['ReviewPage'];
+export type ReviewSummary = components['schemas']['ReviewSummary'];
+export type ReportReason = components['schemas']['ReportReason'];
+export type QueuedReview = components['schemas']['QueuedReview'];
+export type Rewards = components['schemas']['Rewards'];
+export type Badge = components['schemas']['Badge'];
 
 export type BoraClient = Client<paths>;
 

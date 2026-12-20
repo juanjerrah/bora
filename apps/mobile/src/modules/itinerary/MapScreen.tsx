@@ -51,7 +51,7 @@ function ItineraryMap({ itinerary: { destination, days, items } }: { itinerary: 
   const map = useRef<MapView>(null);
   const [filter, setFilter] = useState<Filter>('all');
   const [selectedId, setSelectedId] = useState<string>();
-  const { state: location, locate } = useLocation();
+  const { enabled: canLocate, state: location, locate } = useLocation();
   const [locating, setLocating] = useState(false);
 
   const dayList = Array.from({ length: days }, (_, i) => i + 1).filter((d) => itemsOf(items, d).length);
@@ -139,7 +139,7 @@ function ItineraryMap({ itinerary: { destination, days, items } }: { itinerary: 
         </ScrollView>
         <View style={styles.tools} pointerEvents="box-none">
           <Tool icon="navigation" label={t('map.fit')} onPress={() => fit()} />
-          <Tool icon="locate" label={t('map.myLocation')} busy={locating} onPress={() => void goToMe()} />
+          {canLocate ? <Tool icon="locate" label={t('map.myLocation')} busy={locating} onPress={() => void goToMe()} /> : null}
         </View>
       </View>
 

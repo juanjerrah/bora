@@ -19,12 +19,13 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { BoraSplash, colors } from '@bora/ui';
 
 import { queryClient } from '@/shared/api/queryClient';
-import { initI18n, useTranslation } from '@/shared/i18n';
+import { useTranslation } from '@/shared/i18n';
+import { restorePreferences } from '@/shared/preferences';
 import { restoreSession, useSession } from '@/shared/session';
 import { watchAccountMerge } from '@/shared/userData';
 
 // Raiz de composição do app: o único lugar (com src/app) que junta os módulos.
-initI18n();
+restorePreferences();
 void SplashScreen.preventAutoHideAsync();
 void restoreSession();
 watchAccountMerge();
@@ -69,9 +70,12 @@ export default function RootLayout() {
                 <Stack.Screen name="passeio/[id]" />
                 <Stack.Screen name="descobrir/[id]" options={{ gestureEnabled: false }} />
                 <Stack.Screen name="roteiro" />
+                <Stack.Screen name="avaliacoes/[id]" />
               </Stack.Protected>
               <Stack.Protected guard={hasAccount && !onboarding} redirectTo={onboarding ? 'cadastro' : 'entrar'}>
                 <Stack.Screen name="editar-perfil" options={{ presentation: 'modal' }} />
+                <Stack.Screen name="avaliar/[id]" options={{ presentation: 'modal' }} />
+                <Stack.Screen name="privacidade" />
               </Stack.Protected>
               <Stack.Protected guard={onboarding} redirectTo={inApp ? '(tabs)' : 'entrar'}>
                 <Stack.Screen name="cadastro" options={{ gestureEnabled: false }} />

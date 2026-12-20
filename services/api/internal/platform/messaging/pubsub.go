@@ -228,3 +228,14 @@ func publishConfirmed(ctx context.Context, ch *amqp.Channel, exchange, key strin
 	}
 	return nil
 }
+
+// Decoded lê o payload do evento em T antes de chamar fn.
+func Decoded[T any](fn func(ctx context.Context, payload T) error) func(context.Context, events.Envelope) error {
+	return func(ctx context.Context, e events.Envelope) error {
+		var p T
+		if err := json.Unmarshal(e.Payload, &p); err != nil {
+			return err
+		}
+		return fn(ctx, p)
+	}
+}

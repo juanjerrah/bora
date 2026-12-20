@@ -41,6 +41,14 @@
         }
       ],
       [
+        "expo-image-picker",
+        {
+          "photosPermission": "O Bora usa as fotos que você escolher para ilustrar a sua avaliação.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      [
         "expo-splash-screen",
         {
           "backgroundColor": "#0F766E",

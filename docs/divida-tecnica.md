@@ -40,3 +40,36 @@ Ajustes conhecidos que ficaram para depois.
 **O que se espera:** o último roteiro carregado aparecer, só para leitura (RNF-09).
 
 **Caminho sugerido:** persistir no aparelho as leituras da área `itinerary` do TanStack Query, por conta, e apagá-las ao sair.
+
+## DT-04 · Tirar as fotos das avaliações do PostgreSQL
+
+**Onde:** API, módulo `media` ([store](../services/api/internal/modules/media/internal/infra/store.go)).
+
+**O que acontece:** as fotos ficam numa coluna do banco, e o envio passa pela API, que reduz a imagem na hora.
+
+**O que se espera:** envio direto para um armazenamento de arquivos com URL assinada e miniatura feita pela fila (RNF-06), com CDN na entrega.
+
+**Por que ficou assim:** a nuvem ainda não foi escolhida (P-27).
+
+**Caminho sugerido:** trocar só o `Store` do módulo, copiar as fotos e devolver endereços completos. O app já aceita os dois formatos.
+
+**Cuidados:** até lá o banco e o backup crescem com as fotos, até uns 500 KB por foto. Não abrir para muita gente antes disto.
+
+## DT-05 · Avisos no celular
+
+**Onde:** app e módulo `notifications`.
+
+**O que falta:** o aviso para avaliar depois da viagem (RF-50) e o item "Avisos do roteiro" nas preferências (RF-63).
+
+**Por que ficou de fora:** o roteiro guarda o mês, não as datas (P-05), então não há como saber quando a viagem acabou. O push também precisa de uma conta no Firebase.
+
+**Enquanto isso:** no mês da viagem e no seguinte, cada passeio do roteiro mostra "Já foi? Avaliar".
+
+## DT-06 · Moderação e dados da conta antes de publicar nas lojas
+
+**O que falta:**
+
+- Filtro automático de imagem. Hoje só o texto passa por filtro; foto imprópria depende de denúncia.
+- Bloquear uma pessoa. A Apple costuma pedir isso em apps com conteúdo de usuários.
+- Revogar o token do "Sign in with Apple" ao excluir a conta. A Apple exige; hoje a conta é apagada, mas o vínculo continua nos ajustes do iPhone.
+- Exportar os dados da conta (RNF-04).

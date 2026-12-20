@@ -23,6 +23,9 @@ export const colors = {
   /** Contorno de botão e chip sobre fundo branco */
   outline: '#D5DDDB',
 
+  /** Estrelas das avaliações */
+  star: '#C77A0A',
+
   infoSurface: '#F1F8F7',
   infoBorder: '#CFE7E2',
 

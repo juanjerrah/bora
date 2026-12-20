@@ -6,7 +6,7 @@ e a infraestrutura local.
 ```
 apps/
   mobile/          App Expo (dev build, TypeScript, Expo Router)
-  admin/           Painel do catálogo (Vite + React): carga por IA e revisão
+  admin/           Painel (Vite + React): carga por IA, revisão do catálogo e moderação
 services/
   api/             API REST e worker em Go
     cmd/api/         processo da API · cmd/api/wiring = raiz de composição
@@ -148,11 +148,30 @@ que não faz sentido, com trocas e sugestões (P-21). Sem IA na hora: são regra
 - `GET /v1/refine/itineraries/{destination_id}` só analisa. Quem grava é o roteiro, em
   `PUT /v1/itinerary/itineraries/{destination_id}/trip`; até lá as trocas ficam no app e dá para desfazer.
 
+## Avaliações e Perfil
+
+- **Avaliar** (`reviews`): uma avaliação por pessoa e passeio, com nota, etiquetas, texto e até 6 fotos.
+  Ler é livre; avaliar, votar e denunciar pedem conta. Aparece só o primeiro nome.
+- **Moderação (P-13):** texto com palavrão, link ou contato fica em análise. Com 3 pessoas denunciando, a
+  avaliação sai do ar. As duas filas estão em **Moderação**, no painel.
+- **Fotos** (`media`): o app reduz e envia para `POST /v1/media/photos`; a API reduz de novo, apaga os dados
+  embutidos (como o local) e guarda no PostgreSQL. Foto que não entra em nenhuma avaliação é apagada
+  depois de um dia, no próximo envio da pessoa. Ver DT-04 em `docs/divida-tecnica.md`.
+- **Nota do passeio:** `reviews.stats_updated.v1` leva a média ao catálogo, que guarda uma cópia.
+- **Pontos e níveis** (`rewards`): 1 ponto por avaliação no ar, 2 com foto (P-11). Não são guardados: a API
+  calcula na hora. Os níveis começam em 0, 5, 15, 30, 60 e 100 (P-26). Conquista ganha não se perde.
+- **Excluir conta:** `DELETE /v1/identity/me` apaga a conta e publica `identity.account_deleted.v1`; cada
+  módulo apaga o que guarda da pessoa. **Módulo novo que guarde dados por `user_id` precisa ouvir esse
+  evento**, além de `identity.anonymous_merged.v1` se aceitar conta anônima.
+- **Preferências** (idioma e localização) ficam no aparelho.
+
+Escolher fotos tem parte nativa: num dev build gerado antes disso o app abre e avalia, só não envia fotos.
+
 ## Testes
 
 ```bash
 make test               # Go e app, sem infraestrutura
-make test-integration   # login, catálogo, baralho, roteiro e Refinar com PostgreSQL e Redis de verdade (precisa de make up)
+make test-integration   # login, catálogo, baralho, roteiro, Refinar, avaliações e exclusão de conta com PostgreSQL e Redis de verdade (precisa de make up)
 ```
 
 ## Migrações

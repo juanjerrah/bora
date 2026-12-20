@@ -25,9 +25,10 @@ export function pickLanguage(languageCodes: readonly (string | null | undefined)
 
 export const i18n = createInstance();
 
-export function initI18n() {
+export const systemLanguage = () => pickLanguage(getLocales().map((l) => l.languageCode));
+
+export function initI18n(language = systemLanguage()) {
   if (i18n.isInitialized) return i18n;
-  const language = pickLanguage(getLocales().map((l) => l.languageCode));
   void i18n.use(initReactI18next).init({
     resources: {
       'pt-BR': { translation: ptBR },

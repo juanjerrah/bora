@@ -183,7 +183,11 @@ export interface paths {
         get: operations["getMe"];
         put?: never;
         post?: never;
-        delete?: never;
+        /**
+         * Excluir a conta e os dados dela (RF-64)
+         * @description Não tem volta. Roteiros, avaliações, fotos e conquistas são apagados em seguida pelos outros módulos.
+         */
+        delete: operations["deleteMe"];
         options?: never;
         head?: never;
         /**
@@ -659,6 +663,211 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/media/photos": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Enviar uma foto para uma avaliação
+         * @description O corpo é a imagem (JPEG ou PNG, até 8 MB). Os dados embutidos, como o local, são removidos. Foto sem avaliação é apagada depois de um dia.
+         */
+        post: operations["uploadPhoto"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/media/photos/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** A foto, com até 1600 px */
+        get: operations["getPhoto"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/media/photos/{id}/thumb": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** A miniatura, com até 400 px */
+        get: operations["getPhotoThumb"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reviews/places/{place_id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Avaliações de um passeio, das mais novas para as mais antigas (RF-53) */
+        get: operations["listReviews"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reviews/places/{place_id}/mine": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** A avaliação da pessoa sobre o passeio, em qualquer estado */
+        get: operations["getMyReview"];
+        /**
+         * Avaliar, ou editar a própria avaliação (RF-51)
+         * @description Texto com palavrão, link ou contato fica em análise (status pending) até alguém do painel decidir (P-13).
+         */
+        put: operations["saveReview"];
+        post?: never;
+        /** Apagar a própria avaliação */
+        delete: operations["deleteReview"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reviews/mine": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Os passeios que a pessoa já avaliou */
+        get: operations["listMyReviews"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reviews/{id}/helpful": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /**
+         * Marcar como útil
+         * @description Na própria avaliação recebe 400. Repetir não muda nada.
+         */
+        put: operations["markHelpful"];
+        post?: never;
+        /** Desfazer o útil */
+        delete: operations["unmarkHelpful"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reviews/{id}/report": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /**
+         * Denunciar uma avaliação (P-13)
+         * @description Com três pessoas denunciando, a avaliação sai do ar até a revisão.
+         */
+        put: operations["reportReview"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reviews/admin/queue": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** O que espera moderação, do mais antigo ao mais novo */
+        get: operations["adminListReviews"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reviews/admin/{id}/status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /**
+         * Manter no ar ou recusar
+         * @description Fecha as denúncias da avaliação.
+         */
+        put: operations["adminModerateReview"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/rewards/me": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Pontos, nível, números e conquistas da pessoa (RF-60 a RF-62) */
+        get: operations["getRewards"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
@@ -939,6 +1148,120 @@ export interface components {
             };
             /** @description O que combina com a viagem e cabe nos dias livres */
             suggestions: components["schemas"]["Place"][];
+        };
+        /** @description Foto enviada por uma pessoa. Os endereços são relativos à API */
+        UserPhoto: {
+            /** Format: uuid */
+            id: string;
+            /** @example /v1/media/photos/5f0c… */
+            url: string;
+            thumb_url: string;
+            width: number;
+            height: number;
+        };
+        /**
+         * @description As seis primeiras valem com nota 4 ou 5; as outras, de 1 a 3
+         * @enum {string}
+         */
+        ReviewTag: "great_view" | "worth_it" | "good_photos" | "easy_access" | "short_lines" | "kid_friendly" | "long_lines" | "crowded" | "overpriced" | "hard_access" | "little_info" | "poorly_kept";
+        /**
+         * @description pending está em análise; rejected foi recusada
+         * @enum {string}
+         */
+        ReviewState: "published" | "pending" | "rejected";
+        Review: {
+            /** Format: uuid */
+            id: string;
+            /** Format: uuid */
+            place_id: string;
+            /** @description Só o primeiro nome (RF-52). Vazio se a pessoa não tem nome */
+            author: string;
+            mine: boolean;
+            rating: number;
+            tags: components["schemas"]["ReviewTag"][];
+            text: string;
+            photos: components["schemas"]["UserPhoto"][];
+            status: components["schemas"]["ReviewState"];
+            helpful_count: number;
+            /** @description Quem chama marcou como útil */
+            helpful: boolean;
+            /** Format: date-time */
+            created_at: string;
+        };
+        ReviewDraft: {
+            rating: number;
+            tags: components["schemas"]["ReviewTag"][];
+            text: string;
+            photo_ids: string[];
+        };
+        ReviewSummary: {
+            average: number | null;
+            count: number;
+            /** @description Quantas de 1 a 5 estrelas */
+            stars: number[];
+        };
+        ReviewPage: {
+            summary: components["schemas"]["ReviewSummary"];
+            /** @description Quantas há com o filtro */
+            total: number;
+            reviews: components["schemas"]["Review"][];
+        };
+        MyReview: {
+            review: components["schemas"]["Review"] | null;
+        };
+        MyReviews: {
+            reviews: {
+                /** Format: uuid */
+                place_id: string;
+                rating: number;
+            }[];
+        };
+        /** @enum {string} */
+        ReportReason: "offensive" | "spam" | "privacy" | "other";
+        ReviewReport: {
+            reason: components["schemas"]["ReportReason"];
+        };
+        QueuedReview: components["schemas"]["Review"] & {
+            place: components["schemas"]["Place"];
+            /** @description Motivo (ReportReason) e quantas pessoas */
+            reports: {
+                [key: string]: number;
+            };
+        };
+        ReviewQueue: {
+            total: number;
+            reviews: components["schemas"]["QueuedReview"][];
+        };
+        ReviewModeration: {
+            /** @enum {string} */
+            status: "published" | "rejected";
+        };
+        /** @enum {string} */
+        BadgeId: "first_match" | "ready_itinerary" | "sunset_hunter" | "backpacker";
+        Badge: {
+            id: components["schemas"]["BadgeId"];
+            progress: number;
+            target: number;
+            /** Format: date-time */
+            earned_at: string | null;
+        };
+        Rewards: {
+            /** @description 1 por avaliação no ar ou 2 com foto (P-11) */
+            points: number;
+            level: {
+                number: number;
+                /** @description Pontos em que este nível começa */
+                from: number;
+                /** @description Pontos do próximo nível; null no último */
+                next: number | null;
+            };
+            stats: {
+                reviews: number;
+                itinerary_places: number;
+                /** @description Países com passeio avaliado */
+                countries: number;
+            };
+            badges: components["schemas"]["Badge"][];
         };
         LocalizedText: {
             "pt-BR": string;
@@ -1451,6 +1774,26 @@ export interface operations {
                 };
             };
             401: components["responses"]["Unauthorized"];
+        };
+    };
+    deleteMe: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Conta excluída */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
         };
     };
     updateMe: {
@@ -2308,6 +2651,371 @@ export interface operations {
             401: components["responses"]["Unauthorized"];
             403: components["responses"]["AccountRequired"];
             404: components["responses"]["NotFound"];
+        };
+    };
+    uploadPhoto: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "image/jpeg": string;
+                "image/png": string;
+            };
+        };
+        responses: {
+            /** @description Foto guardada */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UserPhoto"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            /** @description Não é uma imagem que dê para usar (invalid_image) */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/problem+json": components["schemas"]["Problem"];
+                };
+            };
+            429: components["responses"]["RateLimited"];
+        };
+    };
+    getPhoto: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description JPEG */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "image/jpeg": unknown;
+                };
+            };
+            404: components["responses"]["NotFound"];
+        };
+    };
+    getPhotoThumb: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description JPEG */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "image/jpeg": unknown;
+                };
+            };
+            404: components["responses"]["NotFound"];
+        };
+    };
+    listReviews: {
+        parameters: {
+            query?: {
+                /** @description critical são as de 1 a 3 estrelas */
+                filter?: "all" | "photos" | "five" | "critical";
+                limit?: components["parameters"]["Limit"];
+                offset?: components["parameters"]["Offset"];
+            };
+            header?: never;
+            path: {
+                place_id: components["parameters"]["PlaceId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReviewPage"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+        };
+    };
+    getMyReview: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                place_id: components["parameters"]["PlaceId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MyReview"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+        };
+    };
+    saveReview: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                place_id: components["parameters"]["PlaceId"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReviewDraft"];
+            };
+        };
+        responses: {
+            /** @description Avaliação guardada */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Review"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            404: components["responses"]["NotFound"];
+            429: components["responses"]["RateLimited"];
+        };
+    };
+    deleteReview: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                place_id: components["parameters"]["PlaceId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Feito */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+        };
+    };
+    listMyReviews: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MyReviews"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+        };
+    };
+    markHelpful: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Feito */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    unmarkHelpful: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Feito */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    reportReview: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReviewReport"];
+            };
+        };
+        responses: {
+            /** @description Feito */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    adminListReviews: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+                limit?: components["parameters"]["Limit"];
+                offset?: components["parameters"]["Offset"];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReviewQueue"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AdminRequired"];
+        };
+    };
+    adminModerateReview: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReviewModeration"];
+            };
+        };
+        responses: {
+            /** @description Feito */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AdminRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    getRewards: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Rewards"];
+                };
+            };
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
         };
     };
 }

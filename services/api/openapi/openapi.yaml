@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: Bora API
-  version: 0.4.0
+  version: 0.5.0
   description: |
     API REST do Bora. Este arquivo é a fonte do cliente TypeScript
     (packages/api-client). Cada módulo acrescenta as suas rotas sob /v1/<módulo>.
@@ -20,6 +20,14 @@ tags:
     description: Baralho do swipe. Aceita conta anônima
   - name: itinerary
     description: Roteiro, um por destino. Conta anônima recebe 403 account_required
+  - name: reviews
+    description: Avaliações dos passeios. Conta anônima lê; avaliar, votar e denunciar pedem conta
+  - name: reviews-admin
+    description: Moderação das avaliações (só administradores)
+  - name: media
+    description: Fotos enviadas pelas pessoas
+  - name: rewards
+    description: Pontos, nível e conquistas
 paths:
   /healthz:
     get:
@@ -204,6 +212,16 @@ paths:
             application/json:
               schema: { $ref: "#/components/schemas/User" }
         "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+    delete:
+      tags: [identity]
+      operationId: deleteMe
+      summary: Excluir a conta e os dados dela (RF-64)
+      description: Não tem volta. Roteiros, avaliações, fotos e conquistas são apagados em seguida pelos outros módulos.
+      security: [{ bearer: [] }]
+      responses:
+        "204": { description: Conta excluída }
         "401": { $ref: "#/components/responses/Unauthorized" }
         "403": { $ref: "#/components/responses/AccountRequired" }
   /v1/catalog/home:
@@ -769,6 +787,245 @@ paths:
         "401": { $ref: "#/components/responses/Unauthorized" }
         "403": { $ref: "#/components/responses/AccountRequired" }
         "404": { $ref: "#/components/responses/NotFound" }
+  /v1/media/photos:
+    post:
+      tags: [media]
+      operationId: uploadPhoto
+      summary: Enviar uma foto para uma avaliação
+      description: O corpo é a imagem (JPEG ou PNG, até 8 MB). Os dados embutidos, como o local, são removidos. Foto sem avaliação é apagada depois de um dia.
+      security: [{ bearer: [] }]
+      requestBody:
+        required: true
+        content:
+          image/jpeg:
+            schema: { type: string, format: binary }
+          image/png:
+            schema: { type: string, format: binary }
+      responses:
+        "201":
+          description: Foto guardada
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/UserPhoto" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "422":
+          description: Não é uma imagem que dê para usar (invalid_image)
+          content:
+            application/problem+json:
+              schema: { $ref: "#/components/schemas/Problem" }
+        "429": { $ref: "#/components/responses/RateLimited" }
+  /v1/media/photos/{id}:
+    get:
+      tags: [media]
+      operationId: getPhoto
+      summary: A foto, com até 1600 px
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      responses:
+        "200":
+          description: JPEG
+          content:
+            image/jpeg: {}
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/media/photos/{id}/thumb:
+    get:
+      tags: [media]
+      operationId: getPhotoThumb
+      summary: A miniatura, com até 400 px
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      responses:
+        "200":
+          description: JPEG
+          content:
+            image/jpeg: {}
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/reviews/places/{place_id}:
+    get:
+      tags: [reviews]
+      operationId: listReviews
+      summary: Avaliações de um passeio, das mais novas para as mais antigas (RF-53)
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/PlaceId" }
+        - { name: filter, in: query, schema: { type: string, enum: [all, photos, five, critical], default: all }, description: "critical são as de 1 a 3 estrelas" }
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Offset" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ReviewPage" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+  /v1/reviews/places/{place_id}/mine:
+    get:
+      tags: [reviews]
+      operationId: getMyReview
+      summary: A avaliação da pessoa sobre o passeio, em qualquer estado
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/PlaceId" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/MyReview" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+    put:
+      tags: [reviews]
+      operationId: saveReview
+      summary: Avaliar, ou editar a própria avaliação (RF-51)
+      description: Texto com palavrão, link ou contato fica em análise (status pending) até alguém do painel decidir (P-13).
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/PlaceId" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ReviewDraft" }
+      responses:
+        "200":
+          description: Avaliação guardada
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Review" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "429": { $ref: "#/components/responses/RateLimited" }
+    delete:
+      tags: [reviews]
+      operationId: deleteReview
+      summary: Apagar a própria avaliação
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/PlaceId" }
+      responses:
+        "204": { description: Feito }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+  /v1/reviews/mine:
+    get:
+      tags: [reviews]
+      operationId: listMyReviews
+      summary: Os passeios que a pessoa já avaliou
+      security: [{ bearer: [] }]
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/MyReviews" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+  /v1/reviews/{id}/helpful:
+    put:
+      tags: [reviews]
+      operationId: markHelpful
+      summary: Marcar como útil
+      description: Na própria avaliação recebe 400. Repetir não muda nada.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      responses:
+        "204": { description: Feito }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+    delete:
+      tags: [reviews]
+      operationId: unmarkHelpful
+      summary: Desfazer o útil
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      responses:
+        "204": { description: Feito }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/reviews/{id}/report:
+    put:
+      tags: [reviews]
+      operationId: reportReview
+      summary: Denunciar uma avaliação (P-13)
+      description: Com três pessoas denunciando, a avaliação sai do ar até a revisão.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ReviewReport" }
+      responses:
+        "204": { description: Feito }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/reviews/admin/queue:
+    get:
+      tags: [reviews-admin]
+      operationId: adminListReviews
+      summary: O que espera moderação, do mais antigo ao mais novo
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Lang" }
+        - { $ref: "#/components/parameters/Limit" }
+        - { $ref: "#/components/parameters/Offset" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ReviewQueue" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AdminRequired" }
+  /v1/reviews/admin/{id}/status:
+    put:
+      tags: [reviews-admin]
+      operationId: adminModerateReview
+      summary: Manter no ar ou recusar
+      description: Fecha as denúncias da avaliação.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ReviewModeration" }
+      responses:
+        "204": { description: Feito }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AdminRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/rewards/me:
+    get:
+      tags: [rewards]
+      operationId: getRewards
+      summary: Pontos, nível, números e conquistas da pessoa (RF-60 a RF-62)
+      security: [{ bearer: [] }]
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Rewards" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
 components:
   parameters:
     Lang:
@@ -1159,6 +1416,130 @@ components:
           maxItems: 3
           description: O que combina com a viagem e cabe nos dias livres
           items: { $ref: "#/components/schemas/Place" }
+    UserPhoto:
+      type: object
+      required: [id, url, thumb_url, width, height]
+      description: Foto enviada por uma pessoa. Os endereços são relativos à API
+      properties:
+        id: { type: string, format: uuid }
+        url: { type: string, examples: [/v1/media/photos/5f0c…] }
+        thumb_url: { type: string }
+        width: { type: integer }
+        height: { type: integer }
+    ReviewTag:
+      type: string
+      enum: [great_view, worth_it, good_photos, easy_access, short_lines, kid_friendly, long_lines, crowded, overpriced, hard_access, little_info, poorly_kept]
+      description: As seis primeiras valem com nota 4 ou 5; as outras, de 1 a 3
+    ReviewState: { type: string, enum: [published, pending, rejected], description: "pending está em análise; rejected foi recusada" }
+    Review:
+      type: object
+      required: [id, place_id, author, mine, rating, tags, text, photos, status, helpful_count, helpful, created_at]
+      properties:
+        id: { type: string, format: uuid }
+        place_id: { type: string, format: uuid }
+        author: { type: string, description: Só o primeiro nome (RF-52). Vazio se a pessoa não tem nome }
+        mine: { type: boolean }
+        rating: { type: integer, minimum: 1, maximum: 5 }
+        tags: { type: array, items: { $ref: "#/components/schemas/ReviewTag" } }
+        text: { type: string }
+        photos: { type: array, items: { $ref: "#/components/schemas/UserPhoto" } }
+        status: { $ref: "#/components/schemas/ReviewState" }
+        helpful_count: { type: integer }
+        helpful: { type: boolean, description: Quem chama marcou como útil }
+        created_at: { type: string, format: date-time }
+    ReviewDraft:
+      type: object
+      required: [rating, tags, text, photo_ids]
+      properties:
+        rating: { type: integer, minimum: 1, maximum: 5 }
+        tags: { type: array, maxItems: 6, items: { $ref: "#/components/schemas/ReviewTag" } }
+        text: { type: string, maxLength: 500 }
+        photo_ids: { type: array, maxItems: 6, items: { type: string, format: uuid } }
+    ReviewSummary:
+      type: object
+      required: [average, count, stars]
+      properties:
+        average: { type: [number, "null"] }
+        count: { type: integer }
+        stars: { type: array, minItems: 5, maxItems: 5, items: { type: integer }, description: Quantas de 1 a 5 estrelas, nessa ordem }
+    ReviewPage:
+      type: object
+      required: [summary, total, reviews]
+      properties:
+        summary: { $ref: "#/components/schemas/ReviewSummary" }
+        total: { type: integer, description: Quantas há com o filtro }
+        reviews: { type: array, items: { $ref: "#/components/schemas/Review" } }
+    MyReview:
+      type: object
+      required: [review]
+      properties:
+        review: { oneOf: [{ $ref: "#/components/schemas/Review" }, { type: "null" }] }
+    MyReviews:
+      type: object
+      required: [reviews]
+      properties:
+        reviews:
+          type: array
+          items:
+            type: object
+            required: [place_id, rating]
+            properties:
+              place_id: { type: string, format: uuid }
+              rating: { type: integer }
+    ReportReason: { type: string, enum: [offensive, spam, privacy, other] }
+    ReviewReport:
+      type: object
+      required: [reason]
+      properties:
+        reason: { $ref: "#/components/schemas/ReportReason" }
+    QueuedReview:
+      allOf:
+        - $ref: "#/components/schemas/Review"
+        - type: object
+          required: [place, reports]
+          properties:
+            place: { $ref: "#/components/schemas/Place" }
+            reports: { type: object, additionalProperties: { type: integer }, description: Motivo (ReportReason) e quantas pessoas }
+    ReviewQueue:
+      type: object
+      required: [total, reviews]
+      properties:
+        total: { type: integer }
+        reviews: { type: array, items: { $ref: "#/components/schemas/QueuedReview" } }
+    ReviewModeration:
+      type: object
+      required: [status]
+      properties:
+        status: { type: string, enum: [published, rejected] }
+    BadgeId: { type: string, enum: [first_match, ready_itinerary, sunset_hunter, backpacker] }
+    Badge:
+      type: object
+      required: [id, progress, target, earned_at]
+      properties:
+        id: { $ref: "#/components/schemas/BadgeId" }
+        progress: { type: integer }
+        target: { type: integer }
+        earned_at: { type: [string, "null"], format: date-time }
+    Rewards:
+      type: object
+      required: [points, level, stats, badges]
+      properties:
+        points: { type: integer, description: 1 por avaliação no ar ou 2 com foto (P-11) }
+        level:
+          type: object
+          required: [number, from, next]
+          properties:
+            number: { type: integer, minimum: 1, maximum: 6 }
+            from: { type: integer, description: Pontos em que este nível começa }
+            next: { type: [integer, "null"], description: Pontos do próximo nível; null no último }
+        stats:
+          type: object
+          required: [reviews, itinerary_places, countries]
+          properties:
+            reviews: { type: integer }
+            itinerary_places: { type: integer }
+            countries: { type: integer, description: Países com passeio avaliado }
+        badges: { type: array, items: { $ref: "#/components/schemas/Badge" } }
     LocalizedText: { type: object, required: [pt-BR, en-US, es-ES], properties: { pt-BR: { type: string }, en-US: { type: string }, es-ES: { type: string } } }
     LocalizedList: { type: object, required: [pt-BR, en-US, es-ES], properties: { pt-BR: { type: array, items: { type: string } }, en-US: { type: array, items: { type: string } }, es-ES: { type: array, items: { type: string } } } }
     IngestJob:

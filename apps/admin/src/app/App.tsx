@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 
 import { CityEditor, PlaceEditor, ReviewQueue } from '../modules/catalog-editor';
 import { CitiesPage } from '../modules/ingestion';
+import { ModerationPage } from '../modules/moderation';
 import { href, useRoute } from '../shared/router';
 import { refresh, signOut, useSession } from '../shared/session';
 import { ErrorBox } from '../shared/ui';
@@ -51,6 +52,7 @@ function Header({ email }: { email: string }) {
       <nav>
         {link('cidades', 'Cidades')}
         {link('passeios', 'Revisão')}
+        {link('avaliacoes', 'Moderação')}
       </nav>
       <span className="muted">{email}</span>
       <button onClick={() => void signOut()}>Sair</button>
@@ -61,6 +63,7 @@ function Header({ email }: { email: string }) {
 function Page() {
   const { section, id } = useRoute();
   if (section === 'passeios') return id ? <PlaceEditor key={id} id={id} /> : <ReviewQueue />;
+  if (section === 'avaliacoes') return <ModerationPage />;
   if (section === 'cidades' && id) return <CityEditor key={id} id={id} />;
   return <CitiesPage />;
 }

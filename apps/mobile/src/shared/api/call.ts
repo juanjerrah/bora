@@ -16,10 +16,10 @@ export class ApiError extends Error {
 type Result<T> = { data?: T; error?: Problem; response: Response };
 
 /** Espera a resposta e devolve os dados, ou lança ApiError. */
-export async function call<T>(request: Promise<Result<T>>): Promise<T> {
+export async function call<T>(request: Promise<Result<T>>, limitMs = timeoutMs): Promise<T> {
   let timer: ReturnType<typeof setTimeout> | undefined;
   const timeout = new Promise<never>((_, reject) => {
-    timer = setTimeout(() => reject(new ApiError('offline')), timeoutMs);
+    timer = setTimeout(() => reject(new ApiError('offline')), limitMs);
   });
   try {
     const { data, error, response } = await Promise.race([request, timeout]);
@@ -32,7 +32,7 @@ export async function call<T>(request: Promise<Result<T>>): Promise<T> {
   }
 }
 
-const known = ['offline', 'rate_limited', 'otp_invalid', 'otp_expired', 'invalid_token', 'provider_unavailable', 'unauthorized', 'not_found'];
+const known = ['offline', 'rate_limited', 'otp_invalid', 'otp_expired', 'invalid_token', 'provider_unavailable', 'unauthorized', 'not_found', 'invalid_image'];
 
 /** Chave de tradução da mensagem para mostrar à pessoa. */
 export function errorKey(e: unknown): string {

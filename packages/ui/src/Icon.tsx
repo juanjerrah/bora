@@ -102,6 +102,34 @@ const glyphs = {
     </>
   ),
   grip: <Path d="M9 6h.01M9 12h.01M9 18h.01M15 6h.01M15 12h.01M15 18h.01" />,
+  thumbsUp: (
+    <>
+      <Path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z" />
+      <Path d="m7 11 4-8a2.5 2.5 0 0 1 2.5 2.5V9H19a2 2 0 0 1 2 2.4l-1.4 7A2 2 0 0 1 17.6 20H7" />
+    </>
+  ),
+  camera: (
+    <>
+      <Path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" />
+      <Circle cx="12" cy="13.5" r="3.5" />
+    </>
+  ),
+  flag: <Path d="M5 21V4M5 4h13l-3 4.5 3 4.5H5" />,
+  shield: <Path d="M12 3 5 6v5c0 4.6 2.9 8.3 7 10 4.1-1.7 7-5.4 7-10V6z" />,
+  globe: (
+    <>
+      <Circle cx="12" cy="12" r="9" />
+      <Path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" />
+    </>
+  ),
+  help: (
+    <>
+      <Circle cx="12" cy="12" r="9" />
+      <Path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.3c-.7.4-1.1.9-1.1 1.7M12 16.5h.01" />
+    </>
+  ),
+  logOut: <Path d="M14 4H6a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h8M10 12h10M17 8.5l3.5 3.5-3.5 3.5" />,
+  sunset: <Path d="M3 18h18M7 14a5 5 0 0 1 10 0M12 3v4M5 7l1.5 1.5M19 7l-1.5 1.5M8 21h8" />,
   arrowLeft: <Path d="M19 12H5M11 18l-6-6 6-6" />,
 } as const;
 
@@ -112,15 +140,17 @@ export type IconProps = {
   size?: number;
   color?: ColorValue;
   strokeWidth?: number;
+  /** Pinta o miolo com a mesma cor (estrela cheia, voto dado). */
+  filled?: boolean;
 };
 
-export function Icon({ name, size = 24, color = colors.ink, strokeWidth = 2 }: IconProps) {
+export function Icon({ name, size = 24, color = colors.ink, strokeWidth = 2, filled }: IconProps) {
   return (
     <Svg
       width={size}
       height={size}
       viewBox="0 0 24 24"
-      fill="none"
+      fill={filled ? color : 'none'}
       stroke={color}
       strokeWidth={strokeWidth}
       strokeLinecap="round"

@@ -6,3 +6,4 @@ export { ItineraryListScreen } from './ItineraryListScreen';
 export { ItineraryScreen } from './ItineraryScreen';
 export { ItinerarySignInScreen } from './ItinerarySignInScreen';
 export { MapScreen } from './MapScreen';
+export { MyItineraries } from './MyItineraries';

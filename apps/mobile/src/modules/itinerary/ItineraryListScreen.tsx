@@ -22,9 +22,7 @@ export function ItineraryListScreen() {
         {t('itinerary.title')}
       </Text>
       {data?.length ? (
-        data.map((it) => (
-          <ItineraryCard key={it.id} itinerary={it} onPress={() => router.push({ pathname: '/roteiro/[id]', params: { id: it.destination.id } })} />
-        ))
+        data.map((it) => <ItineraryCard key={it.id} itinerary={it} />)
       ) : data ? (
         <EmptyState
           icon="map"
@@ -44,15 +42,16 @@ export function ItineraryListScreen() {
   );
 }
 
-function ItineraryCard({ itinerary: it, onPress }: { itinerary: ItinerarySummary; onPress: () => void }) {
+export function ItineraryCard({ itinerary: it }: { itinerary: ItinerarySummary }) {
   const { t } = useTranslation();
+  const router = useRouter();
   const size = `${t('destination.places', { count: it.places_count })} · ${t('itinerary.days', { count: it.days })}`;
   const state = it.unscheduled_count ? t('itinerary.unscheduledCount', { count: it.unscheduled_count }) : t('itinerary.allScheduled');
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={`${it.destination.name}, ${size}, ${state}`}
-      onPress={onPress}
+      onPress={() => router.push({ pathname: '/roteiro/[id]', params: { id: it.destination.id } })}
       style={({ pressed }) => [styles.card, pressed && styles.pressed]}
     >
       <PlacePhoto photo={it.destination.cover_photo ?? undefined} seed={it.destination.id} style={styles.thumb} />

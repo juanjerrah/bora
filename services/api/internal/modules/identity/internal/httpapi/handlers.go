@@ -33,6 +33,7 @@ func (h *Handler) Register(mux *http.ServeMux) {
 	mux.HandleFunc("POST /v1/identity/logout", h.logout)
 	mux.HandleFunc("GET /v1/identity/me", authn.Require(h.me))
 	mux.HandleFunc("PATCH /v1/identity/me", authn.RequireAccount(h.updateMe))
+	mux.HandleFunc("DELETE /v1/identity/me", authn.RequireAccount(h.deleteMe))
 }
 
 type userDTO struct {
@@ -197,6 +198,15 @@ func (h *Handler) updateMe(w http.ResponseWriter, r *http.Request) {
 	p, _ := authn.FromContext(r.Context())
 	u, err := h.Svc.UpdateProfile(r.Context(), p.UserID, in.Name, interests)
 	h.user(w, r, u, err)
+}
+
+func (h *Handler) deleteMe(w http.ResponseWriter, r *http.Request) {
+	p, _ := authn.FromContext(r.Context())
+	if err := h.Svc.DeleteAccount(r.Context(), p.UserID); err != nil {
+		h.fail(w, r, err)
+		return
+	}
+	w.WriteHeader(http.StatusNoContent)
 }
 
 func (h *Handler) user(w http.ResponseWriter, r *http.Request, u domain.User, err error) {

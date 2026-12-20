@@ -73,20 +73,38 @@
     "discoverMore": "Discover more",
     "detailEmptyTitle": "Your itinerary is empty",
     "detailEmptyMessage": "Swipe right on the places you want to visit and they show up here.",
-    "discover": "Discover places"
+    "discover": "Discover places",
+    "myList": "My itineraries",
+    "rate": "Been there! Rate it",
+    "rateSeal": "Been there? Rate it",
+    "rated": "Your rating: {{rating}}"
   },
   "profile": {
     "title": "Profile",
     "language": "Language",
-    "version": "App version",
-    "languageName": "English (US)",
+    "version": "Bora · version {{version}}",
     "edit": "Edit name and interests",
     "guestTitle": "You don't have an account yet",
     "guestMessage": "Sign in to save what you pick and take it all to any phone.",
     "signIn": "Sign in or create account",
     "signOut": "Sign out",
     "signOutTitle": "Sign out?",
-    "signOutMessage": "Your data stays saved. Just sign in again with the same email."
+    "signOutMessage": "Your data stays saved. Just sign in again with the same email.",
+    "systemLanguage": "Phone language",
+    "preferences": "Preferences",
+    "useLocation": "Use my location",
+    "account": "Account",
+    "privacy": "Privacy and data",
+    "help": "Help",
+    "interests": "Your interests",
+    "badges": "Achievements",
+    "badgeCount": "{{count}} of {{total}}",
+    "statReviews_one": "place reviewed",
+    "statReviews_other": "places reviewed",
+    "statPlaces_one": "place in itineraries",
+    "statPlaces_other": "places in itineraries",
+    "statCountries_one": "country",
+    "statCountries_other": "countries"
   },
   "dev": {
     "apiOnline": "API online",
@@ -169,7 +187,8 @@
     "provider_unavailable": "This sign-in is unavailable right now. Use your email instead.",
     "unauthorized": "Your session ended. Try again.",
     "generic": "Something went wrong. Try again.",
-    "not_found": "We couldn't find what you're looking for."
+    "not_found": "We couldn't find what you're looking for.",
+    "invalid_image": "We couldn't use this photo. Try another one."
   },
   "search": {
     "clear": "Clear search",
@@ -201,7 +220,8 @@
     "ratings_other": "{{count}} reviews",
     "gone": "This place is no longer available.",
     "walk": "{{minutes}} min walk",
-    "car": "{{minutes}} min by car"
+    "car": "{{minutes}} min by car",
+    "firstReview": "Be the first to review"
   },
   "bestTimes": {
     "early_morning": "Early morning",
@@ -372,5 +392,163 @@
     "skipShort": "Skip",
     "added": "In your itinerary",
     "remove": "Remove"
+  },
+  "ago": {
+    "today": "today",
+    "days_one": "{{count}} day ago",
+    "days_other": "{{count}} days ago",
+    "weeks_one": "{{count}} week ago",
+    "weeks_other": "{{count}} weeks ago",
+    "months_one": "{{count}} month ago",
+    "months_other": "{{count}} months ago",
+    "years_one": "{{count}} year ago",
+    "years_other": "{{count}} years ago"
+  },
+  "levels": {
+    "names": {
+      "1": "Tourist",
+      "2": "Traveler",
+      "3": "Nomad",
+      "4": "Guide",
+      "5": "Insider",
+      "6": "Legend"
+    },
+    "current": "Level {{level}} · {{name}}",
+    "toward": "On the way to level {{level}}",
+    "topTitle": "You're at the top level",
+    "top": "You're already at the top level.",
+    "points_one": "{{count}} point",
+    "points_other": "{{count}} points",
+    "help": "Each place you review is worth 1 point. With a photo, it's worth 2.",
+    "missing_one": "{{count}} point to go until level {{level}}.",
+    "missing_other": "{{count}} points to go until level {{level}}.",
+    "photosWorthMore": "Reviews with photos are worth more.",
+    "reached": "You reached level {{level}}: {{name}}!",
+    "progress": "Progress to the next level"
+  },
+  "badges": {
+    "earned": "Earned",
+    "first_match": {
+      "name": "First match",
+      "how": "Add a place to an itinerary"
+    },
+    "ready_itinerary": {
+      "name": "Ready to go",
+      "how": "Give every place a day in an itinerary with 3 or more"
+    },
+    "sunset_hunter": {
+      "name": "Sunset hunter",
+      "how": "Review a place that's best at sunset"
+    },
+    "backpacker": {
+      "name": "Backpacking",
+      "how": "Review places in 3 countries"
+    }
+  },
+  "privacy": {
+    "keepTitle": "What we keep",
+    "keepAccount": "Your name, email and interests, so you can open your account on any phone.",
+    "keepTrips": "The places you picked and your itineraries.",
+    "keepReviews": "Your reviews and photos, shown only with your first name.",
+    "keepLocation": "Your location isn't stored: we only use it in the moment to find places nearby.",
+    "deleteAccount": "Delete my account",
+    "deleteHelp": "Deletes your account, itineraries, reviews, photos and points. This can't be undone.",
+    "deleteAction": "Delete my account",
+    "deleteTitle": "Delete your account?",
+    "deleteConfirm": "Your itineraries, reviews, photos and points will be deleted. This can't be undone.",
+    "deleteForever": "Delete forever"
+  },
+  "reviews": {
+    "title": "Reviews",
+    "rateTitle": "Rate this place",
+    "editTitle": "Edit review",
+    "close": "Close",
+    "how": "How was it?",
+    "starsOf_one": "{{count}} star",
+    "starsOf_other": "{{count}} stars",
+    "words": {
+      "0": "Tap the stars",
+      "1": "Terrible",
+      "2": "Bad",
+      "3": "OK",
+      "4": "Very good",
+      "5": "Amazing!"
+    },
+    "whatWasGood": "What stood out?",
+    "whatWasBad": "What could be better?",
+    "tags": {
+      "great_view": "Amazing view",
+      "worth_it": "Worth the visit",
+      "good_photos": "Great for photos",
+      "easy_access": "Easy to get to",
+      "short_lines": "Short lines",
+      "kid_friendly": "Good with kids",
+      "long_lines": "Long lines",
+      "crowded": "Too crowded",
+      "overpriced": "Overpriced",
+      "hard_access": "Hard to get to",
+      "little_info": "Not enough info",
+      "poorly_kept": "Poorly kept"
+    },
+    "text": "Tell us how it was (optional)",
+    "textPlaceholder": "Tips for visitors: best time, how to get there, what to bring…",
+    "photos": "Photos (optional)",
+    "photoCount": "{{count}} of {{max}}",
+    "add": "Add",
+    "addPhotos": "Add photos",
+    "photo": "Photo {{index}}",
+    "removePhoto": "Remove photo {{index}}",
+    "retryPhoto": "Send photo {{index}} again",
+    "photoFailed": "A photo wasn't sent. Tap it to try again, or remove it.",
+    "photosUnavailable": "To send photos, install the latest version of the app. The rest of the review works as usual.",
+    "sendingPhotos": "Sending photos…",
+    "note": "Your review shows your first name. Avoid photos with other people's faces.",
+    "later": "Later",
+    "publish": "Post review",
+    "saveEdit": "Save review",
+    "doneTitle": "Review posted!",
+    "doneMessage": "Your tip helps whoever visits after you: {{place}}.",
+    "heldTitle": "Review under check",
+    "heldMessage": "We got your review of {{place}}. Other people will see it after our team checks it.",
+    "gained_one": "+{{count}} point",
+    "gained_other": "+{{count}} points",
+    "backToItinerary": "Back to itinerary",
+    "finish": "Done",
+    "seeAll": "See reviews of this place",
+    "filters": {
+      "all": "All",
+      "photos": "With photos",
+      "five": "5 stars",
+      "critical": "Critical"
+    },
+    "noneInFilter": "No reviews with this filter yet.",
+    "emptyTitle": "No reviews yet",
+    "emptyMessage": "Been there? Tell us how it was and help people planning their trip.",
+    "cta": "Been there? Rate this place",
+    "editMine": "Edit my review",
+    "someone": "Someone",
+    "you": "{{name}} (you)",
+    "status": {
+      "pending": "Under check. Only you can see it for now.",
+      "rejected": "Declined for not following the rules. Edit it to send again."
+    },
+    "helpful": "Helpful · {{count}}",
+    "photoBy": "Photo {{index}} by {{name}}",
+    "edit": "Edit",
+    "delete": "Delete",
+    "deleteTitle": "Delete your review?",
+    "deleteMessage": "Its photos and points go away too.",
+    "report": "Report",
+    "reportOf": "Report the review by {{name}}",
+    "reportTitle": "What's wrong?",
+    "reportHelp": "The Bora team will check it. The author won't know it was you.",
+    "reasons": {
+      "offensive": "Offensive or inappropriate",
+      "spam": "Advertising or scam",
+      "privacy": "Exposes someone",
+      "other": "Something else"
+    },
+    "reportedTitle": "Thanks for letting us know",
+    "reportedMessage": "We'll check this review."
   }
 }

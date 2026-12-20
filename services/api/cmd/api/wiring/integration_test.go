@@ -35,12 +35,13 @@ type env struct {
 	mods []module.Module
 }
 
-// tokens aceita o id da conta como token; o prefixo "anon:" marca a conta anônima.
+// tokens aceita o id da conta como token; "anon:" marca a conta anônima e "admin:", quem cuida do painel.
 type tokens struct{}
 
 func (tokens) VerifyAccess(token string) (authn.Principal, error) {
 	id, anon := strings.CutPrefix(token, "anon:")
-	return authn.Principal{UserID: id, Anonymous: anon}, nil
+	id, admin := strings.CutPrefix(id, "admin:")
+	return authn.Principal{UserID: id, Anonymous: anon, Admin: admin}, nil
 }
 
 func setup(t *testing.T) *env {
@@ -78,7 +79,7 @@ func setup(t *testing.T) *env {
 	})
 	const root = "../../../internal/"
 	files := []string{root + "platform/migrations/00001_extensions.sql"}
-	for _, m := range []string{"identity", "catalog", "discover", "itinerary"} {
+	for _, m := range []string{"identity", "catalog", "discover", "itinerary", "media", "reviews", "rewards"} {
 		found, _ := filepath.Glob(root + "modules/" + m + "/migrations/*.sql")
 		slices.Sort(found)
 		files = append(files, found...)
@@ -109,20 +110,30 @@ func (e *env) scan(sql string, args ...any) string {
 }
 
 func (e *env) user(interests ...string) string {
-	return e.scan(`INSERT INTO identity.users (anonymous, interests) VALUES (true, $1) RETURNING id::text`, append([]string{}, interests...))
+	return e.scan(`WITH u AS (INSERT INTO identity.users (anonymous) VALUES (true) RETURNING id),
+			i AS (INSERT INTO identity.user_interests (user_id, category_code, position)
+				SELECT u.id, c.code, c.n FROM u, unnest($1::text[]) WITH ORDINALITY AS c (code, n))
+		SELECT id::text FROM u`, append([]string{}, interests...))
 }
 
 func (e *env) place(city, slug string, popularity int, bestTime string, categories ...string) string {
-	return e.scan(`INSERT INTO catalog.places (destination_id, slug, status, name, categories, geo, duration_min, duration_max,
-			best_time, season_months, period_fit, popularity)
-		VALUES ($1, $2, 'approved', jsonb_build_object('pt-BR', $2::text, 'en-US', $2::text || ' en'), $3,
-			ST_MakePoint(-43.2, -22.9)::geography, 60, 120, $4, '{1}', '{}', $5) RETURNING id::text`,
+	return e.scan(`WITH p AS (INSERT INTO catalog.places (city_id, slug, status, name, geo, duration_min, duration_max,
+				best_time, popularity)
+			VALUES ($1, $2, 'approved', jsonb_build_object('pt-BR', $2::text, 'en-US', $2::text || ' en'),
+				ST_MakePoint(-43.2, -22.9)::geography, 60, 120, $4, $5) RETURNING id),
+			c AS (INSERT INTO catalog.place_categories (place_id, category_code, position)
+				SELECT p.id, c.code, c.n FROM p, unnest($3::text[]) WITH ORDINALITY AS c (code, n)),
+			m AS (INSERT INTO catalog.place_season_months (place_id, month) SELECT id, 1 FROM p)
+		SELECT id::text FROM p`,
 		city, slug, categories, bestTime, popularity)
 }
 
 func (e *env) do(method, path, token string, body any, status int, out any) {
 	e.t.Helper()
-	raw, _ := json.Marshal(body)
+	raw, ok := body.([]byte)
+	if !ok {
+		raw, _ = json.Marshal(body)
+	}
 	req := httptest.NewRequest(method, "/v1"+path, bytes.NewReader(raw))
 	if token != "" {
 		req.Header.Set("Authorization", "Bearer "+token)
@@ -191,7 +202,7 @@ func (e *env) want(got, want string) {
 
 func TestBaralhoERoteiro(t *testing.T) {
 	e := setup(t)
-	city := e.scan(`UPDATE catalog.destinations SET status = 'approved' WHERE slug = 'rio-de-janeiro' RETURNING id::text`)
+	city := e.scan(`UPDATE catalog.cities SET status = 'approved' WHERE slug = 'rio-de-janeiro' RETURNING id::text`)
 	cristo := e.place(city, "cristo", 98, "early_morning", "viewpoints", "history")
 	ipanema := e.place(city, "ipanema", 92, "sunset", "beaches")
 	museu := e.place(city, "museu", 70, "any", "museums", "history")
@@ -303,7 +314,7 @@ func TestBaralhoERoteiro(t *testing.T) {
 	t.Run("a conta anônima se une à conta", func(t *testing.T) {
 		e.t = t
 		ana, anon := e.user(), e.user()
-		other := e.scan(`UPDATE catalog.destinations SET status = 'approved' WHERE slug = 'paris' RETURNING id::text`)
+		other := e.scan(`UPDATE catalog.cities SET status = 'approved' WHERE slug = 'paris' RETURNING id::text`)
 		louvre := e.place(other, "louvre", 99, "morning", "museums")
 		swipe(cristo, ana, "add")
 		e.do("PUT", "/itinerary/itineraries/"+city+"/items/"+cristo, ana, map[string]any{"day": 2 - 1}, 200, nil)
@@ -414,24 +425,36 @@ func (e *env) analysis(city, token, query string) string {
 
 func TestRefinar(t *testing.T) {
 	e := setup(t)
-	city := e.scan(`UPDATE catalog.destinations SET status = 'approved' WHERE slug = 'santiago' RETURNING id::text`)
-	set := func(id, sql string) {
+	city := e.scan(`UPDATE catalog.cities SET status = 'approved' WHERE slug = 'santiago' RETURNING id::text`)
+	exec := func(sql string, args ...any) {
 		e.t.Helper()
-		if _, err := e.db.Exec(context.Background(), `UPDATE catalog.places SET `+sql+` WHERE id = $1`, id); err != nil {
+		if _, err := e.db.Exec(context.Background(), sql, args...); err != nil {
 			t.Fatal(err)
 		}
 	}
-	const allYear = `season_months = '{1,2,3,4,5,6,7,8,9,10,11,12}'`
+	fullDay := func(id string) { exec(`UPDATE catalog.places SET full_day = true WHERE id = $1`, id) }
+	months := func(id string, list ...int) {
+		exec(`DELETE FROM catalog.place_season_months WHERE place_id = $1`, id)
+		exec(`INSERT INTO catalog.place_season_months (place_id, month) SELECT $1, unnest($2::int[])`, id, list)
+	}
+	allYear := []int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}
 	neve := e.place(city, "neve", 90, "morning", "adventure")
-	set(neve, `full_day = true, season_months = '{6,7,8,9}', alternatives = '{trilha}'`)
+	fullDay(neve)
+	months(neve, 6, 7, 8, 9)
+	// A trilha ainda não existe: a alternativa fica pendente, como na carga.
+	exec(`INSERT INTO catalog.place_pending_alternatives (city_id, place_id, slug, position)
+		SELECT city_id, id, 'trilha', 1 FROM catalog.places WHERE id = $1`, neve)
 	trilha := e.place(city, "trilha", 60, "morning", "nature")
-	set(trilha, `full_day = true, season_months = '{11,12,1,2,3}'`)
+	fullDay(trilha)
+	months(trilha, 11, 12, 1, 2, 3)
 	vinicola := e.place(city, "vinicola", 80, "afternoon", "food")
-	set(vinicola, allYear+`, period_fit = '{"full_day": {"status": "adjust", "reason": {"pt-BR": "meio dia"}},
-		"night": {"status": "no", "reason": {"pt-BR": "fecha cedo", "en-US": "closes early"}}}'`)
+	months(vinicola, allYear...)
+	exec(`INSERT INTO catalog.place_period_fit (place_id, period, fit, reason) VALUES
+		($1, 'full_day', 'adjust', '{"pt-BR": "meio dia"}'),
+		($1, 'night', 'no', '{"pt-BR": "fecha cedo", "en-US": "closes early"}')`, vinicola)
 	mercado := e.place(city, "mercado", 70, "midday", "food")
-	set(mercado, allYear)
-	paris := e.scan(`SELECT id::text FROM catalog.destinations WHERE slug = 'paris'`)
+	months(mercado, allYear...)
+	paris := e.scan(`SELECT id::text FROM catalog.cities WHERE slug = 'paris'`)
 	louvre := e.place(paris, "louvre", 99, "morning", "museums")
 
 	ana := e.user()

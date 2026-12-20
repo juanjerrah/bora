@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bora.app/schemas/events/reviews/stats_updated.v1.json",
+  "title": "reviews.stats_updated.v1",
+  "description": "A nota de um passeio foi recalculada, só com as avaliações no ar. Pode repetir um valor igual. Quem copia a nota ignora o evento com computed_at mais velho que o já visto.",
+  "type": "object",
+  "required": [
+    "place_id",
+    "average",
+    "count",
+    "computed_at"
+  ],
+  "properties": {
+    "place_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "average": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "De 1 a 5, com uma casa. null sem avaliações"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "computed_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

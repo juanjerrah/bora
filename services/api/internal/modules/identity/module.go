@@ -11,6 +11,7 @@ import (
 	"crypto/sha256"
 	"errors"
 	"net/http"
+	"strings"
 
 	"bora/services/api/internal/modules/identity/internal/app"
 	"bora/services/api/internal/modules/identity/internal/domain"
@@ -87,4 +88,14 @@ func (m *Module) Interests(ctx context.Context, userID string) ([]string, error)
 		return nil, nil
 	}
 	return u.Interests, err
+}
+
+// FirstNames devolve o primeiro nome de cada conta, o único que outras pessoas veem (RF-52). Conta
+// que não existe mais fica de fora. É porta para outros módulos.
+func (m *Module) FirstNames(ctx context.Context, userIDs []string) (map[string]string, error) {
+	names, err := m.users.Names(ctx, userIDs)
+	for id, name := range names {
+		names[id], _, _ = strings.Cut(strings.TrimSpace(name), " ")
+	}
+	return names, err
 }

@@ -55,8 +55,12 @@ func (m *Module) Seen(ctx context.Context, userID, destinationID string) (map[st
 	return m.store.Seen(ctx, userID, destinationID)
 }
 
-// Subscriptions liga a fila que une as decisões da conta anônima à conta (P-07).
+// Subscriptions liga as filas que unem as decisões da conta anônima à conta (P-07) e que apagam as
+// de uma conta excluída (RF-64).
 func (m *Module) Subscriptions() []messaging.Subscription {
+	type deleted struct {
+		UserID string `json:"user_id"`
+	}
 	return []messaging.Subscription{{
 		Queue: "discover.merge", Events: []string{"identity.anonymous_merged.v1"},
 		Handle: func(ctx context.Context, e events.Envelope) error {
@@ -69,5 +73,8 @@ func (m *Module) Subscriptions() []messaging.Subscription {
 			}
 			return m.store.Merge(ctx, p.From, p.To)
 		},
+	}, {
+		Queue: "discover.purge", Events: []string{"identity.account_deleted.v1"},
+		Handle: messaging.Decoded(func(ctx context.Context, p deleted) error { return m.store.Purge(ctx, p.UserID) }),
 	}}
 }

@@ -73,20 +73,38 @@
     "discoverMore": "Descobrir mais",
     "detailEmptyTitle": "Seu roteiro está vazio",
     "detailEmptyMessage": "Arraste para a direita os passeios que quer fazer e eles aparecem aqui.",
-    "discover": "Descobrir passeios"
+    "discover": "Descobrir passeios",
+    "myList": "Meus roteiros",
+    "rate": "Já fui! Avaliar passeio",
+    "rateSeal": "Já foi? Avaliar",
+    "rated": "Sua nota: {{rating}}"
   },
   "profile": {
     "title": "Perfil",
     "language": "Idioma",
-    "version": "Versão do app",
-    "languageName": "Português (Brasil)",
+    "version": "Bora · versão {{version}}",
     "edit": "Editar nome e interesses",
     "guestTitle": "Você está sem conta",
     "guestMessage": "Entre para guardar seus passeios e levar tudo para qualquer celular.",
     "signIn": "Entrar ou criar conta",
     "signOut": "Sair da conta",
     "signOutTitle": "Sair da conta?",
-    "signOutMessage": "Seus dados ficam guardados. É só entrar de novo com o mesmo e-mail."
+    "signOutMessage": "Seus dados ficam guardados. É só entrar de novo com o mesmo e-mail.",
+    "systemLanguage": "Idioma do celular",
+    "preferences": "Preferências",
+    "useLocation": "Usar minha localização",
+    "account": "Conta",
+    "privacy": "Privacidade e dados",
+    "help": "Ajuda",
+    "interests": "Seus interesses",
+    "badges": "Conquistas",
+    "badgeCount": "{{count}} de {{total}}",
+    "statReviews_one": "passeio avaliado",
+    "statReviews_other": "passeios avaliados",
+    "statPlaces_one": "passeio no roteiro",
+    "statPlaces_other": "passeios no roteiro",
+    "statCountries_one": "país",
+    "statCountries_other": "países"
   },
   "dev": {
     "apiOnline": "API online",
@@ -169,7 +187,8 @@
     "provider_unavailable": "Este login está indisponível agora. Entre com o e-mail.",
     "unauthorized": "Sua sessão terminou. Tente de novo.",
     "generic": "Algo deu errado. Tente de novo.",
-    "not_found": "Não encontramos o que você procura."
+    "not_found": "Não encontramos o que você procura.",
+    "invalid_image": "Não deu para usar esta foto. Tente outra."
   },
   "search": {
     "clear": "Limpar busca",
@@ -201,7 +220,8 @@
     "ratings_other": "{{count}} avaliações",
     "gone": "Este passeio não está mais disponível.",
     "walk": "{{minutes}} min a pé",
-    "car": "{{minutes}} min de carro"
+    "car": "{{minutes}} min de carro",
+    "firstReview": "Seja a primeira pessoa a avaliar"
   },
   "bestTimes": {
     "early_morning": "Começo da manhã",
@@ -372,5 +392,163 @@
     "skipShort": "Pular",
     "added": "No seu roteiro",
     "remove": "Remover"
+  },
+  "ago": {
+    "today": "hoje",
+    "days_one": "há {{count}} dia",
+    "days_other": "há {{count}} dias",
+    "weeks_one": "há {{count}} semana",
+    "weeks_other": "há {{count}} semanas",
+    "months_one": "há {{count}} mês",
+    "months_other": "há {{count}} meses",
+    "years_one": "há {{count}} ano",
+    "years_other": "há {{count}} anos"
+  },
+  "levels": {
+    "names": {
+      "1": "Turista",
+      "2": "Viajante",
+      "3": "Nômade",
+      "4": "Guia",
+      "5": "Referência",
+      "6": "Lenda"
+    },
+    "current": "Nível {{level}} · {{name}}",
+    "toward": "Rumo ao nível {{level}}",
+    "topTitle": "Você está no último nível",
+    "top": "Você já está no último nível.",
+    "points_one": "{{count}} ponto",
+    "points_other": "{{count}} pontos",
+    "help": "Cada passeio avaliado vale 1 ponto. Com foto, vale 2.",
+    "missing_one": "Falta {{count}} ponto para o nível {{level}}.",
+    "missing_other": "Faltam {{count}} pontos para o nível {{level}}.",
+    "photosWorthMore": "Avaliações com fotos valem mais.",
+    "reached": "Você chegou ao nível {{level}}: {{name}}!",
+    "progress": "Progresso até o próximo nível"
+  },
+  "badges": {
+    "earned": "Conquistado",
+    "first_match": {
+      "name": "Primeiro match",
+      "how": "Adicione um passeio ao roteiro"
+    },
+    "ready_itinerary": {
+      "name": "Roteiro pronto",
+      "how": "Dê um dia a todos os passeios de um roteiro com 3 ou mais"
+    },
+    "sunset_hunter": {
+      "name": "Caça pôr do sol",
+      "how": "Avalie um passeio que é melhor no pôr do sol"
+    },
+    "backpacker": {
+      "name": "Mochilão",
+      "how": "Avalie passeios em 3 países"
+    }
+  },
+  "privacy": {
+    "keepTitle": "O que guardamos",
+    "keepAccount": "Seu nome, e-mail e interesses, para abrir sua conta em qualquer celular.",
+    "keepTrips": "Os passeios que você escolheu e os seus roteiros.",
+    "keepReviews": "Suas avaliações e fotos, que aparecem só com o seu primeiro nome.",
+    "keepLocation": "Sua localização não fica guardada: ela só serve para achar passeios por perto na hora.",
+    "deleteAccount": "Excluir minha conta",
+    "deleteHelp": "Apaga a conta, os roteiros, as avaliações, as fotos e os pontos. Não dá para desfazer.",
+    "deleteAction": "Excluir minha conta",
+    "deleteTitle": "Excluir sua conta?",
+    "deleteConfirm": "Seus roteiros, avaliações, fotos e pontos serão apagados. Não dá para desfazer.",
+    "deleteForever": "Excluir para sempre"
+  },
+  "reviews": {
+    "title": "Avaliações",
+    "rateTitle": "Avaliar passeio",
+    "editTitle": "Editar avaliação",
+    "close": "Fechar",
+    "how": "Como foi?",
+    "starsOf_one": "{{count}} estrela",
+    "starsOf_other": "{{count}} estrelas",
+    "words": {
+      "0": "Toque nas estrelas",
+      "1": "Péssimo",
+      "2": "Ruim",
+      "3": "Ok",
+      "4": "Muito bom",
+      "5": "Incrível!"
+    },
+    "whatWasGood": "O que marcou?",
+    "whatWasBad": "O que pode melhorar?",
+    "tags": {
+      "great_view": "Vista incrível",
+      "worth_it": "Vale a visita",
+      "good_photos": "Bom para fotos",
+      "easy_access": "Fácil de chegar",
+      "short_lines": "Pouca fila",
+      "kid_friendly": "Bom com crianças",
+      "long_lines": "Fila longa",
+      "crowded": "Muito cheio",
+      "overpriced": "Caro pelo que oferece",
+      "hard_access": "Difícil de chegar",
+      "little_info": "Pouca informação",
+      "poorly_kept": "Mal conservado"
+    },
+    "text": "Conte como foi (opcional)",
+    "textPlaceholder": "Dicas para quem vai: melhor horário, como chegar, o que levar…",
+    "photos": "Fotos (opcional)",
+    "photoCount": "{{count}} de {{max}}",
+    "add": "Adicionar",
+    "addPhotos": "Adicionar fotos",
+    "photo": "Foto {{index}}",
+    "removePhoto": "Remover a foto {{index}}",
+    "retryPhoto": "Enviar a foto {{index}} de novo",
+    "photoFailed": "Uma foto não foi enviada. Toque nela para tentar de novo ou remova.",
+    "photosUnavailable": "Para enviar fotos, instale a versão mais nova do app. O resto da avaliação funciona normalmente.",
+    "sendingPhotos": "Enviando fotos…",
+    "note": "Sua avaliação aparece com seu primeiro nome. Evite fotos com o rosto de outras pessoas.",
+    "later": "Depois",
+    "publish": "Publicar avaliação",
+    "saveEdit": "Salvar avaliação",
+    "doneTitle": "Avaliação publicada!",
+    "doneMessage": "Sua dica ajuda quem vai conhecer depois de você: {{place}}.",
+    "heldTitle": "Avaliação em análise",
+    "heldMessage": "Recebemos sua avaliação de {{place}}. Ela aparece para as outras pessoas depois que a equipe conferir.",
+    "gained_one": "+{{count}} ponto",
+    "gained_other": "+{{count}} pontos",
+    "backToItinerary": "Voltar ao roteiro",
+    "finish": "Concluir",
+    "seeAll": "Ver avaliações do passeio",
+    "filters": {
+      "all": "Todas",
+      "photos": "Com fotos",
+      "five": "5 estrelas",
+      "critical": "Críticas"
+    },
+    "noneInFilter": "Nenhuma avaliação com esse filtro ainda.",
+    "emptyTitle": "Nenhuma avaliação ainda",
+    "emptyMessage": "Já foi? Conte como foi e ajude quem está planejando a viagem.",
+    "cta": "Já foi? Avalie este passeio",
+    "editMine": "Editar minha avaliação",
+    "someone": "Alguém",
+    "you": "{{name}} (você)",
+    "status": {
+      "pending": "Em análise. Só você vê por enquanto.",
+      "rejected": "Recusada por não seguir as regras. Edite para enviar de novo."
+    },
+    "helpful": "Útil · {{count}}",
+    "photoBy": "Foto {{index}} de {{name}}",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "deleteTitle": "Excluir sua avaliação?",
+    "deleteMessage": "As fotos e os pontos dela também saem.",
+    "report": "Denunciar",
+    "reportOf": "Denunciar a avaliação de {{name}}",
+    "reportTitle": "O que há de errado?",
+    "reportHelp": "A equipe do Bora vai conferir. Quem escreveu não fica sabendo que foi você.",
+    "reasons": {
+      "offensive": "Ofensiva ou imprópria",
+      "spam": "Propaganda ou golpe",
+      "privacy": "Expõe alguém",
+      "other": "Outro motivo"
+    },
+    "reportedTitle": "Obrigado por avisar",
+    "reportedMessage": "Vamos conferir essa avaliação."
   }
 }

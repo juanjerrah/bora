@@ -16,6 +16,9 @@ export const mapsAvailable =
 export const googleWebClientId = process.env.EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID || undefined;
 export const googleIosClientId = process.env.EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID || undefined;
 
+/** Endereço da Ajuda no perfil. Sem ele, o item não aparece. */
+export const supportEmail = process.env.EXPO_PUBLIC_SUPPORT_EMAIL || undefined;
+
 /** Páginas legais (RF-06). Sem URL, o texto aparece sem link. */
 export const termsUrl = process.env.EXPO_PUBLIC_TERMS_URL || undefined;
 export const privacyUrl = process.env.EXPO_PUBLIC_PRIVACY_URL || undefined;

@@ -1,17 +1,15 @@
 import type { PlaceDetail, SwipeDecision } from '@bora/api-client';
-import { useQuery } from '@tanstack/react-query';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Button, Chip, colors, Icon, type IconName, radius, screenPadding, Skeleton, spacing, Text } from '@bora/ui';
 
 import { BackButton } from '@/shared/BackButton';
-import { ApiError, call } from '@/shared/api/call';
-import { api } from '@/shared/api/client';
-import { formatDuration } from '@/shared/format';
+import { ApiError } from '@/shared/api/call';
+import { usePlace } from '@/shared/catalog';
+import { formatDuration, formatRating } from '@/shared/format';
 import { useTranslation } from '@/shared/i18n';
-import { useLanguage } from '@/shared/i18n/useLanguage';
 import { LoadError } from '@/shared/LoadError';
 
 import { decide, useDecision } from './deck';
@@ -19,17 +17,9 @@ import { Gallery, galleryHeight } from './Gallery';
 
 const sheetOverlap = 28;
 
-function usePlace(id: string) {
-  const lang = useLanguage();
-  return useQuery({
-    queryKey: ['place', lang, id],
-    queryFn: () => call(api.GET('/v1/catalog/places/{id}', { params: { path: { id }, query: { lang } } })),
-  });
-}
-
 /** Detalhes do passeio (RF-24), com Pular e Adicionar. */
 export function PlaceScreen() {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const insets = useSafeAreaInsets();
   const { id, from } = useLocalSearchParams<{ id: string; from?: string }>();
   const { data: place, error, refetch } = usePlace(id);
@@ -44,15 +34,6 @@ export function PlaceScreen() {
                 {place.categories.map((c) => (
                   <Chip key={c} label={t(`interests.${c}`)} tone="primary" />
                 ))}
-                {place.rating_avg !== null && place.rating_count > 0 ? (
-                  <View style={styles.rating}>
-                    <Icon name="star" size={16} color={colors.primary} />
-                    <Text variant="bodyStrong">{place.rating_avg.toLocaleString(i18n.language, { maximumFractionDigits: 1 })}</Text>
-                    <Text variant="caption" color="muted">
-                      {t('place.ratings', { count: place.rating_count })}
-                    </Text>
-                  </View>
-                ) : null}
               </View>
               <View style={styles.heading}>
                 <Text variant="title" accessibilityRole="header">
@@ -64,6 +45,7 @@ export function PlaceScreen() {
                     {[place.neighborhood, place.destination_name].filter(Boolean).join(', ')}
                   </Text>
                 </View>
+                <Rating place={place} />
               </View>
               <View style={styles.facts}>
                 <Fact
@@ -120,6 +102,29 @@ export function PlaceScreen() {
       </View>
       {place ? <Actions place={place} fromDeck={from === 'deck'} /> : null}
     </View>
+  );
+}
+
+/** Nota e total, que abrem a lista de avaliações (RF-24). Sem nenhuma, o convite para ser a primeira. */
+function Rating({ place: { id, rating_avg: average, rating_count: count } }: { place: PlaceDetail }) {
+  const { t, i18n } = useTranslation();
+  const router = useRouter();
+  const rated = average !== null && count > 0;
+  const total = t('place.ratings', { count });
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={rated ? `${formatRating(average, i18n.language)}, ${total}` : t('place.firstReview')}
+      onPress={() => router.push({ pathname: '/avaliacoes/[id]', params: { id } })}
+      style={({ pressed }) => [styles.rating, pressed && styles.pressed]}
+    >
+      <Icon name="star" size={18} filled={rated} color={colors.star} />
+      {rated ? <Text variant="bodyStrong">{formatRating(average, i18n.language)}</Text> : null}
+      <Text variant="bodySmall" color="muted">
+        {rated ? total : t('place.firstReview')}
+      </Text>
+      <Icon name="chevronRight" size={16} color={colors.subtle} />
+    </Pressable>
   );
 }
 
@@ -200,7 +205,8 @@ const styles = StyleSheet.create({
     backgroundColor: colors.surface,
   },
   chips: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: spacing.sm },
-  rating: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs, marginLeft: 'auto' },
+  rating: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', gap: spacing.xs, minHeight: 44 },
+  pressed: { opacity: 0.6 },
   heading: { gap: spacing.xs },
   where: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
   facts: { flexDirection: 'row', gap: spacing.md },

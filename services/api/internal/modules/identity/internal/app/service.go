@@ -54,6 +54,8 @@ type Users interface {
 	// SignIn encontra ou cria a conta e une a anônima, se houver (P-07).
 	SignIn(ctx context.Context, id domain.ExternalIdentity, anonymousID string) (domain.User, error)
 	UpdateProfile(ctx context.Context, id string, name *string, interests []string) (domain.User, error)
+	// Delete apaga a conta e avisa os outros módulos, que apagam os dados que guardam dela.
+	Delete(ctx context.Context, id string) error
 	PublishOTP(ctx context.Context, email, code, locale string, expiresAt time.Time) error
 }
 
@@ -255,6 +257,12 @@ func (s *Service) UpdateProfile(ctx context.Context, id string, name *string, in
 		}
 	}
 	return s.Users.UpdateProfile(ctx, id, name, interests)
+}
+
+// DeleteAccount exclui a conta (RF-64). As sessões abertas caem na próxima renovação, quando a conta
+// não é mais encontrada.
+func (s *Service) DeleteAccount(ctx context.Context, id string) error {
+	return s.Users.Delete(ctx, id)
 }
 
 func (s *Service) tokens(u domain.User, sessionID, secret string) (Tokens, error) {

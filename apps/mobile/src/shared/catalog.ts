@@ -12,3 +12,12 @@ export function useDestination(id: string) {
     queryFn: () => call(api.GET('/v1/catalog/destinations/{id}', { params: { path: { id }, query: { lang } } })),
   });
 }
+
+/** Detalhes de um passeio publicado. */
+export function usePlace(id: string) {
+  const lang = useLanguage();
+  return useQuery({
+    queryKey: ['place', lang, id],
+    queryFn: () => call(api.GET('/v1/catalog/places/{id}', { params: { path: { id }, query: { lang } } })),
+  });
+}

@@ -73,20 +73,38 @@
     "discoverMore": "Descubrir más",
     "detailEmptyTitle": "Tu itinerario está vacío",
     "detailEmptyMessage": "Desliza a la derecha los planes que quieras hacer y aparecerán aquí.",
-    "discover": "Descubrir planes"
+    "discover": "Descubrir planes",
+    "myList": "Mis itinerarios",
+    "rate": "¡Ya fui! Valorar",
+    "rateSeal": "¿Ya fuiste? Valorar",
+    "rated": "Tu nota: {{rating}}"
   },
   "profile": {
     "title": "Perfil",
     "language": "Idioma",
-    "version": "Versión de la app",
-    "languageName": "Español (España)",
+    "version": "Bora · versión {{version}}",
     "edit": "Editar nombre e intereses",
     "guestTitle": "Estás sin cuenta",
     "guestMessage": "Entra para guardar tus actividades y llevarlo todo a cualquier móvil.",
     "signIn": "Entrar o crear cuenta",
     "signOut": "Cerrar sesión",
     "signOutTitle": "¿Cerrar sesión?",
-    "signOutMessage": "Tus datos quedan guardados. Solo tienes que entrar de nuevo con el mismo correo."
+    "signOutMessage": "Tus datos quedan guardados. Solo tienes que entrar de nuevo con el mismo correo.",
+    "systemLanguage": "Idioma del móvil",
+    "preferences": "Preferencias",
+    "useLocation": "Usar mi ubicación",
+    "account": "Cuenta",
+    "privacy": "Privacidad y datos",
+    "help": "Ayuda",
+    "interests": "Tus intereses",
+    "badges": "Logros",
+    "badgeCount": "{{count}} de {{total}}",
+    "statReviews_one": "lugar valorado",
+    "statReviews_other": "lugares valorados",
+    "statPlaces_one": "lugar en itinerarios",
+    "statPlaces_other": "lugares en itinerarios",
+    "statCountries_one": "país",
+    "statCountries_other": "países"
   },
   "dev": {
     "apiOnline": "API en línea",
@@ -169,7 +187,8 @@
     "provider_unavailable": "Este acceso no está disponible ahora. Entra con tu correo.",
     "unauthorized": "Tu sesión terminó. Inténtalo de nuevo.",
     "generic": "Algo salió mal. Inténtalo de nuevo.",
-    "not_found": "No encontramos lo que buscas."
+    "not_found": "No encontramos lo que buscas.",
+    "invalid_image": "No se pudo usar esta foto. Prueba con otra."
   },
   "search": {
     "clear": "Borrar búsqueda",
@@ -201,7 +220,8 @@
     "ratings_other": "{{count}} opiniones",
     "gone": "Este plan ya no está disponible.",
     "walk": "{{minutes}} min a pie",
-    "car": "{{minutes}} min en coche"
+    "car": "{{minutes}} min en coche",
+    "firstReview": "Sé la primera persona en opinar"
   },
   "bestTimes": {
     "early_morning": "Primera hora",
@@ -372,5 +392,163 @@
     "skipShort": "Saltar",
     "added": "En tu itinerario",
     "remove": "Quitar"
+  },
+  "ago": {
+    "today": "hoy",
+    "days_one": "hace {{count}} día",
+    "days_other": "hace {{count}} días",
+    "weeks_one": "hace {{count}} semana",
+    "weeks_other": "hace {{count}} semanas",
+    "months_one": "hace {{count}} mes",
+    "months_other": "hace {{count}} meses",
+    "years_one": "hace {{count}} año",
+    "years_other": "hace {{count}} años"
+  },
+  "levels": {
+    "names": {
+      "1": "Turista",
+      "2": "Trotamundos",
+      "3": "Nómada",
+      "4": "Guía",
+      "5": "Referente",
+      "6": "Leyenda"
+    },
+    "current": "Nivel {{level}} · {{name}}",
+    "toward": "Rumbo al nivel {{level}}",
+    "topTitle": "Estás en el último nivel",
+    "top": "Ya estás en el último nivel.",
+    "points_one": "{{count}} punto",
+    "points_other": "{{count}} puntos",
+    "help": "Cada lugar valorado vale 1 punto. Con foto, vale 2.",
+    "missing_one": "Falta {{count}} punto para el nivel {{level}}.",
+    "missing_other": "Faltan {{count}} puntos para el nivel {{level}}.",
+    "photosWorthMore": "Las opiniones con fotos valen más.",
+    "reached": "¡Llegaste al nivel {{level}}: {{name}}!",
+    "progress": "Progreso hasta el próximo nivel"
+  },
+  "badges": {
+    "earned": "Conseguido",
+    "first_match": {
+      "name": "Primer match",
+      "how": "Añade un lugar a un itinerario"
+    },
+    "ready_itinerary": {
+      "name": "Itinerario listo",
+      "how": "Pon día a todos los lugares de un itinerario con 3 o más"
+    },
+    "sunset_hunter": {
+      "name": "Cazar atardeceres",
+      "how": "Valora un lugar que es mejor al atardecer"
+    },
+    "backpacker": {
+      "name": "Mochila al hombro",
+      "how": "Valora lugares en 3 países"
+    }
+  },
+  "privacy": {
+    "keepTitle": "Qué guardamos",
+    "keepAccount": "Tu nombre, correo e intereses, para abrir tu cuenta en cualquier móvil.",
+    "keepTrips": "Los lugares que elegiste y tus itinerarios.",
+    "keepReviews": "Tus opiniones y fotos, que aparecen solo con tu nombre de pila.",
+    "keepLocation": "Tu ubicación no se guarda: solo sirve en el momento para encontrar lugares cerca.",
+    "deleteAccount": "Eliminar mi cuenta",
+    "deleteHelp": "Borra la cuenta, los itinerarios, las opiniones, las fotos y los puntos. No se puede deshacer.",
+    "deleteAction": "Eliminar mi cuenta",
+    "deleteTitle": "¿Eliminar tu cuenta?",
+    "deleteConfirm": "Se borrarán tus itinerarios, opiniones, fotos y puntos. No se puede deshacer.",
+    "deleteForever": "Eliminar para siempre"
+  },
+  "reviews": {
+    "title": "Opiniones",
+    "rateTitle": "Valorar lugar",
+    "editTitle": "Editar opinión",
+    "close": "Cerrar",
+    "how": "¿Qué tal fue?",
+    "starsOf_one": "{{count}} estrella",
+    "starsOf_other": "{{count}} estrellas",
+    "words": {
+      "0": "Toca las estrellas",
+      "1": "Pésimo",
+      "2": "Malo",
+      "3": "Regular",
+      "4": "Muy bueno",
+      "5": "¡Increíble!"
+    },
+    "whatWasGood": "¿Qué destacó?",
+    "whatWasBad": "¿Qué puede mejorar?",
+    "tags": {
+      "great_view": "Vista increíble",
+      "worth_it": "Vale la visita",
+      "good_photos": "Bueno para fotos",
+      "easy_access": "Fácil de llegar",
+      "short_lines": "Poca cola",
+      "kid_friendly": "Bueno con niños",
+      "long_lines": "Mucha cola",
+      "crowded": "Muy lleno",
+      "overpriced": "Caro para lo que ofrece",
+      "hard_access": "Difícil de llegar",
+      "little_info": "Poca información",
+      "poorly_kept": "Mal conservado"
+    },
+    "text": "Cuenta cómo fue (opcional)",
+    "textPlaceholder": "Consejos para quien va: mejor hora, cómo llegar, qué llevar…",
+    "photos": "Fotos (opcional)",
+    "photoCount": "{{count}} de {{max}}",
+    "add": "Añadir",
+    "addPhotos": "Añadir fotos",
+    "photo": "Foto {{index}}",
+    "removePhoto": "Quitar la foto {{index}}",
+    "retryPhoto": "Enviar la foto {{index}} otra vez",
+    "photoFailed": "Una foto no se envió. Tócala para intentarlo de nuevo o quítala.",
+    "photosUnavailable": "Para enviar fotos, instala la versión más nueva de la app. El resto de la opinión funciona igual.",
+    "sendingPhotos": "Enviando fotos…",
+    "note": "Tu opinión aparece con tu nombre de pila. Evita fotos con la cara de otras personas.",
+    "later": "Después",
+    "publish": "Publicar opinión",
+    "saveEdit": "Guardar opinión",
+    "doneTitle": "¡Opinión publicada!",
+    "doneMessage": "Tu consejo ayuda a quien vaya después de ti: {{place}}.",
+    "heldTitle": "Opinión en revisión",
+    "heldMessage": "Recibimos tu opinión de {{place}}. Las demás personas la verán cuando el equipo la revise.",
+    "gained_one": "+{{count}} punto",
+    "gained_other": "+{{count}} puntos",
+    "backToItinerary": "Volver al itinerario",
+    "finish": "Listo",
+    "seeAll": "Ver opiniones del lugar",
+    "filters": {
+      "all": "Todas",
+      "photos": "Con fotos",
+      "five": "5 estrellas",
+      "critical": "Críticas"
+    },
+    "noneInFilter": "Todavía no hay opiniones con este filtro.",
+    "emptyTitle": "Todavía no hay opiniones",
+    "emptyMessage": "¿Ya fuiste? Cuenta cómo fue y ayuda a quien planea su viaje.",
+    "cta": "¿Ya fuiste? Valora este lugar",
+    "editMine": "Editar mi opinión",
+    "someone": "Alguien",
+    "you": "{{name}} (tú)",
+    "status": {
+      "pending": "En revisión. Por ahora solo la ves tú.",
+      "rejected": "Rechazada por no seguir las normas. Edítala para enviarla de nuevo."
+    },
+    "helpful": "Útil · {{count}}",
+    "photoBy": "Foto {{index}} de {{name}}",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "deleteTitle": "¿Eliminar tu opinión?",
+    "deleteMessage": "También se van sus fotos y puntos.",
+    "report": "Denunciar",
+    "reportOf": "Denunciar la opinión de {{name}}",
+    "reportTitle": "¿Qué está mal?",
+    "reportHelp": "El equipo de Bora la revisará. Quien la escribió no sabrá que fuiste tú.",
+    "reasons": {
+      "offensive": "Ofensiva o inapropiada",
+      "spam": "Publicidad o estafa",
+      "privacy": "Expone a alguien",
+      "other": "Otro motivo"
+    },
+    "reportedTitle": "Gracias por avisar",
+    "reportedMessage": "Revisaremos esta opinión."
   }
 }

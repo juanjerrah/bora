@@ -9,4 +9,5 @@ export { Chip, type ChipProps } from './Chip';
 export { ChoiceChip, type ChoiceChipProps } from './ChoiceChip';
 export { EmptyState, type EmptyStateProps } from './EmptyState';
 export { Horizon, type HorizonProps, tintAt, tintFor } from './Horizon';
+export { Stars, type StarsProps } from './Stars';
 export { Skeleton, type SkeletonProps } from './Skeleton';

@@ -32,7 +32,7 @@ export function TextField({ label, hideLabel, invalid, onFocus, onBlur, ...rest 
           setFocused(false);
           onBlur?.(e);
         }}
-        style={[styles.input, focused && styles.focused, invalid && styles.invalid]}
+        style={[styles.input, rest.multiline && styles.multiline, focused && styles.focused, invalid && styles.invalid]}
       />
     </View>
   );
@@ -51,6 +51,15 @@ const styles = StyleSheet.create({
     fontFamily: fontFamily.semibold,
     fontSize: 16,
     color: colors.ink,
+  },
+  multiline: {
+    height: undefined,
+    minHeight: 120,
+    paddingVertical: spacing.md,
+    fontFamily: fontFamily.regular,
+    fontSize: 15,
+    lineHeight: 21,
+    textAlignVertical: 'top',
   },
   focused: { borderColor: colors.primary },
   invalid: { borderColor: colors.danger },

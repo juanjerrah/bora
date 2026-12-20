@@ -11,11 +11,13 @@ import { BackButton } from '@/shared/BackButton';
 import { useTranslation } from '@/shared/i18n';
 import { useItinerary } from '@/shared/itinerary';
 import { LoadError } from '@/shared/LoadError';
+import { useMyRatings } from '@/shared/reviews';
 
 import { DaySheet } from './DaySheet';
 import { PlaceLine } from './PlaceLine';
-import { itemsOf, maxDays } from './plan';
+import { itemsOf, maxDays, mayHaveGone } from './plan';
 import { type ItineraryChange, useChangeItinerary } from './queries';
+import { RateLine } from './RateLine';
 import { ReorderList } from './ReorderList';
 
 /** Meu roteiro num destino: dias, períodos e "Ainda sem dia" (RF-30 e RF-31). */
@@ -67,7 +69,8 @@ export function ItineraryScreen() {
 function Plan({ itinerary, onDiscover }: { itinerary: Itinerary; onDiscover: () => void }) {
   const { t } = useTranslation();
   const router = useRouter();
-  const { destination, days, items } = itinerary;
+  const { destination, days, items, month } = itinerary;
+  const ratings = useMyRatings();
   const change = useChangeItinerary(destination.id);
   const [picked, setPicked] = useState(1);
   const [choosing, setChoosing] = useState<ItineraryItem>();
@@ -76,6 +79,10 @@ function Plan({ itinerary, onDiscover }: { itinerary: Itinerary; onDiscover: () 
   const noDay = itemsOf(items, null);
 
   const openPlace = (placeId: string) => router.push({ pathname: '/passeio/[id]', params: { id: placeId } });
+  const rate = (placeId: string) => router.push({ pathname: '/avaliar/[id]', params: { id: placeId, from: 'roteiro' } });
+  // Em todas as linhas ou em nenhuma: a lista arrastável conta com linhas da mesma altura.
+  const rateLine = ({ id, name }: ItineraryItem['place']) =>
+    mayHaveGone(month) ? <RateLine name={name} rating={ratings[id]} onPress={() => rate(id)} /> : undefined;
   const move = (item: ItineraryItem, index: number) =>
     change.mutate({ type: 'move', placeId: item.place.id, day: item.day, index });
   const apply = (c: ItineraryChange) =>
@@ -139,7 +146,7 @@ function Plan({ itinerary, onDiscover }: { itinerary: Itinerary; onDiscover: () 
                 {item.period ? t(`periods.${item.period}`) : ''}
               </Text>
               <View style={styles.flex}>
-                <PlaceLine place={item.place} onPress={() => openPlace(item.place.id)}>
+                <PlaceLine place={item.place} onPress={() => openPlace(item.place.id)} footer={rateLine(item.place)}>
                   {grip(
                     <Handle
                       name={item.place.name}
@@ -200,7 +207,20 @@ function Plan({ itinerary, onDiscover }: { itinerary: Itinerary; onDiscover: () 
         </View>
       </View>
 
-      {choosing ? <DaySheet item={choosing} days={days} currentDay={day} onChange={apply} onClose={() => setChoosing(undefined)} /> : null}
+      {choosing ? (
+        <DaySheet
+          item={choosing}
+          days={days}
+          currentDay={day}
+          rating={ratings[choosing.place.id]}
+          onChange={apply}
+          onRate={() => {
+            setChoosing(undefined);
+            rate(choosing.place.id);
+          }}
+          onClose={() => setChoosing(undefined)}
+        />
+      ) : null}
     </>
   );
 }
