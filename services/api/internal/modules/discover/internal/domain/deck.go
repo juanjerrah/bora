@@ -17,7 +17,12 @@ const (
 var (
 	ErrInvalid  = errors.New("dados inválidos")
 	ErrNotFound = errors.New("não encontrado")
+	ErrBusy     = errors.New("o limite de cidades novas por dia foi atingido")
 )
+
+// Loading é o preparo dos passeios de um destino que ainda não tem nenhum. Status: idle (pode
+// começar), running ou failed. Stage: searching, writing ou photos.
+type Loading struct{ Status, Stage string }
 
 // Place é o que o baralho precisa saber de um passeio.
 type Place struct {
@@ -36,6 +41,8 @@ type Deck struct {
 	Added, Skipped int
 	// Places são os que faltam ver, na ordem.
 	Places []Place
+	// Loading fica vazio quando não há mais passeios a caminho.
+	Loading Loading
 }
 
 // NewDeck monta o baralho: pulados não voltam e adicionados somem (P-08). Passeio tirado do

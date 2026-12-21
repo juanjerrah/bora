@@ -36,6 +36,7 @@ func (h *Handler) Register(mux *http.ServeMux) {
 	mux.HandleFunc("GET /v1/catalog/destinations/{id}", h.destination)
 	mux.HandleFunc("GET /v1/catalog/destinations/{id}/places", h.places)
 	mux.HandleFunc("GET /v1/catalog/places/{id}", h.place)
+	mux.HandleFunc("GET /v1/catalog/places/{id}/google-photos/{n}", h.googlePhoto)
 
 	mux.HandleFunc("GET /v1/catalog/admin/destinations", authn.RequireAdmin(h.adminDestinations))
 	mux.HandleFunc("GET /v1/catalog/admin/destinations/{id}", authn.RequireAdmin(h.adminDestination))
@@ -127,6 +128,14 @@ type placeDTO struct {
 	Photos        []photoDTO `json:"photos"`
 	RatingAvg     *float64   `json:"rating_avg"`
 	RatingCount   int        `json:"rating_count"`
+	Google        *googleDTO `json:"google,omitempty"`
+}
+
+// googleDTO é a nota do Google Maps, mostrada à parte da nota do Bora e sempre com a origem.
+type googleDTO struct {
+	Rating float64 `json:"rating"`
+	Count  int     `json:"count"`
+	URL    string  `json:"url"`
 }
 
 func toPlace(p domain.Place, lang string) placeDTO {
@@ -137,6 +146,9 @@ func toPlace(p domain.Place, lang string) placeDTO {
 	}
 	if p.Geo != nil {
 		d.Lat, d.Lng = p.Geo.Lat, p.Geo.Lng
+	}
+	if g := p.Google; g != nil && g.Rating != nil {
+		d.Google = &googleDTO{Rating: *g.Rating, Count: g.RatingCount, URL: g.MapsURL}
 	}
 	return d
 }
@@ -367,6 +379,26 @@ func (h *Handler) place(w http.ResponseWriter, r *http.Request) {
 		placeDTO: toPlace(p, l), DestinationName: p.DestinationName.In(l), About: p.About.In(l),
 		Tips: p.Tips.In(l), SeasonMonths: p.SeasonMonths,
 	})
+}
+
+// googlePhoto leva ao endereço atual de uma foto do Google, que expira e por isso não é guardado.
+func (h *Handler) googlePhoto(w http.ResponseWriter, r *http.Request) {
+	id, ok := pathID(w, r)
+	if !ok {
+		return
+	}
+	n, err := strconv.Atoi(r.PathValue("n"))
+	if err != nil {
+		notFound(w)
+		return
+	}
+	url, err := h.Svc.GooglePhoto(r.Context(), id, n, r.URL.Query().Get("size") == "thumb")
+	if err != nil {
+		h.fail(w, r, err)
+		return
+	}
+	w.Header().Set("Cache-Control", "public, max-age=900")
+	http.Redirect(w, r, url, http.StatusFound)
 }
 
 // cached deixa app e proxies reaproveitarem a leitura por pouco tempo: correção do painel

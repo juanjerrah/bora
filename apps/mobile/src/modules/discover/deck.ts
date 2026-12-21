@@ -18,6 +18,18 @@ const refillAt = 5;
 
 export const remaining = (d: Deck) => Math.max(0, d.total - d.seen);
 
+/** Enquanto os passeios de uma cidade nova são montados, relê o baralho neste intervalo. */
+const loadingPollMs = 4_000;
+
+/** Os cards à mão ficam onde estão, e os que chegaram entram por baixo: o do topo não troca sozinho. */
+export function keepOrder(inHand: Place[], fresh: Place[]): Place[] {
+  const at = (p: Place) => {
+    const i = inHand.findIndex((h) => h.id === p.id);
+    return i < 0 ? inHand.length : i;
+  };
+  return [...fresh].sort((a, b) => at(a) - at(b));
+}
+
 /** Tira o passeio do baralho e conta a decisão. Devolve o mesmo objeto se ele não está à mão. */
 export function applySwipe(d: LocalDeck, placeId: string, decision: SwipeDecision): LocalDeck {
   const place = d.places.find((p) => p.id === placeId);
@@ -59,8 +71,16 @@ export function useDeck(destinationId: string) {
       if (!(await writesSettled(15_000))) throw new ApiError('offline');
       const params = { path: { destination_id: destinationId }, query: { lang } };
       const deck = await call(authApi.GET('/v1/discover/decks/{destination_id}', { params }));
-      return { ...deck, history: queryClient.getQueryData<LocalDeck>(key)?.history ?? [] };
+      const before = queryClient.getQueryData<LocalDeck>(key);
+      if (!before?.loading) return { ...deck, history: before?.history ?? [] };
+      if (deck.total !== before.total) {
+        // A tela da cidade foi lida quando ainda não havia passeio.
+        void queryClient.invalidateQueries({ queryKey: ['destination'] });
+        void queryClient.invalidateQueries({ queryKey: ['places'] });
+      }
+      return { ...deck, places: keepOrder(before.places, deck.places), history: before.history };
     },
+    refetchInterval: ({ state: { data: d } }) => (d?.loading?.status === 'running' && d.places.length <= refillAt ? loadingPollMs : false),
   });
   const { data, isFetching, isError, refetch } = query;
   const low = !!data && data.places.length <= refillAt && data.places.length < remaining(data);
@@ -68,6 +88,21 @@ export function useDeck(destinationId: string) {
     if (low && !isFetching && !isError) void refetch();
   }, [low, isFetching, isError, refetch]);
   return query;
+}
+
+/** Pede os passeios de uma cidade que ainda não tem nenhum, na primeira vez que alguém a abre. */
+export function useLoadDeck(destinationId: string, loading: Deck['loading']) {
+  const load = useMutation({
+    mutationFn: () =>
+      call(authApi.POST('/v1/discover/decks/{destination_id}/load', { params: { path: { destination_id: destinationId } } })),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: userKey('deck', destinationId) }),
+  });
+  const { isIdle, mutate } = load;
+  const waiting = loading?.status === 'idle';
+  useEffect(() => {
+    if (waiting && isIdle) mutate();
+  }, [waiting, isIdle, mutate]);
+  return load;
 }
 
 function updateDeck(destinationId: string, change: (d: LocalDeck) => LocalDeck): boolean {

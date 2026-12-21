@@ -9,6 +9,7 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
+	"io"
 	"net/http"
 	"time"
 
@@ -32,11 +33,13 @@ type Module struct {
 	deps  module.Deps
 	cfg   config.Catalog
 	store *infra.Store
+	maps  *sources.Google // nil sem a chave
 }
 
 // New cria o módulo com as dependências entregues pela raiz de composição.
 func New(deps module.Deps, cfg config.Catalog) *Module {
-	return &Module{deps: deps.WithModule(Name), cfg: cfg, store: &infra.Store{DB: deps.DB, Module: Name}}
+	return &Module{deps: deps.WithModule(Name), cfg: cfg, maps: sources.NewGoogle(cfg.GooglePlacesKey),
+		store: &infra.Store{DB: deps.DB, Module: Name, OnDemand: cfg.OnDemand()}}
 }
 
 // Name devolve o nome do módulo.
@@ -44,19 +47,27 @@ func (m *Module) Name() string { return Name }
 
 // RegisterRoutes liga as rotas do módulo.
 func (m *Module) RegisterRoutes(mux *http.ServeMux) {
-	h := &httpapi.Handler{Svc: &app.Service{Catalog: m.store, Admin: m.store}, Log: m.deps.Log}
+	svc := &app.Service{Catalog: m.store, Admin: m.store}
+	if m.maps != nil {
+		svc.Photos = m.maps
+	}
+	h := &httpapi.Handler{Svc: svc, Log: m.deps.Log}
 	h.Register(mux)
 }
 
 // Subscriptions liga as filas da carga por IA (P-23). São eventos do próprio módulo: a API
 // grava o pedido no outbox e o worker o executa.
 func (m *Module) Subscriptions() []messaging.Subscription {
-	var gen generate.Generator = generate.Sample{}
+	ingest := &app.Ingest{Generator: generate.Sample{}, Facts: sources.New(m.cfg.UserAgent, m.cfg.UnsplashKey, m.cfg.PexelsKey)}
 	if m.cfg.AnthropicAPIKey != "" {
-		gen = generate.NewClaude(m.cfg.AnthropicAPIKey, m.cfg.Model, m.cfg.Effort)
+		claude := generate.NewClaude(m.cfg.AnthropicAPIKey, m.cfg.Model, m.cfg.Effort)
+		ingest.Generator, ingest.Curator = claude, claude
 	}
-	m.deps.Log.Info("gerador do catálogo", "source", gen.Name())
-	return append(m.subscriptions(gen, sources.New(m.cfg.UserAgent, m.cfg.UnsplashKey, m.cfg.PexelsKey)), m.ratings())
+	if m.maps != nil {
+		ingest.Maps = m.maps
+	}
+	m.deps.Log.Info("gerador do catálogo", "source", ingest.Generator.Name(), "on_demand", m.cfg.OnDemand(), "google", m.maps != nil)
+	return append(m.subscriptions(ingest), m.ratings())
 }
 
 // ratings copia a nota de cada passeio, que é do módulo reviews, para as listas a mostrarem.
@@ -75,8 +86,8 @@ func (m *Module) ratings() messaging.Subscription {
 	}
 }
 
-func (m *Module) subscriptions(gen generate.Generator, facts app.Facts) []messaging.Subscription {
-	ingest := &app.Ingest{Jobs: m.store, Facts: facts, Generator: gen, Log: m.deps.Log}
+func (m *Module) subscriptions(ingest *app.Ingest) []messaging.Subscription {
+	ingest.Jobs, ingest.Log = m.store, m.deps.Log
 	handle := func(ctx context.Context, e events.Envelope) error {
 		var p struct {
 			TaskID string `json:"task_id"`
@@ -90,6 +101,16 @@ func (m *Module) subscriptions(gen generate.Generator, facts app.Facts) []messag
 		{Queue: "catalog.ingest", Events: []string{infra.EventTaskQueued}, Workers: 4, Prefetch: 1, Handle: handle},
 		{Queue: "catalog.photos", Events: []string{infra.EventPhotosQueued}, Workers: 2, Prefetch: 1, Handle: handle},
 	}
+}
+
+// ImportCities cadastra para a carga sob demanda as cidades dos arquivos citiesNNNN.txt e
+// admin1CodesASCII.txt do GeoNames. Devolve quantas são novas.
+func (m *Module) ImportCities(ctx context.Context, cities, admin1 io.Reader) (int, error) {
+	list, err := sources.ReadCities(cities, admin1)
+	if err != nil {
+		return 0, err
+	}
+	return m.store.ImportCities(ctx, list)
 }
 
 // Place é o que outros módulos podem saber de um passeio. Eles declaram a própria porta e
@@ -139,6 +160,36 @@ func (m *Module) LivePlaces(ctx context.Context, destinationID, lang string) ([]
 	// P-22: uma cidade tem até 60 passeios; a folga cobre o que entrar pelo painel.
 	list, _, err := m.store.Places(ctx, destinationID, 500, 0)
 	return toPlaces(list, lang), err
+}
+
+// Erros da carga sob demanda.
+var (
+	ErrNotFound   = app.ErrNotFound
+	ErrDailyLimit = app.ErrDailyLimit
+)
+
+// Loading é o andamento da carga sob demanda: Status é idle, running ou failed, e Stage é
+// searching, writing ou photos. Vazio quer dizer que não há o que esperar.
+type Loading = app.Loading
+
+// Loading diz em que pé está a carga sob demanda de uma cidade.
+func (m *Module) Loading(ctx context.Context, destinationID string) (Loading, error) {
+	if !m.cfg.OnDemand() {
+		return Loading{}, nil
+	}
+	return m.store.Loading(ctx, destinationID)
+}
+
+// Load começa a carga sob demanda de uma cidade sem passeios. Repetir é seguro.
+func (m *Module) Load(ctx context.Context, destinationID, userID string) error {
+	if !m.cfg.OnDemand() {
+		return ErrNotFound
+	}
+	err := m.store.StartOnDemand(ctx, destinationID, userID, app.OnDemandTarget, m.cfg.CitiesPerDay)
+	if errors.Is(err, app.ErrAlreadyRunning) {
+		return nil
+	}
+	return err
 }
 
 // LivePlace busca um passeio publicado; o segundo valor é false se ele não existe ou saiu do ar.

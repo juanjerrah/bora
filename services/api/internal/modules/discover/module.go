@@ -28,6 +28,15 @@ type Ports = app.Ports
 // Place é o que o baralho precisa saber de um passeio.
 type Place = domain.Place
 
+// Loading é o preparo dos passeios de um destino.
+type Loading = domain.Loading
+
+// Erros que a porta do catálogo devolve em Load.
+var (
+	ErrNotFound = domain.ErrNotFound
+	ErrBusy     = domain.ErrBusy
+)
+
 // Module implementa module.Module e module.Subscriber.
 type Module struct {
 	deps  module.Deps

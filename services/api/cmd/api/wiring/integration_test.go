@@ -559,3 +559,53 @@ func TestRefinar(t *testing.T) {
 	e.want(get(), "Santiago 2d: vinicola@1/night trilha mercado mês 1 full_day")
 	e.do("PUT", arrange, "anon:"+ana, map[string]any{"plan": []any{}}, 403, nil)
 }
+
+func TestBaralhoSobDemanda(t *testing.T) {
+	e := setup(t)
+	mods, _ := Modules(module.Deps{Log: slog.New(slog.DiscardHandler), DB: e.db},
+		config.Config{Catalog: config.Catalog{AnthropicAPIKey: "x", CitiesPerDay: 1}})
+	mux := http.NewServeMux()
+	Routes(mux, mods)
+	e.h = authn.Middleware(tokens{})(mux)
+	if _, err := e.db.Exec(context.Background(), `UPDATE catalog.cities SET on_demand = true WHERE slug IN ('paris', 'londres')`); err != nil {
+		t.Fatal(err)
+	}
+	city := func(slug string) string { return e.scan(`SELECT id::text FROM catalog.cities WHERE slug = $1`, slug) }
+	paris, londres, rio := city("paris"), city("londres"), city("rio-de-janeiro")
+	token := "anon:" + e.user()
+	type deck struct {
+		Total   int
+		Places  []any
+		Loading *struct{ Status, Stage string }
+	}
+	var d deck
+	e.do("GET", "/discover/decks/"+paris, token, nil, 200, &d)
+	if d.Loading == nil || d.Loading.Status != "idle" || d.Places == nil {
+		t.Fatalf("cidade que pode ser carregada: %+v", d)
+	}
+	e.do("POST", "/discover/decks/"+paris+"/load", "", nil, 401, nil)
+	e.do("POST", "/discover/decks/"+paris+"/load", token, nil, 204, nil)
+	e.do("POST", "/discover/decks/"+paris+"/load", token, nil, 204, nil)
+	e.do("POST", "/discover/decks/"+londres+"/load", token, nil, 429, nil)
+	e.do("POST", "/discover/decks/"+rio+"/load", token, nil, 404, nil)
+	e.do("GET", "/discover/decks/"+rio, token, nil, 404, nil)
+
+	// O primeiro passeio publicado já aparece, com o resto a caminho.
+	e.place(paris, "louvre", 90, "morning", "museums")
+	if _, err := e.db.Exec(context.Background(), `UPDATE catalog.cities SET status = 'approved' WHERE id = $1`, paris); err != nil {
+		t.Fatal(err)
+	}
+	d = deck{}
+	e.do("GET", "/discover/decks/"+paris, token, nil, 200, &d)
+	if d.Total != 1 || len(d.Places) != 1 || d.Loading == nil || d.Loading.Status != "running" || d.Loading.Stage != "searching" {
+		t.Fatalf("primeiros passeios: %+v", d)
+	}
+	if _, err := e.db.Exec(context.Background(), `UPDATE catalog.ingest_jobs SET status = 'done'`); err != nil {
+		t.Fatal(err)
+	}
+	d = deck{}
+	e.do("GET", "/discover/decks/"+paris, token, nil, 200, &d)
+	if d.Total != 1 || d.Loading != nil {
+		t.Fatalf("carga pronta: %+v", d)
+	}
+}

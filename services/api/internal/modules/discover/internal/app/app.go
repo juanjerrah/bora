@@ -13,6 +13,10 @@ type Catalog interface {
 	LivePlaces(ctx context.Context, destinationID, lang string) ([]domain.Place, error)
 	// LivePlace devolve false se o passeio não existe ou saiu do ar.
 	LivePlace(ctx context.Context, id string) (domain.Place, bool, error)
+	// Loading devolve vazio se o destino não está sendo preparado nem pode ser.
+	Loading(ctx context.Context, destinationID string) (domain.Loading, error)
+	// Load começa a preparar um destino sem passeios. Repetir é seguro.
+	Load(ctx context.Context, destinationID, userID string) error
 }
 
 // Interests é a porta para os interesses da conta.
@@ -57,11 +61,17 @@ type Service struct {
 
 // Deck monta o baralho de um destino.
 func (s *Service) Deck(ctx context.Context, userID, destinationID, lang string) (domain.Deck, error) {
+	// O andamento é lido antes: o passeio publicado entre as duas leituras aparece como novo, e não
+	// como "acabou" sem ele.
+	loading, err := s.Catalog.Loading(ctx, destinationID)
+	if err != nil {
+		return domain.Deck{}, err
+	}
 	live, err := s.Catalog.LivePlaces(ctx, destinationID, lang)
 	if err != nil {
 		return domain.Deck{}, err
 	}
-	if len(live) == 0 {
+	if len(live) == 0 && loading.Status == "" {
 		return domain.Deck{}, domain.ErrNotFound
 	}
 	interests, err := s.Interests.Interests(ctx, userID)
@@ -80,7 +90,14 @@ func (s *Service) Deck(ctx context.Context, userID, destinationID, lang string) 
 	for _, id := range added {
 		inItinerary[id] = true
 	}
-	return domain.NewDeck(live, interests, swiped, inItinerary), nil
+	d := domain.NewDeck(live, interests, swiped, inItinerary)
+	d.Loading = loading
+	return d, nil
+}
+
+// Load prepara os passeios de um destino que ainda não tem nenhum.
+func (s *Service) Load(ctx context.Context, userID, destinationID string) error {
+	return s.Catalog.Load(ctx, destinationID, userID)
 }
 
 // Decide grava uma decisão. O roteiro muda primeiro: se algo falhar no meio, repetir conserta.

@@ -377,6 +377,19 @@ paths:
             application/json:
               schema: { $ref: "#/components/schemas/PlaceDetail" }
         "404": { $ref: "#/components/responses/NotFound" }
+  /v1/catalog/places/{id}/google-photos/{n}:
+    get:
+      tags: [catalog]
+      operationId: getGooglePhoto
+      summary: Redirecionar para uma foto do Google Maps
+      description: O endereço da foto expira, então é pedido ao Google na hora. Use como origem da imagem.
+      parameters:
+        - { $ref: "#/components/parameters/Id" }
+        - { name: n, in: path, required: true, schema: { type: integer, minimum: 0 } }
+        - { name: size, in: query, schema: { type: string, enum: [thumb] } }
+      responses:
+        "302": { description: O endereço atual da foto }
+        "404": { $ref: "#/components/responses/NotFound" }
   /v1/catalog/admin/destinations:
     get:
       tags: [catalog-admin]
@@ -583,6 +596,26 @@ paths:
               schema: { $ref: "#/components/schemas/Deck" }
         "401": { $ref: "#/components/responses/Unauthorized" }
         "404": { $ref: "#/components/responses/NotFound" }
+  /v1/discover/decks/{destination_id}/load:
+    post:
+      tags: [discover]
+      operationId: loadDeck
+      summary: Montar os passeios de uma cidade que ainda não tem nenhum
+      description: |
+        Começa a carga sob demanda e responde na hora; acompanhe por `loading` no baralho. Repetir é
+        seguro. Há um limite de cidades novas por dia, somando todo mundo (daily_limit).
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/DestinationId" }
+      responses:
+        "204": { description: Começou ou já estava em andamento }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "404": { $ref: "#/components/responses/NotFound" }
+        "429":
+          description: Limite de cidades novas do dia (daily_limit)
+          content:
+            application/problem+json:
+              schema: { $ref: "#/components/schemas/Problem" }
   /v1/discover/decks/{destination_id}/restart:
     post:
       tags: [discover]
@@ -1326,12 +1359,12 @@ components:
       required: [id, url, thumb_url, page_url, width, height, source, author, license, license_url, credit_required]
       properties:
         id: { type: string, format: uuid }
-        url: { type: string }
+        url: { type: string, description: "Completo ou, nas fotos do Google, um caminho desta API que redireciona" }
         thumb_url: { type: string }
         page_url: { type: string, description: Página da foto na fonte }
         width: { type: integer }
         height: { type: integer }
-        source: { type: string, enum: [wikimedia, unsplash, pexels] }
+        source: { type: string, enum: [wikimedia, unsplash, pexels, google] }
         author: { type: string }
         license: { type: string }
         license_url: { type: string }
@@ -1356,6 +1389,15 @@ components:
         photos: { type: array, items: { $ref: "#/components/schemas/Photo" } }
         rating_avg: { type: [number, "null"] }
         rating_count: { type: integer }
+        google: { $ref: "#/components/schemas/GoogleRating" }
+    GoogleRating:
+      type: object
+      description: Nota no Google Maps, à parte da nota do Bora. Mostre sempre com a origem.
+      required: [rating, count, url]
+      properties:
+        rating: { type: number }
+        count: { type: integer }
+        url: { type: string, description: O lugar no Google Maps }
     PlaceList:
       type: object
       required: [total, places]
@@ -1395,6 +1437,17 @@ components:
         added: { type: integer, description: Passeios no roteiro do destino }
         skipped: { type: integer, description: Pulados que "Recomeçar" traz de volta }
         places: { type: array, maxItems: 20, items: { $ref: "#/components/schemas/Place" } }
+        loading: { $ref: "#/components/schemas/DeckLoading" }
+    DeckLoading:
+      type: object
+      description: Só vem enquanto há passeios a caminho ou por pedir, numa cidade carregada sob demanda.
+      required: [status]
+      properties:
+        status:
+          type: string
+          enum: [idle, running, failed]
+          description: idle e failed esperam um pedido em /load; em running, leia o baralho de novo em alguns segundos
+        stage: { type: string, enum: [searching, writing, photos], description: Só em running }
     SwipeDecision: { type: string, enum: [add, skip] }
     SwipeRequest:
       type: object

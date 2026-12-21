@@ -21,6 +21,7 @@ export type PlaceDetail = components['schemas']['PlaceDetail'];
 export type NearbyPlace = components['schemas']['NearbyPlace'];
 export type BestTime = components['schemas']['BestTime'];
 export type Deck = components['schemas']['Deck'];
+export type DeckLoading = components['schemas']['DeckLoading'];
 export type SwipeDecision = components['schemas']['SwipeDecision'];
 export type Itinerary = components['schemas']['Itinerary'];
 export type ItineraryItem = components['schemas']['ItineraryItem'];

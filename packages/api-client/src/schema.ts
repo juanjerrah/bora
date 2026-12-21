@@ -380,6 +380,26 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/catalog/places/{id}/google-photos/{n}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Redirecionar para uma foto do Google Maps
+         * @description O endereço da foto expira, então é pedido ao Google na hora. Use como origem da imagem.
+         */
+        get: operations["getGooglePhoto"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/catalog/admin/destinations": {
         parameters: {
             query?: never;
@@ -519,6 +539,27 @@ export interface paths {
         get: operations["getDeck"];
         put?: never;
         post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/discover/decks/{destination_id}/load": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Montar os passeios de uma cidade que ainda não tem nenhum
+         * @description Começa a carga sob demanda e responde na hora; acompanhe por `loading` no baralho. Repetir é
+         *     seguro. Há um limite de cidades novas por dia, somando todo mundo (daily_limit).
+         */
+        post: operations["loadDeck"];
         delete?: never;
         options?: never;
         head?: never;
@@ -1061,6 +1102,7 @@ export interface components {
         Photo: {
             /** Format: uuid */
             id: string;
+            /** @description Completo ou, nas fotos do Google, um caminho desta API que redireciona */
             url: string;
             thumb_url: string;
             /** @description Página da foto na fonte */
@@ -1068,7 +1110,7 @@ export interface components {
             width: number;
             height: number;
             /** @enum {string} */
-            source: "wikimedia" | "unsplash" | "pexels";
+            source: "wikimedia" | "unsplash" | "pexels" | "google";
             author: string;
             license: string;
             license_url: string;
@@ -1096,6 +1138,14 @@ export interface components {
             photos: components["schemas"]["Photo"][];
             rating_avg: number | null;
             rating_count: number;
+            google?: components["schemas"]["GoogleRating"];
+        };
+        /** @description Nota no Google Maps, à parte da nota do Bora. Mostre sempre com a origem. */
+        GoogleRating: {
+            rating: number;
+            count: number;
+            /** @description O lugar no Google Maps */
+            url: string;
         };
         PlaceList: {
             total: number;
@@ -1126,6 +1176,20 @@ export interface components {
             /** @description Pulados que "Recomeçar" traz de volta */
             skipped: number;
             places: components["schemas"]["Place"][];
+            loading?: components["schemas"]["DeckLoading"];
+        };
+        /** @description Só vem enquanto há passeios a caminho ou por pedir, numa cidade carregada sob demanda. */
+        DeckLoading: {
+            /**
+             * @description idle e failed esperam um pedido em /load; em running, leia o baralho de novo em alguns segundos
+             * @enum {string}
+             */
+            status: "idle" | "running" | "failed";
+            /**
+             * @description Só em running
+             * @enum {string}
+             */
+            stage?: "searching" | "writing" | "photos";
         };
         /** @enum {string} */
         SwipeDecision: "add" | "skip";
@@ -2165,6 +2229,30 @@ export interface operations {
             404: components["responses"]["NotFound"];
         };
     };
+    getGooglePhoto: {
+        parameters: {
+            query?: {
+                size?: "thumb";
+            };
+            header?: never;
+            path: {
+                id: components["parameters"]["Id"];
+                n: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description O endereço atual da foto */
+            302: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            404: components["responses"]["NotFound"];
+        };
+    };
     adminListDestinations: {
         parameters: {
             query?: never;
@@ -2445,6 +2533,37 @@ export interface operations {
             };
             401: components["responses"]["Unauthorized"];
             404: components["responses"]["NotFound"];
+        };
+    };
+    loadDeck: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                destination_id: components["parameters"]["DestinationId"];
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Começou ou já estava em andamento */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            401: components["responses"]["Unauthorized"];
+            404: components["responses"]["NotFound"];
+            /** @description Limite de cidades novas do dia (daily_limit) */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/problem+json": components["schemas"]["Problem"];
+                };
+            };
         };
     };
     restartDeck: {

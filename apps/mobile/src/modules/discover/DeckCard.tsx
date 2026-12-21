@@ -5,7 +5,7 @@ import Animated, { type SharedValue, useAnimatedStyle } from 'react-native-reani
 
 import { Chip, colors, Icon, motion, radius, spacing, Text } from '@bora/ui';
 
-import { formatDuration } from '@/shared/format';
+import { formatDuration, googleRatingParts } from '@/shared/format';
 import { useTranslation } from '@/shared/i18n';
 
 import { DeckPhotos } from './DeckPhotos';
@@ -21,7 +21,7 @@ type Props = {
 
 /** Um passeio no baralho (RF-22). Tocar nos lados da foto troca a foto. */
 export function DeckCard({ place, depth, x, onDetails }: Props) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [index, setIndex] = useState(0);
   const photo = place.photos[index];
   const many = place.photos.length > 1;
@@ -110,6 +110,7 @@ export function DeckCard({ place, depth, x, onDetails }: Props) {
         <View style={styles.chips}>
           <Chip icon="clock" label={place.full_day ? t('place.fullDay') : formatDuration(place.duration_min, place.duration_max)} />
           <Chip icon="sun" label={t(`bestTimes.${place.best_time}`)} />
+          {place.google ? <Chip icon="star" label={t('place.google', googleRatingParts(place.google, i18n.language))} /> : null}
         </View>
       </View>
     </View>

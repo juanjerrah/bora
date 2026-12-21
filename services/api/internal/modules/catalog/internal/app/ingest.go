@@ -37,7 +37,10 @@ type Task struct {
 	Payload         json.RawMessage
 	Attempts        int
 	Target          int
-	City            domain.Destination
+	// OnDemand é a carga que uma pessoa disparou ao abrir o baralho: tem alguém esperando, e o que
+	// passa nas conferências é publicado sem revisão.
+	OnDemand bool
+	City     domain.Destination
 }
 
 // NewTask é uma tarefa a criar.
@@ -79,12 +82,17 @@ type Ingest struct {
 	Jobs      Jobs
 	Facts     Facts
 	Generator generate.Generator
-	Log       *slog.Logger
+	// Curator e Maps servem à carga sob demanda. Sem Maps, só a Wikipedia confirma um lugar.
+	Curator generate.Curator
+	Maps    Maps
+	Log     *slog.Logger
 }
 
 type placesPayload struct {
 	Batch []generate.Candidate `json:"batch"`
 	Slugs []string             `json:"slugs"`
+	// Google é o que o curador já achou no mapa, por slug.
+	Google map[string]domain.GooglePlace `json:"google,omitempty"`
 }
 
 type photosPayload struct {
@@ -108,7 +116,9 @@ func (s *Ingest) Run(ctx context.Context, taskID string) error {
 	if ctx.Err() != nil {
 		return errors.Join(err, s.Jobs.Release(context.WithoutCancel(ctx), t))
 	}
-	giveUp := errors.Is(err, generate.ErrPermanent) || t.Attempts >= maxAttempts
+	giveUp := errors.Is(err, generate.ErrPermanent) || errors.Is(err, sources.ErrDenied) || t.Attempts >= maxAttempts ||
+		// Cada curadoria é uma conversa inteira com o modelo, e há alguém esperando.
+		t.OnDemand && t.Kind == TaskOutline && t.Attempts >= maxCurations
 	s.Log.Warn("tarefa da carga falhou", "city", t.City.Slug, "kind", t.Kind, "attempt", t.Attempts, "give_up", giveUp, "error", err)
 	if failErr := s.Jobs.Fail(ctx, t, err, giveUp); failErr != nil {
 		return failErr
@@ -123,6 +133,9 @@ func (s *Ingest) run(ctx context.Context, t Task) (Result, error) {
 	city := generate.City{Slug: t.City.Slug, Name: t.City.Name.In(domain.EN), Country: t.City.CountryName.In(domain.EN)}
 	switch t.Kind {
 	case TaskOutline:
+		if t.OnDemand {
+			return s.curate(ctx, city, t)
+		}
 		return s.outline(ctx, city, t.Target)
 	case TaskPlaces:
 		var p placesPayload
@@ -145,16 +158,7 @@ func (s *Ingest) outline(ctx context.Context, city generate.City, target int) (R
 	if err != nil {
 		return Result{}, err
 	}
-	var list []generate.Candidate
-	var slugs []string
-	for _, c := range o.Places {
-		slug := domain.Slug(c.Name)
-		if slug == "" || len(slug) > candidateMax || slices.Contains(slugs, slug) || len(list) == target {
-			continue
-		}
-		slugs = append(slugs, slug)
-		list = append(list, c)
-	}
+	list, slugs := distinct(o.Places, target)
 	r := Result{Outline: &o, Model: s.Generator.Name(), Usage: usage}
 	for batch := range slices.Chunk(list, batchSize) {
 		r.Next = append(r.Next, NewTask{Kind: TaskPlaces, Payload: placesPayload{Batch: batch, Slugs: slugs}})
@@ -162,11 +166,23 @@ func (s *Ingest) outline(ctx context.Context, city generate.City, target int) (R
 	return r, nil
 }
 
+// distinct tira os nomes repetidos ou inválidos e corta no tamanho pedido.
+func distinct(places []generate.Candidate, target int) (list []generate.Candidate, slugs []string) {
+	for _, c := range places {
+		slug := domain.Slug(c.Name)
+		if slug == "" || len(slug) > candidateMax || slices.Contains(slugs, slug) || len(list) == target {
+			continue
+		}
+		slugs = append(slugs, slug)
+		list = append(list, c)
+	}
+	return list, slugs
+}
+
 func (s *Ingest) places(ctx context.Context, city generate.City, p placesPayload, dest domain.Destination) (Result, error) {
 	var titles []string
 	for _, c := range p.Batch {
-		// "|" separa títulos na API da Wikipedia.
-		if t := strings.TrimSpace(c.WikipediaTitle); t != "" && !strings.Contains(t, "|") {
+		if t := wikiTitle(c); t != "" {
 			titles = append(titles, t)
 		}
 	}
@@ -193,6 +209,10 @@ func (s *Ingest) places(ctx context.Context, city generate.City, p placesPayload
 		article := articles[strings.TrimSpace(f.WikipediaTitle)]
 		byItem := article.WikidataID != "" && article.WikidataID == strings.TrimSpace(f.WikipediaTitle)
 		place := s.toPlace(written[i], article, byItem, p.Slugs, dest)
+		if g, ok := p.Google[f.Slug]; ok {
+			place.Google, place.Geo = &g, &g.Geo
+			place.Sources["geo"] = domain.Source{Source: domain.SourceGoogle, Confidence: "high"}
+		}
 		if err := place.Validate(); err != nil {
 			problems = append(problems, fmt.Errorf("%s: %w", f.Slug, err))
 			continue
@@ -251,6 +271,9 @@ func (s *Ingest) photos(ctx context.Context, city generate.City, placeID string)
 		WikidataID: p.WikidataID, Name: p.Name.In(domain.EN), City: city.Name, Limit: photosLimit,
 		Local: fmt.Sprintf("%q %q", p.Name.In(domain.PT), p.DestinationName.In(domain.PT)),
 	})
+	if err == nil && len(photos) == 0 && p.Google != nil {
+		photos = googlePhotos(placeID, *p.Google)
+	}
 	return Result{PlaceID: placeID, Photos: photos}, err
 }
 

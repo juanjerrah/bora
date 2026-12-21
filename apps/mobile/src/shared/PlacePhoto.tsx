@@ -4,13 +4,17 @@ import { type StyleProp, StyleSheet, View, type ViewStyle } from 'react-native';
 
 import { Horizon, tintFor, type TintName } from '@bora/ui';
 
-import { appVersion } from './config';
+import { apiUrl, appVersion } from './config';
 
 // A Wikimedia recusa (403) o User-Agent padrão do Android; este identifica o app.
 const headers = { 'User-Agent': `Bora/${appVersion}` };
 
 type Size = 'thumb' | 'full';
-const uriOf = (photo: Photo, size: Size) => (size === 'thumb' ? photo.thumb_url : photo.url);
+/** As fotos do Google vêm como um caminho da nossa API, que redireciona para o endereço do momento. */
+const uriOf = (photo: Photo, size: Size) => {
+  const uri = size === 'thumb' ? photo.thumb_url : photo.url;
+  return uri.startsWith('/') ? `${apiUrl}${uri}` : uri;
+};
 
 type Props = {
   photo?: Photo;

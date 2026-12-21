@@ -29,14 +29,18 @@ func (s *Store) queue(ctx context.Context, tx pgx.Tx, jobID string, t app.NewTas
 // Claim marca a tarefa como em andamento e conta a tentativa.
 func (s *Store) Claim(ctx context.Context, taskID string) (app.Task, bool, error) {
 	t := app.Task{ID: taskID}
+	var lat, lng *float64
 	err := s.DB.QueryRow(ctx, `WITH claimed AS (
 			UPDATE catalog.ingest_tasks SET status = 'running', attempts = attempts + 1, updated_at = now()
 			WHERE id = $1 AND status IN ('queued', 'running') RETURNING *)
-		SELECT t.job_id::text, t.kind, t.payload, t.attempts, j.target_places, d.id::text, d.slug, d.name, coalesce(c.name, '{}')
+		SELECT t.job_id::text, t.kind, t.payload, t.attempts, j.target_places, j.on_demand, d.id::text, d.slug, d.name, coalesce(c.name, '{}'),
+			ST_Y(d.geo::geometry), ST_X(d.geo::geometry)
 		FROM claimed t JOIN catalog.ingest_jobs j ON j.id = t.job_id
 		JOIN catalog.cities d ON d.id = j.city_id
 		LEFT JOIN catalog.countries c ON c.code = d.country_code`, taskID).
-		Scan(&t.JobID, &t.Kind, &t.Payload, &t.Attempts, &t.Target, &t.City.ID, &t.City.Slug, &t.City.Name, &t.City.CountryName)
+		Scan(&t.JobID, &t.Kind, &t.Payload, &t.Attempts, &t.Target, &t.OnDemand,
+			&t.City.ID, &t.City.Slug, &t.City.Name, &t.City.CountryName, &lat, &lng)
+	t.City.Geo = point(lat, lng)
 	if errors.Is(err, pgx.ErrNoRows) {
 		return t, false, nil
 	}
@@ -77,6 +81,11 @@ func (s *Store) Finish(ctx context.Context, t app.Task, r app.Result) error {
 		}
 		if err := addPhotos(ctx, tx, r.PlaceID, r.Photos); err != nil {
 			return err
+		}
+		if t.OnDemand && r.PlaceID != "" {
+			if err := s.publishLoaded(ctx, tx, r.PlaceID); err != nil {
+				return err
+			}
 		}
 		for _, n := range r.Next {
 			if err := s.queue(ctx, tx, t.JobID, n); err != nil {
@@ -127,7 +136,17 @@ func upsertDraft(ctx context.Context, tx pgx.Tx, p domain.Place) (string, error)
 	if err != nil {
 		return "", err
 	}
-	return id, saveDetails(ctx, tx, id, p)
+	if err := saveDetails(ctx, tx, id, p); err != nil || p.Google == nil {
+		return id, err
+	}
+	g := p.Google
+	_, err = tx.Exec(ctx, `INSERT INTO catalog.place_google (place_id, google_id, rating, rating_count, maps_url, hours, photos)
+		VALUES ($1, $2, $3, $4, $5, $6, $7)
+		ON CONFLICT (place_id) DO UPDATE SET google_id = excluded.google_id, rating = excluded.rating,
+			rating_count = excluded.rating_count, maps_url = excluded.maps_url, hours = excluded.hours,
+			photos = excluded.photos, fetched_at = now()`,
+		id, g.ID, g.Rating, g.RatingCount, g.MapsURL, g.Hours, g.Photos)
+	return id, err
 }
 
 // addPhotos só preenche passeio que ainda não tem foto nem passou por gente: quem revisou

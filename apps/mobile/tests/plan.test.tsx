@@ -5,7 +5,7 @@ import { screen as routerScreen } from 'expo-router/testing-library';
 import { Alert, Linking } from 'react-native';
 import * as Maps from 'react-native-maps';
 
-import { applySwipe, applyUndo, type LocalDeck } from '@/modules/discover/deck';
+import { applySwipe, applyUndo, keepOrder, type LocalDeck } from '@/modules/discover/deck';
 import { reorder } from '@/modules/itinerary/plan';
 import { queryClient } from '@/shared/api/queryClient';
 
@@ -339,4 +339,52 @@ test('regras locais do baralho e da ordem do dia', () => {
   expect(show(reorder(day, 'p3', 0))).toBe('p3/morning p1/morning p2/afternoon');
   expect(show(reorder(day, 'p2', 1))).toBe('p1/morning p2/afternoon p3/night');
   expect(reorder(day, 'x', 0)).toBe(day);
+});
+
+describe('cidade sem passeios', () => {
+  const empty: Deck = { total: 0, seen: 0, added: 0, skipped: 0, places: [] };
+  let now: Deck;
+  let loads: () => { status: number; body?: unknown };
+  beforeEach(() => {
+    now = { ...empty, loading: { status: 'idle' } };
+    loads = () => {
+      now = { ...empty, loading: { status: 'running', stage: 'searching' } };
+      return { status: 204 };
+    };
+    fakeApi.routes['GET /v1/discover/decks/rio'] = () => ({ status: 200, body: now });
+    fakeApi.routes['POST /v1/discover/decks/rio/load'] = () => loads();
+  });
+  const loadCount = () => fakeApi.count('POST /v1/discover/decks/rio/load');
+
+  test('abrir o baralho pede os passeios uma vez e mostra o andamento até os cards chegarem', async () => {
+    await openApp(anonymousUser, '/descobrir/rio');
+    expect(await screen.findByText('Montando os passeios de Rio de Janeiro')).toBeTruthy();
+    expect(await screen.findByText(/conferindo cada um no mapa/)).toBeTruthy();
+    expect(screen.queryByText('0 de 0')).toBeNull();
+    now = { ...empty, total: 1, places: [cristo], loading: { status: 'running', stage: 'photos' } };
+    expect(await button(/Ver detalhes: Cristo/)).toBeTruthy();
+    expect(loadCount()).toBe(1);
+
+    // Viu o único que chegou: os outros estão a caminho, e não "você viu todos".
+    now = { ...empty, total: 1, seen: 1, skipped: 1, loading: { status: 'running', stage: 'photos' } };
+    await press('Pular passeio');
+    expect(await screen.findByText('Mais passeios a caminho')).toBeTruthy();
+    now = { ...empty, total: 1, seen: 1, skipped: 1 };
+    expect(await screen.findByText('Você viu todos os passeios', undefined, { timeout: 6_000 })).toBeTruthy();
+  }, 20_000);
+
+  test('falha oferece tentar de novo, e o limite do dia é explicado', async () => {
+    now = { ...empty, loading: { status: 'failed' } };
+    loads = () => problem(429, 'daily_limit');
+    await openApp(anonymousUser, '/descobrir/rio');
+    expect(await screen.findByText('Não deu para montar os passeios desta cidade')).toBeTruthy();
+    expect(loadCount()).toBe(0);
+    await press('Tentar de novo');
+    expect(await screen.findByText(/Muitas cidades novas/)).toBeTruthy();
+    expect(loadCount()).toBe(1);
+  });
+
+  test('o card do topo não troca quando chegam passeios mais populares', () => {
+    expect(keepOrder([ipanema, cristo], [museu, cristo, ipanema]).map((p) => p.name)).toEqual(['Ipanema', 'Cristo', 'Museu']);
+  });
 });

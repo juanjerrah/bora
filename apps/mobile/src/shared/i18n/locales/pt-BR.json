@@ -197,7 +197,8 @@
     "unauthorized": "Sua sessão terminou. Tente de novo.",
     "generic": "Algo deu errado. Tente de novo.",
     "not_found": "Não encontramos o que você procura.",
-    "invalid_image": "Não deu para usar esta foto. Tente outra."
+    "invalid_image": "Não deu para usar esta foto. Tente outra.",
+    "daily_limit": "Muitas cidades novas foram pedidas hoje. Tente de novo amanhã."
   },
   "search": {
     "clear": "Limpar busca",
@@ -229,7 +230,8 @@
     "places_one": "{{count}} passeio",
     "places_other": "{{count}} passeios",
     "things": "O que fazer",
-    "none": "Nada publicado aqui ainda."
+    "none": "Nada publicado aqui ainda.",
+    "empty": "Ninguém abriu esta cidade no Bora ainda. Comece, e a gente monta os passeios na hora."
   },
   "place": {
     "duration": "Duração",
@@ -245,7 +247,8 @@
     "gone": "Este passeio não está mais disponível.",
     "walk": "{{minutes}} min a pé",
     "car": "{{minutes}} min de carro",
-    "firstReview": "Seja a primeira pessoa a avaliar"
+    "firstReview": "Seja a primeira pessoa a avaliar",
+    "google": "{{rating}} no Google ({{count}})"
   },
   "bestTimes": {
     "early_morning": "Começo da manhã",
@@ -455,7 +458,17 @@
     "saving": "Sem conexão. Suas escolhas serão enviadas quando a internet voltar.",
     "skipShort": "Pular",
     "added": "No seu roteiro",
-    "remove": "Remover"
+    "remove": "Remover",
+    "preparingTitle": "Montando os passeios de {{city}}",
+    "preparingHelp": "Você é a primeira pessoa a abrir esta cidade no Bora. Leva alguns minutos, e dá para sair e voltar depois.",
+    "moreTitle": "Mais passeios a caminho",
+    "failedTitle": "Não deu para montar os passeios desta cidade",
+    "failedMessage": "Tente de novo ou escolha outra cidade por perto.",
+    "stages": {
+      "searching": "Procurando os principais pontos turísticos e conferindo cada um no mapa…",
+      "writing": "Escrevendo sobre cada lugar…",
+      "photos": "Buscando as fotos…"
+    }
   },
   "ago": {
     "today": "hoje",

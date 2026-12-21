@@ -18,6 +18,8 @@ import (
 type Store struct {
 	DB     *pgxpool.Pool
 	Module string // schema do outbox
+	// OnDemand mostra também as cidades sem passeio que podem ser carregadas na hora.
+	OnDemand bool
 }
 
 // photoJSON monta a foto de f (place_photos) com os nomes dos campos de domain.Photo.
@@ -120,7 +122,7 @@ func (s *Store) Destinations(ctx context.Context, f app.DestinationFilter) ([]do
 func (s *Store) Destination(ctx context.Context, id string) (domain.Destination, error) {
 	return one(s.destinations(ctx, `SELECT `+destinationColumns+`, coalesce(l.places_count, 0)
 		FROM catalog.destination_rows d LEFT JOIN catalog.live_cities l ON l.id = d.id`+destinationJoins+`
-		WHERE d.id = $1 AND `+visible, id))
+		WHERE d.id = $1 AND `+s.visible(), id))
 }
 
 // DestinationsByID busca destinos em lote, publicados ou não.
@@ -130,8 +132,15 @@ func (s *Store) DestinationsByID(ctx context.Context, ids []string) ([]domain.De
 		WHERE d.id = ANY($1::uuid[])`, ids)
 }
 
-// visible espera o LEFT JOIN de live_cities como l.
-const visible = `(l.id IS NOT NULL
+// visible escolhe o que aparece no app. Espera o LEFT JOIN de live_cities como l.
+func (s *Store) visible() string {
+	if !s.OnDemand {
+		return published
+	}
+	return `(` + published + ` OR d.kind = 'city' AND EXISTS (SELECT 1 FROM catalog.cities o WHERE o.id = d.id AND o.on_demand))`
+}
+
+const published = `(l.id IS NOT NULL
 	OR d.kind = 'region' AND EXISTS (SELECT 1 FROM catalog.live_cities x WHERE x.region_id = d.id)
 	OR d.kind = 'country' AND EXISTS (SELECT 1 FROM catalog.live_cities x WHERE x.country_code = d.country_code))`
 
@@ -187,7 +196,7 @@ var escapeLike = strings.NewReplacer(`\`, `\\`, `%`, `\%`, `_`, `\_`)
 func (s *Store) Search(ctx context.Context, q string, limit int) ([]domain.Destination, error) {
 	return s.destinations(ctx, `SELECT `+destinationColumns+`, coalesce(l.places_count, 0)
 		FROM catalog.destination_rows d LEFT JOIN catalog.live_cities l ON l.id = d.id`+destinationJoins+`
-		WHERE `+visible+` AND (d.search_text LIKE $2 || '%' OR d.search_text LIKE '% ' || $2 || '%'
+		WHERE `+s.visible()+` AND (d.search_text LIKE $2 || '%' OR d.search_text LIKE '% ' || $2 || '%'
 			OR length($1) >= 4 AND word_similarity($1, d.search_text) >= 0.5)
 		-- Palavra inteira antes de prefixo, para "brasil" trazer o país antes de Brasília.
 		ORDER BY CASE WHEN ' ' || d.search_text || ' ' LIKE '% ' || $2 || ' %' THEN 0
@@ -205,7 +214,9 @@ const placeColumns = `p.id::text, p.city_id::text, p.slug, p.status, d.name, p.n
 	p.popularity, p.wikipedia_title, p.wikidata_id, p.sources, p.translation_sample, p.rating_avg, p.rating_count,
 	p.updated_at, coalesce(ST_Distance(p.geo, d.geo) / 1000, 0),
 	(SELECT coalesce(jsonb_agg(` + photoJSON + ` ORDER BY f.position, f.created_at), '[]')
-		FROM catalog.place_photos f WHERE f.place_id = p.id)`
+		FROM catalog.place_photos f WHERE f.place_id = p.id),
+	(SELECT jsonb_build_object('id', g.google_id, 'rating', round(g.rating::numeric, 1), 'rating_count', g.rating_count,
+		'maps_url', g.maps_url, 'photos', g.photos) FROM catalog.place_google g WHERE g.place_id = p.id)`
 
 func scanPlace(row pgx.CollectableRow, extra ...any) (domain.Place, error) {
 	var p domain.Place
@@ -215,7 +226,7 @@ func scanPlace(row pgx.CollectableRow, extra ...any) (domain.Place, error) {
 		&p.Categories, &p.Description, &p.About, &p.Tips, &lat, &lng,
 		&p.DurationMin, &p.DurationMax, &p.BestTime, &p.FullDay, &p.SeasonMonths, &p.PeriodFit, &p.Alternatives,
 		&p.Popularity, &p.WikipediaTitle, &p.WikidataID, &p.Sources, &p.TranslationSample, &p.RatingAvg, &p.RatingCount,
-		&p.UpdatedAt, &p.DestinationDistanceKm, &p.Photos,
+		&p.UpdatedAt, &p.DestinationDistanceKm, &p.Photos, &p.Google,
 	}, extra...)...)
 	p.Geo = point(lat, lng)
 	return p, err

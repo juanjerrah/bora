@@ -197,7 +197,8 @@
     "unauthorized": "Tu sesión terminó. Inténtalo de nuevo.",
     "generic": "Algo salió mal. Inténtalo de nuevo.",
     "not_found": "No encontramos lo que buscas.",
-    "invalid_image": "No se pudo usar esta foto. Prueba con otra."
+    "invalid_image": "No se pudo usar esta foto. Prueba con otra.",
+    "daily_limit": "Hoy se han pedido muchas ciudades nuevas. Inténtalo de nuevo mañana."
   },
   "search": {
     "clear": "Borrar búsqueda",
@@ -229,7 +230,8 @@
     "places_one": "{{count}} plan",
     "places_other": "{{count}} planes",
     "things": "Qué hacer",
-    "none": "Aún no hay nada publicado aquí."
+    "none": "Aún no hay nada publicado aquí.",
+    "empty": "Nadie ha abierto esta ciudad en Bora todavía. Empieza y preparamos los planes al momento."
   },
   "place": {
     "duration": "Duración",
@@ -245,7 +247,8 @@
     "gone": "Este plan ya no está disponible.",
     "walk": "{{minutes}} min a pie",
     "car": "{{minutes}} min en coche",
-    "firstReview": "Sé la primera persona en opinar"
+    "firstReview": "Sé la primera persona en opinar",
+    "google": "{{rating}} en Google ({{count}})"
   },
   "bestTimes": {
     "early_morning": "Primera hora",
@@ -455,7 +458,17 @@
     "saving": "Sin conexión. Tus elecciones se enviarán cuando vuelva internet.",
     "skipShort": "Saltar",
     "added": "En tu itinerario",
-    "remove": "Quitar"
+    "remove": "Quitar",
+    "preparingTitle": "Preparando los planes de {{city}}",
+    "preparingHelp": "Eres la primera persona en abrir esta ciudad en Bora. Tarda unos minutos, y puedes salir y volver después.",
+    "moreTitle": "Más planes en camino",
+    "failedTitle": "No pudimos preparar los planes de esta ciudad",
+    "failedMessage": "Inténtalo de nuevo o elige otra ciudad cercana.",
+    "stages": {
+      "searching": "Buscando los principales lugares turísticos y comprobando cada uno en el mapa…",
+      "writing": "Escribiendo sobre cada lugar…",
+      "photos": "Buscando las fotos…"
+    }
   },
   "ago": {
     "today": "hoy",

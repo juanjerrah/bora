@@ -76,14 +76,7 @@ func (c *Claude) ask(ctx context.Context, prompt string, schema []byte, v any) (
 	}
 	u := Usage{InputTokens: msg.Usage.InputTokens, OutputTokens: msg.Usage.OutputTokens}
 	if err := stream.Err(); err != nil {
-		var api *anthropic.Error
-		if errors.As(err, &api) {
-			switch api.StatusCode {
-			case http.StatusBadRequest, http.StatusUnauthorized, http.StatusForbidden, http.StatusNotFound:
-				return u, fmt.Errorf("%w: claude: %w", ErrPermanent, err)
-			}
-		}
-		return u, fmt.Errorf("claude: %w", err)
+		return u, apiError(err)
 	}
 	switch msg.StopReason {
 	case anthropic.BetaStopReasonEndTurn:
@@ -99,4 +92,16 @@ func (c *Claude) ask(ctx context.Context, prompt string, schema []byte, v any) (
 		}
 	}
 	return u, decode([]byte(text), v)
+}
+
+// apiError separa a falha que não melhora tentando de novo.
+func apiError(err error) error {
+	var api *anthropic.Error
+	if errors.As(err, &api) {
+		switch api.StatusCode {
+		case http.StatusBadRequest, http.StatusUnauthorized, http.StatusForbidden, http.StatusNotFound:
+			return fmt.Errorf("%w: claude: %w", ErrPermanent, err)
+		}
+	}
+	return fmt.Errorf("claude: %w", err)
 }

@@ -73,6 +73,8 @@ services:
       CATALOG_USER_AGENT: ${CATALOG_USER_AGENT:-bora-catalog/0.1}
       UNSPLASH_ACCESS_KEY: ${UNSPLASH_ACCESS_KEY:-}
       PEXELS_API_KEY: ${PEXELS_API_KEY:-}
+      CATALOG_CITIES_PER_DAY: ${CATALOG_CITIES_PER_DAY:-5}
+      GOOGLE_PLACES_API_KEY: ${GOOGLE_PLACES_API_KEY:-}
     ports: ["8080:8080"]
     depends_on: &app-deps
       postgres: { condition: service_healthy }

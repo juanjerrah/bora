@@ -50,14 +50,16 @@ export function DestinationScreen() {
                 {city.data.name}
               </Text>
               <Text color="muted">{[whereIs(city.data), city.data.tagline].filter(Boolean).join(' · ')}</Text>
-              <View style={styles.things}>
-                <Text variant="heading" accessibilityRole="header">
-                  {t('destination.things')}
-                </Text>
-                <Text variant="caption" color="muted">
-                  {t('destination.places', { count: city.data.places_count })}
-                </Text>
-              </View>
+              {city.data.places_count ? (
+                <View style={styles.things}>
+                  <Text variant="heading" accessibilityRole="header">
+                    {t('destination.things')}
+                  </Text>
+                  <Text variant="caption" color="muted">
+                    {t('destination.places', { count: city.data.places_count })}
+                  </Text>
+                </View>
+              ) : null}
             </View>
           ) : undefined
         }
@@ -70,11 +72,16 @@ export function DestinationScreen() {
               <Skeleton height={92} />
               <Skeleton height={92} />
             </View>
-          ) : undefined
+          ) : (
+            // Só chega aqui a cidade carregada sob demanda: o baralho monta os passeios.
+            <Text color="inkSecondary" style={styles.empty}>
+              {t('destination.empty')}
+            </Text>
+          )
         }
         ListFooterComponent={places.isFetchingNextPage ? <ActivityIndicator color={colors.primary} /> : undefined}
       />
-      {places.data?.length && !error ? (
+      {places.data && !error ? (
         <View style={[styles.footer, { paddingBottom: insets.bottom + spacing.md }]}>
           <Button
             label={t('deck.start')}
@@ -122,6 +129,7 @@ const styles = StyleSheet.create({
   header: { gap: spacing.xs, marginTop: spacing.md },
   things: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline', marginTop: spacing.lg, marginBottom: spacing.xs },
   footer: { paddingHorizontal: screenPadding, paddingTop: spacing.md, borderTopWidth: 1, borderTopColor: colors.border },
+  empty: { marginTop: spacing.lg },
   skeleton: { gap: spacing.md, marginTop: spacing.lg },
   row: {
     flexDirection: 'row',

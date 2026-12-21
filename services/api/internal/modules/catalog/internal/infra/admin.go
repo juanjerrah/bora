@@ -24,7 +24,9 @@ const (
 
 // AdminDestinations lista todas as cidades com o andamento da revisão.
 func (s *Store) AdminDestinations(ctx context.Context) ([]app.AdminDestination, error) {
-	return s.adminDestinations(ctx, "true")
+	// As milhares de cidades da lista sob demanda só entram no painel depois de carregadas.
+	return s.adminDestinations(ctx, `(j.id IS NOT NULL OR n.approved + n.drafts > 0
+		OR NOT EXISTS (SELECT 1 FROM catalog.cities o WHERE o.id = d.id AND o.on_demand))`)
 }
 
 // AdminDestination devolve uma cidade.
@@ -240,7 +242,7 @@ func placeEvent(p domain.Place) map[string]any {
 
 // StartJob cria a carga e a primeira tarefa.
 func (s *Store) StartJob(ctx context.Context, destinationID, requestedBy string, target int) error {
-	err := pgx.BeginFunc(ctx, s.DB, func(tx pgx.Tx) error {
+	return started(pgx.BeginFunc(ctx, s.DB, func(tx pgx.Tx) error {
 		var job string
 		err := tx.QueryRow(ctx, `INSERT INTO catalog.ingest_jobs (city_id, requested_by, target_places)
 			SELECT id, nullif($2, '')::uuid, $3 FROM catalog.cities WHERE id = $1
@@ -252,7 +254,11 @@ func (s *Store) StartJob(ctx context.Context, destinationID, requestedBy string,
 			return err
 		}
 		return s.queue(ctx, tx, job, app.NewTask{Kind: app.TaskOutline, Payload: struct{}{}})
-	})
+	}))
+}
+
+// started traduz a recusa do índice que deixa uma carga por cidade.
+func started(err error) error {
 	var pgErr *pgconn.PgError
 	if errors.As(err, &pgErr) && pgErr.Code == "23505" {
 		return app.ErrAlreadyRunning

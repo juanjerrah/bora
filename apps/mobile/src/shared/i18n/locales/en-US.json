@@ -197,7 +197,8 @@
     "unauthorized": "Your session ended. Try again.",
     "generic": "Something went wrong. Try again.",
     "not_found": "We couldn't find what you're looking for.",
-    "invalid_image": "We couldn't use this photo. Try another one."
+    "invalid_image": "We couldn't use this photo. Try another one.",
+    "daily_limit": "Too many new cities were requested today. Try again tomorrow."
   },
   "search": {
     "clear": "Clear search",
@@ -229,7 +230,8 @@
     "places_one": "{{count}} place",
     "places_other": "{{count}} places",
     "things": "Things to do",
-    "none": "Nothing published here yet."
+    "none": "Nothing published here yet.",
+    "empty": "No one has opened this city on Bora yet. Start, and we will put the places together right away."
   },
   "place": {
     "duration": "Duration",
@@ -245,7 +247,8 @@
     "gone": "This place is no longer available.",
     "walk": "{{minutes}} min walk",
     "car": "{{minutes}} min by car",
-    "firstReview": "Be the first to review"
+    "firstReview": "Be the first to review",
+    "google": "{{rating}} on Google ({{count}})"
   },
   "bestTimes": {
     "early_morning": "Early morning",
@@ -455,7 +458,17 @@
     "saving": "You are offline. Your choices will be sent when the connection is back.",
     "skipShort": "Skip",
     "added": "In your itinerary",
-    "remove": "Remove"
+    "remove": "Remove",
+    "preparingTitle": "Putting together places in {{city}}",
+    "preparingHelp": "You're the first to open this city on Bora. It takes a few minutes, and you can leave and come back later.",
+    "moreTitle": "More places on the way",
+    "failedTitle": "We couldn't put together places for this city",
+    "failedMessage": "Try again or pick another city nearby.",
+    "stages": {
+      "searching": "Looking for the top sights and checking each one on the map…",
+      "writing": "Writing about each place…",
+      "photos": "Finding photos…"
+    }
   },
   "ago": {
     "today": "today",

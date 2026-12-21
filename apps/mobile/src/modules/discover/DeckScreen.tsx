@@ -11,6 +11,7 @@ import { useTranslation } from '@/shared/i18n';
 import { LoadError } from '@/shared/LoadError';
 
 import { decide, type LocalDeck, remaining, undoLast, useDeck, useRestart } from './deck';
+import { Preparing } from './Preparing';
 import { SwipeStack, type SwipeStackHandle } from './SwipeStack';
 import { useSwipeSync } from './swipeQueue';
 
@@ -64,10 +65,10 @@ export function DeckScreen() {
         </Pressable>
       </View>
 
-      {data ? (
+      {data?.total ? (
         <View style={styles.progress}>
           <View style={styles.track} accessible={false}>
-            <View style={[styles.fill, { width: `${data.total ? Math.round((data.seen / data.total) * 100) : 0}%` }]} />
+            <View style={[styles.fill, { width: `${Math.round((data.seen / data.total) * 100)}%` }]} />
           </View>
           <Text variant="label" color="muted">
             {t('deck.counter', { current: Math.min(data.seen + 1, data.total), total: data.total })}
@@ -92,6 +93,8 @@ export function DeckScreen() {
             }}
             onDetails={(place) => router.push({ pathname: '/passeio/[id]', params: { id: place.id, from: 'deck' } })}
           />
+        ) : data?.loading ? (
+          <Preparing loading={data.loading} destinationId={id} city={city.data?.name} started={data.total > 0} />
         ) : data && !remaining(data) ? (
           <Done deck={data} destinationId={id} onItinerary={openItinerary} />
         ) : deck.error ? (

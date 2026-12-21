@@ -43,7 +43,8 @@ type Auth struct {
 	AdminEmails []string
 }
 
-// Catalog configura a carga do catálogo (módulo catalog, usada só pelo worker).
+// Catalog configura a carga do catálogo (módulo catalog). O worker a executa; a API só precisa
+// saber se a carga sob demanda está ligada e, para servir as fotos, da chave do Google.
 type Catalog struct {
 	// AnthropicAPIKey liga a geração com o Claude. Vazia, a carga usa a amostra do repositório.
 	AnthropicAPIKey string
@@ -53,7 +54,15 @@ type Catalog struct {
 	UserAgent string
 	// Bancos de fotos opcionais; o Wikimedia Commons não precisa de chave.
 	UnsplashKey, PexelsKey string
+	// GooglePlacesKey confirma no Google Maps os lugares da carga sob demanda. Só em local e test: os
+	// termos do Google não deixam guardar esses dados nem exibi-los fora do mapa dele.
+	GooglePlacesKey string
+	// CitiesPerDay limita quantas cidades a carga sob demanda começa em 24 horas; 0 a desliga.
+	CitiesPerDay int
 }
+
+// OnDemand diz se abrir uma cidade sem passeios pode carregá-la na hora: precisa do Claude.
+func (c Catalog) OnDemand() bool { return c.AnthropicAPIKey != "" && c.CitiesPerDay > 0 }
 
 // SMTP configura o envio de e-mail (módulo notifications).
 type SMTP struct {
@@ -85,6 +94,7 @@ func Load(defaultAddr string) (Config, error) {
 		UserAgent:       get("CATALOG_USER_AGENT", "bora-catalog/0.1"),
 		UnsplashKey:     get("UNSPLASH_ACCESS_KEY", ""),
 		PexelsKey:       get("PEXELS_API_KEY", ""),
+		GooglePlacesKey: get("GOOGLE_PLACES_API_KEY", ""),
 	}
 	c.SMTP = SMTP{
 		Addr:     get("SMTP_ADDR", "localhost:1025"),
@@ -97,6 +107,12 @@ func Load(defaultAddr string) (Config, error) {
 		return Config{}, errors.New("OTP_PER_IP_HOUR deve ser um inteiro positivo")
 	}
 	c.Auth.OTPPerIPHour = n
+	if c.Catalog.CitiesPerDay, err = strconv.Atoi(get("CATALOG_CITIES_PER_DAY", "5")); err != nil || c.Catalog.CitiesPerDay < 0 {
+		return Config{}, errors.New("CATALOG_CITIES_PER_DAY deve ser um inteiro a partir de 0")
+	}
+	if !c.isDev() && c.Catalog.GooglePlacesKey != "" {
+		return Config{}, errors.New("GOOGLE_PLACES_API_KEY só vale com BORA_ENV=local ou test: os termos do Google não permitem guardar esses dados em produção")
+	}
 	d, err := time.ParseDuration(get("SHUTDOWN_TIMEOUT", "15s"))
 	if err != nil {
 		return Config{}, fmt.Errorf("SHUTDOWN_TIMEOUT inválido: %w", err)

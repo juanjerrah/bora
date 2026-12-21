@@ -24,6 +24,12 @@ export function formatDuration(min: number, max: number): string {
 /** "4,3". */
 export const formatRating = (n: number, lang: string) => n.toLocaleString(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
+/** Nota do Google Maps, sempre com a origem: "4,6 no Google (1.234)". */
+export const googleRatingParts = (g: { rating: number; count: number }, lang: string) => ({
+  rating: formatRating(g.rating, lang),
+  count: g.count.toLocaleString(lang),
+});
+
 /** Há quanto tempo, como chave de tradução: o Hermes não tem Intl.RelativeTimeFormat. */
 export function timeAgo(date: string, now = Date.now()): { key: string; count: number } {
   const days = Math.max(0, Math.floor((now - Date.parse(date)) / 86_400_000));

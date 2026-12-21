@@ -79,6 +79,27 @@ type Generator interface {
 	Places(ctx context.Context, c City, batch []Facts, all []string) ([]Place, Usage, error)
 }
 
+// Verdict é o resultado da conferência de um candidato.
+type Verdict struct {
+	Name      string `json:"name"`
+	Confirmed bool   `json:"confirmed"`
+	Reason    string `json:"reason,omitempty"`
+}
+
+// Research é o que o curador pode consultar enquanto monta a lista.
+type Research interface {
+	// Check confere os candidatos nas fontes. Um erro interrompe a curadoria.
+	Check(ctx context.Context, list []Candidate) ([]Verdict, error)
+	// Review confere a lista entregue. O erro volta ao modelo, que corrige e entrega de novo.
+	Review(o Outline) error
+}
+
+// Curator monta a lista de passeios de uma cidade pesquisando e conferindo, em vez de escrever de
+// uma vez só como o Generator.
+type Curator interface {
+	Curate(ctx context.Context, c City, target int, r Research) (Outline, Usage, error)
+}
+
 //go:embed prompts/system.v1.md
 var systemPrompt string
 
@@ -88,13 +109,25 @@ var outlinePrompt string
 //go:embed prompts/places.v1.md
 var placesPrompt string
 
+//go:embed prompts/curator.v1.md
+var curatorPrompt string
+
+//go:embed prompts/curate.v1.md
+var curatePrompt string
+
 //go:embed prompts/outline.v1.schema.json
 var outlineSchema []byte
 
 //go:embed prompts/places.v1.schema.json
 var placesSchema []byte
 
-var prompts = template.Must(template.Must(template.New("outline").Parse(outlinePrompt)).New("places").Parse(placesPrompt))
+var prompts = func() *template.Template {
+	t := template.New("")
+	for name, text := range map[string]string{"outline": outlinePrompt, "places": placesPrompt, "curate": curatePrompt} {
+		template.Must(t.New(name).Parse(text))
+	}
+	return t
+}()
 
 func render(name string, data any) (string, error) {
 	var b strings.Builder

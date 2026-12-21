@@ -32,7 +32,7 @@ export async function call<T>(request: Promise<Result<T>>, limitMs = timeoutMs):
   }
 }
 
-const known = ['offline', 'rate_limited', 'otp_invalid', 'otp_expired', 'invalid_token', 'provider_unavailable', 'unauthorized', 'not_found', 'invalid_image'];
+const known = ['offline', 'rate_limited', 'daily_limit', 'otp_invalid', 'otp_expired', 'invalid_token', 'provider_unavailable', 'unauthorized', 'not_found', 'invalid_image'];
 
 /** Chave de tradução da mensagem para mostrar à pessoa. */
 export function errorKey(e: unknown): string {

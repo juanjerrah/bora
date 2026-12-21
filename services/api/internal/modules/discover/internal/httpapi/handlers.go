@@ -24,6 +24,7 @@ type Handler struct {
 // Register liga as rotas.
 func (h *Handler) Register(mux *http.ServeMux) {
 	mux.HandleFunc("GET /v1/discover/decks/{destination_id}", authn.Require(h.deck))
+	mux.HandleFunc("POST /v1/discover/decks/{destination_id}/load", authn.Require(h.load))
 	mux.HandleFunc("POST /v1/discover/decks/{destination_id}/restart", authn.Require(h.restart))
 	mux.HandleFunc("GET /v1/discover/swipes/{place_id}", authn.Require(h.decision))
 	mux.HandleFunc("PUT /v1/discover/swipes/{place_id}", authn.Require(h.decide))
@@ -49,9 +50,23 @@ func (h *Handler) deck(w http.ResponseWriter, r *http.Request) {
 	for i := range places {
 		places[i] = d.Places[i].View
 	}
-	httpx.JSON(w, http.StatusOK, map[string]any{
+	out := map[string]any{
 		"total": d.Total, "seen": d.Seen, "added": d.Added, "skipped": d.Skipped, "places": places,
-	})
+	}
+	if l := d.Loading; l.Status != "" {
+		loading := map[string]string{"status": l.Status}
+		if l.Stage != "" {
+			loading["stage"] = l.Stage
+		}
+		out["loading"] = loading
+	}
+	httpx.JSON(w, http.StatusOK, out)
+}
+
+func (h *Handler) load(w http.ResponseWriter, r *http.Request) {
+	if id, ok := httpx.PathUUID(w, r, "destination_id"); ok {
+		h.done(w, r, h.Svc.Load(r.Context(), userID(r), id))
+	}
 }
 
 func (h *Handler) restart(w http.ResponseWriter, r *http.Request) {
@@ -110,6 +125,8 @@ func (h *Handler) fail(w http.ResponseWriter, r *http.Request, err error) {
 		httpx.NotFound(w)
 	case errors.Is(err, domain.ErrInvalid):
 		httpx.ErrorCode(w, http.StatusBadRequest, "invalid_request", "decision é add ou skip")
+	case errors.Is(err, domain.ErrBusy):
+		httpx.ErrorCode(w, http.StatusTooManyRequests, "daily_limit", "Muitas cidades novas hoje. Tente de novo amanhã")
 	default:
 		h.Log.ErrorContext(r.Context(), "falha em discover", "error", err, "request_id", httpx.RequestID(r.Context()))
 		httpx.ErrorCode(w, http.StatusInternalServerError, "internal", "Erro interno")

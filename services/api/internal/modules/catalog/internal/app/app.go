@@ -14,6 +14,7 @@ var (
 	ErrNotFound       = errors.New("não encontrado")
 	ErrConflict       = errors.New("alterado por outra pessoa")
 	ErrAlreadyRunning = errors.New("já existe uma carga em andamento para esta cidade")
+	ErrDailyLimit     = errors.New("o limite de cidades novas por dia foi atingido")
 )
 
 // Limites da carga (P-22).
@@ -101,6 +102,7 @@ type Admin interface {
 type Service struct {
 	Catalog
 	Admin
+	Photos PhotoLinks // nil sem a chave do Google
 }
 
 // Home é a tela Início (RF-10 e RF-13).

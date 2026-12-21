@@ -2,6 +2,7 @@
 package domain
 
 import (
+	"encoding/json"
 	"errors"
 	"fmt"
 	"math"
@@ -80,8 +81,12 @@ type Source struct {
 // Sources é a fonte de cada campo.
 type Sources map[string]Source
 
-// SourceCuration marca o que uma pessoa escreveu no painel.
-const SourceCuration = "curadoria"
+const (
+	// SourceCuration marca o que uma pessoa escreveu no painel.
+	SourceCuration = "curadoria"
+	// SourceGoogle marca o que veio do Google Maps.
+	SourceGoogle = "google"
+)
 
 // Point é uma coordenada.
 type Point struct {
@@ -149,6 +154,27 @@ type Photo struct {
 	CreditRequired bool
 }
 
+// GooglePlace é o que o Google Maps diz de um lugar.
+type GooglePlace struct {
+	ID          string          `json:"id"`
+	Name        string          `json:"name"`
+	Geo         Point           `json:"geo"`
+	Closed      bool            `json:"closed"` // fechou de vez
+	Rating      *float64        `json:"rating"`
+	RatingCount int             `json:"rating_count"`
+	MapsURL     string          `json:"maps_url"`
+	Hours       json.RawMessage `json:"hours"`
+	Photos      []GooglePhoto   `json:"photos"`
+}
+
+// GooglePhoto é a referência a uma foto do Google Maps. O endereço dela expira, então não é guardado.
+type GooglePhoto struct {
+	Author    string `json:"author"`
+	AuthorURL string `json:"author_url"`
+	Width     int    `json:"width"`
+	Height    int    `json:"height"`
+}
+
 // Place é um passeio.
 type Place struct {
 	ID, DestinationID, Slug, Status  string
@@ -172,6 +198,7 @@ type Place struct {
 	Photos                           []Photo
 	RatingAvg                        *float64
 	RatingCount                      int
+	Google                           *GooglePlace
 	UpdatedAt                        time.Time
 	DistanceM, DestinationDistanceKm float64
 }
@@ -234,7 +261,7 @@ func (p Place) Warnings() []string {
 	switch {
 	case p.Geo == nil:
 		w = append(w, "geo_missing")
-	case !slices.Contains([]string{"wikipedia", "wikidata", SourceCuration}, p.Sources["geo"].Source):
+	case !slices.Contains([]string{"wikipedia", "wikidata", SourceGoogle, SourceCuration}, p.Sources["geo"].Source):
 		w = append(w, "geo_unverified")
 	}
 	if p.Geo != nil && p.DestinationDistanceKm > 60 {
@@ -284,6 +311,34 @@ func SearchText(name Text) string {
 		}
 	}
 	return strings.Join(parts, " ")
+}
+
+// smallWords não distinguem um lugar de outro.
+var smallWords = []string{"a", "o", "as", "os", "e", "de", "da", "do", "das", "dos", "em", "the", "of", "and", "at", "la", "el", "los", "las", "del", "y", "di", "du", "le", "les"}
+
+// SameName diz se dois nomes parecem ser do mesmo lugar: mais da metade das palavras do menor
+// aparece no outro. "Praia de Ipanema" é "Ipanema"; "Parque da Cidade" não é "Parque Municipal".
+func SameName(a, b string) bool {
+	words := func(s string) []string {
+		var out []string
+		for _, w := range strings.Split(Slug(s), "-") {
+			if w != "" && !slices.Contains(smallWords, w) && !slices.Contains(out, w) {
+				out = append(out, w)
+			}
+		}
+		return out
+	}
+	short, long := words(a), words(b)
+	if len(short) > len(long) {
+		short, long = long, short
+	}
+	common := 0
+	for _, w := range short {
+		if slices.Contains(long, w) {
+			common++
+		}
+	}
+	return common*2 > len(short)
 }
 
 // Slug transforma um nome em identificador de URL.

@@ -1,6 +1,6 @@
 import type { PlaceDetail, SwipeDecision } from '@bora/api-client';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Linking, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Button, Chip, colors, Icon, type IconName, radius, screenPadding, Skeleton, spacing, Text } from '@bora/ui';
@@ -8,7 +8,7 @@ import { Button, Chip, colors, Icon, type IconName, radius, screenPadding, Skele
 import { BackButton } from '@/shared/BackButton';
 import { ApiError } from '@/shared/api/call';
 import { usePlace } from '@/shared/catalog';
-import { formatDuration, formatRating } from '@/shared/format';
+import { formatDuration, formatRating, googleRatingParts } from '@/shared/format';
 import { useTranslation } from '@/shared/i18n';
 import { LoadError } from '@/shared/LoadError';
 
@@ -46,6 +46,7 @@ export function PlaceScreen() {
                   </Text>
                 </View>
                 <Rating place={place} />
+                {place.google ? <GoogleRating google={place.google} /> : null}
               </View>
               <View style={styles.facts}>
                 <Fact
@@ -122,6 +123,23 @@ function Rating({ place: { id, rating_avg: average, rating_count: count } }: { p
       {rated ? <Text variant="bodyStrong">{formatRating(average, i18n.language)}</Text> : null}
       <Text variant="bodySmall" color="muted">
         {rated ? total : t('place.firstReview')}
+      </Text>
+      <Icon name="chevronRight" size={16} color={colors.subtle} />
+    </Pressable>
+  );
+}
+
+/** A nota do Google Maps, à parte da nossa, abre o lugar lá. */
+function GoogleRating({ google }: { google: NonNullable<PlaceDetail['google']> }) {
+  const { t, i18n } = useTranslation();
+  return (
+    <Pressable
+      accessibilityRole="link"
+      onPress={() => void Linking.openURL(google.url).catch(() => undefined)}
+      style={({ pressed }) => [styles.rating, pressed && styles.pressed]}
+    >
+      <Text variant="bodySmall" color="muted">
+        {t('place.google', googleRatingParts(google, i18n.language))}
       </Text>
       <Icon name="chevronRight" size={16} color={colors.subtle} />
     </Pressable>

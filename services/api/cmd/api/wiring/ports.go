@@ -2,6 +2,7 @@ package wiring
 
 import (
 	"context"
+	"errors"
 
 	"bora/services/api/internal/modules/catalog"
 	"bora/services/api/internal/modules/discover"
@@ -31,6 +32,22 @@ func (c deckCatalog) LivePlaces(ctx context.Context, destinationID, lang string)
 func (c deckCatalog) LivePlace(ctx context.Context, id string) (discover.Place, bool, error) {
 	p, ok, err := c.Module.LivePlace(ctx, id)
 	return toDeckPlace(p), ok, err
+}
+
+func (c deckCatalog) Loading(ctx context.Context, destinationID string) (discover.Loading, error) {
+	l, err := c.Module.Loading(ctx, destinationID)
+	return discover.Loading(l), err
+}
+
+func (c deckCatalog) Load(ctx context.Context, destinationID, userID string) error {
+	err := c.Module.Load(ctx, destinationID, userID)
+	switch {
+	case errors.Is(err, catalog.ErrNotFound):
+		return discover.ErrNotFound
+	case errors.Is(err, catalog.ErrDailyLimit):
+		return discover.ErrBusy
+	}
+	return err
 }
 
 type itineraryCatalog struct{ *catalog.Module }

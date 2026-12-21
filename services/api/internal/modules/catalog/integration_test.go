@@ -18,6 +18,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
+	"bora/services/api/internal/modules/catalog/internal/app"
 	"bora/services/api/internal/modules/catalog/internal/domain"
 	"bora/services/api/internal/modules/catalog/internal/generate"
 	"bora/services/api/internal/modules/catalog/internal/sources"
@@ -37,10 +38,14 @@ type env struct {
 	m     *Module
 	h     http.Handler
 	facts *fakeFacts
+	maps  app.Maps // nil: sem a chave do Google
 }
 
 // fakeFacts substitui Wikipedia e bancos de fotos.
-type fakeFacts struct{ photoErr error }
+type fakeFacts struct {
+	photoErr error
+	without  []string // passeios sem foto livre
+}
 
 func (f *fakeFacts) Articles(_ context.Context, titles []string) (map[string]sources.Article, error) {
 	out := map[string]sources.Article{}
@@ -52,6 +57,9 @@ func (f *fakeFacts) Articles(_ context.Context, titles []string) (map[string]sou
 }
 
 func (f *fakeFacts) Photos(_ context.Context, q sources.PhotoQuery) ([]domain.Photo, error) {
+	if slices.Contains(f.without, q.Name) {
+		return nil, nil
+	}
 	var out []domain.Photo
 	for _, n := range []string{"1", "2", "3"} {
 		out = append(out, domain.Photo{URL: "https://f/" + q.Name + n, ThumbURL: "https://f/t" + n, PageURL: "https://f",
@@ -111,10 +119,17 @@ func setup(t *testing.T) *env {
 			t.Fatalf("%s: %v", f, err)
 		}
 	}
-	m := New(module.Deps{Log: slog.New(slog.DiscardHandler), DB: db}, config.Catalog{})
+	e := &env{t: t, db: db, facts: &fakeFacts{}}
+	e.configure(config.Catalog{})
+	return e
+}
+
+// configure liga o módulo com outra configuração, no mesmo banco.
+func (e *env) configure(cfg config.Catalog) {
+	e.m = New(module.Deps{Log: slog.New(slog.DiscardHandler), DB: e.db}, cfg)
 	mux := http.NewServeMux()
-	m.RegisterRoutes(mux)
-	return &env{t: t, db: db, m: m, h: authn.Middleware(fakeVerifier{})(mux), facts: &fakeFacts{}}
+	e.m.RegisterRoutes(mux)
+	e.h = authn.Middleware(fakeVerifier{})(mux)
 }
 
 func (e *env) do(method, path, token string, body any, status int, out any) {
@@ -145,6 +160,12 @@ func (e *env) id(slug string) string {
 	return id
 }
 
+func (e *env) ingest(gen generate.Generator) *app.Ingest {
+	in := &app.Ingest{Generator: gen, Facts: e.facts, Maps: e.maps}
+	in.Curator, _ = gen.(generate.Curator)
+	return in
+}
+
 // work faz o papel do worker: entrega os eventos do outbox às filas até não sobrar nenhum.
 // Cada evento é entregue duas vezes, porque a fila promete "pelo menos uma vez".
 func (e *env) work(gen generate.Generator) {
@@ -171,7 +192,7 @@ func (e *env) work(gen generate.Generator) {
 			return
 		}
 		for _, ev := range batch {
-			for _, s := range e.m.subscriptions(gen, e.facts) {
+			for _, s := range e.m.subscriptions(e.ingest(gen)) {
 				if !slices.Contains(s.Events, ev.Name) {
 					continue
 				}

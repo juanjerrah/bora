@@ -7,6 +7,7 @@ export BORA_ENV DATABASE_URL REDIS_URL RABBITMQ_URL LOG_LEVEL LOG_FORMAT
 export AUTH_SECRET OTP_PER_IP_HOUR GOOGLE_CLIENT_IDS APPLE_CLIENT_IDS
 export SMTP_ADDR SMTP_FROM SMTP_USERNAME SMTP_PASSWORD ADMIN_EMAILS
 export ANTHROPIC_API_KEY CATALOG_MODEL CATALOG_EFFORT CATALOG_USER_AGENT UNSPLASH_ACCESS_KEY PEXELS_API_KEY
+export CATALOG_CITIES_PER_DAY GOOGLE_PLACES_API_KEY
 # Portas publicadas no host, caso 5432/6379 já estejam ocupadas.
 export POSTGRES_PORT REDIS_PORT
 
@@ -119,6 +120,11 @@ migrate-new: ## Cria migração: make migrate-new m=catalog n=add_city
 	@[ -n "$(m)" ] && [ -n "$(n)" ] || { echo "Uso: make migrate-new m=<modulo> n=<nome>"; exit 1; }
 	@[ -d "$(API_DIR)/internal/modules/$(m)" ] || { echo "Módulo desconhecido: $(m) (opções: $(MODULES))"; exit 1; }
 	cd $(API_DIR) && $(GOOSE) -s -dir internal/modules/$(m)/migrations create $(n) sql
+
+.PHONY: cities
+min ?= 5000
+cities: ## Cadastra as cidades do mundo para a carga sob demanda (ex.: make cities min=1000)
+	cd $(API_DIR) && DATABASE_URL="$(DATABASE_URL)" go run ./cmd/cities -min $(min)
 
 ##@ Rodar
 
