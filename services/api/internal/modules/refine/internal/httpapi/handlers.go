@@ -40,14 +40,25 @@ type capacityDTO struct {
 	FreeDays   int `json:"free_days"`
 }
 
+type stopDTO struct {
+	PlaceID string `json:"place_id"`
+	Day     int    `json:"day"`
+	Period  string `json:"period"`
+}
+
 type analysisDTO struct {
 	Items       []itemDTO   `json:"items"`
 	Capacity    capacityDTO `json:"capacity"`
 	Suggestions []any       `json:"suggestions"`
+	Plan        []stopDTO   `json:"plan"`
 }
 
 func toDTO(a domain.Analysis) analysisDTO {
-	out := analysisDTO{Items: make([]itemDTO, len(a.Items)), Capacity: capacityDTO(a.Capacity), Suggestions: make([]any, len(a.Suggestions))}
+	out := analysisDTO{Items: make([]itemDTO, len(a.Items)), Capacity: capacityDTO(a.Capacity), Suggestions: make([]any, len(a.Suggestions)),
+		Plan: make([]stopDTO, len(a.Plan))}
+	for i, s := range a.Plan {
+		out.Plan[i] = stopDTO(s)
+	}
 	for i, item := range a.Items {
 		dto := itemDTO{Place: item.View, Status: item.Status, Reason: item.Reason, ReasonText: item.Text, SeasonMonths: item.SeasonMonths}
 		if item.SuggestedMonth > 0 {

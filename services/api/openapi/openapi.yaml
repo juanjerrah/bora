@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: Bora API
-  version: 0.5.0
+  version: 0.6.0
   description: |
     API REST do Bora. Este arquivo é a fonte do cliente TypeScript
     (packages/api-client). Cada módulo acrescenta as suas rotas sob /v1/<módulo>.
@@ -243,7 +243,7 @@ paths:
     get:
       tags: [catalog]
       operationId: listNearby
-      summary: Passeios a até 50 km, do mais perto ao mais longe
+      summary: Passeios a até 100 km, do mais perto ao mais longe
       description: A posição só serve para responder; não é gravada. Distância em linha reta (P-03).
       parameters:
         - { $ref: "#/components/parameters/Lang" }
@@ -284,6 +284,33 @@ paths:
           content:
             application/json:
               schema: { $ref: "#/components/schemas/CountryList" }
+  /v1/catalog/explore:
+    get:
+      tags: [catalog]
+      operationId: exploreDestinations
+      summary: A busca antes de digitar
+      description: |
+        "Destinos em alta" são as cidades mais abertas pela busca nos últimos 7 dias e, no empate, as
+        mais populares. "Pelo mundo" traz até 6 cidades de cada região do mundo que tem alguma.
+      parameters:
+        - { $ref: "#/components/parameters/Lang" }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Explore" }
+  /v1/catalog/destinations/{id}/search-hits:
+    post:
+      tags: [catalog]
+      operationId: addSearchHit
+      summary: Contar que alguém abriu o destino pela busca
+      description: Só conta cidade publicada; país e estado são ignorados. Não guarda quem abriu.
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      responses:
+        "204": { description: Contado }
+        "404": { $ref: "#/components/responses/NotFound" }
   /v1/catalog/destinations:
     get:
       tags: [catalog]
@@ -656,7 +683,8 @@ paths:
       summary: Gravar a viagem descrita no Refinar (RF-47)
       description: |
         Grava mês, dias e tempo livre e aplica as mudanças aceitas, na ordem. Se a viagem ficou mais
-        curta, os passeios dos dias que saíram voltam para "Ainda sem dia". Repetir não muda nada.
+        curta, os passeios dos dias que saíram voltam para "Ainda sem dia". Com plan, os passeios
+        ficam nos dias dele, como em PUT …/plan. Repetir não muda nada.
       security: [{ bearer: [] }]
       parameters:
         - { $ref: "#/components/parameters/DestinationId" }
@@ -666,6 +694,37 @@ paths:
         content:
           application/json:
             schema: { $ref: "#/components/schemas/Trip" }
+      responses:
+        "200":
+          description: O roteiro como ficou
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Itinerary" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+        "403": { $ref: "#/components/responses/AccountRequired" }
+        "404": { $ref: "#/components/responses/NotFound" }
+  /v1/itinerary/itineraries/{destination_id}/plan:
+    put:
+      tags: [itinerary]
+      operationId: arrangeItinerary
+      summary: Gravar os dias montados no mapa
+      description: |
+        Põe os passeios nos dias, na ordem do plano. Quem fica fora dele vai para "Ainda sem dia".
+        Dentro de um dia, um período que andaria para trás fica com o do passeio anterior.
+      security: [{ bearer: [] }]
+      parameters:
+        - { $ref: "#/components/parameters/DestinationId" }
+        - { $ref: "#/components/parameters/Lang" }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [plan]
+              properties:
+                plan: { type: array, items: { $ref: "#/components/schemas/PlanStop" } }
       responses:
         "200":
           description: O roteiro como ficou
@@ -1232,6 +1291,23 @@ components:
         country: { oneOf: [{ $ref: "#/components/schemas/HomeCountry" }, { type: "null" }] }
         popular: { type: array, items: { $ref: "#/components/schemas/Destination" } }
         world: { type: array, items: { $ref: "#/components/schemas/Destination" } }
+    WorldRegion:
+      type: string
+      enum: [south_america, central_america_caribbean, north_america, western_europe, eastern_europe, middle_east_africa, south_central_asia, southeast_asia, east_asia, oceania]
+    Explore:
+      type: object
+      required: [trending, regions]
+      properties:
+        trending: { type: array, maxItems: 5, items: { $ref: "#/components/schemas/Destination" } }
+        regions:
+          type: array
+          description: Na ordem da tela; só as regiões com cidade publicada
+          items:
+            type: object
+            required: [code, cities]
+            properties:
+              code: { $ref: "#/components/schemas/WorldRegion" }
+              cities: { type: array, maxItems: 6, items: { $ref: "#/components/schemas/Destination" } }
     Country:
       type: object
       required: [id, code, name, cities]
@@ -1383,6 +1459,18 @@ components:
         days: { type: integer, minimum: 1, maximum: 14 }
         free_time: { $ref: "#/components/schemas/FreeTime" }
         changes: { type: array, items: { $ref: "#/components/schemas/TripChange" } }
+        plan:
+          type: array
+          description: Dias montados no mapa; sem ele, os dias ficam como estão
+          items: { $ref: "#/components/schemas/PlanStop" }
+    PlanStop:
+      type: object
+      required: [place_id, day, period]
+      description: Um passeio num dia, na ordem do dia
+      properties:
+        place_id: { type: string, format: uuid }
+        day: { type: integer, minimum: 1, maximum: 14 }
+        period: { $ref: "#/components/schemas/DayPeriod" }
     TripChange:
       type: object
       description: Só remove tira o passeio; só add o põe em "Ainda sem dia"; os dois trocam um pelo outro, no mesmo dia
@@ -1402,9 +1490,15 @@ components:
         alternative: { oneOf: [{ $ref: "#/components/schemas/Place" }, { type: "null" }], description: Troca para o que não faz sentido }
     Analysis:
       type: object
-      required: [items, capacity, suggestions]
+      required: [items, capacity, suggestions, plan]
       properties:
         items: { type: array, items: { $ref: "#/components/schemas/AnalysisItem" } }
+        plan:
+          type: array
+          description: |
+            Dias montados por regras (P-06): dia inteiro sozinho, os outros juntos com o vizinho mais
+            perto, na ordem dos períodos. O que não faz sentido ou passa dos dias fica de fora.
+          items: { $ref: "#/components/schemas/PlanStop" }
         capacity:
           type: object
           required: [days_needed, free_days]

@@ -190,7 +190,9 @@ func (s *Ingest) places(ctx context.Context, city generate.City, p placesPayload
 			problems = append(problems, fmt.Errorf("%s não veio na resposta", f.Slug))
 			continue
 		}
-		place := s.toPlace(written[i], articles[strings.TrimSpace(f.WikipediaTitle)], p.Slugs, dest)
+		article := articles[strings.TrimSpace(f.WikipediaTitle)]
+		byItem := article.WikidataID != "" && article.WikidataID == strings.TrimSpace(f.WikipediaTitle)
+		place := s.toPlace(written[i], article, byItem, p.Slugs, dest)
 		if err := place.Validate(); err != nil {
 			problems = append(problems, fmt.Errorf("%s: %w", f.Slug, err))
 			continue
@@ -201,8 +203,9 @@ func (s *Ingest) places(ctx context.Context, city generate.City, p placesPayload
 	return r, errors.Join(problems...)
 }
 
-// toPlace junta o texto gerado com os fatos da Wikipedia, que têm prioridade.
-func (s *Ingest) toPlace(w generate.Place, a sources.Article, slugs []string, dest domain.Destination) domain.Place {
+// toPlace junta o texto gerado com os fatos da Wikipedia, que têm prioridade. Quem escolheu o
+// passeio pelo item do Wikidata (byItem) pode corrigir a coordenada dele.
+func (s *Ingest) toPlace(w generate.Place, a sources.Article, byItem bool, slugs []string, dest domain.Destination) domain.Place {
 	p := domain.Place{
 		DestinationID: dest.ID, Slug: w.Slug, Name: w.Name, Kind: w.Kind, Neighborhood: w.Neighborhood,
 		Categories: w.Categories, Description: w.Description, About: w.About, Tips: w.Tips,
@@ -220,10 +223,14 @@ func (s *Ingest) toPlace(w generate.Place, a sources.Article, slugs []string, de
 			p.Sources[field] = domain.Source{Source: s.Generator.Name(), Confidence: confidence}
 		}
 	}
-	if a.Geo != nil {
+	g := domain.Point{Lat: w.Lat, Lng: w.Lng}
+	switch {
+	case g.Valid() && byItem: // foi conferida: há item do Wikidata com o ponto errado
+		p.Geo = &g
+	case a.Geo != nil:
 		p.Geo = a.Geo
 		p.Sources["geo"] = domain.Source{Source: a.GeoSource, Confidence: "high"}
-	} else if g := (domain.Point{Lat: w.Lat, Lng: w.Lng}); g.Valid() {
+	case g.Valid():
 		p.Geo = &g
 	}
 	h := fnv.New32a()
@@ -242,6 +249,7 @@ func (s *Ingest) photos(ctx context.Context, city generate.City, placeID string)
 	}
 	photos, err := s.Facts.Photos(ctx, sources.PhotoQuery{
 		WikidataID: p.WikidataID, Name: p.Name.In(domain.EN), City: city.Name, Limit: photosLimit,
+		Local: fmt.Sprintf("%q %q", p.Name.In(domain.PT), p.DestinationName.In(domain.PT)),
 	})
 	return Result{PlaceID: placeID, Photos: photos}, err
 }

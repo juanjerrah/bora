@@ -372,6 +372,14 @@ func TestCargaRevisaoELeitura(t *testing.T) {
 	if len(l.Places) != 1 || l.Places[0]["travel_mode"] != "walk" || l.Places[0]["travel_minutes"].(float64) != 1 {
 		t.Errorf("perto: %v", l.Places)
 	}
+	// O raio é de 100 km: a uns 80 km ao norte ainda aparece, a uns 110 km não.
+	for lat, want := range map[string]int{"-22.232": 1, "-21.96": 0} {
+		l = list{}
+		e.do("GET", "/nearby?lat="+lat+"&lng=-43.21", "", nil, 200, &l)
+		if len(l.Places) != want {
+			t.Errorf("perto de %s: %d passeios, quero %d", lat, len(l.Places), want)
+		}
+	}
 	l = list{}
 	e.do("GET", "/nearby?lat=48.85&lng=2.35", "", nil, 200, &l)
 	if len(l.Places) != 0 {
@@ -379,6 +387,31 @@ func TestCargaRevisaoELeitura(t *testing.T) {
 	}
 	e.do("GET", "/nearby?lat=abc&lng=1", "", nil, 400, nil)
 	e.do("GET", "/places/nao-e-id", "", nil, 404, nil)
+
+	// Busca antes de digitar: em alta e pelo mundo. Só a cidade conta como aberta pela busca.
+	for _, id := range []string{rio, rio, e.id("pais-br")} {
+		e.do("POST", "/destinations/"+id+"/search-hits", "", nil, 204, nil)
+	}
+	e.do("POST", "/destinations/nao-e-id/search-hits", "", nil, 404, nil)
+	var hits int
+	if err := e.db.QueryRow(context.Background(), `SELECT coalesce(sum(hits), 0) FROM catalog.city_search_hits`).Scan(&hits); err != nil || hits != 2 {
+		t.Errorf("aberturas pela busca: %d %v", hits, err)
+	}
+	var explore struct {
+		Trending []struct{ Name string }
+		Regions  []struct {
+			Code   string
+			Cities []struct {
+				Name        string
+				CountryName string `json:"country_name"`
+			}
+		}
+	}
+	e.do("GET", "/explore?lang=pt-BR", "", nil, 200, &explore)
+	if len(explore.Trending) != 1 || explore.Trending[0].Name != "Rio de Janeiro" || len(explore.Regions) != 1 ||
+		explore.Regions[0].Code != "south_america" || explore.Regions[0].Cities[0].CountryName != "Brasil" {
+		t.Errorf("explorar: %+v", explore)
+	}
 
 	// Carregar de novo não mexe no que foi aprovado ou editado.
 	e.do("POST", city+"/ingest", "admin", map[string]int{"places": 10}, 202, nil)

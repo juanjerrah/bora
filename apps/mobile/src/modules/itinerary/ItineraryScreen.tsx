@@ -5,7 +5,7 @@ import { Alert, Pressable, StyleSheet, View } from 'react-native';
 import { ScrollView } from 'react-native-gesture-handler';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { Button, colors, EmptyState, hitTarget, Icon, radius, screenPadding, shadows, Skeleton, spacing, Text } from '@bora/ui';
+import { Button, colors, EmptyState, fontFamily, hitTarget, Icon, radius, screenPadding, shadows, Skeleton, spacing, Text } from '@bora/ui';
 
 import { BackButton } from '@/shared/BackButton';
 import { useTranslation } from '@/shared/i18n';
@@ -101,7 +101,7 @@ function Plan({ itinerary, onDiscover }: { itinerary: Itinerary; onDiscover: () 
 
   return (
     <>
-      <RefineCard itinerary={itinerary} onPress={() => router.push({ pathname: '/roteiro/[id]/refinar', params: { id: destination.id } })} />
+      <PlanCards itinerary={itinerary} onRefine={() => router.push({ pathname: '/roteiro/[id]/refinar', params: { id: destination.id } })} />
 
       <View style={styles.tabs} accessibilityRole="tablist">
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.tabList}>
@@ -225,31 +225,57 @@ function Plan({ itinerary, onDiscover }: { itinerary: Itinerary; onDiscover: () 
   );
 }
 
-/** Convite ao Refinar; depois de refinado, mostra a viagem gravada. */
-function RefineCard({ itinerary: { month, days, free_time }, onPress }: { itinerary: Itinerary; onPress: () => void }) {
+/** Otimizar com IA pede ao menos 3 passeios (design: Otimizar · 0). */
+const minToOptimize = 3;
+
+/**
+ * Os dois caminhos: Refinar (grátis, só regras) e Otimizar com IA (Pro). O Refinar mostra a viagem
+ * gravada depois de refinado. O Otimizar ainda não existe: avisa que vem aí.
+ */
+function PlanCards({ itinerary: { month, days, free_time, items }, onRefine }: { itinerary: Itinerary; onRefine: () => void }) {
   const { t } = useTranslation();
-  const about =
-    month && free_time
-      ? `${t('refine.trip', { count: days, month: t(`months.${month}`) })} · ${t(`freeTimes.${free_time}`)}`
-      : t('refine.invite');
+  const refined = month && free_time ? `${t('refine.trip', { count: days, month: t(`months.${month}`) })} · ${t(`freeTimes.${free_time}`)}` : undefined;
+  const few = items.length < minToOptimize;
+  const soon = () => Alert.alert(t('itinerary.optimizeSoonTitle'), t('itinerary.optimizeSoonMessage'));
   return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={`${t('refine.title')}: ${about}`}
-      onPress={onPress}
-      style={({ pressed }) => [styles.refine, pressed && styles.dim]}
-    >
-      <View style={styles.refineIcon}>
-        <Icon name="sliders" size={22} color={colors.primary} />
-      </View>
-      <View style={styles.flex}>
-        <Text variant="bodyStrong">{t('refine.title')}</Text>
-        <Text variant="caption" color="inkSecondary">
-          {about}
+    <View style={styles.cards}>
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel={`${t('itinerary.refine')}, ${t('itinerary.free')}: ${refined ?? t('itinerary.refineText')}`}
+        onPress={onRefine}
+        style={({ pressed }) => [styles.card, styles.refine, pressed && styles.dim]}
+      >
+        <View style={[styles.badge, styles.badgeFree]}>
+          <Text variant="micro" style={styles.badgeFreeText}>
+            {t('itinerary.free')}
+          </Text>
+        </View>
+        <Text variant="subheading">{t('itinerary.refine')}</Text>
+        <Text variant="micro" color="inkSecondary" style={styles.cardText}>
+          {refined ?? t('itinerary.refineText')}
         </Text>
-      </View>
-      <Icon name="chevronRight" size={20} strokeWidth={2.2} color={colors.primary} />
-    </Pressable>
+      </Pressable>
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel={`${t('itinerary.optimize')}, ${t('itinerary.pro')}: ${t(few ? 'itinerary.optimizeFew' : 'itinerary.optimizeText')}`}
+        accessibilityState={{ disabled: few }}
+        disabled={few}
+        onPress={soon}
+        style={({ pressed }) => [styles.card, few ? styles.optimizeOff : styles.optimize, pressed && styles.dim]}
+      >
+        <View style={[styles.badge, few ? styles.badgeOff : styles.badgePro]}>
+          <Text variant="micro" style={few ? styles.badgeOffText : styles.badgeProText}>
+            {t('itinerary.pro')}
+          </Text>
+        </View>
+        <Text variant="subheading" color={few ? 'muted' : 'onPrimary'}>
+          {t('itinerary.optimize')}
+        </Text>
+        <Text variant="micro" style={[styles.cardText, { color: few ? colors.inkSecondary : '#E3F3F0' }]}>
+          {t(few ? 'itinerary.optimizeFew' : 'itinerary.optimizeText')}
+        </Text>
+      </Pressable>
+    </View>
   );
 }
 
@@ -283,17 +309,20 @@ const styles = StyleSheet.create({
   bar: { paddingHorizontal: spacing.sm, paddingTop: spacing.sm },
   content: { gap: spacing.xl, paddingHorizontal: screenPadding, paddingTop: spacing.sm, paddingBottom: spacing.xxxl },
   list: { gap: spacing.md },
-  refine: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.md,
-    padding: 14,
-    borderRadius: radius.lg,
-    borderWidth: 1,
-    borderColor: colors.infoBorder,
-    backgroundColor: colors.infoSurface,
-  },
-  refineIcon: { width: hitTarget, height: hitTarget, borderRadius: radius.pill, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.surface },
+  cards: { flexDirection: 'row', gap: 10 },
+  card: { flex: 1, gap: 6, padding: spacing.md, borderRadius: radius.lg },
+  refine: { borderWidth: 1, borderColor: colors.infoBorder, backgroundColor: colors.infoSurface },
+  optimize: { backgroundColor: colors.primary },
+  optimizeOff: { backgroundColor: colors.surfaceAlt },
+  cardText: { fontFamily: fontFamily.regular, lineHeight: 16 },
+  badge: { alignSelf: 'flex-start', height: 22, justifyContent: 'center', paddingHorizontal: spacing.sm, borderRadius: radius.pill },
+  badgeFree: { backgroundColor: colors.surface },
+  badgeFreeText: { color: '#0F5F58', fontSize: 11 },
+  // O selo PRO usa o fundo Sol claro com texto Sol (nota "planos" do design).
+  badgePro: { backgroundColor: '#FFE3D6' },
+  badgeProText: { color: '#B4451F', fontSize: 11, letterSpacing: 0.3 },
+  badgeOff: { backgroundColor: colors.surface },
+  badgeOffText: { color: colors.muted, fontSize: 11, letterSpacing: 0.3 },
   tabs: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs, padding: spacing.xs, borderRadius: radius.lg, backgroundColor: colors.surfaceAlt },
   tabList: { flexGrow: 1, gap: spacing.xs },
   tab: { flexGrow: 1, minWidth: 76, height: hitTarget, alignItems: 'center', justifyContent: 'center', paddingHorizontal: spacing.md, borderRadius: radius.sm },

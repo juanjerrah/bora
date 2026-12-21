@@ -1,0 +1,590 @@
+{
+ "tagline": {
+  "pt-BR": "Cânions do Xingó",
+  "en-US": "Xingó canyons",
+  "es-ES": "Cañones del Xingó"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 34,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito calor e chuva de vez em quando",
+    "en-US": "Very hot with occasional rain",
+    "es-ES": "Mucho calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 33,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 21,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 20,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 20,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 21,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 22,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 36,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Cânion do Xingó",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Usina Hidrelétrica de Xingó",
+   "wikipedia_title": "Q501132"
+  },
+  {
+   "name": "Museu de Arqueologia de Xingó",
+   "wikipedia_title": "Q10333745"
+  },
+  {
+   "name": "Rota do Cangaço",
+   "wikipedia_title": "Q123358837"
+  }
+ ],
+ "details": [
+  {
+   "slug": "canion-do-xingo",
+   "name": {
+    "pt-BR": "Cânion do Xingó",
+    "en-US": "Xingó Canyon",
+    "es-ES": "Cañón del Xingó"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Navegação entre paredões de rocha alaranjada, com parada para banho.",
+    "en-US": "A boat ride between orange rock walls, with a swim stop.",
+    "es-ES": "Navegación entre paredes de roca anaranjada, con parada para bañarse."
+   },
+   "about": {
+    "pt-BR": "A represa de Xingó encheu o cânion do rio São Francisco e o tornou navegável. O catamarã para na Gruta do Talhado, onde barcos menores entram na fenda.",
+    "en-US": "The Xingó dam filled the São Francisco canyon and made it navigable. The catamaran stops at Gruta do Talhado, where small boats slip into the gap.",
+    "es-ES": "La presa de Xingó llenó el cañón del río São Francisco y lo hizo navegable. El catamarán para en la Gruta do Talhado, donde barcas pequeñas entran en la grieta."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve antes em feriado",
+     "Leve chapéu e protetor"
+    ],
+    "en-US": [
+     "Book ahead on holidays",
+     "Bring a hat and sunscreen"
+    ],
+    "es-ES": [
+     "Reserva antes en festivos",
+     "Lleva sombrero y protector"
+    ]
+   },
+   "lat": -9.61739,
+   "lng": -37.81295,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "usina-hidreletrica-de-xingo",
+   "name": {
+    "pt-BR": "Usina Hidrelétrica de Xingó",
+    "en-US": "Xingó Dam",
+    "es-ES": "Central Hidroeléctrica de Xingó"
+   },
+   "kind": {
+    "pt-BR": "Usina hidrelétrica",
+    "en-US": "Hydroelectric dam",
+    "es-ES": "Central hidroeléctrica"
+   },
+   "neighborhood": "",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Uma das grandes usinas do São Francisco, com visita guiada.",
+    "en-US": "One of the São Francisco's big power plants, with guided visits.",
+    "es-ES": "Una de las grandes centrales del São Francisco, con visita guiada."
+   },
+   "about": {
+    "pt-BR": "A barragem fica na divisa de Sergipe e Alagoas e mudou a paisagem do baixo São Francisco. A visita mostra a casa de força e a vista do paredão.",
+    "en-US": "The dam sits on the Sergipe–Alagoas border and reshaped the lower São Francisco. Tours show the powerhouse and the view from the wall.",
+    "es-ES": "La presa está en el límite de Sergipe y Alagoas y cambió el paisaje del bajo São Francisco. La visita muestra la sala de máquinas y la vista desde el muro."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confirme se há visita no dia",
+     "Vá de sapato fechado"
+    ],
+    "en-US": [
+     "Confirm tours are running",
+     "Wear closed shoes"
+    ],
+    "es-ES": [
+     "Confirma si hay visita ese día",
+     "Lleva calzado cerrado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "rota-do-cangaco"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-de-arqueologia-de-xingo",
+   "name": {
+    "pt-BR": "Museu de Arqueologia de Xingó",
+    "en-US": "Xingó Archaeology Museum",
+    "es-ES": "Museo de Arqueología de Xingó"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Achados de quem viveu à beira do rio há milhares de anos.",
+    "en-US": "Finds from people who lived by the river thousands of years ago.",
+    "es-ES": "Hallazgos de quienes vivieron junto al río hace miles de años."
+   },
+   "about": {
+    "pt-BR": "Ligado à Universidade Federal de Sergipe, guarda peças salvas antes de a represa encher. Há sepultamentos, cerâmica e painéis sobre arte rupestre.",
+    "en-US": "Run by the Federal University of Sergipe, it holds pieces rescued before the reservoir filled. There are burials, pottery and panels on rock art.",
+    "es-ES": "Vinculado a la Universidad Federal de Sergipe, guarda piezas rescatadas antes de llenarse la presa. Hay enterramientos, cerámica y paneles sobre arte rupestre."
+   },
+   "tips": {
+    "pt-BR": [
+     "Junte com o passeio do cânion",
+     "Vá antes do fim da tarde"
+    ],
+    "en-US": [
+     "Combine it with the canyon trip",
+     "Go before late afternoon"
+    ],
+    "es-ES": [
+     "Combínalo con el paseo del cañón",
+     "Ve antes del final de la tarde"
+    ]
+   },
+   "lat": -9.62888,
+   "lng": -37.7983,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "rota-do-cangaco",
+   "name": {
+    "pt-BR": "Rota do Cangaço",
+    "en-US": "Cangaço Route",
+    "es-ES": "Ruta del Cangaço"
+   },
+   "kind": {
+    "pt-BR": "Trilha",
+    "en-US": "Hike",
+    "es-ES": "Sendero"
+   },
+   "neighborhood": "",
+   "categories": [
+    "history",
+    "adventure",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Barco e trilha até a grota onde Lampião foi morto em 1938.",
+    "en-US": "Boat and trail to the hollow where the outlaw Lampião was killed in 1938.",
+    "es-ES": "Barco y sendero hasta la hondonada donde mataron a Lampião en 1938."
+   },
+   "about": {
+    "pt-BR": "Você desce o São Francisco e caminha pela caatinga até a Grota do Angico, com guia vestido a caráter. O caminho conta a história do bando e da região.",
+    "en-US": "You go down the São Francisco and hike through caatinga scrub to Grota do Angico, with a costumed guide. The walk tells the story of the gang and the region.",
+    "es-ES": "Bajas por el São Francisco y caminas por la caatinga hasta la Grota do Angico, con un guía caracterizado. El camino cuenta la historia de la banda y la región."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá cedo: o sol castiga na caatinga",
+     "Leve água e tênis"
+    ],
+    "en-US": [
+     "Go early: the sun is harsh in the scrub",
+     "Bring water and sneakers"
+    ],
+    "es-ES": [
+     "Ve temprano: el sol castiga en la caatinga",
+     "Lleva agua y zapatillas"
+    ]
+   },
+   "lat": -9.65663,
+   "lng": -37.68076,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 360,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "usina-hidreletrica-de-xingo"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

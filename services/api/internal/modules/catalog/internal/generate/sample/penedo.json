@@ -1,0 +1,706 @@
+{
+ "tagline": {
+  "pt-BR": "Barroco no São Francisco",
+  "en-US": "Baroque on the river",
+  "es-ES": "Barroco en el São Francisco"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 21,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 21,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 22,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Centro histórico de Penedo",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Convento de Santa Maria dos Anjos",
+   "wikipedia_title": "Q10300652"
+  },
+  {
+   "name": "Igreja de Nossa Senhora da Corrente",
+   "wikipedia_title": "Q10300382"
+  },
+  {
+   "name": "Foz do São Francisco",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Theatro Sete de Setembro",
+   "wikipedia_title": "Q67176312"
+  }
+ ],
+ "details": [
+  {
+   "slug": "centro-historico-de-penedo",
+   "name": {
+    "pt-BR": "Centro histórico de Penedo",
+    "en-US": "Penedo Historic Center",
+    "es-ES": "Centro histórico de Penedo"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Igrejas e sobrados sobre uma rocha à beira do São Francisco.",
+    "en-US": "Churches and townhouses on a rock above the São Francisco.",
+    "es-ES": "Iglesias y casonas sobre una roca a orillas del São Francisco."
+   },
+   "about": {
+    "pt-BR": "Penedo passou pelas mãos de portugueses e holandeses e enriqueceu com o comércio do rio. O centro é tombado e cabe numa manhã a pé.",
+    "en-US": "Penedo passed between Portuguese and Dutch hands and grew rich on river trade. The listed center fits into a morning's walk.",
+    "es-ES": "Penedo pasó por manos portuguesas y holandesas y se enriqueció con el comercio del río. El centro está protegido y cabe en una mañana a pie."
+   },
+   "tips": {
+    "pt-BR": [
+     "Comece pela Rocheira e suba",
+     "Domingo muita coisa fecha"
+    ],
+    "en-US": [
+     "Start at Rocheira and work uphill",
+     "Much is closed on Sundays"
+    ],
+    "es-ES": [
+     "Empieza por la Rocheira y sube",
+     "El domingo cierra mucho"
+    ]
+   },
+   "lat": -10.28723,
+   "lng": -36.58193,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [
+    "convento-de-santa-maria-dos-anjos",
+    "igreja-de-nossa-senhora-da-corrente"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "convento-de-santa-maria-dos-anjos",
+   "name": {
+    "pt-BR": "Convento de Santa Maria dos Anjos",
+    "en-US": "Convent of Santa Maria dos Anjos",
+    "es-ES": "Convento de Santa Maria dos Anjos"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Conjunto franciscano com altares dourados e teto em perspectiva.",
+    "en-US": "A Franciscan complex with gilded altars and an illusionist ceiling.",
+    "es-ES": "Conjunto franciscano con altares dorados y techo en perspectiva."
+   },
+   "about": {
+    "pt-BR": "Levou cerca de cem anos para ficar pronto, entre os séculos 17 e 18. A pintura do teto engana o olho e parece abrir a igreja para o céu.",
+    "en-US": "It took about a hundred years to build, across the 17th and 18th centuries. The ceiling painting tricks the eye, as if the church opened to the sky.",
+    "es-ES": "Tardó unos cien años en terminarse, entre los siglos XVII y XVIII. La pintura del techo engaña al ojo y parece abrir la iglesia al cielo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Ande devagar olhando o teto",
+     "Vista-se com discrição"
+    ],
+    "en-US": [
+     "Walk slowly with your eyes on the ceiling",
+     "Dress modestly"
+    ],
+    "es-ES": [
+     "Camina despacio mirando el techo",
+     "Viste con discreción"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "centro-historico-de-penedo",
+    "igreja-de-nossa-senhora-da-corrente"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "igreja-de-nossa-senhora-da-corrente",
+   "name": {
+    "pt-BR": "Igreja de Nossa Senhora da Corrente",
+    "en-US": "Church of Nossa Senhora da Corrente",
+    "es-ES": "Iglesia de Nossa Senhora da Corrente"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Azulejos portugueses, ouro e uma porta que escondia escravizados.",
+    "en-US": "Portuguese tiles, gold and a door that hid enslaved people.",
+    "es-ES": "Azulejos portugueses, oro y una puerta que ocultaba a esclavizados."
+   },
+   "about": {
+    "pt-BR": "É do século 18 e pertenceu a uma família que, segundo se conta na cidade, abrigava quem fugia da escravidão num esconderijo no altar.",
+    "en-US": "It dates from the 18th century and belonged to a family said to have sheltered people fleeing slavery in a hiding place by the altar.",
+    "es-ES": "Es del siglo XVIII y perteneció a una familia que, según se cuenta en la ciudad, refugiaba a quienes huían de la esclavitud en un escondite junto al altar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Peça para ver o esconderijo",
+     "Fica de frente para o rio"
+    ],
+    "en-US": [
+     "Ask to see the hiding place",
+     "It faces the river"
+    ],
+    "es-ES": [
+     "Pide ver el escondite",
+     "Está frente al río"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 45,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "centro-historico-de-penedo",
+    "convento-de-santa-maria-dos-anjos"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "foz-do-sao-francisco",
+   "name": {
+    "pt-BR": "Foz do São Francisco",
+    "en-US": "São Francisco River Mouth",
+    "es-ES": "Desembocadura del São Francisco"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "Piaçabuçu",
+   "categories": [
+    "nature",
+    "adventure",
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Barco até onde o Velho Chico encontra o mar, entre dunas.",
+    "en-US": "A boat to where the \"Velho Chico\" meets the sea, among dunes.",
+    "es-ES": "Barco hasta donde el \"Velho Chico\" se une al mar, entre dunas."
+   },
+   "about": {
+    "pt-BR": "O passeio sai de Piaçabuçu, cidade vizinha, e passa por ilhas e coqueirais. Na foz você desce nas dunas e toma banho em lagoas.",
+    "en-US": "Trips leave from neighboring Piaçabuçu past islands and palm groves. At the mouth you get off on the dunes and swim in lagoons.",
+    "es-ES": "El paseo sale de Piaçabuçu, ciudad vecina, y pasa por islas y palmerales. En la desembocadura bajas en las dunas y te bañas en lagunas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve água e chapéu: não há sombra",
+     "Compre doces dos vendedores nas dunas"
+    ],
+    "en-US": [
+     "Bring water and a hat: no shade",
+     "Buy sweets from the dune vendors"
+    ],
+    "es-ES": [
+     "Lleva agua y sombrero: no hay sombra",
+     "Compra dulces a los vendedores de las dunas"
+    ]
+   },
+   "lat": -10.40669,
+   "lng": -36.43365,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "theatro-sete-de-setembro",
+   "name": {
+    "pt-BR": "Theatro Sete de Setembro",
+    "en-US": "Sete de Setembro Theater",
+    "es-ES": "Teatro Sete de Setembro"
+   },
+   "kind": {
+    "pt-BR": "Teatro",
+    "en-US": "Theater",
+    "es-ES": "Teatro"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Teatro de 1884, com fachada neoclássica e estátuas das musas.",
+    "en-US": "An 1884 theater with a neoclassical facade and statues of the muses.",
+    "es-ES": "Teatro de 1884, con fachada neoclásica y estatuas de las musas."
+   },
+   "about": {
+    "pt-BR": "Foi o primeiro de Alagoas e segue em uso. A sala é pequena, em ferradura, com camarotes de madeira.",
+    "en-US": "It was the first in Alagoas and is still in use. The horseshoe hall is small, with wooden boxes.",
+    "es-ES": "Fue el primero de Alagoas y sigue en uso. La sala es pequeña, en herradura, con palcos de madera."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pergunte se há ensaio aberto",
+     "Junte com o passeio a pé"
+    ],
+    "en-US": [
+     "Ask about open rehearsals",
+     "Pair it with the walking route"
+    ],
+    "es-ES": [
+     "Pregunta si hay ensayo abierto",
+     "Combínalo con el paseo a pie"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "centro-historico-de-penedo",
+    "convento-de-santa-maria-dos-anjos"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

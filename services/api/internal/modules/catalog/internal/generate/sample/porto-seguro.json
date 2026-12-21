@@ -1,0 +1,815 @@
+{
+ "tagline": {
+  "pt-BR": "Onde o Brasil começou",
+  "en-US": "Where Brazil began",
+  "es-ES": "Donde empezó Brasil"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 22,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 22,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Centro Histórico de Porto Seguro",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Taperapuã",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Arraial d'Ajuda",
+   "wikipedia_title": "Q699112"
+  },
+  {
+   "name": "Parque Marinho do Recife de Fora",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Passarela do Descobrimento",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Reserva da Jaqueira",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "centro-historico-de-porto-seguro",
+   "name": {
+    "pt-BR": "Centro Histórico de Porto Seguro",
+    "en-US": "Porto Seguro Historic Center",
+    "es-ES": "Centro Histórico de Porto Seguro"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Cidade Alta",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Igrejas e casinhas coloniais no alto da falésia, com o mar lá embaixo.",
+    "en-US": "Colonial churches and cottages on a clifftop, with the sea below.",
+    "es-ES": "Iglesias y casitas coloniales en lo alto del acantilado, con el mar abajo."
+   },
+   "about": {
+    "pt-BR": "A Cidade Alta guarda construções dos primeiros séculos da colônia e o Marco do Descobrimento. O gramado em volta é aberto, e a vista pega a foz do rio Buranhém.",
+    "en-US": "The upper town keeps buildings from the first colonial centuries and the Discovery Marker. The lawns around it are open, with views over the mouth of the Buranhém river.",
+    "es-ES": "La ciudad alta conserva construcciones de los primeros siglos de la colonia y el Marco del Descubrimiento. El césped de alrededor es abierto y la vista abarca la desembocadura del río Buranhém."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá no fim da tarde, quando o sol baixa",
+     "Dá para subir a pé pela escadaria"
+    ],
+    "en-US": [
+     "Go late in the day, when the sun drops",
+     "You can walk up the stairway"
+    ],
+    "es-ES": [
+     "Ve al final de la tarde, cuando baja el sol",
+     "Se puede subir a pie por la escalinata"
+    ]
+   },
+   "lat": -16.43707,
+   "lng": -39.06494,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "reserva-da-jaqueira"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-taperapua",
+   "name": {
+    "pt-BR": "Praia de Taperapuã",
+    "en-US": "Taperapuã Beach",
+    "es-ES": "Playa de Taperapuã"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Taperapuã",
+   "categories": [
+    "beaches",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "A praia das grandes barracas, com música, dança e mar calmo.",
+    "en-US": "The beach of big beach clubs, with music, dancing and calm sea.",
+    "es-ES": "La playa de los grandes chiringuitos, con música, baile y mar tranquilo."
+   },
+   "about": {
+    "pt-BR": "Fica na orla norte e reúne as barracas mais conhecidas da cidade, com aulas de dança ao longo do dia. O mar raso ajuda quem vai com criança.",
+    "en-US": "It sits on the northern seafront and has the city's best-known beach clubs, with dance classes through the day. Shallow water suits families.",
+    "es-ES": "Está en la costa norte y reúne los chiringuitos más conocidos de la ciudad, con clases de baile durante el día. El mar poco profundo va bien con niños."
+   },
+   "tips": {
+    "pt-BR": [
+     "Para sossego, ande para longe das barracas grandes",
+     "Pergunte o consumo mínimo antes de sentar"
+    ],
+    "en-US": [
+     "For quiet, walk away from the big clubs",
+     "Ask about minimum spend before sitting down"
+    ],
+    "es-ES": [
+     "Si buscas calma, aléjate de los chiringuitos grandes",
+     "Pregunta el consumo mínimo antes de sentarte"
+    ]
+   },
+   "lat": -16.3897,
+   "lng": -39.0294,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "arraial-d-ajuda"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "arraial-d-ajuda",
+   "name": {
+    "pt-BR": "Arraial d'Ajuda",
+    "en-US": "Arraial d'Ajuda",
+    "es-ES": "Arraial d'Ajuda"
+   },
+   "kind": {
+    "pt-BR": "Praia e vila",
+    "en-US": "Beach village",
+    "es-ES": "Playa y pueblo"
+   },
+   "neighborhood": "Arraial d'Ajuda",
+   "categories": [
+    "beaches",
+    "shopping",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Vila do outro lado do rio, com ruas de pedestres, praias e falésias.",
+    "en-US": "A village across the river, with pedestrian lanes, beaches and cliffs.",
+    "es-ES": "Un pueblo al otro lado del río, con calles peatonales, playas y acantilados."
+   },
+   "about": {
+    "pt-BR": "Você atravessa de balsa e sobe até o centrinho, em volta da igreja de Nossa Senhora d'Ajuda. De dia o programa é praia, como Mucugê e Pitinga; à noite, a rua do Mucugê enche.",
+    "en-US": "You cross by ferry and head up to the small center around the church of Nossa Senhora d'Ajuda. Days are for beaches like Mucugê and Pitinga; at night, Mucugê street fills up.",
+    "es-ES": "Cruzas en balsa y subes al pequeño centro, alrededor de la iglesia de Nossa Senhora d'Ajuda. De día el plan es playa, como Mucugê y Pitinga; de noche se llena la calle Mucugê."
+   },
+   "tips": {
+    "pt-BR": [
+     "Atrás da igreja há um mirante com fitinhas",
+     "Em feriado, a fila da balsa cresce"
+    ],
+    "en-US": [
+     "Behind the church there's a viewpoint with ribbons",
+     "Ferry lines grow on holidays"
+    ],
+    "es-ES": [
+     "Detrás de la iglesia hay un mirador con cintas",
+     "En festivos crece la fila de la balsa"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 480,
+   "best_time": "any",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-taperapua"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "parque-marinho-do-recife-de-fora",
+   "name": {
+    "pt-BR": "Parque Marinho do Recife de Fora",
+    "en-US": "Recife de Fora Marine Park",
+    "es-ES": "Parque Marino Recife de Fora"
+   },
+   "kind": {
+    "pt-BR": "Piscinas naturais",
+    "en-US": "Natural pools",
+    "es-ES": "Piscinas naturales"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Recife de corais em alto-mar, com piscinas para mergulho de snorkel.",
+    "en-US": "An offshore coral reef with pools for snorkeling.",
+    "es-ES": "Arrecife de coral mar adentro, con piscinas para hacer snorkel."
+   },
+   "about": {
+    "pt-BR": "O barco sai na maré baixa e para num recife protegido, onde peixes aparecem em piscinas rasas. O número de visitantes é controlado.",
+    "en-US": "Boats leave at low tide and stop at a protected reef where fish show up in shallow pools. Visitor numbers are limited.",
+    "es-ES": "El barco sale con marea baja y para en un arrecife protegido, donde aparecen peces en piscinas poco profundas. El número de visitantes está controlado."
+   },
+   "tips": {
+    "pt-BR": [
+     "O passeio depende da maré: marque cedo na viagem",
+     "Use sapatilha e não pise nos corais"
+    ],
+    "en-US": [
+     "The trip depends on tides: book early in your stay",
+     "Wear water shoes and don't step on coral"
+    ],
+    "es-ES": [
+     "El paseo depende de la marea: resérvalo pronto",
+     "Lleva escarpines y no pises los corales"
+    ]
+   },
+   "lat": -16.41,
+   "lng": -38.99,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "passarela-do-descobrimento",
+   "name": {
+    "pt-BR": "Passarela do Descobrimento",
+    "en-US": "Passarela do Descobrimento",
+    "es-ES": "Passarela do Descobrimento"
+   },
+   "kind": {
+    "pt-BR": "Rua",
+    "en-US": "Street",
+    "es-ES": "Calle"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "nightlife",
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "A antiga Passarela do Álcool: barracas, artesanato, comida e música à noite.",
+    "en-US": "The old \"Passarela do Álcool\": stalls, crafts, food and music at night.",
+    "es-ES": "La antigua Passarela do Álcool: puestos, artesanía, comida y música de noche."
+   },
+   "about": {
+    "pt-BR": "É a rua à beira do rio onde a cidade se encontra depois da praia. Casarões coloridos viraram restaurantes e lojas, e as barracas de bebida servem o capeta, drinque local.",
+    "en-US": "This riverside street is where the city meets after the beach. Colorful old houses are now restaurants and shops, and drink stalls serve capeta, a local cocktail.",
+    "es-ES": "Es la calle junto al río donde la ciudad se reúne después de la playa. Las casas de colores son hoy restaurantes y tiendas, y los puestos sirven capeta, un cóctel local."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue com fome e belisque nas barracas",
+     "Pechinche no artesanato"
+    ],
+    "en-US": [
+     "Arrive hungry and graze at the stalls",
+     "Haggle over crafts"
+    ],
+    "es-ES": [
+     "Llega con hambre y pica en los puestos",
+     "Regatea en la artesanía"
+    ]
+   },
+   "lat": -16.45227,
+   "lng": -39.06378,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Só ganha vida à noite",
+      "en-US": "It only comes alive at night",
+      "es-ES": "Solo cobra vida de noche"
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "reserva-da-jaqueira",
+   "name": {
+    "pt-BR": "Reserva da Jaqueira",
+    "en-US": "Jaqueira Pataxó Reserve",
+    "es-ES": "Reserva Pataxó de la Jaqueira"
+   },
+   "kind": {
+    "pt-BR": "Comunidade indígena",
+    "en-US": "Indigenous community",
+    "es-ES": "Comunidad indígena"
+   },
+   "neighborhood": "Coroa Vermelha",
+   "categories": [
+    "history",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Visita a uma aldeia pataxó, com trilha na mata, conversa e comida.",
+    "en-US": "A visit to a Pataxó community, with a forest trail, talks and food.",
+    "es-ES": "Visita a una aldea pataxó, con sendero en la selva, charla y comida."
+   },
+   "about": {
+    "pt-BR": "Os próprios pataxós recebem os visitantes numa área de mata atlântica. Você ouve sobre plantas, costumes e história, e pode provar peixe assado na folha.",
+    "en-US": "The Pataxó themselves host visitors in an area of Atlantic Forest. You hear about plants, customs and history, and can try fish baked in leaves.",
+    "es-ES": "Los propios pataxós reciben a los visitantes en una zona de mata atlántica. Oyes hablar de plantas, costumbres e historia, y puedes probar pescado asado en hoja."
+   },
+   "tips": {
+    "pt-BR": [
+     "Combine a visita antes de ir",
+     "Peça licença para fotografar pessoas"
+    ],
+    "en-US": [
+     "Arrange the visit ahead",
+     "Ask before photographing people"
+    ],
+    "es-ES": [
+     "Acuerda la visita antes de ir",
+     "Pide permiso para fotografiar a las personas"
+    ]
+   },
+   "lat": -16.37093,
+   "lng": -39.03604,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "centro-historico-de-porto-seguro"
+   ],
+   "popularity": 76,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

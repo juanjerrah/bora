@@ -157,6 +157,30 @@ func (s *Store) Countries(ctx context.Context) ([]app.Country, error) {
 	})
 }
 
+// LiveCities lista as cidades publicadas, da mais para a menos popular.
+func (s *Store) LiveCities(ctx context.Context) ([]domain.Destination, error) {
+	return s.destinations(ctx, `SELECT `+destinationColumns+`, l.places_count
+		FROM catalog.destination_rows d JOIN catalog.live_cities l ON l.id = d.id`+destinationJoins+`
+		ORDER BY d.popularity DESC, d.slug`)
+}
+
+// Trending lista as cidades publicadas mais abertas pela busca desde since.
+func (s *Store) Trending(ctx context.Context, since time.Time, limit int) ([]domain.Destination, error) {
+	return s.destinations(ctx, `SELECT `+destinationColumns+`, l.places_count
+		FROM catalog.destination_rows d JOIN catalog.live_cities l ON l.id = d.id`+destinationJoins+`
+		LEFT JOIN (SELECT city_id, sum(hits) AS hits FROM catalog.city_search_hits WHERE day >= $1::date
+			GROUP BY city_id) h ON h.city_id = d.id
+		ORDER BY coalesce(h.hits, 0) DESC, d.popularity DESC, d.slug LIMIT $2`, since, limit)
+}
+
+// AddSearchHit soma uma abertura pela busca no dia de hoje.
+func (s *Store) AddSearchHit(ctx context.Context, destinationID string) error {
+	_, err := s.DB.Exec(ctx, `INSERT INTO catalog.city_search_hits (city_id)
+		SELECT l.id FROM catalog.live_cities l WHERE l.id = $1
+		ON CONFLICT (city_id, day) DO UPDATE SET hits = catalog.city_search_hits.hits + 1`, destinationID)
+	return err
+}
+
 var escapeLike = strings.NewReplacer(`\`, `\\`, `%`, `\%`, `_`, `\_`)
 
 // Search procura no começo das palavras e, por semelhança, perdoa erro de digitação.

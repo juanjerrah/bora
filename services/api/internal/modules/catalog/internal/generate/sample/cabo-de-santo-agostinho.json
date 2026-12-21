@@ -1,0 +1,709 @@
+{
+ "tagline": {
+  "pt-BR": "Mirantes e enseadas",
+  "en-US": "Viewpoints and coves",
+  "es-ES": "Miradores y ensenadas"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Praia de Calhetas",
+   "wikipedia_title": "Q10352751"
+  },
+  {
+   "name": "Vila de Nazaré",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Gaibu",
+   "wikipedia_title": "Q11038080"
+  },
+  {
+   "name": "Praia do Paiva",
+   "wikipedia_title": "Q10353063"
+  },
+  {
+   "name": "Forte Castelo do Mar",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "praia-de-calhetas",
+   "name": {
+    "pt-BR": "Praia de Calhetas",
+    "en-US": "Calhetas Beach",
+    "es-ES": "Playa de Calhetas"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Gaibu",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Enseada em forma de coração, cercada de pedras e coqueiros.",
+    "en-US": "A heart-shaped cove ringed by rocks and palms.",
+    "es-ES": "Ensenada en forma de corazón, rodeada de rocas y cocoteros."
+   },
+   "about": {
+    "pt-BR": "É pequena e fica cheia no fim de semana. A água é boa para snorkel perto das pedras, e há tirolesa e restaurante.",
+    "en-US": "It's small and fills up on weekends. Snorkeling is good by the rocks, and there's a zip line and restaurant.",
+    "es-ES": "Es pequeña y se llena el fin de semana. El agua es buena para snorkel cerca de las rocas, y hay tirolina y restaurante."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá em dia de semana",
+     "Leve máscara de mergulho"
+    ],
+    "en-US": [
+     "Go on a weekday",
+     "Bring a snorkel mask"
+    ],
+    "es-ES": [
+     "Ve entre semana",
+     "Lleva máscara de buceo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-gaibu",
+    "praia-do-paiva"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "vila-de-nazare",
+   "name": {
+    "pt-BR": "Vila de Nazaré",
+    "en-US": "Nazaré Village",
+    "es-ES": "Pueblo de Nazaré"
+   },
+   "kind": {
+    "pt-BR": "Sítio histórico",
+    "en-US": "Historic site",
+    "es-ES": "Sitio histórico"
+   },
+   "neighborhood": "Nazaré",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Igreja, ruínas e farol no alto do cabo, com mar dos dois lados.",
+    "en-US": "A church, ruins and lighthouse atop the cape, with sea on both sides.",
+    "es-ES": "Iglesia, ruinas y faro en lo alto del cabo, con mar a ambos lados."
+   },
+   "about": {
+    "pt-BR": "A igreja é do século 16 ou 17 e ao lado ficam ruínas de um convento carmelita. Há quem defenda que Pinzón chegou aqui antes de Cabral.",
+    "en-US": "The church dates from colonial times, next to the ruins of a Carmelite convent. Some hold that Pinzón landed here before Cabral.",
+    "es-ES": "La iglesia es de época colonial y al lado quedan ruinas de un convento carmelita. Hay quien sostiene que Pinzón llegó aquí antes que Cabral."
+   },
+   "tips": {
+    "pt-BR": [
+     "Desça a trilha até o forte Castelo do Mar",
+     "Leve água"
+    ],
+    "en-US": [
+     "Take the trail down to the Castelo do Mar fort",
+     "Bring water"
+    ],
+    "es-ES": [
+     "Baja el sendero hasta el fuerte Castelo do Mar",
+     "Lleva agua"
+    ]
+   },
+   "lat": -8.35168,
+   "lng": -34.949,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "forte-castelo-do-mar"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-gaibu",
+   "name": {
+    "pt-BR": "Praia de Gaibu",
+    "en-US": "Gaibu Beach",
+    "es-ES": "Playa de Gaibu"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Gaibu",
+   "categories": [
+    "beaches",
+    "adventure",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "A praia mais movimentada da cidade, com surfe e barracas.",
+    "en-US": "The town's busiest beach, with surf and beach bars.",
+    "es-ES": "La playa más concurrida de la ciudad, con surf y chiringuitos."
+   },
+   "about": {
+    "pt-BR": "Tem trecho calmo e trecho com ondas, no lado das pedras. A vila atrás tem pousadas e restaurantes simples.",
+    "en-US": "There's a calm stretch and a wavy one, by the rocks. The village behind has inns and simple restaurants.",
+    "es-ES": "Tiene un tramo tranquilo y otro con olas, junto a las rocas. El pueblo de atrás tiene posadas y restaurantes sencillos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Atenção às placas sobre banho de mar",
+     "Siga a pé até Calhetas"
+    ],
+    "en-US": [
+     "Heed the swimming signs",
+     "Walk on to Calhetas"
+    ],
+    "es-ES": [
+     "Atiende a los avisos de baño",
+     "Sigue a pie hasta Calhetas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-calhetas",
+    "praia-do-paiva"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-do-paiva",
+   "name": {
+    "pt-BR": "Praia do Paiva",
+    "en-US": "Paiva Beach",
+    "es-ES": "Playa de Paiva"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Paiva",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Praia longa e vazia logo ao sul do Recife.",
+    "en-US": "A long, empty beach just south of Recife.",
+    "es-ES": "Playa larga y vacía justo al sur de Recife."
+   },
+   "about": {
+    "pt-BR": "Chega-se pela ponte com pedágio, passando por uma reserva de mata. O mar tem recifes em alguns pontos e é aberto em outros.",
+    "en-US": "You get there over a toll bridge, past a forest reserve. The sea has reefs in places and is open in others.",
+    "es-ES": "Se llega por un puente con peaje, pasando por una reserva de selva. El mar tiene arrecifes en algunos puntos y es abierto en otros."
+   },
+   "tips": {
+    "pt-BR": [
+     "Respeite a sinalização de tubarão",
+     "Leve o que for comer"
+    ],
+    "en-US": [
+     "Respect the shark warnings",
+     "Bring your own food"
+    ],
+    "es-ES": [
+     "Respeta los avisos de tiburones",
+     "Lleva lo que vayas a comer"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-calhetas",
+    "praia-de-gaibu"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "forte-castelo-do-mar",
+   "name": {
+    "pt-BR": "Forte Castelo do Mar",
+    "en-US": "Castelo do Mar Fort",
+    "es-ES": "Fuerte Castelo do Mar"
+   },
+   "kind": {
+    "pt-BR": "Fortaleza",
+    "en-US": "Fortress",
+    "es-ES": "Fortaleza"
+   },
+   "neighborhood": "Nazaré",
+   "categories": [
+    "history",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Ruínas de um forte sobre as pedras, na ponta do cabo.",
+    "en-US": "Fort ruins on the rocks at the tip of the cape.",
+    "es-ES": "Ruinas de un fuerte sobre las rocas, en la punta del cabo."
+   },
+   "about": {
+    "pt-BR": "Defendia a entrada do porto de Suape nas guerras contra os holandeses. A trilha sai da vila de Nazaré e desce entre a mata e o mar.",
+    "en-US": "It defended the Suape inlet in the wars against the Dutch. The trail leaves Nazaré village and drops between forest and sea.",
+    "es-ES": "Defendía la entrada de Suape en las guerras contra los holandeses. El sendero sale del pueblo de Nazaré y baja entre la selva y el mar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de tênis",
+     "Não chegue perto da borda com onda"
+    ],
+    "en-US": [
+     "Wear sneakers",
+     "Keep off the edge when waves are up"
+    ],
+    "es-ES": [
+     "Ve con zapatillas",
+     "No te acerques al borde con olas"
+    ]
+   },
+   "lat": -8.35857,
+   "lng": -34.94503,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "vila-de-nazare"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

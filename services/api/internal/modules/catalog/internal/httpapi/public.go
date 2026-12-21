@@ -10,6 +10,7 @@ import (
 	"slices"
 	"strconv"
 	"strings"
+	"time"
 
 	"bora/services/api/internal/modules/catalog/internal/app"
 	"bora/services/api/internal/modules/catalog/internal/domain"
@@ -29,6 +30,8 @@ func (h *Handler) Register(mux *http.ServeMux) {
 	mux.HandleFunc("GET /v1/catalog/nearby", h.nearby)
 	mux.HandleFunc("GET /v1/catalog/search", h.search)
 	mux.HandleFunc("GET /v1/catalog/countries", h.countries)
+	mux.HandleFunc("GET /v1/catalog/explore", h.explore)
+	mux.HandleFunc("POST /v1/catalog/destinations/{id}/search-hits", h.searchHit)
 	mux.HandleFunc("GET /v1/catalog/destinations", h.destinations)
 	mux.HandleFunc("GET /v1/catalog/destinations/{id}", h.destination)
 	mux.HandleFunc("GET /v1/catalog/destinations/{id}/places", h.places)
@@ -256,6 +259,40 @@ func (h *Handler) countries(w http.ResponseWriter, r *http.Request) {
 	httpx.JSON(w, http.StatusOK, map[string]any{"countries": mapList(list, func(c app.Country) countryDTO {
 		return countryDTO{ID: c.ID, Code: c.CountryCode, Name: c.Name.In(l), Cities: mapList(c.Cities, func(t domain.Text) string { return t.In(l) })}
 	})})
+}
+
+func (h *Handler) explore(w http.ResponseWriter, r *http.Request) {
+	e, err := h.Svc.Explore(r.Context(), time.Now())
+	if err != nil {
+		h.fail(w, r, err)
+		return
+	}
+	type regionDTO struct {
+		Code   string           `json:"code"`
+		Cities []destinationDTO `json:"cities"`
+	}
+	l := lang(r)
+	toDTO := func(d domain.Destination) destinationDTO { return toDestination(d, l) }
+	cached(w)
+	httpx.JSON(w, http.StatusOK, map[string]any{
+		"trending": mapList(e.Trending, toDTO),
+		"regions": mapList(e.Regions, func(g app.WorldRegion) regionDTO {
+			return regionDTO{Code: g.Code, Cities: mapList(g.Cities, toDTO)}
+		}),
+	})
+}
+
+// searchHit conta que alguém abriu o destino pela busca. Não diz quem: é só a contagem.
+func (h *Handler) searchHit(w http.ResponseWriter, r *http.Request) {
+	id, ok := pathID(w, r)
+	if !ok {
+		return
+	}
+	if err := h.Svc.AddSearchHit(r.Context(), id); err != nil {
+		h.fail(w, r, err)
+		return
+	}
+	w.WriteHeader(http.StatusNoContent)
 }
 
 func (h *Handler) destinations(w http.ResponseWriter, r *http.Request) {

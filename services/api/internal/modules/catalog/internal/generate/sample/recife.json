@@ -158,6 +158,34 @@
   {
    "name": "Praia de Boa Viagem",
    "wikipedia_title": "Boa Viagem, Recife"
+  },
+  {
+   "name": "Oficina Cerâmica Francisco Brennand",
+   "wikipedia_title": "Q25439779"
+  },
+  {
+   "name": "Paço do Frevo",
+   "wikipedia_title": "Q25440244"
+  },
+  {
+   "name": "Cais do Sertão",
+   "wikipedia_title": "Q25439784"
+  },
+  {
+   "name": "Capela Dourada",
+   "wikipedia_title": "Q18242384"
+  },
+  {
+   "name": "Casa da Cultura",
+   "wikipedia_title": "Q9698286"
+  },
+  {
+   "name": "Mercado de São José",
+   "wikipedia_title": "Q6818002"
+  },
+  {
+   "name": "Ilha de Itamaracá",
+   "wikipedia_title": "Q587114"
   }
  ],
  "details": [
@@ -700,6 +728,768 @@
     "season": "high",
     "period_fit": "medium",
     "texts": "high"
+   }
+  },
+  {
+   "slug": "oficina-ceramica-francisco-brennand",
+   "name": {
+    "pt-BR": "Oficina Cerâmica Francisco Brennand",
+    "en-US": "Francisco Brennand Ceramics Workshop",
+    "es-ES": "Taller de Cerámica Francisco Brennand"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Várzea",
+   "categories": [
+    "museums",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Esculturas de cerâmica num antigo engenho, no meio da mata.",
+    "en-US": "Ceramic sculptures in an old mill, deep in the forest.",
+    "es-ES": "Esculturas de cerámica en un antiguo ingenio, en medio de la selva."
+   },
+   "about": {
+    "pt-BR": "Francisco Brennand transformou a olaria da família em ateliê e museu a céu aberto. São centenas de figuras entre jardins, lagos e galpões.",
+    "en-US": "Francisco Brennand turned the family brickworks into a studio and open-air museum. Hundreds of figures stand among gardens, ponds and sheds.",
+    "es-ES": "Francisco Brennand convirtió la alfarería familiar en taller y museo al aire libre. Son cientos de figuras entre jardines, estanques y naves."
+   },
+   "tips": {
+    "pt-BR": [
+     "Junte com o Instituto Ricardo Brennand, no mesmo bairro",
+     "Vá de carro"
+    ],
+    "en-US": [
+     "Pair it with the Ricardo Brennand Institute nearby",
+     "Go by car"
+    ],
+    "es-ES": [
+     "Combínalo con el Instituto Ricardo Brennand, en el mismo barrio",
+     "Ve en coche"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "instituto-ricardo-brennand",
+    "paco-do-frevo"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "paco-do-frevo",
+   "name": {
+    "pt-BR": "Paço do Frevo",
+    "en-US": "Paço do Frevo",
+    "es-ES": "Paço do Frevo"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Bairro do Recife",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O museu do frevo, com música, sombrinhas e aula de passo.",
+    "en-US": "The frevo museum, with music, tiny umbrellas and dance lessons.",
+    "es-ES": "El museo del frevo, con música, sombrillas y clase de baile."
+   },
+   "about": {
+    "pt-BR": "Conta como nasceu o ritmo que move o carnaval pernambucano, reconhecido pela Unesco. No último andar, os estandartes dos blocos ficam sob um piso de vidro.",
+    "en-US": "It tells how the rhythm behind Pernambuco's carnival, recognized by UNESCO, was born. On the top floor, carnival banners lie under a glass floor.",
+    "es-ES": "Cuenta cómo nació el ritmo que mueve el carnaval de Pernambuco, reconocido por la Unesco. En la última planta, los estandartes están bajo un suelo de vidrio."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pergunte pela vivência de dança",
+     "Fica a passos do Marco Zero"
+    ],
+    "en-US": [
+     "Ask about the dance session",
+     "It's steps from Marco Zero"
+    ],
+    "es-ES": [
+     "Pregunta por la clase de baile",
+     "Está a pasos del Marco Zero"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 100,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "instituto-ricardo-brennand",
+    "oficina-ceramica-francisco-brennand"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "cais-do-sertao",
+   "name": {
+    "pt-BR": "Cais do Sertão",
+    "en-US": "Cais do Sertão",
+    "es-ES": "Cais do Sertão"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Bairro do Recife",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Museu interativo sobre o sertão e a obra de Luiz Gonzaga.",
+    "en-US": "An interactive museum on the backlands and Luiz Gonzaga's music.",
+    "es-ES": "Museo interactivo sobre el sertón y la obra de Luiz Gonzaga."
+   },
+   "about": {
+    "pt-BR": "Ocupa um armazém do porto e tem um riacho cenográfico que lembra o São Francisco. Você ouve, toca instrumentos e canta no karaokê.",
+    "en-US": "It fills a port warehouse, with an indoor stream evoking the São Francisco river. You listen, play instruments and sing karaoke.",
+    "es-ES": "Ocupa un almacén del puerto y tiene un arroyo escenográfico que recuerda el São Francisco. Escuchas, tocas instrumentos y cantas en el karaoke."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve ao menos uma hora e meia",
+     "Termine no cais ao entardecer"
+    ],
+    "en-US": [
+     "Allow at least ninety minutes",
+     "End on the quay at dusk"
+    ],
+    "es-ES": [
+     "Reserva al menos hora y media",
+     "Termina en el muelle al atardecer"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 75,
+   "duration_max_minutes": 120,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "instituto-ricardo-brennand",
+    "oficina-ceramica-francisco-brennand"
+   ],
+   "popularity": 76,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "capela-dourada",
+   "name": {
+    "pt-BR": "Capela Dourada",
+    "en-US": "Golden Chapel",
+    "es-ES": "Capilla Dorada"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Santo Antônio",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Capela do fim do século 17 forrada de madeira dourada.",
+    "en-US": "A late 17th-century chapel lined with gilded wood.",
+    "es-ES": "Capilla de finales del siglo XVII revestida de madera dorada."
+   },
+   "about": {
+    "pt-BR": "Pertence à Ordem Terceira de São Francisco e é um marco do barroco no país. A visita inclui o museu franciscano de arte sacra.",
+    "en-US": "It belongs to the Third Order of Saint Francis and is a landmark of Brazilian baroque. The visit includes the Franciscan sacred art museum.",
+    "es-ES": "Pertenece a la Orden Tercera de San Francisco y es un hito del barroco en el país. La visita incluye el museo franciscano de arte sacro."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá em dia útil pela manhã",
+     "Olhe os painéis do teto"
+    ],
+    "en-US": [
+     "Go on a weekday morning",
+     "Look at the ceiling panels"
+    ],
+    "es-ES": [
+     "Ve en día laborable por la mañana",
+     "Mira los paneles del techo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "recife-antigo",
+    "olinda"
+   ],
+   "popularity": 72,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "casa-da-cultura",
+   "name": {
+    "pt-BR": "Casa da Cultura",
+    "en-US": "Casa da Cultura",
+    "es-ES": "Casa de la Cultura"
+   },
+   "kind": {
+    "pt-BR": "Compras",
+    "en-US": "Shopping",
+    "es-ES": "Compras"
+   },
+   "neighborhood": "Santo Antônio",
+   "categories": [
+    "shopping",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Artesanato nas celas de uma prisão do século 19.",
+    "en-US": "Crafts in the cells of a 19th-century prison.",
+    "es-ES": "Artesanía en las celdas de una prisión del siglo XIX."
+   },
+   "about": {
+    "pt-BR": "O prédio em cruz funcionou como Casa de Detenção até os anos 1970. Hoje cada cela é uma loja de renda, barro, couro ou cordel.",
+    "en-US": "The cross-shaped building was a jail until the 1970s. Now every cell is a shop with lace, clay, leather or chapbooks.",
+    "es-ES": "El edificio en cruz fue cárcel hasta los años 1970. Hoy cada celda es una tienda de encaje, barro, cuero o cordel."
+   },
+   "tips": {
+    "pt-BR": [
+     "Procure a cela preservada",
+     "Compare antes de comprar"
+    ],
+    "en-US": [
+     "Look for the preserved cell",
+     "Compare before buying"
+    ],
+    "es-ES": [
+     "Busca la celda preservada",
+     "Compara antes de comprar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "mercado-de-sao-jose"
+   ],
+   "popularity": 68,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "mercado-de-sao-jose",
+   "name": {
+    "pt-BR": "Mercado de São José",
+    "en-US": "São José Market",
+    "es-ES": "Mercado de São José"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "São José",
+   "categories": [
+    "shopping",
+    "food",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Mercado de ferro de 1875, com ervas, artesanato e peixe.",
+    "en-US": "An 1875 iron market with herbs, crafts and fish.",
+    "es-ES": "Mercado de hierro de 1875, con hierbas, artesanía y pescado."
+   },
+   "about": {
+    "pt-BR": "A estrutura metálica veio da Europa e é uma das mais antigas do tipo no Brasil. Em volta, as ruas do bairro são um comércio sem fim.",
+    "en-US": "The metal structure came from Europe and is one of the oldest of its kind in Brazil. The streets around it are one endless bazaar.",
+    "es-ES": "La estructura metálica vino de Europa y es una de las más antiguas del tipo en Brasil. Alrededor, las calles del barrio son un comercio sin fin."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de manhã e com pouca coisa",
+     "Confirme se não está em obras"
+    ],
+    "en-US": [
+     "Go in the morning, traveling light",
+     "Check it isn't under renovation"
+    ],
+    "es-ES": [
+     "Ve por la mañana y con poco",
+     "Confirma que no esté en obras"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "casa-da-cultura"
+   ],
+   "popularity": 64,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "ilha-de-itamaraca",
+   "name": {
+    "pt-BR": "Ilha de Itamaracá",
+    "en-US": "Itamaracá Island",
+    "es-ES": "Isla de Itamaracá"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Itamaracá",
+   "categories": [
+    "beaches",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Ilha ao norte do Recife, com forte holandês e praias calmas.",
+    "en-US": "An island north of Recife, with a Dutch-era fort and calm beaches.",
+    "es-ES": "Isla al norte de Recife, con fuerte de origen holandés y playas tranquilas."
+   },
+   "about": {
+    "pt-BR": "O Forte Orange fica diante da Coroa do Avião, um banco de areia com bares aonde se vai de barco. A terra é também da ciranda.",
+    "en-US": "Fort Orange faces Coroa do Avião, a sandbar with bars reached by boat. The island is also home to ciranda circle dancing.",
+    "es-ES": "El Fuerte Orange está frente a la Coroa do Avião, un banco de arena con bares al que se va en barco. Es también tierra de la ciranda."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá em dia de semana",
+     "Atravesse até a Coroa do Avião na maré baixa"
+    ],
+    "en-US": [
+     "Go on a weekday",
+     "Cross to Coroa do Avião at low tide"
+    ],
+    "es-ES": [
+     "Ve entre semana",
+     "Cruza a la Coroa do Avião con marea baja"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "porto-de-galinhas",
+    "praia-de-boa-viagem"
+   ],
+   "popularity": 60,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
    }
   }
  ]

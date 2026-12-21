@@ -1,0 +1,699 @@
+{
+ "tagline": {
+  "pt-BR": "Cacau e Jorge Amado",
+  "en-US": "Cocoa and Jorge Amado",
+  "es-ES": "Cacao y Jorge Amado"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 22,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 21,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Centro Histórico de Ilhéus",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Casa de Cultura Jorge Amado",
+   "wikipedia_title": "Q56693260"
+  },
+  {
+   "name": "Bar Vesúvio",
+   "wikipedia_title": "Q9648147"
+  },
+  {
+   "name": "Praia dos Milionários",
+   "wikipedia_title": "Q10353143"
+  },
+  {
+   "name": "Fazenda de cacau",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "centro-historico-de-ilheus",
+   "name": {
+    "pt-BR": "Centro Histórico de Ilhéus",
+    "en-US": "Ilhéus Historic Center",
+    "es-ES": "Centro Histórico de Ilhéus"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Casarões do tempo dos coronéis do cacau, em volta da catedral.",
+    "en-US": "Mansions from the days of the cocoa barons, around the cathedral.",
+    "es-ES": "Casonas de la época de los coroneles del cacao, alrededor de la catedral."
+   },
+   "about": {
+    "pt-BR": "O dinheiro do cacau ergueu palacetes, igrejas e o teatro no começo do século 20. Dá para fazer tudo a pé, com o calçadão levando à praia da Avenida.",
+    "en-US": "Cocoa money built the mansions, churches and theater in the early 20th century. It's all walkable, and a pedestrian street leads to the seafront.",
+    "es-ES": "El dinero del cacao levantó palacetes, iglesias y el teatro a comienzos del siglo XX. Todo se recorre a pie, y el paseo peatonal lleva a la playa."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá em dia útil, com tudo aberto",
+     "Comece pela catedral"
+    ],
+    "en-US": [
+     "Go on a weekday, when things are open",
+     "Start at the cathedral"
+    ],
+    "es-ES": [
+     "Ve en día laborable, con todo abierto",
+     "Empieza por la catedral"
+    ]
+   },
+   "lat": -14.79955,
+   "lng": -39.03215,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "casa-de-cultura-jorge-amado",
+   "name": {
+    "pt-BR": "Casa de Cultura Jorge Amado",
+    "en-US": "Jorge Amado House of Culture",
+    "es-ES": "Casa de Cultura Jorge Amado"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A casa da família do escritor de \"Gabriela\", hoje museu.",
+    "en-US": "The family home of the author of \"Gabriela\", now a museum.",
+    "es-ES": "La casa familiar del autor de \"Gabriela\", hoy museo."
+   },
+   "about": {
+    "pt-BR": "Jorge Amado viveu aqui na juventude, no palacete que o pai construiu. O acervo reúne fotos, objetos e edições dos livros.",
+    "en-US": "Jorge Amado lived here in his youth, in the mansion his father built. The collection has photos, belongings and editions of his books.",
+    "es-ES": "Jorge Amado vivió aquí de joven, en el palacete que construyó su padre. La colección reúne fotos, objetos y ediciones de sus libros."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leia \"Gabriela\" antes da viagem",
+     "Junte com o Bar Vesúvio, na mesma área"
+    ],
+    "en-US": [
+     "Read \"Gabriela\" before the trip",
+     "Pair it with Bar Vesúvio nearby"
+    ],
+    "es-ES": [
+     "Lee \"Gabriela\" antes del viaje",
+     "Combínala con el Bar Vesúvio, muy cerca"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "bar-vesuvio",
+   "name": {
+    "pt-BR": "Bar Vesúvio",
+    "en-US": "Bar Vesúvio",
+    "es-ES": "Bar Vesúvio"
+   },
+   "kind": {
+    "pt-BR": "Bar",
+    "en-US": "Bar",
+    "es-ES": "Bar"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "food",
+    "history",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "O bar do romance \"Gabriela, cravo e canela\", em frente à catedral.",
+    "en-US": "The bar from the novel \"Gabriela, Clove and Cinnamon\", facing the cathedral.",
+    "es-ES": "El bar de la novela \"Gabriela, clavo y canela\", frente a la catedral."
+   },
+   "about": {
+    "pt-BR": "No livro de Jorge Amado, o árabe Nacib é o dono do Vesúvio. O casarão segue como bar e restaurante, com quibe no cardápio e mesas na calçada.",
+    "en-US": "In Jorge Amado's book, Nacib runs the Vesúvio. The old building is still a bar and restaurant, with kibbeh on the menu and tables outside.",
+    "es-ES": "En el libro de Jorge Amado, Nacib es el dueño del Vesúvio. La casona sigue siendo bar y restaurante, con quibe en la carta y mesas en la acera."
+   },
+   "tips": {
+    "pt-BR": [
+     "Peça o quibe",
+     "Sente do lado de fora, com vista da catedral"
+    ],
+    "en-US": [
+     "Order the kibbeh",
+     "Sit outside, facing the cathedral"
+    ],
+    "es-ES": [
+     "Pide el quibe",
+     "Siéntate fuera, con vista a la catedral"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "fazenda-de-cacau"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-dos-milionarios",
+   "name": {
+    "pt-BR": "Praia dos Milionários",
+    "en-US": "Milionários Beach",
+    "es-ES": "Playa de los Millonarios"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "A praia mais conhecida da cidade, com barracas e areia larga.",
+    "en-US": "The city's best-known beach, with beach bars and wide sand.",
+    "es-ES": "La playa más conocida de la ciudad, con chiringuitos y arena ancha."
+   },
+   "about": {
+    "pt-BR": "Fica no litoral sul, no caminho de Olivença. O nome vem das casas de veraneio dos fazendeiros de cacau.",
+    "en-US": "It's on the south coast, on the way to Olivença. The name comes from the cocoa planters' summer homes.",
+    "es-ES": "Está en la costa sur, camino de Olivença. El nombre viene de las casas de verano de los hacendados del cacao."
+   },
+   "tips": {
+    "pt-BR": [
+     "As barracas têm banheiro e ducha",
+     "Siga até Olivença para as águas ferruginosas"
+    ],
+    "en-US": [
+     "Beach bars have restrooms and showers",
+     "Continue to Olivença for its iron-rich springs"
+    ],
+    "es-ES": [
+     "Los chiringuitos tienen baño y ducha",
+     "Sigue a Olivença por sus aguas ferruginosas"
+    ]
+   },
+   "lat": -14.85794,
+   "lng": -39.02422,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "fazenda-de-cacau",
+   "name": {
+    "pt-BR": "Fazenda de cacau",
+    "en-US": "Cocoa Farm Tour",
+    "es-ES": "Hacienda de cacao"
+   },
+   "kind": {
+    "pt-BR": "Fazenda",
+    "en-US": "Farm",
+    "es-ES": "Hacienda"
+   },
+   "neighborhood": "",
+   "categories": [
+    "food",
+    "history",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Da fruta no pé ao chocolate: visita a uma fazenda de cacau.",
+    "en-US": "From the pod on the tree to chocolate: a visit to a cocoa farm.",
+    "es-ES": "Del fruto en el árbol al chocolate: visita a una hacienda de cacao."
+   },
+   "about": {
+    "pt-BR": "Fazendas na estrada para Uruçuca e Itabuna abrem para visita. Você anda sob a mata da cabruca, vê a secagem e prova o mel do cacau.",
+    "en-US": "Farms on the road to Uruçuca and Itabuna take visitors. You walk under the shaded cabruca forest, see the drying and taste cocoa pulp juice.",
+    "es-ES": "Haciendas en la carretera a Uruçuca e Itabuna abren para visitas. Caminas bajo la selva de la cabruca, ves el secado y pruebas la miel de cacao."
+   },
+   "tips": {
+    "pt-BR": [
+     "Agende antes",
+     "Vá de calça e repelente"
+    ],
+    "en-US": [
+     "Book ahead",
+     "Wear long pants and repellent"
+    ],
+    "es-ES": [
+     "Reserva antes",
+     "Ve con pantalón largo y repelente"
+    ]
+   },
+   "lat": -14.80602,
+   "lng": -39.13964,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "bar-vesuvio"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

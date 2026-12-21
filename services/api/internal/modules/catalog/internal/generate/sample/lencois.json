@@ -1,0 +1,933 @@
+{
+ "tagline": {
+  "pt-BR": "Chapada Diamantina",
+  "en-US": "Chapada Diamantina",
+  "es-ES": "Chapada Diamantina"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 21,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 21,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 21,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 21,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 19,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 17,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 18,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 19,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 20,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 21,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 21,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Morro do Pai Inácio",
+   "wikipedia_title": "Q22066833"
+  },
+  {
+   "name": "Cachoeira da Fumaça",
+   "wikipedia_title": "Q8144149"
+  },
+  {
+   "name": "Poço Azul",
+   "wikipedia_title": "Q115769091"
+  },
+  {
+   "name": "Ribeirão do Meio",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Gruta da Lapa Doce",
+   "wikipedia_title": "Q116168192"
+  },
+  {
+   "name": "Gruta da Pratinha",
+   "wikipedia_title": "Q117711836"
+  },
+  {
+   "name": "Centro histórico de Lençóis",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "morro-do-pai-inacio",
+   "name": {
+    "pt-BR": "Morro do Pai Inácio",
+    "en-US": "Pai Inácio Hill",
+    "es-ES": "Morro do Pai Inácio"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Palmeiras",
+   "categories": [
+    "viewpoints",
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "A subida curta que dá a vista mais conhecida da Chapada.",
+    "en-US": "A short climb to the Chapada's best-known view.",
+    "es-ES": "La subida corta que da la vista más conocida de la Chapada."
+   },
+   "about": {
+    "pt-BR": "Do topo plano se veem os Três Irmãos e os vales em volta. A trilha é íngreme mas rápida, ao lado da estrada BR-242.",
+    "en-US": "The flat top looks out on the Três Irmãos hills and the valleys around. The trail is steep but quick, right off the BR-242 road.",
+    "es-ES": "Desde la cima plana se ven los Três Irmãos y los valles de alrededor. El sendero es empinado pero rápido, junto a la carretera BR-242."
+   },
+   "tips": {
+    "pt-BR": [
+     "A entrada fecha antes do pôr do sol: confirme",
+     "Leve casaco, venta lá em cima"
+    ],
+    "en-US": [
+     "Entry closes before sunset: check first",
+     "Bring a jacket, it's windy on top"
+    ],
+    "es-ES": [
+     "La entrada cierra antes del atardecer: confírmalo",
+     "Lleva chaqueta, arriba hace viento"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "cachoeira-da-fumaca",
+   "name": {
+    "pt-BR": "Cachoeira da Fumaça",
+    "en-US": "Fumaça Falls",
+    "es-ES": "Cascada da Fumaça"
+   },
+   "kind": {
+    "pt-BR": "Cachoeira",
+    "en-US": "Waterfall",
+    "es-ES": "Cascada"
+   },
+   "neighborhood": "Vale do Capão",
+   "categories": [
+    "nature",
+    "adventure",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Queda de mais de 300 metros que vira névoa antes de tocar o chão.",
+    "en-US": "A drop of over 300 meters that turns to mist before landing.",
+    "es-ES": "Una caída de más de 300 metros que se vuelve niebla antes de tocar el suelo."
+   },
+   "about": {
+    "pt-BR": "A trilha por cima sai do vale do Capão e tem cerca de 6 km por trecho. No fim você se deita na pedra para olhar o cânion.",
+    "en-US": "The upper trail starts in the Capão valley and is about 6 km each way. At the end you lie on the rock to look into the canyon.",
+    "es-ES": "El sendero por arriba sale del valle de Capão y tiene unos 6 km por trayecto. Al final te tumbas en la roca para mirar el cañón."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá com guia local",
+     "Na seca pode haver pouca água"
+    ],
+    "en-US": [
+     "Go with a local guide",
+     "There may be little water in dry months"
+    ],
+    "es-ES": [
+     "Ve con guía local",
+     "En época seca puede haber poca agua"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "poco-azul",
+    "ribeirao-do-meio"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "poco-azul",
+   "name": {
+    "pt-BR": "Poço Azul",
+    "en-US": "Poço Azul",
+    "es-ES": "Poço Azul"
+   },
+   "kind": {
+    "pt-BR": "Gruta",
+    "en-US": "Cave",
+    "es-ES": "Gruta"
+   },
+   "neighborhood": "Nova Redenção",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Gruta com água transparente e azul, em que se flutua de snorkel.",
+    "en-US": "A cave with clear blue water where you float with a snorkel.",
+    "es-ES": "Cueva con agua transparente y azul, en la que flotas con snorkel."
+   },
+   "about": {
+    "pt-BR": "O sol entra por uma abertura em parte do ano e acende o fundo. Costuma ser combinado com o Poço Encantado, onde só se olha.",
+    "en-US": "For part of the year sunlight comes through an opening and lights the bottom. It's often paired with Poço Encantado, which is look-only.",
+    "es-ES": "Parte del año el sol entra por una abertura e ilumina el fondo. Suele combinarse con Poço Encantado, donde solo se mira."
+   },
+   "tips": {
+    "pt-BR": [
+     "Tome banho antes: nada de protetor na água",
+     "Pergunte em que horário o raio entra"
+    ],
+    "en-US": [
+     "Shower first: no sunscreen in the water",
+     "Ask when the light beam comes in"
+    ],
+    "es-ES": [
+     "Dúchate antes: nada de protector en el agua",
+     "Pregunta a qué hora entra el rayo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 420,
+   "duration_max_minutes": 540,
+   "best_time": "midday",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "cachoeira-da-fumaca",
+    "ribeirao-do-meio"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "ribeirao-do-meio",
+   "name": {
+    "pt-BR": "Ribeirão do Meio",
+    "en-US": "Ribeirão do Meio",
+    "es-ES": "Ribeirão do Meio"
+   },
+   "kind": {
+    "pt-BR": "Cachoeira",
+    "en-US": "Waterfall",
+    "es-ES": "Cascada"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Escorregador natural de pedra que termina num poço.",
+    "en-US": "A natural rock slide that ends in a pool.",
+    "es-ES": "Tobogán natural de piedra que termina en una poza."
+   },
+   "about": {
+    "pt-BR": "A trilha sai de Lençóis e é tranquila, feita a pé sem carro. Os moradores descem a laje sentados; quem prefere fica no poço.",
+    "en-US": "An easy trail leaves from Lençóis, no car needed. Locals slide down the slab sitting; others stay in the pool.",
+    "es-ES": "El sendero sale de Lençóis y es fácil, sin necesidad de coche. Los locales bajan la losa sentados; quien prefiere se queda en la poza."
+   },
+   "tips": {
+    "pt-BR": [
+     "Veja um morador descer antes de tentar",
+     "Leve short velho"
+    ],
+    "en-US": [
+     "Watch a local slide before trying",
+     "Wear old shorts"
+    ],
+    "es-ES": [
+     "Mira bajar a un local antes de intentarlo",
+     "Lleva un pantalón viejo"
+    ]
+   },
+   "lat": -12.58753,
+   "lng": -41.38929,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cachoeira-da-fumaca",
+    "poco-azul"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "gruta-da-lapa-doce",
+   "name": {
+    "pt-BR": "Gruta da Lapa Doce",
+    "en-US": "Lapa Doce Cave",
+    "es-ES": "Cueva Lapa Doce"
+   },
+   "kind": {
+    "pt-BR": "Gruta",
+    "en-US": "Cave",
+    "es-ES": "Gruta"
+   },
+   "neighborhood": "Iraquara",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Caminhada por dentro de um salão enorme de estalactites.",
+    "en-US": "A walk inside a huge chamber of stalactites.",
+    "es-ES": "Caminata por dentro de un enorme salón de estalactitas."
+   },
+   "about": {
+    "pt-BR": "O percurso é plano, com guia e lanterna, por uma das grandes cavernas de Iraquara. As formações ganham nome conforme a imaginação do grupo.",
+    "en-US": "The route is flat, with a guide and lamps, through one of Iraquara's big caves. The formations get names from the group's imagination.",
+    "es-ES": "El recorrido es plano, con guía y linterna, por una de las grandes cuevas de Iraquara. Las formaciones reciben nombre según la imaginación del grupo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Junte com a Pratinha no mesmo dia",
+     "Vá de tênis fechado"
+    ],
+    "en-US": [
+     "Combine with Pratinha the same day",
+     "Wear closed shoes"
+    ],
+    "es-ES": [
+     "Combínala con Pratinha el mismo día",
+     "Lleva calzado cerrado"
+    ]
+   },
+   "lat": -12.3315,
+   "lng": -41.60719,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cachoeira-da-fumaca",
+    "poco-azul"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "gruta-da-pratinha",
+   "name": {
+    "pt-BR": "Gruta da Pratinha",
+    "en-US": "Pratinha Cave",
+    "es-ES": "Gruta da Pratinha"
+   },
+   "kind": {
+    "pt-BR": "Gruta",
+    "en-US": "Cave",
+    "es-ES": "Gruta"
+   },
+   "neighborhood": "Iraquara",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Rio de água clara que sai de uma gruta e forma um poço azul.",
+    "en-US": "A clear river that flows from a cave into a blue pool.",
+    "es-ES": "Río de agua clara que sale de una cueva y forma una poza azul."
+   },
+   "about": {
+    "pt-BR": "Dá para nadar no poço, flutuar para dentro da gruta com colete e lanterna ou descer de tirolesa. A Gruta Azul fica na mesma fazenda.",
+    "en-US": "You can swim in the pool, float into the cave with a vest and lamp, or ride the zip line. Gruta Azul is on the same farm.",
+    "es-ES": "Se puede nadar en la poza, flotar hacia dentro de la cueva con chaleco y linterna o bajar en tirolina. La Gruta Azul está en la misma finca."
+   },
+   "tips": {
+    "pt-BR": [
+     "Em alta temporada há fila para a flutuação",
+     "Leve toalha e roupa seca"
+    ],
+    "en-US": [
+     "There's a line to float in high season",
+     "Bring a towel and dry clothes"
+    ],
+    "es-ES": [
+     "En temporada alta hay fila para la flotación",
+     "Lleva toalla y ropa seca"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "midday",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cachoeira-da-fumaca",
+    "poco-azul"
+   ],
+   "popularity": 76,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "centro-historico-de-lencois",
+   "name": {
+    "pt-BR": "Centro histórico de Lençóis",
+    "en-US": "Lençóis Old Town",
+    "es-ES": "Centro histórico de Lençóis"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Casario do tempo do garimpo de diamantes, com mesas na rua.",
+    "en-US": "Diamond-rush buildings, with restaurant tables in the street.",
+    "es-ES": "Casas de la época de los diamantes, con mesas en la calle."
+   },
+   "about": {
+    "pt-BR": "A cidade enriqueceu no século 19 com o diamante e foi tombada. À noite, depois das trilhas, todo mundo acaba nas ruas de pedra perto da praça Horácio de Matos.",
+    "en-US": "The town grew rich on diamonds in the 19th century and is heritage-listed. After the trails, everyone ends up on the cobbled streets near Horácio de Matos square.",
+    "es-ES": "La ciudad se enriqueció con los diamantes en el siglo XIX y está protegida. De noche, tras los senderos, todos acaban en las calles de piedra cerca de la plaza Horácio de Matos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Acerte os passeios do dia seguinte aqui",
+     "As ruas são de pedra: vá sem salto"
+    ],
+    "en-US": [
+     "Set up the next day's tours here",
+     "Streets are cobbled: skip the heels"
+    ],
+    "es-ES": [
+     "Organiza aquí los paseos del día siguiente",
+     "Las calles son de piedra: sin tacones"
+    ]
+   },
+   "lat": -12.56194,
+   "lng": -41.39008,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 150,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 72,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

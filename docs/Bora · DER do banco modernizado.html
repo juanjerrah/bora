@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bora · DER do banco modernizado</title>
+<meta name="claude:search" content="Diagrama entidade-relacionamento (DER) do banco PostgreSQL do app de roteiros Bora, como foi implementado nas migrações, organizado por schema de módulo. Mostra as tabelas normalizadas, as referências lógicas entre módulos, os problemas de normalização encontrados no banco atual e o mapa de migração de cada tabela antiga para a nova. Também chamado de modelo de dados, ERD ou modelo relacional.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F4F7F6,#0E1514);--panel:light-dark(#FFFFFF,#151F1E);--ink:light-dark(#15201F,#E6EFED);--mute:light-dark(#4E5C5A,#9FB2AE);--line:light-dark(#D5E2DF,#263634);--brand:#0F766E;--brand-d:#0F5F58;--mint:light-dark(#E3F3F0,#16302D);--sun:#FF7A50;--sun-t:light-dark(#B4451F,#FF9B78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0 0 .5em;font-weight:800}
+h2{font-size:clamp(24px,3.4vw,34px);margin-top:0}
+h3{font-size:18px;margin-top:1.4em}
+p,li{max-width:70ch}
+a{color:var(--brand)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere;font-size:.92em;background:var(--mint);padding:1px 5px;border-radius:4px}
+html{scroll-padding-top:72px}
+figure{margin:20px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+figcaption{color:var(--mute);font-size:14px;margin-top:10px;max-width:none}
+.dg{overflow:auto;max-height:80vh;-webkit-overflow-scrolling:touch}
+.dg svg{display:block;margin:0 auto}
+.wait{color:var(--mute);font-size:14px;padding:24px}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:700;background:var(--mint)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--mint);color:var(--brand-d)}
+:root[data-theme=dark] .tag{color:#8CC9BD}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .tag{color:#8CC9BD}}
+.tag.new{background:var(--sun);color:#15201F}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.hero{background:var(--brand);color:#fff;padding:40px 0 36px}
+.hero h1{font-size:clamp(32px,5vw,50px);margin-bottom:14px}
+.hero p{color:#E3F3F0;font-size:17px}
+.hero .kick{font-weight:700;color:#8CC9BD;margin:0 0 10px;font-size:15px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.figs div{background:var(--brand-d);border-radius:12px;padding:14px 16px}
+.figs b{display:block;font-size:34px;line-height:1.1}
+.figs span{font-size:14px;color:#CFE9E4}
+.figs .hot{background:var(--sun);color:#15201F}.figs .hot span{color:#3A1C10}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;padding:10px 20px;max-width:1240px;margin:0 auto}
+nav a{padding:8px 12px;border-radius:99px;text-decoration:none;font-weight:600;font-size:14px;color:var(--ink);background:var(--panel);border:1px solid var(--line)}
+@media(max-width:900px){nav{position:static}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <p class="kick">Bora · modelo de dados · implementado em 19 dez. 2026, migrações aplicadas no banco local em 20 dez. 2026</p>
+    <h1>DER do banco modernizado: cada assunto na sua tabela, em 3FN dentro de cada módulo</h1>
+    <p>O banco atual tem 16 tabelas de negócio. Encontrei 21 problemas de normalização: uma tabela que mistura país, estado e cidade, listas guardadas em arrays e JSONB, uma coluna que depende de outra que não é a chave, e histórico que é apagado. O modelo novo tem 45 tabelas de negócio e duas views de leitura, e mantém as regras da P-31: um schema por módulo, nenhuma FK nem JOIN entre schemas e os mesmos UUIDs de hoje. As 8 migrações foram testadas num PostgreSQL com PostGIS, para cima e para baixo, sem perder dados.</p>
+    <div class="figs">
+      <div><b>16 → 45</b><span>tabelas de negócio, mais 2 views de leitura</span></div>
+      <div class="hot"><b>21</b><span>problemas de normalização corrigidos</span></div>
+      <div><b>8</b><span>tabelas de domínio novas, no lugar de listas fixas no código</span></div>
+      <div><b>0</b><span>FKs entre schemas (P-31 mantida)</span></div>
+    </div>
+  </div>
+</header>
+<nav aria-label="Seções"><div class="scroll">
+  <a href="#implementado">Implementado</a><a href="#visao">Visão geral</a><a href="#regras">Convenções</a><a href="#geo">Catálogo · geografia</a><a href="#passeios">Catálogo · passeios</a><a href="#carga">Catálogo · carga</a><a href="#identity">identity</a><a href="#roteiro">discover e itinerary</a><a href="#reviews">reviews e media</a><a href="#rewards">rewards</a><a href="#problemas">Problemas</a><a href="#mapa">Migração</a><a href="#aberto">Em aberto</a>
+</div></nav>
+
+<section id="implementado"><div class="wrap">
+  <h2>O que foi implementado e o que mudou em relação à proposta</h2>
+  <p>As migrações e o código Go dos 7 módulos estão no repositório e foram aplicados no banco local em 20 dez. 2026. Antes, numa cópia do banco: <code>make test</code> e <code>make test-integration</code> passaram, as migrações subiram, desceram e subiram de novo sem perder dados, e a API nova devolveu as mesmas respostas públicas que a antiga. A única diferença é o <code>license_url</code>, que agora vem da tabela <code>licenses</code>: 29 fotos tinham outra grafia do mesmo link.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Módulo</th><th>Migração</th><th>O que faz</th></tr></thead>
+    <tbody>
+      <tr><td>catalog</td><td><code>00006_geography.sql</code></td><td>countries, regions, cities, city_climate, city_field_sources, listas editoriais; view destination_rows</td></tr>
+      <tr><td>catalog</td><td><code>00007_places.sql</code></td><td>tabelas filhas de places, tipos, bairros, licenças, notas, alternativas pendentes; view place_rows</td></tr>
+      <tr><td>identity</td><td><code>00003_interests_consents.sql</code></td><td>user_interests, legal_documents, user_consents</td></tr>
+      <tr><td>discover</td><td><code>00003_city_id.sql</code></td><td>destination_id vira city_id</td></tr>
+      <tr><td>itinerary</td><td><code>00004_trip_preferences.sql</code></td><td>city_id e trip_preferences 1:1</td></tr>
+      <tr><td>media</td><td><code>00003_media_blobs.sql</code></td><td>bytes em media_blobs, storage_key para a nuvem</td></tr>
+      <tr><td>reviews</td><td><code>00003_tags_moderation.sql</code></td><td>review_tags, report_reasons, moderation_decisions</td></tr>
+      <tr><td>rewards</td><td><code>00003_badges_levels.sql</code></td><td>badges e levels</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Ajustes feitos durante a implementação</h3>
+  <ul>
+    <li><b>Alternativas pendentes.</b> A carga grava os passeios em lotes, e um passeio pode citar como alternativa outro que ainda não chegou. Essa citação espera em <code>place_pending_alternatives</code> e vira ligação com FK quando o passeio citado entra.</li>
+    <li><b>A capa continua sendo uma URL.</b> Uma FK para a foto perderia as capas escolhidas antes de a carga trazer as fotos (migração 00004). A escolha é editorial e precisa valer antes de a foto existir.</li>
+    <li><b>Duas views de leitura</b> (<code>destination_rows</code> e <code>place_rows</code>) montam o formato que a API já devolve. Os dados ficam nas tabelas; quem grava usa as tabelas. A <code>search_entries</code> da proposta ficou dentro da <code>destination_rows</code>.</li>
+    <li><b>Nomes mantidos</b> onde só mudariam por estética: <code>users.anonymous</code> e <code>users.name</code>, <code>place_photos.source</code> e <code>license</code> (agora com FK), <code>user_badges.badge</code> (agora com FK). País e estado guardam também o id e o slug de hoje, que o app já usa.</li>
+    <li><b>Posição nas listas pode empatar</b>, como hoje: a ordem desempata por popularidade e slug.</li>
+    <li><b>Denúncia</b> mantém a chave (review_id, user_id); a decisão grava a situação aplicada (<code>published</code> ou <code>rejected</code>). Denunciar de novo depois da decisão reabre a denúncia.</li>
+    <li><b>Ainda não feito:</b> a <code>inbox</code> (opcional) e o <code>decided_by</code> da moderação, que fica vazio até o painel mandar quem decidiu.</li>
+  </ul>
+</div></section>
+
+<section id="visao"><div class="wrap">
+  <h2>Os módulos se ligam só por id, nunca por FK</h2>
+  <p>Cada caixa é um schema do PostgreSQL. As setas tracejadas são referências lógicas: a coluna guarda o id de outro módulo, e a consistência vem dos eventos (<code>identity.anonymous_merged.v1</code>, <code>identity.account_deleted.v1</code>, <code>reviews.stats_updated.v1</code>). Esse é o desenho de hoje e continua igual. O que muda é o que fica dentro de cada caixa.</p>
+  <figure><div class="dg" data-d="0"><p class="wait">Carregando o diagrama…</p></div>
+  <figcaption>Referências lógicas entre schemas. A seta parte de quem guarda o id e chega a quem é dono dele. <code>refine</code> e <code>notifications</code> só têm a tabela outbox.</figcaption></figure>
+</div></section>
+
+<section id="regras"><div class="wrap">
+  <h2>Convenções do modelo</h2>
+  <ul>
+    <li><b>3FN dentro do schema.</b> Arrays e JSONB com valores que se filtram ou se repetem viram tabelas. Toda coluna depende só da chave da sua tabela.</li>
+    <li><b>JSONB só em dois casos:</b> texto traduzido (tipo <code>i18n</code>, um domínio sobre <code>jsonb</code> com as chaves <code>pt-BR</code>, <code>en-US</code> e <code>es-ES</code>, P-25) e carga de mensagem (outbox, inbox, tarefas da fila). Normalizar três idiomas fixos em tabela de tradução só multiplicaria os JOINs.</li>
+    <li><b>Vocabulário com rótulo traduzido vira tabela de domínio</b> (categorias, tags, motivos, conquistas, níveis, licenças). Estado técnico sem rótulo continua como <code>CHECK</code> (status, decisão, período).</li>
+    <li><b>Ids de outro módulo</b> aparecem nos diagramas com a nota “ref. lógica”: sem FK, por causa da P-31.</li>
+    <li><b>Cópias deliberadas</b> (dados repetidos de propósito) ficam marcadas e têm um dono que as mantém: <code>swipes.city_id</code>, <code>place_ratings</code>, <code>search_text</code>, <code>media_files.attached</code>.</li>
+    <li><b>Os UUIDs de hoje continuam.</b> Cada cidade nova usa o id do seu antigo <code>destinations</code>, então <code>itinerary</code>, <code>discover</code> e <code>reviews</code> não precisam de migração de dados.</li>
+  </ul>
+  <p>Nos diagramas, <code>PK</code> é a chave primária, <code>FK</code> é a chave estrangeira dentro do mesmo schema e <code>UK</code> é um valor único. <code>||--o{</code> quer dizer “um para zero ou muitos”.</p>
+</div></section>
+
+<section id="geo"><div class="wrap">
+  <h2>catalog · geografia: país, estado e cidade deixam de dividir uma tabela</h2>
+  <p>A <code>destinations</code> se divide em três tabelas. O clima mensal sai do JSONB e vira 12 linhas por cidade, porque o Refinar filtra por mês. As posições nas listas do Início saem das colunas <code>country_rank</code> e <code>world_rank</code> e viram itens de lista.</p>
+  <figure><div class="dg" data-d="1"><p class="wait">Carregando o diagrama…</p></div>
+  <figcaption>Geografia, clima e listas editoriais. A FK composta <code>(region_id, country_code)</code> → <code>regions(id, country_code)</code> impede que uma cidade fique num estado de outro país. A view <code>destination_rows</code> junta os três níveis no formato da API, para a busca (RF-14).</figcaption></figure>
+</div></section>
+
+<section id="passeios"><div class="wrap">
+  <h2>catalog · passeios: sem arrays, sem slugs como referência, nota separada da edição</h2>
+  <p>Categorias, meses de temporada, encaixe por período, alternativas, dicas e fontes saem de <code>text[]</code> e JSONB e viram tabelas filhas de <code>places</code>. A nota copiada de <code>reviews</code> vai para <code>place_ratings</code>: assim um evento de nota não disputa a trava de versão com quem está editando o passeio no painel. Os dados da licença saem da foto e vão para <code>licenses</code>.</p>
+  <figure><div class="dg" data-d="2"><p class="wait">Carregando o diagrama…</p></div>
+  <figcaption>Passeios e fotos. <code>cities</code> e <code>neighborhoods</code> aparecem sem colunas porque estão detalhadas no diagrama de geografia. A view <code>place_rows</code> monta o passeio no formato da API a partir dessas tabelas.</figcaption></figure>
+</div></section>
+
+<section id="carga"><div class="wrap">
+  <h2>catalog · carga por IA e mensageria: só troca o nome da referência</h2>
+  <p>A fila de carga já estava bem modelada. Só muda <code>destination_id</code> para <code>city_id</code>, agora com FK para <code>cities</code>, e o índice único de “uma carga rodando por cidade” continua. A <code>inbox</code> continua só proposta (não foi criada): vale quando houver um consumidor de eventos que não seja idempotente.</p>
+  <figure><div class="dg" data-d="3"><p class="wait">Carregando o diagrama…</p></div>
+  <figcaption>Carga, outbox e inbox. A outbox tem o mesmo formato nos 9 schemas.</figcaption></figure>
+</div></section>
+
+<section id="identity"><div class="wrap">
+  <h2>identity: interesses e aceite dos termos ganham tabela própria</h2>
+  <p><code>users.interests text[]</code> vira <code>user_interests</code>, com códigos de <code>catalog.categories</code> (ref. lógica). <code>terms_accepted_at</code> não dizia qual versão dos Termos a pessoa aceitou, então vira <code>user_consents</code> ligada a <code>legal_documents</code>, que guarda a versão. Os códigos de acesso (OTP) e os limites de tentativa continuam no Redis, fora do DER.</p>
+  <figure><div class="dg" data-d="4"><p class="wait">Carregando o diagrama…</p></div>
+  <figcaption>Contas, formas de entrar, interesses e consentimentos.</figcaption></figure>
+</div></section>
+
+<section id="roteiro"><div class="wrap">
+  <h2>discover e itinerary: a viagem vira uma entidade 1:1 opcional</h2>
+  <p><code>month</code> e <code>free_time</code> são nulos ao mesmo tempo, e um <code>CHECK</code> obriga isso. É o sinal de uma entidade opcional colada na tabela, por isso elas vão para <code>trip_preferences</code>. É ali que entram as datas, a hospedagem e o café do “Otimizar roteiro”, se ele for aprovado. Em <code>swipes</code>, <code>destination_id</code> vira <code>city_id</code> e continua sendo uma cópia deliberada, para o baralho filtrar por cidade sem consultar outro schema.</p>
+  <figure><div class="dg" data-d="5"><p class="wait">Carregando o diagrama…</p></div>
+  <figcaption>Baralho e roteiro.</figcaption></figure>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <h2>reviews e media: a moderação deixa histórico e o binário sai da tabela de metadados</h2>
+  <p>Hoje a denúncia é apagada quando alguém decide no painel, e não sobra registro de quem decidiu nem do quê. No modelo novo, a decisão fica em <code>moderation_decisions</code> e a denúncia aponta para ela. As tags saem de <code>text[]</code> e viram <code>review_tags</code>, com a polaridade que a regra da nota usa. Em <code>media</code>, os bytes vão para <code>media_blobs</code>. Assim, listar as fotos não lê o TOAST, e quando a nuvem for escolhida (P-27) basta preencher <code>storage_key</code> e esvaziar os blobs.</p>
+  <figure><div class="dg" data-d="6"><p class="wait">Carregando o diagrama…</p></div>
+  <figcaption>Avaliações, moderação e arquivos enviados.</figcaption></figure>
+</div></section>
+
+<section id="rewards"><div class="wrap">
+  <h2>rewards: conquistas e níveis saem do código e vão para tabelas</h2>
+  <p>Hoje os níveis (0, 5, 15, 30, 60 e 100 pontos) e as conquistas existem só no Go. Como tabelas, eles ganham nomes traduzidos (P-26, ainda pendente) e o <code>badge</code> de <code>user_badges</code> passa a ter FK. Os pontos continuam sem ser gravados: são calculados a partir das avaliações publicadas (P-11).</p>
+  <figure><div class="dg" data-d="7"><p class="wait">Carregando o diagrama…</p></div>
+  <figcaption>Conquistas e níveis.</figcaption></figure>
+</div></section>
+
+<section id="problemas"><div class="wrap">
+  <h2>Os 21 problemas encontrados e a correção de cada um</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>#</th><th>Onde</th><th>Problema</th><th>Regra quebrada</th><th>Correção</th></tr></thead>
+    <tbody id="probs"></tbody>
+  </table></div>
+</div></section>
+
+<section id="mapa"><div class="wrap">
+  <h2>Mapa de migração: para onde vai cada tabela de hoje</h2>
+  <p>Uma migração goose por módulo (o catalog tem duas). Cada uma cria as tabelas novas, copia os dados mantendo os ids e só então remove as colunas antigas. A API não muda: os endpoints e o JSON continuam iguais.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Hoje</th><th>Vai para</th><th>Observação</th></tr></thead>
+    <tbody id="map"></tbody>
+  </table></div>
+</div></section>
+
+<section id="aberto"><div class="wrap">
+  <h2>O que ainda precisa da sua decisão</h2>
+  <ul>
+    <li><b>Vocabulário de período.</b> <code>place_period_fit</code> e <code>trip_preferences</code> usam <code>full_day, morning, afternoon, night</code>. <code>itinerary_items.period</code> usa <code>morning, afternoon, sunset, night</code>. Ou o pôr do sol vira um período em todos os módulos, ou o item usa a mesma lista do catálogo.</li>
+    <li><b><code>place_types</code> e <code>neighborhoods</code>.</b> Foram criados e a carga os preenche pelo nome. Funcionam melhor se a carga por IA passar a escolher o tipo numa lista, em vez de escrever texto livre.</li>
+    <li><b>Níveis e conquistas</b> agora existem no banco e também no Go (<code>rewards/internal/domain</code>). O próximo passo é o Go ler das tabelas, para os dois não divergirem.</li>
+    <li><b>Inbox.</b> Hoje os consumidores são idempotentes por natureza (apagar, juntar contas, nota com <code>rating_at</code>). A inbox só vira necessária quando aparecer um consumidor que não seja idempotente.</li>
+    <li><b>Ids novos em UUID v7</b>, gerados no Go, mantêm o índice da PK em ordem de criação. Os ids de hoje continuam válidos.</li>
+    <li><b>Fora deste DER:</b> o push do fim do período (P-12) vai precisar de uma tabela de aparelhos em <code>notifications</code>, e o Otimizar roteiro (P-32 a P-39), de colunas em <code>trip_preferences</code>. Ainda não foram aprovados.</li>
+  </ul>
+</div></section>
+
+<footer><div class="wrap" style="padding:28px 20px 48px;color:var(--mute);font-size:14px">Feito a partir das migrações em <code>services/api/internal/modules/*/migrations</code> e dos tipos de domínio em Go do repositório local, lidos em 19 dez. 2026.</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js"></script>
+<script>
+{
+const D = [
+`flowchart LR
+  identity[("identity")]
+  catalog[("catalog")]
+  discover[("discover")]
+  itinerary[("itinerary")]
+  reviews[("reviews")]
+  media[("media")]
+  rewards[("rewards")]
+  refine[("refine")]
+  notifications[("notifications")]
+  discover -. "user_id" .-> identity
+  discover -. "place_id, city_id" .-> catalog
+  itinerary -. "user_id" .-> identity
+  itinerary -. "city_id, place_id" .-> catalog
+  reviews -. "user_id" .-> identity
+  reviews -. "place_id" .-> catalog
+  reviews -. "media_id" .-> media
+  media -. "user_id" .-> identity
+  rewards -. "user_id" .-> identity
+  identity -. "category_code" .-> catalog
+  catalog -. "requested_by, reviewed_by" .-> identity`,
+
+`erDiagram
+  countries ||--o{ regions : "divide em"
+  countries ||--o{ cities : "tem"
+  regions |o--o{ cities : "agrupa"
+  cities ||--|{ city_climate : "12 meses"
+  cities ||--o{ city_field_sources : "fonte por campo"
+  cities ||--o{ neighborhoods : "tem"
+  countries |o--o{ editorial_lists : "lista do país"
+  editorial_lists ||--o{ editorial_list_items : "ordena"
+  cities ||--o{ editorial_list_items : "aparece em"
+  countries {
+    char code PK "ISO 3166-1, ex. BR"
+    uuid id UK "id de hoje, que o app já usa"
+    text slug UK "pais-br"
+    i18n name
+    i18n locative "no Brasil"
+    text wikidata_id
+    text search_text "nomes sem acento"
+  }
+  regions {
+    uuid id PK
+    char country_code FK "UNIQUE(id, country_code)"
+    text slug UK "br-rj"
+    text code "UF, ex. RJ"
+    i18n name
+    text search_text
+  }
+  cities {
+    uuid id PK "mesmo id de destinations"
+    text slug UK
+    char country_code FK
+    uuid region_id FK "nulo se não houver estado"
+    text iata_code "ex. BKK"
+    i18n name
+    i18n tagline
+    geography geo "Point 4326, NOT NULL"
+    smallint popularity "0 a 100"
+    text cover_photo_url "escolha editorial, ver 00004"
+    text status "draft, approved"
+    text wikipedia_title
+    text wikidata_id
+    text search_text
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  city_climate {
+    uuid city_id PK, FK
+    smallint month PK "1 a 12"
+    smallint temp_min_c
+    smallint temp_max_c "maior ou igual ao mínimo"
+    text rain "low, medium, high"
+    i18n summary
+  }
+  city_field_sources {
+    uuid city_id PK, FK
+    text field PK "ex. tagline"
+    text source "wikipedia, claude, curadoria"
+    text confidence "high, medium, low"
+  }
+  neighborhoods {
+    uuid id PK
+    uuid city_id FK
+    text name "UNIQUE(city_id, name)"
+  }
+  editorial_lists {
+    uuid id PK
+    text code UK "world, country-BR"
+    char country_code FK "nulo na lista do mundo"
+    i18n title
+  }
+  editorial_list_items {
+    uuid list_id PK, FK
+    uuid city_id PK, FK
+    smallint position "pode empatar"
+  }`,
+
+`erDiagram
+  cities ||--o{ places : "tem"
+  neighborhoods |o--o{ places : "fica em"
+  place_types |o--o{ places : "é do tipo"
+  places ||--|{ place_categories : "classificado em"
+  categories ||--o{ place_categories : "classifica"
+  places ||--|{ place_season_months : "temporada"
+  places ||--o{ place_period_fit : "encaixe"
+  places ||--o{ place_alternatives : "tem alternativa"
+  places ||--o{ place_alternatives : "é alternativa de"
+  places ||--o{ place_pending_alternatives : "cita, ainda sem o passeio"
+  places ||--o{ place_tips : "dicas"
+  places ||--o{ place_field_sources : "fonte por campo"
+  places ||--o| place_ratings : "nota"
+  places ||--o{ place_photos : "galeria"
+  licenses ||--o{ place_photos : "licencia"
+  places {
+    uuid id PK
+    uuid city_id FK "UNIQUE(id, city_id)"
+    uuid neighborhood_id FK
+    uuid place_type_id FK
+    text slug "UNIQUE(city_id, slug)"
+    text status "draft, approved, rejected"
+    i18n name
+    i18n description
+    i18n about
+    geography geo "obrigatório se approved"
+    integer duration_min "minutos"
+    integer duration_max
+    text best_time "early_morning a night, any"
+    boolean full_day
+    smallint popularity "0 a 100"
+    text wikipedia_title
+    text wikidata_id
+    boolean translation_sample "P-25"
+    timestamptz edited_at "a carga não sobrescreve"
+    uuid reviewed_by "ref. lógica identity.users"
+    timestamptz reviewed_at
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  categories {
+    text code PK "beaches, nature, museums..."
+    i18n name
+    smallint position
+  }
+  place_types {
+    uuid id PK
+    text slug UK
+    i18n name "ex. Museu de arte"
+  }
+  place_categories {
+    uuid place_id PK, FK
+    text category_code PK, FK
+    smallint position "a primeira é a principal"
+  }
+  place_season_months {
+    uuid place_id PK, FK
+    smallint month PK "1 a 12"
+  }
+  place_period_fit {
+    uuid place_id PK, FK
+    text period PK "morning, afternoon, night, full_day"
+    text fit "fits, adjust, no"
+    i18n reason "quando não cabe bem"
+  }
+  place_alternatives {
+    uuid city_id FK "mesma cidade nas duas pontas"
+    uuid place_id PK, FK
+    uuid alternative_id PK, FK "diferente de place_id"
+  }
+  place_pending_alternatives {
+    uuid city_id FK
+    uuid place_id PK, FK
+    text slug PK "passeio que ainda não chegou"
+    smallint position
+  }
+  place_tips {
+    uuid place_id PK, FK
+    smallint position PK
+    i18n text
+  }
+  place_field_sources {
+    uuid place_id PK, FK
+    text field PK
+    text source
+    text confidence "high, medium, low"
+  }
+  place_ratings {
+    uuid place_id PK, FK
+    numeric rating_avg "cópia de reviews"
+    integer rating_count
+    timestamptz computed_at "ignora evento mais velho"
+  }
+  place_photos {
+    uuid id PK
+    uuid place_id FK
+    smallint position
+    text url "UNIQUE(place_id, url)"
+    text thumb_url
+    text page_url
+    integer width
+    integer height
+    text source "wikimedia, unsplash, pexels, pixabay"
+    text author
+    text license FK
+    timestamptz created_at
+  }
+  licenses {
+    text code PK "ex. cc-by-sa-4.0"
+    text name
+    text url
+    boolean credit_required
+  }`,
+
+`erDiagram
+  cities ||--o{ ingest_jobs : "recebe carga"
+  ingest_jobs ||--|{ ingest_tasks : "divide em"
+  ingest_jobs {
+    uuid id PK
+    uuid city_id FK "uma rodando por cidade"
+    uuid requested_by "ref. lógica identity.users"
+    integer target_places
+    text status "running, done, failed"
+    text model
+    bigint input_tokens
+    bigint output_tokens
+    timestamptz created_at
+    timestamptz finished_at
+  }
+  ingest_tasks {
+    uuid id PK
+    uuid job_id FK
+    text kind "outline, places, photos"
+    jsonb payload "mensagem da fila"
+    text status "queued, running, done, failed"
+    integer attempts
+    text error
+    timestamptz updated_at
+  }
+  outbox {
+    uuid id PK
+    text name "ex. catalog.place_removed.v1"
+    jsonb payload
+    timestamptz occurred_at
+    timestamptz published_at "nulo = a publicar"
+  }
+  inbox {
+    uuid event_id PK
+    text queue PK "ex. catalog.ratings"
+    timestamptz processed_at
+  }`,
+
+`erDiagram
+  users ||--|{ auth_identities : "entra por"
+  users ||--o{ user_interests : "se interessa por"
+  users ||--o{ user_consents : "aceitou"
+  legal_documents ||--o{ user_consents : "versão aceita"
+  users {
+    uuid id PK
+    boolean anonymous
+    text name
+    text email UK "minúsculo, nulo na conta anônima"
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  auth_identities {
+    text provider PK "email, google, apple"
+    text subject PK
+    uuid user_id FK
+    timestamptz created_at
+  }
+  user_interests {
+    uuid user_id PK, FK
+    text category_code PK "ref. lógica catalog.categories"
+    smallint position "ordem escolhida"
+  }
+  legal_documents {
+    uuid id PK
+    text kind "terms, privacy"
+    text version "UNIQUE(kind, version)"
+    timestamptz published_at
+  }
+  user_consents {
+    uuid user_id PK, FK
+    uuid document_id PK, FK
+    timestamptz accepted_at
+  }`,
+
+`erDiagram
+  itineraries ||--o| trip_preferences : "viagem"
+  itineraries ||--o{ itinerary_items : "contém"
+  swipes {
+    uuid user_id PK "ref. lógica identity.users"
+    uuid place_id PK "ref. lógica catalog.places"
+    uuid city_id "cópia para filtrar o baralho"
+    text decision "add, skip"
+    timestamptz decided_at
+  }
+  itineraries {
+    uuid id PK
+    uuid user_id "ref. lógica identity.users"
+    uuid city_id "ref. lógica; UNIQUE(user_id, city_id)"
+    smallint days "1 a 14"
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  trip_preferences {
+    uuid itinerary_id PK, FK
+    smallint month "1 a 12"
+    text free_time "full_day, morning, afternoon, night"
+    timestamptz updated_at
+  }
+  itinerary_items {
+    uuid itinerary_id PK, FK
+    uuid place_id PK "ref. lógica catalog.places"
+    integer position "ordem no roteiro"
+    smallint day "nulo = ainda sem dia"
+    text period "nulo junto com day"
+  }`,
+
+`erDiagram
+  reviews ||--o{ review_tag_links : "marcada com"
+  review_tags ||--o{ review_tag_links : "usada em"
+  reviews ||--o{ review_photos : "tem fotos"
+  reviews ||--o{ review_votes : "recebe voto"
+  reviews ||--o{ review_reports : "recebe denúncia"
+  report_reasons ||--o{ review_reports : "motivo"
+  reviews ||--o{ moderation_decisions : "moderada em"
+  moderation_decisions |o--o{ review_reports : "resolve"
+  media_files ||--|{ media_blobs : "bytes"
+  reviews {
+    uuid id PK
+    uuid place_id "ref. lógica catalog.places"
+    uuid user_id "ref. lógica; UNIQUE(user_id, place_id)"
+    smallint rating "1 a 5"
+    text body "até 500 caracteres"
+    text status "published, pending, rejected"
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  review_tags {
+    text code PK "great_view, long_lines..."
+    text polarity "positive com nota 4+, negative"
+    i18n label
+    smallint position
+  }
+  review_tag_links {
+    uuid review_id PK, FK
+    text tag_code PK, FK
+    smallint position "ordem marcada"
+  }
+  review_photos {
+    uuid review_id PK, FK
+    uuid media_id PK "ref. lógica media; UNIQUE"
+    smallint position
+  }
+  review_votes {
+    uuid review_id PK, FK
+    uuid user_id PK "ref. lógica"
+    timestamptz created_at
+  }
+  report_reasons {
+    text code PK "offensive, spam, privacy, other"
+    i18n label
+  }
+  review_reports {
+    uuid review_id PK, FK
+    uuid user_id PK "ref. lógica"
+    text reason FK
+    timestamptz created_at
+    uuid decision_id FK "nulo = em aberto"
+  }
+  moderation_decisions {
+    uuid id PK
+    uuid review_id FK
+    uuid decided_by "ref. lógica; vazio por enquanto"
+    text outcome "published, rejected"
+    text note
+    timestamptz decided_at
+  }
+  media_files {
+    uuid id PK
+    uuid user_id "ref. lógica identity.users"
+    integer width
+    integer height
+    boolean attached "cópia: usada numa avaliação"
+    text storage_key "nuvem, P-27"
+    timestamptz created_at
+  }
+  media_blobs {
+    uuid media_id PK, FK
+    text variant PK "full, thumb"
+    bytea bytes "STORAGE EXTERNAL"
+  }`,
+
+`erDiagram
+  badges ||--o{ user_badges : "ganha"
+  badges {
+    text code PK "first_match, backpacker..."
+    i18n name
+    i18n description
+    smallint target "meta para ganhar"
+    smallint position "ordem na tela"
+  }
+  user_badges {
+    uuid user_id PK "ref. lógica identity.users"
+    text badge PK, FK
+    timestamptz earned_at
+  }
+  levels {
+    smallint level PK "1 a 6"
+    smallint min_points UK "0, 5, 15, 30, 60, 100"
+    i18n name "P-26 pendente"
+  }`
+];
+
+const P = [
+ ["catalog.destinations","País, estado e cidade na mesma tabela. Colunas que só valem para um tipo (locative, climate, geo, ranks) e code com dois significados (aeroporto ou UF)","Entidade polimórfica, 3FN","countries, regions e cities"],
+ ["destinations.country_code","Repete o país do pai e pode divergir dele","3FN, dependência transitiva","FK composta (region_id, country_code) em cities"],
+ ["places.destination_id","Aceita um país ou um estado, porque a FK não sabe o tipo","Integridade referencial","city_id com FK para cities"],
+ ["ingest_jobs.destination_id","Mesmo problema: o tipo só é checado no código (kind = 'city')","Integridade referencial","city_id com FK para cities"],
+ ["destinations.climate","12 meses num JSONB","1FN, grupo repetido","city_climate (city_id, month)"],
+ ["destinations.country_rank, world_rank","Cada lista do Início é uma coluna, e uma lista nova exige migração","1FN, grupo repetido","editorial_lists e editorial_list_items"],
+ ["destinations.sources, places.sources","Fonte e confiança por campo num JSONB","1FN","city_field_sources e place_field_sources"],
+ ["places.categories","Lista em text[] sem tabela de valores válidos","1FN","categories e place_categories"],
+ ["places.season_months","Meses em smallint[]","1FN","place_season_months"],
+ ["places.period_fit","Mapa período → encaixe num JSONB","1FN","place_period_fit"],
+ ["places.alternatives","Slugs em text[]: quebra quando um slug muda e não tem FK","1FN, integridade","place_alternatives com FK nas duas pontas; place_pending_alternatives para o passeio que ainda não chegou"],
+ ["places.tips","Lista de dicas por idioma num JSONB","1FN","place_tips (posição + texto traduzido)"],
+ ["places.kind, neighborhood","Texto livre repetido em muitos passeios","Redundância","place_types e neighborhoods (a carga cria o tipo e o bairro quando são novos)"],
+ ["places.rating_*","Projeção de reviews junto dos dados editados no painel, disputando a mesma trava de versão","Mistura de responsabilidades","place_ratings"],
+ ["place_photos.license_url, credit_required","Dependem da licença, não da foto","3FN","licenses"],
+ ["place_photos.source","O CHECK não tem pixabay, que está na P-24","Domínio incompleto","provider com pixabay"],
+ ["identity.users.interests","Lista em text[]","1FN","user_interests"],
+ ["identity.users.terms_accepted_at","Não diz qual versão dos Termos foi aceita","Falta de entidade","legal_documents e user_consents"],
+ ["itinerary.itineraries.month, free_time","Nulos sempre juntos: uma entidade opcional colada na tabela","Entidade 1:1 opcional","trip_preferences"],
+ ["reviews.tags, review_reports","Tags em text[], e denúncia apagada na decisão sem deixar histórico","1FN, perda de histórico","review_tags e links; moderation_decisions"],
+ ["media_files, rewards","Binário junto dos metadados; níveis, conquistas e motivos só no código","Separação de dados; domínio fora do banco","media_blobs; badges, levels e report_reasons"]
+];
+
+const M = [
+ ["catalog.destinations (country)","countries","Chave vira o código ISO"],
+ ["catalog.destinations (region)","regions","Mesmo id"],
+ ["catalog.destinations (city)","cities, city_climate, city_field_sources, editorial_list_items","Mesmo id; a capa continua como URL"],
+ ["catalog.places","places + place_categories, place_season_months, place_period_fit, place_alternatives, place_pending_alternatives, place_tips, place_field_sources, place_ratings, place_types, neighborhoods","Mesmo id; slugs das alternativas viram ids ou pendências"],
+ ["catalog.place_photos","place_photos + licenses","Mesmo id; fonte com pixabay"],
+ ["catalog.ingest_jobs, ingest_tasks","ingest_jobs, ingest_tasks","Só destination_id → city_id"],
+ ["catalog.live_cities (view)","live_cities, destination_rows e place_rows (views)","As duas novas montam o formato da API a partir das tabelas"],
+ ["identity.users","users + user_interests, user_consents, legal_documents","terms_accepted_at vira consentimento da versão 1 dos dois documentos"],
+ ["identity.auth_identities","auth_identities","Sem mudança"],
+ ["discover.swipes","swipes","destination_id → city_id"],
+ ["itinerary.itineraries","itineraries + trip_preferences","destination_id → city_id; month e free_time saem"],
+ ["itinerary.itinerary_items","itinerary_items","Sem mudança (falta decidir o vocabulário de período)"],
+ ["media.media_files","media_files + media_blobs","Bytes saem da tabela"],
+ ["reviews.reviews, review_photos, review_votes","reviews, review_tag_links, review_photos, review_votes","tags saem; voto ganha data"],
+ ["reviews.review_reports","review_reports + report_reasons, moderation_decisions","Denúncia deixa de ser apagada"],
+ ["rewards.user_badges","user_badges + badges, levels","badge ganha FK"],
+ ["*.outbox","outbox","Sem mudança nos 9 schemas"]
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const code = s => esc(s).replace(/([a-z_]+\.[a-z_*]+|[a-z]+_[a-z_]+)/g, '<code>$1</code>');
+document.getElementById('probs').innerHTML = P.map((r, i) => `<tr><td>${i + 1}</td><td>${code(r[0])}</td><td>${esc(r[1])}</td><td><span class="tag">${esc(r[2])}</span></td><td>${code(r[3])}</td></tr>`).join('');
+document.getElementById('map').innerHTML = M.map(r => `<tr><td>${code(r[0])}</td><td>${code(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
+
+const isDark = () => {
+  const t = document.documentElement.dataset.theme;
+  return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+};
+let n = 0, last = null;
+async function draw() {
+  if (!window.mermaid) { document.querySelectorAll('.wait').forEach(w => w.textContent = 'Não foi possível carregar o desenhista de diagramas.'); return; }
+  const dark = isDark();
+  if (dark === last) return;
+  last = dark;
+  mermaid.initialize({
+    startOnLoad: false, securityLevel: 'strict', theme: 'base',
+    fontFamily: '"Plus Jakarta Sans", system-ui, sans-serif',
+    er: { useMaxWidth: false, fontSize: 13 },
+    flowchart: { useMaxWidth: false, curve: 'basis' },
+    themeVariables: dark ? {
+      primaryColor: '#16302D', primaryBorderColor: '#8CC9BD', primaryTextColor: '#E6EFED',
+      lineColor: '#8CC9BD', secondaryColor: '#151F1E', tertiaryColor: '#151F1E',
+      attributeBackgroundColorOdd: '#121A19', attributeBackgroundColorEven: '#182423',
+      edgeLabelBackground: '#151F1E', textColor: '#E6EFED', mainBkg: '#16302D', nodeBorder: '#8CC9BD'
+    } : {
+      primaryColor: '#E3F3F0', primaryBorderColor: '#0F766E', primaryTextColor: '#15201F',
+      lineColor: '#0F5F58', secondaryColor: '#FFFFFF', tertiaryColor: '#FFFFFF',
+      attributeBackgroundColorOdd: '#FFFFFF', attributeBackgroundColorEven: '#F4F7F6',
+      edgeLabelBackground: '#FFFFFF', textColor: '#15201F', mainBkg: '#E3F3F0', nodeBorder: '#0F766E'
+    }
+  });
+  for (const el of document.querySelectorAll('.dg')) {
+    const i = +el.dataset.d;
+    try {
+      const { svg } = await mermaid.render('dg' + i + '_' + (n++), D[i]);
+      el.innerHTML = svg;
+    } catch (e) {
+      el.innerHTML = '<p class="wait">Erro ao desenhar este diagrama.</p>';
+    }
+  }
+}
+draw();
+new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+}
+</script>
+</body>
+</html>

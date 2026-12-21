@@ -1,0 +1,698 @@
+{
+ "tagline": {
+  "pt-BR": "Vinho no sertão",
+  "en-US": "Wine in the backlands",
+  "es-ES": "Vino en el sertón"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 22,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 22,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 20,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 19,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 20,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 21,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 22,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 23,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 23,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Vinícolas do Vale do São Francisco",
+   "wikipedia_title": "Q10388858"
+  },
+  {
+   "name": "Bodódromo",
+   "wikipedia_title": "Q9660217"
+  },
+  {
+   "name": "Ilha do Rodeadouro",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Museu do Sertão",
+   "wikipedia_title": "Q10333933"
+  },
+  {
+   "name": "Catedral de Petrolina",
+   "wikipedia_title": "Q27919031"
+  }
+ ],
+ "details": [
+  {
+   "slug": "vinicolas-do-vale-do-sao-francisco",
+   "name": {
+    "pt-BR": "Vinícolas do Vale do São Francisco",
+    "en-US": "São Francisco Valley Wineries",
+    "es-ES": "Bodegas del Valle del São Francisco"
+   },
+   "kind": {
+    "pt-BR": "Vinícola",
+    "en-US": "Winery",
+    "es-ES": "Bodega"
+   },
+   "neighborhood": "Lagoa Grande",
+   "categories": [
+    "food",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Vinhedos irrigados no sertão, que colhem mais de uma vez por ano.",
+    "en-US": "Irrigated vineyards in the dry backlands, with more than one harvest a year.",
+    "es-ES": "Viñedos irrigados en el sertón, que cosechan más de una vez al año."
+   },
+   "about": {
+    "pt-BR": "Vinícolas em Lagoa Grande e Casa Nova recebem para visita e degustação. Alguns roteiros juntam barco no lago de Sobradinho.",
+    "en-US": "Wineries in Lagoa Grande and Casa Nova offer tours and tastings. Some trips add a boat ride on Sobradinho lake.",
+    "es-ES": "Bodegas en Lagoa Grande y Casa Nova reciben visitas y catas. Algunas rutas suman un paseo en barco por el lago de Sobradinho."
+   },
+   "tips": {
+    "pt-BR": [
+     "Agende: não se entra sem reserva",
+     "Combine um motorista"
+    ],
+    "en-US": [
+     "Book: no walk-ins",
+     "Arrange a driver"
+    ],
+    "es-ES": [
+     "Reserva: no se entra sin cita",
+     "Acuerda un conductor"
+    ]
+   },
+   "lat": -9.05052,
+   "lng": -40.20152,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "bododromo"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "bododromo",
+   "name": {
+    "pt-BR": "Bodódromo",
+    "en-US": "Bodódromo",
+    "es-ES": "Bodódromo"
+   },
+   "kind": {
+    "pt-BR": "Restaurantes",
+    "en-US": "Restaurants",
+    "es-ES": "Restaurantes"
+   },
+   "neighborhood": "Areia Branca",
+   "categories": [
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Um quarteirão inteiro de restaurantes de bode e carneiro.",
+    "en-US": "A whole block of goat and lamb restaurants.",
+    "es-ES": "Una manzana entera de restaurantes de chivo y cordero."
+   },
+   "about": {
+    "pt-BR": "O prato da região vem assado, com macaxeira, feijão e pirão. Há mesas ao ar livre e música nos fins de semana.",
+    "en-US": "The regional dish comes roasted, with cassava, beans and pirão. There are outdoor tables and music on weekends.",
+    "es-ES": "El plato de la región viene asado, con yuca, frijoles y pirão. Hay mesas al aire libre y música los fines de semana."
+   },
+   "tips": {
+    "pt-BR": [
+     "Divida: as porções são grandes",
+     "Prove também a linguiça de bode"
+    ],
+    "en-US": [
+     "Share: portions are big",
+     "Try the goat sausage too"
+    ],
+    "es-ES": [
+     "Comparte: las raciones son grandes",
+     "Prueba también la salchicha de chivo"
+    ]
+   },
+   "lat": -9.38185,
+   "lng": -40.49357,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 150,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "vinicolas-do-vale-do-sao-francisco"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "ilha-do-rodeadouro",
+   "name": {
+    "pt-BR": "Ilha do Rodeadouro",
+    "en-US": "Rodeadouro Island",
+    "es-ES": "Isla de Rodeadouro"
+   },
+   "kind": {
+    "pt-BR": "Ilha",
+    "en-US": "Island",
+    "es-ES": "Isla"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Praia de rio numa ilha do São Francisco, com barracas.",
+    "en-US": "A river beach on a São Francisco island, with bars.",
+    "es-ES": "Playa de río en una isla del São Francisco, con chiringuitos."
+   },
+   "about": {
+    "pt-BR": "Uma travessia curta de barco leva à areia, à água fresca e às peixadas. No fim de semana as famílias da região enchem o lugar.",
+    "en-US": "A short boat crossing takes you to sand, fresh water and fish stews. Local families fill it on weekends.",
+    "es-ES": "Un cruce corto en barco te lleva a la arena, el agua fresca y los guisos de pescado. El fin de semana se llena de familias de la zona."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá em dia de semana para sossego",
+     "Fique perto da margem: há correnteza"
+    ],
+    "en-US": [
+     "Go on a weekday for quiet",
+     "Stay near the shore: there's a current"
+    ],
+    "es-ES": [
+     "Ve entre semana para estar tranquilo",
+     "Quédate cerca de la orilla: hay corriente"
+    ]
+   },
+   "lat": -9.46569,
+   "lng": -40.57867,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-do-sertao",
+   "name": {
+    "pt-BR": "Museu do Sertão",
+    "en-US": "Sertão Museum",
+    "es-ES": "Museo del Sertão"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O cotidiano do sertanejo, do vaqueiro à casa de taipa.",
+    "en-US": "Everyday backland life, from cowboys to mud houses.",
+    "es-ES": "La vida cotidiana del sertón, del vaquero a la casa de barro."
+   },
+   "about": {
+    "pt-BR": "Mostra roupas de couro, ferramentas, objetos de Lampião e uma casa sertaneja montada. É pequeno e bem explicado.",
+    "en-US": "It shows leather clothing, tools, Lampião-era objects and a recreated backland home. Small and well explained.",
+    "es-ES": "Muestra ropa de cuero, herramientas, objetos de la época de Lampião y una casa del sertón recreada. Es pequeño y está bien explicado."
+   },
+   "tips": {
+    "pt-BR": [
+     "Bom refúgio do calor da tarde",
+     "Junte com a catedral"
+    ],
+    "en-US": [
+     "A good escape from the afternoon heat",
+     "Pair it with the cathedral"
+    ],
+    "es-ES": [
+     "Buen refugio del calor de la tarde",
+     "Combínalo con la catedral"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "catedral-de-petrolina",
+   "name": {
+    "pt-BR": "Catedral de Petrolina",
+    "en-US": "Petrolina Cathedral",
+    "es-ES": "Catedral de Petrolina"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Igreja de pedra em estilo neogótico, com vitrais franceses.",
+    "en-US": "A stone neo-Gothic church with French stained glass.",
+    "es-ES": "Iglesia de piedra de estilo neogótico, con vitrales franceses."
+   },
+   "about": {
+    "pt-BR": "Foi inaugurada em 1929, quando Petrolina ainda era pequena. As torres se veem da orla, a poucos quarteirões.",
+    "en-US": "It opened in 1929, when Petrolina was still small. The towers can be seen from the riverfront, a few blocks away.",
+    "es-ES": "Se inauguró en 1929, cuando Petrolina aún era pequeña. Las torres se ven desde la orilla del río, a pocas calles."
+   },
+   "tips": {
+    "pt-BR": [
+     "Entre à tarde para ver os vitrais",
+     "Siga a pé até a orla"
+    ],
+    "en-US": [
+     "Step in during the afternoon for the stained glass",
+     "Walk on to the riverfront"
+    ],
+    "es-ES": [
+     "Entra por la tarde para ver los vitrales",
+     "Sigue a pie hasta la orilla"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 20,
+   "duration_max_minutes": 45,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

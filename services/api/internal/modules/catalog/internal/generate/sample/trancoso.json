@@ -1,0 +1,707 @@
+{
+ "tagline": {
+  "pt-BR": "Quadrado e praia",
+  "en-US": "The Quadrado and beaches",
+  "es-ES": "Quadrado y playa"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 21,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 22,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 22,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Quadrado de Trancoso",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Igreja de São João Batista",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia dos Nativos",
+   "wikipedia_title": "Q10353147"
+  },
+  {
+   "name": "Praia dos Coqueiros",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia do Espelho",
+   "wikipedia_title": "Q14209741"
+  }
+ ],
+ "details": [
+  {
+   "slug": "quadrado-de-trancoso",
+   "name": {
+    "pt-BR": "Quadrado de Trancoso",
+    "en-US": "Trancoso Quadrado",
+    "es-ES": "Quadrado de Trancoso"
+   },
+   "kind": {
+    "pt-BR": "Praça",
+    "en-US": "Square",
+    "es-ES": "Plaza"
+   },
+   "neighborhood": "Quadrado",
+   "categories": [
+    "history",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "O gramado cercado de casinhas coloridas, com a igreja no fundo.",
+    "en-US": "A long green lined with colorful cottages, with the church at the end.",
+    "es-ES": "El césped rodeado de casitas de colores, con la iglesia al fondo."
+   },
+   "about": {
+    "pt-BR": "Nasceu de uma aldeia jesuíta e não tem carro nem poste alto. As casas viraram lojas e restaurantes, e à noite as mesas ficam sob as árvores, à luz de velas e lanternas.",
+    "en-US": "It grew from a Jesuit village and has no cars or tall streetlights. The houses are now shops and restaurants, and at night tables sit under the trees by candle and lantern light.",
+    "es-ES": "Nació de una aldea jesuita y no tiene coches ni farolas altas. Las casas son hoy tiendas y restaurantes, y de noche las mesas están bajo los árboles, a la luz de velas y faroles."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá uma vez de dia e outra à noite",
+     "Use sandália baixa: o chão é de grama e terra"
+    ],
+    "en-US": [
+     "Go once by day and once at night",
+     "Wear flat shoes: it's grass and dirt"
+    ],
+    "es-ES": [
+     "Ve una vez de día y otra de noche",
+     "Lleva calzado plano: el suelo es de hierba y tierra"
+    ]
+   },
+   "lat": -16.58946,
+   "lng": -39.09283,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 240,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "igreja-de-sao-joao-batista"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "igreja-de-sao-joao-batista",
+   "name": {
+    "pt-BR": "Igreja de São João Batista",
+    "en-US": "Church of São João Batista",
+    "es-ES": "Iglesia de São João Batista"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Quadrado",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A igrejinha branca do Quadrado, com um mirante para o mar atrás.",
+    "en-US": "The Quadrado's little white church, with a sea viewpoint behind it.",
+    "es-ES": "La iglesita blanca del Quadrado, con un mirador al mar detrás."
+   },
+   "about": {
+    "pt-BR": "É uma construção simples do tempo dos jesuítas e a imagem mais conhecida de Trancoso. Atrás dela, a falésia abre a vista para a praia e o manguezal.",
+    "en-US": "A plain building from Jesuit times and Trancoso's best-known image. Behind it, the cliff opens to views over the beach and mangroves.",
+    "es-ES": "Es una construcción sencilla de tiempos de los jesuitas y la imagen más conocida de Trancoso. Detrás, el acantilado abre la vista a la playa y el manglar."
+   },
+   "tips": {
+    "pt-BR": [
+     "O mirante fica bonito logo cedo",
+     "Há casamentos: respeite se estiver fechada"
+    ],
+    "en-US": [
+     "The viewpoint is lovely early on",
+     "Weddings are common: respect closures"
+    ],
+    "es-ES": [
+     "El mirador es bonito temprano",
+     "Hay bodas: respeta si está cerrada"
+    ]
+   },
+   "lat": -16.5894,
+   "lng": -39.0926,
+   "duration_min_minutes": 20,
+   "duration_max_minutes": 45,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "quadrado-de-trancoso"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-dos-nativos",
+   "name": {
+    "pt-BR": "Praia dos Nativos",
+    "en-US": "Nativos Beach",
+    "es-ES": "Playa de los Nativos"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "A praia mais perto do Quadrado, com rio desaguando no mar.",
+    "en-US": "The closest beach to the Quadrado, where a river meets the sea.",
+    "es-ES": "La playa más cercana al Quadrado, con un río que desemboca en el mar."
+   },
+   "about": {
+    "pt-BR": "Você desce do Quadrado a pé e atravessa o mangue por uma passarela. A faixa de areia é larga, tem barracas e trechos vazios para os dois lados.",
+    "en-US": "You walk down from the Quadrado and cross the mangrove on a boardwalk. The sand is wide, with beach bars and empty stretches either way.",
+    "es-ES": "Bajas a pie desde el Quadrado y cruzas el manglar por una pasarela. La franja de arena es ancha, con chiringuitos y tramos vacíos a ambos lados."
+   },
+   "tips": {
+    "pt-BR": [
+     "Na maré baixa dá para caminhar bastante",
+     "Leve repelente para a passarela"
+    ],
+    "en-US": [
+     "Low tide is great for long walks",
+     "Bring repellent for the boardwalk"
+    ],
+    "es-ES": [
+     "Con marea baja se puede caminar mucho",
+     "Lleva repelente para la pasarela"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-dos-coqueiros",
+    "praia-do-espelho"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-dos-coqueiros",
+   "name": {
+    "pt-BR": "Praia dos Coqueiros",
+    "en-US": "Coqueiros Beach",
+    "es-ES": "Playa de los Coqueiros"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Coqueiros, barracas e mar calmo, logo ao lado dos Nativos.",
+    "en-US": "Coconut palms, beach bars and calm water, right next to Nativos.",
+    "es-ES": "Cocoteros, chiringuitos y mar tranquilo, justo al lado de Nativos."
+   },
+   "about": {
+    "pt-BR": "Fica ao sul da foz do rio Trancoso e recebe quem quer estrutura sem sair de perto do centro. Os recifes seguram as ondas em boa parte do dia.",
+    "en-US": "It's south of the Trancoso river mouth and suits those who want facilities close to the center. Reefs hold back the waves for much of the day.",
+    "es-ES": "Está al sur de la desembocadura del río Trancoso y va bien si quieres servicios cerca del centro. Los arrecifes frenan las olas buena parte del día."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue cedo para achar sombra",
+     "Siga a pé até o rio Verde"
+    ],
+    "en-US": [
+     "Come early to find shade",
+     "Keep walking to the Verde river"
+    ],
+    "es-ES": [
+     "Llega temprano para encontrar sombra",
+     "Sigue a pie hasta el río Verde"
+    ]
+   },
+   "lat": -16.59711,
+   "lng": -39.09002,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-dos-nativos",
+    "praia-do-espelho"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-do-espelho",
+   "name": {
+    "pt-BR": "Praia do Espelho",
+    "en-US": "Espelho Beach",
+    "es-ES": "Playa del Espelho"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Falésias, coqueiros e piscinas que viram espelho na maré baixa.",
+    "en-US": "Cliffs, palms and pools that turn to mirrors at low tide.",
+    "es-ES": "Acantilados, cocoteros y piscinas que se vuelven espejo con marea baja."
+   },
+   "about": {
+    "pt-BR": "Fica entre Trancoso e Caraíva e é um bate-volta comum das duas. Com a maré baixa, os recifes formam piscinas claras e a água para de se mexer.",
+    "en-US": "It lies between Trancoso and Caraíva and is a common day trip from both. At low tide, reefs form clear pools and the water goes still.",
+    "es-ES": "Está entre Trancoso y Caraíva y es una excursión habitual desde ambas. Con marea baja, los arrecifes forman piscinas claras y el agua se queda quieta."
+   },
+   "tips": {
+    "pt-BR": [
+     "Escolha o dia pela tábua de marés",
+     "A estrada tem trecho de terra: evite após chuva forte"
+    ],
+    "en-US": [
+     "Pick the day by the tide table",
+     "Part of the road is dirt: avoid it after heavy rain"
+    ],
+    "es-ES": [
+     "Elige el día según la tabla de mareas",
+     "La carretera tiene un tramo de tierra: evítala tras lluvias fuertes"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-dos-nativos",
+    "praia-dos-coqueiros"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

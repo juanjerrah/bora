@@ -222,7 +222,7 @@ export interface paths {
             cookie?: never;
         };
         /**
-         * Passeios a até 50 km, do mais perto ao mais longe
+         * Passeios a até 100 km, do mais perto ao mais longe
          * @description A posição só serve para responder; não é gravada. Distância em linha reta (P-03).
          */
         get: operations["listNearby"];
@@ -262,6 +262,47 @@ export interface paths {
         get: operations["listCountries"];
         put?: never;
         post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/explore": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * A busca antes de digitar
+         * @description "Destinos em alta" são as cidades mais abertas pela busca nos últimos 7 dias e, no empate, as
+         *     mais populares. "Pelo mundo" traz até 6 cidades de cada região do mundo que tem alguma.
+         */
+        get: operations["exploreDestinations"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/catalog/destinations/{id}/search-hits": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Contar que alguém abriu o destino pela busca
+         * @description Só conta cidade publicada; país e estado são ignorados. Não guarda quem abriu.
+         */
+        post: operations["addSearchHit"];
         delete?: never;
         options?: never;
         head?: never;
@@ -574,9 +615,31 @@ export interface paths {
         /**
          * Gravar a viagem descrita no Refinar (RF-47)
          * @description Grava mês, dias e tempo livre e aplica as mudanças aceitas, na ordem. Se a viagem ficou mais
-         *     curta, os passeios dos dias que saíram voltam para "Ainda sem dia". Repetir não muda nada.
+         *     curta, os passeios dos dias que saíram voltam para "Ainda sem dia". Com plan, os passeios
+         *     ficam nos dias dele, como em PUT …/plan. Repetir não muda nada.
          */
         put: operations["refineItinerary"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/itinerary/itineraries/{destination_id}/plan": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /**
+         * Gravar os dias montados no mapa
+         * @description Põe os passeios nos dias, na ordem do plano. Quem fica fora dele vai para "Ainda sem dia".
+         *     Dentro de um dia, um período que andaria para trás fica com o do passeio anterior.
+         */
+        put: operations["arrangeItinerary"];
         post?: never;
         delete?: never;
         options?: never;
@@ -975,6 +1038,16 @@ export interface components {
             popular: components["schemas"]["Destination"][];
             world: components["schemas"]["Destination"][];
         };
+        /** @enum {string} */
+        WorldRegion: "south_america" | "central_america_caribbean" | "north_america" | "western_europe" | "eastern_europe" | "middle_east_africa" | "south_central_asia" | "southeast_asia" | "east_asia" | "oceania";
+        Explore: {
+            trending: components["schemas"]["Destination"][];
+            /** @description Na ordem da tela; só as regiões com cidade publicada */
+            regions: {
+                code: components["schemas"]["WorldRegion"];
+                cities: components["schemas"]["Destination"][];
+            }[];
+        };
         Country: {
             /** Format: uuid */
             id: string;
@@ -1113,6 +1186,15 @@ export interface components {
             days: number;
             free_time: components["schemas"]["FreeTime"];
             changes: components["schemas"]["TripChange"][];
+            /** @description Dias montados no mapa; sem ele, os dias ficam como estão */
+            plan?: components["schemas"]["PlanStop"][];
+        };
+        /** @description Um passeio num dia, na ordem do dia */
+        PlanStop: {
+            /** Format: uuid */
+            place_id: string;
+            day: number;
+            period: components["schemas"]["DayPeriod"];
         };
         /** @description Só remove tira o passeio; só add o põe em "Ainda sem dia"; os dois trocam um pelo outro, no mesmo dia */
         TripChange: {
@@ -1140,6 +1222,11 @@ export interface components {
         };
         Analysis: {
             items: components["schemas"]["AnalysisItem"][];
+            /**
+             * @description Dias montados por regras (P-06): dia inteiro sozinho, os outros juntos com o vizinho mais
+             *     perto, na ordem dos períodos. O que não faz sentido ou passa dos dias fica de fora.
+             */
+            plan: components["schemas"]["PlanStop"][];
             capacity: {
                 /** @description Dias que os passeios que fazem sentido pedem */
                 days_needed: number;
@@ -1924,6 +2011,50 @@ export interface operations {
             };
         };
     };
+    exploreDestinations: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Explore"];
+                };
+            };
+        };
+    };
+    addSearchHit: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Contado */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            404: components["responses"]["NotFound"];
+        };
+    };
     listDestinations: {
         parameters: {
             query?: {
@@ -2479,6 +2610,41 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": components["schemas"]["Trip"];
+            };
+        };
+        responses: {
+            /** @description O roteiro como ficou */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Itinerary"];
+                };
+            };
+            400: components["responses"]["BadRequest"];
+            401: components["responses"]["Unauthorized"];
+            403: components["responses"]["AccountRequired"];
+            404: components["responses"]["NotFound"];
+        };
+    };
+    arrangeItinerary: {
+        parameters: {
+            query?: {
+                /** @description Idioma dos textos. Ausente ou sem tradução, vem em inglês (P-14) */
+                lang?: components["parameters"]["Lang"];
+            };
+            header?: never;
+            path: {
+                destination_id: components["parameters"]["DestinationId"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": {
+                    plan: components["schemas"]["PlanStop"][];
+                };
             };
         };
         responses: {

@@ -1,0 +1,587 @@
+{
+ "tagline": {
+  "pt-BR": "Serra e fondue",
+  "en-US": "Hills and fondue",
+  "es-ES": "Sierra y fondue"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 21,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 21,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 21,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 21,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 19,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 19,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 19,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 20,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 20,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 21,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Alto do Cruzeiro",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Polo Moveleiro de Gravatá",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Mercado Cultural de Gravatá",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Serra das Russas",
+   "wikipedia_title": "Q10370387"
+  }
+ ],
+ "details": [
+  {
+   "slug": "alto-do-cruzeiro",
+   "name": {
+    "pt-BR": "Alto do Cruzeiro",
+    "en-US": "Alto do Cruzeiro",
+    "es-ES": "Alto do Cruzeiro"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "O Cristo e a vista da cidade no meio da serra.",
+    "en-US": "The Christ statue and the view of the town amid the hills.",
+    "es-ES": "El Cristo y la vista de la ciudad en medio de la sierra."
+   },
+   "about": {
+    "pt-BR": "Uma escadaria longa sobe do centro, e também se chega de carro. No fim da tarde o vento é frio e as luzes começam a acender.",
+    "en-US": "A long stairway climbs from the center; you can also drive. In late afternoon the wind is cool and the lights start to come on.",
+    "es-ES": "Una larga escalinata sube desde el centro, y también se llega en coche. Al final de la tarde el viento es frío y empiezan a encenderse las luces."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve casaco",
+     "Suba de carro se estiver com criança"
+    ],
+    "en-US": [
+     "Bring a jacket",
+     "Drive up if you're with kids"
+    ],
+    "es-ES": [
+     "Lleva chaqueta",
+     "Sube en coche si vas con niños"
+    ]
+   },
+   "lat": -8.21127,
+   "lng": -35.57429,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "serra-das-russas"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "polo-moveleiro-de-gravata",
+   "name": {
+    "pt-BR": "Polo Moveleiro de Gravatá",
+    "en-US": "Gravatá Furniture District",
+    "es-ES": "Polo del Mueble de Gravatá"
+   },
+   "kind": {
+    "pt-BR": "Compras",
+    "en-US": "Shopping",
+    "es-ES": "Compras"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Rua de móveis rústicos e objetos de madeira.",
+    "en-US": "A street of rustic furniture and wooden goods.",
+    "es-ES": "Calle de muebles rústicos y objetos de madera."
+   },
+   "about": {
+    "pt-BR": "As lojas da rua Duarte Coelho vendem móveis, redes e decoração feita na região. Mesmo sem levar um armário, dá para achar peças pequenas.",
+    "en-US": "Shops on Duarte Coelho street sell furniture, hammocks and decor made locally. Even if you skip the wardrobe, there are small finds.",
+    "es-ES": "Las tiendas de la calle Duarte Coelho venden muebles, hamacas y decoración de la zona. Aunque no te lleves un armario, hay piezas pequeñas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pergunte sobre entrega",
+     "Pechinche à vista"
+    ],
+    "en-US": [
+     "Ask about delivery",
+     "Bargain if paying cash"
+    ],
+    "es-ES": [
+     "Pregunta por el envío",
+     "Regatea si pagas en efectivo"
+    ]
+   },
+   "lat": -8.1967,
+   "lng": -35.56085,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "mercado-cultural-de-gravata",
+   "name": {
+    "pt-BR": "Mercado Cultural de Gravatá",
+    "en-US": "Gravatá Cultural Market",
+    "es-ES": "Mercado Cultural de Gravatá"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Antigo mercado com artesanato, bares e comida regional.",
+    "en-US": "An old market with crafts, bars and regional food.",
+    "es-ES": "Antiguo mercado con artesanía, bares y comida regional."
+   },
+   "about": {
+    "pt-BR": "Fica no centro e junta lojas pequenas e mesas para um almoço sem pressa. Procure a boneca da sorte, feita por artesãs da cidade.",
+    "en-US": "It's downtown, with small shops and tables for a slow lunch. Look for the tiny lucky dolls made by local craftswomen.",
+    "es-ES": "Está en el centro y reúne tiendas pequeñas y mesas para un almuerzo sin prisa. Busca la muñeca de la suerte, hecha por artesanas locales."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve uma boneca da sorte",
+     "Sábado é o dia mais animado"
+    ],
+    "en-US": [
+     "Take home a lucky doll",
+     "Saturday is the liveliest day"
+    ],
+    "es-ES": [
+     "Llévate una muñeca de la suerte",
+     "El sábado es el día más animado"
+    ]
+   },
+   "lat": -8.20247,
+   "lng": -35.56859,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "serra-das-russas",
+   "name": {
+    "pt-BR": "Serra das Russas",
+    "en-US": "Serra das Russas",
+    "es-ES": "Serra das Russas"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "",
+   "categories": [
+    "viewpoints",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "A subida da serra, com viadutos de trem e vale verde.",
+    "en-US": "The climb into the hills, with rail viaducts and a green valley.",
+    "es-ES": "La subida a la sierra, con viaductos de tren y valle verde."
+   },
+   "about": {
+    "pt-BR": "A BR-232 cruza a serra entre Pombos e Gravatá e passa ao lado da antiga ferrovia. Há paradas com vista e lanche no caminho.",
+    "en-US": "The BR-232 crosses the hills between Pombos and Gravatá, beside the old railway. There are stops with views and snacks on the way.",
+    "es-ES": "La BR-232 cruza la sierra entre Pombos y Gravatá, junto al antiguo ferrocarril. Hay paradas con vista y comida en el camino."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pare só nos recuos seguros",
+     "De manhã pode haver neblina"
+    ],
+    "en-US": [
+     "Stop only at safe pull-offs",
+     "Mornings can be foggy"
+    ],
+    "es-ES": [
+     "Para solo en zonas seguras",
+     "Por la mañana puede haber niebla"
+    ]
+   },
+   "lat": -8.16876,
+   "lng": -35.45357,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "alto-do-cruzeiro"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

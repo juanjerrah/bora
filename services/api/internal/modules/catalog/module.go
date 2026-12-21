@@ -99,6 +99,8 @@ type Place struct {
 	Categories              []string
 	Popularity              int
 	BestTime                string
+	// Lat e Lng são 0 se o passeio não tem ponto no mapa.
+	Lat, Lng float64
 	// Atributos que o Refinar usa (P-21).
 	FullDay      bool
 	SeasonMonths []int
@@ -124,6 +126,9 @@ func toPlaces(list []domain.Place, lang string) []Place {
 			ID: p.ID, DestinationID: p.DestinationID, Slug: p.Slug, Categories: p.Categories, Popularity: p.Popularity,
 			BestTime: p.BestTime, FullDay: p.FullDay, SeasonMonths: p.SeasonMonths, PeriodFit: fits,
 			Alternatives: p.Alternatives, View: httpapi.PlaceView(p, lang),
+		}
+		if p.Geo != nil {
+			out[i].Lat, out[i].Lng = p.Geo.Lat, p.Geo.Lng
 		}
 	}
 	return out

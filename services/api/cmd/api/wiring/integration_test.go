@@ -520,4 +520,42 @@ func TestRefinar(t *testing.T) {
 	e.do("PUT", trip, "anon:"+ana, body, 403, nil)
 	e.do("GET", base+"?"+january, "", nil, 401, nil)
 	e.do("GET", "/refine/itineraries/santiago?"+january, ana, nil, 404, nil)
+
+	// Montar os dias: a análise traz os dias montados, e gravar a viagem com eles os aplica.
+	var a struct {
+		Plan []struct {
+			PlaceID string `json:"place_id"`
+			Day     int
+			Period  string
+		}
+	}
+	e.do("GET", base+"?"+january, ana, nil, 200, &a)
+	names := map[string]string{neve: "neve", trilha: "trilha", vinicola: "vinicola", mercado: "mercado"}
+	var plan []string
+	for _, s := range a.Plan {
+		plan = append(plan, fmt.Sprintf("%s@%d/%s", names[s.PlaceID], s.Day, s.Period))
+	}
+	e.want(strings.Join(plan, " "), "trilha@1/morning vinicola@2/afternoon mercado@2/afternoon")
+	stop := func(id string, day int, period string) map[string]any {
+		return map[string]any{"place_id": id, "day": day, "period": period}
+	}
+	e.do("PUT", trip, ana, map[string]any{"month": 1, "days": 2, "free_time": "full_day", "changes": []any{},
+		"plan": []any{stop(trilha, 1, "morning"), stop(mercado, 2, "afternoon"), stop(vinicola, 2, "morning")}}, 200, nil)
+	// Período que andaria para trás fica com o do anterior.
+	e.want(get(), "Santiago 2d: trilha@1/morning mercado@2/afternoon vinicola@2/afternoon mês 1 full_day")
+	// Ver no mapa grava só os dias; quem fica fora do plano vai para "Ainda sem dia".
+	arrange := "/itinerary/itineraries/" + city + "/plan"
+	e.do("PUT", arrange, ana, map[string]any{"plan": []any{stop(vinicola, 1, "night")}}, 200, nil)
+	e.want(get(), "Santiago 2d: vinicola@1/night trilha mercado mês 1 full_day")
+	for _, bad := range []map[string]any{
+		{},
+		{"plan": []any{stop(louvre, 1, "morning")}},
+		{"plan": []any{stop(vinicola, 3, "morning")}},
+		{"plan": []any{stop(vinicola, 1, "noon")}},
+		{"plan": []any{stop("vinicola", 1, "morning")}},
+	} {
+		e.do("PUT", arrange, ana, bad, 400, nil)
+	}
+	e.want(get(), "Santiago 2d: vinicola@1/night trilha mercado mês 1 full_day")
+	e.do("PUT", arrange, "anon:"+ana, map[string]any{"plan": []any{}}, 403, nil)
 }

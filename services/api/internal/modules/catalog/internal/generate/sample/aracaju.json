@@ -1,0 +1,701 @@
+{
+ "tagline": {
+  "pt-BR": "Orla e caranguejo",
+  "en-US": "Seafront and crab",
+  "es-ES": "Paseo marítimo y cangrejo"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 22,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Orla de Atalaia",
+   "wikipedia_title": "Q62063447"
+  },
+  {
+   "name": "Oceanário de Aracaju",
+   "wikipedia_title": "Q9051600"
+  },
+  {
+   "name": "Museu da Gente Sergipana",
+   "wikipedia_title": "Q10333684"
+  },
+  {
+   "name": "Mercados centrais de Aracaju",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Croa do Goré",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "orla-de-atalaia",
+   "name": {
+    "pt-BR": "Orla de Atalaia",
+    "en-US": "Atalaia Seafront",
+    "es-ES": "Paseo marítimo de Atalaia"
+   },
+   "kind": {
+    "pt-BR": "Orla",
+    "en-US": "Waterfront",
+    "es-ES": "Paseo marítimo"
+   },
+   "neighborhood": "Atalaia",
+   "categories": [
+    "beaches",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Calçadão com lagos, quadras, arcos e restaurantes à beira-mar.",
+    "en-US": "A seafront promenade with ponds, courts, arches and restaurants.",
+    "es-ES": "Paseo marítimo con lagos, canchas, arcos y restaurantes."
+   },
+   "about": {
+    "pt-BR": "É onde a cidade passeia no fim do dia. A praia é larga e fica longe do calçadão; os Arcos da Orla são a foto clássica.",
+    "en-US": "This is where the city goes for an evening stroll. The beach is wide and set back from the promenade; the Arcos da Orla are the classic photo.",
+    "es-ES": "Es donde la ciudad pasea al final del día. La playa es ancha y queda lejos del paseo; los Arcos da Orla son la foto clásica."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá à Passarela do Caranguejo para jantar",
+     "Alugue bicicleta para percorrer tudo"
+    ],
+    "en-US": [
+     "Head to Passarela do Caranguejo for dinner",
+     "Rent a bike to cover it all"
+    ],
+    "es-ES": [
+     "Ve a la Passarela do Caranguejo para cenar",
+     "Alquila una bici para recorrerlo todo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 240,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "oceanario-de-aracaju",
+   "name": {
+    "pt-BR": "Oceanário de Aracaju",
+    "en-US": "Aracaju Oceanarium",
+    "es-ES": "Oceanario de Aracaju"
+   },
+   "kind": {
+    "pt-BR": "Aquário",
+    "en-US": "Aquarium",
+    "es-ES": "Acuario"
+   },
+   "neighborhood": "Atalaia",
+   "categories": [
+    "nature",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Aquários com espécies de Sergipe, num prédio em forma de tartaruga.",
+    "en-US": "Tanks with species from Sergipe, in a turtle-shaped building.",
+    "es-ES": "Acuarios con especies de Sergipe, en un edificio con forma de tortuga."
+   },
+   "about": {
+    "pt-BR": "É mantido pelo Projeto Tamar, na própria orla. Tem tanques de água salgada e doce, com peixes do rio São Francisco e tartarugas.",
+    "en-US": "It's run by the Tamar Project, right on the seafront. There are salt and freshwater tanks, with São Francisco river fish and turtles.",
+    "es-ES": "Lo mantiene el Proyecto Tamar, en el propio paseo marítimo. Tiene tanques de agua salada y dulce, con peces del río São Francisco y tortugas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Bom plano para dia de chuva",
+     "Pergunte o horário da alimentação"
+    ],
+    "en-US": [
+     "A good rainy-day plan",
+     "Ask about feeding times"
+    ],
+    "es-ES": [
+     "Buen plan para un día de lluvia",
+     "Pregunta la hora de la alimentación"
+    ]
+   },
+   "lat": -10.97894,
+   "lng": -37.04097,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "croa-do-gore"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-da-gente-sergipana",
+   "name": {
+    "pt-BR": "Museu da Gente Sergipana",
+    "en-US": "Museu da Gente Sergipana",
+    "es-ES": "Museo de la Gente Sergipana"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Museu interativo sobre o jeito de falar, comer e festejar em Sergipe.",
+    "en-US": "An interactive museum on how Sergipe speaks, eats and celebrates.",
+    "es-ES": "Museo interactivo sobre la forma de hablar, comer y festejar en Sergipe."
+   },
+   "about": {
+    "pt-BR": "Ocupa um antigo colégio restaurado e usa telas, sons e jogos em vez de vitrines. Em frente, no rio, ficam as esculturas do Largo da Gente Sergipana.",
+    "en-US": "It fills a restored former school and uses screens, sound and games instead of display cases. In front, on the river, stand the Largo da Gente Sergipana sculptures.",
+    "es-ES": "Ocupa un antiguo colegio restaurado y usa pantallas, sonidos y juegos en vez de vitrinas. Enfrente, en el río, están las esculturas del Largo da Gente Sergipana."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve tempo para o carrossel de memórias",
+     "Veja as esculturas do largo ao sair"
+    ],
+    "en-US": [
+     "Leave time for the interactive rooms",
+     "See the riverside sculptures on your way out"
+    ],
+    "es-ES": [
+     "Reserva tiempo para las salas interactivas",
+     "Mira las esculturas del río al salir"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "mercados-centrais-de-aracaju",
+   "name": {
+    "pt-BR": "Mercados centrais de Aracaju",
+    "en-US": "Aracaju Central Markets",
+    "es-ES": "Mercados centrales de Aracaju"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Três mercados vizinhos com renda, cordel, castanha e comida regional.",
+    "en-US": "Three neighboring markets with lace, chapbooks, cashews and regional food.",
+    "es-ES": "Tres mercados vecinos con encaje, literatura de cordel, anacardos y comida regional."
+   },
+   "about": {
+    "pt-BR": "O Antônio Franco e o Thales Ferraz reúnem artesanato e restaurantes; ao lado fica o de frutas e peixes. É o lugar para provar beiju e queijo coalho.",
+    "en-US": "Antônio Franco and Thales Ferraz have crafts and restaurants; next door is the produce and fish market. Try beiju and grilled coalho cheese.",
+    "es-ES": "Antônio Franco y Thales Ferraz reúnen artesanía y restaurantes; al lado está el de frutas y pescado. Es el lugar para probar beiju y queso coalho."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de manhã, com tudo aberto",
+     "Leve dinheiro trocado"
+    ],
+    "en-US": [
+     "Go in the morning, when everything's open",
+     "Bring small change"
+    ],
+    "es-ES": [
+     "Ve por la mañana, con todo abierto",
+     "Lleva cambio"
+    ]
+   },
+   "lat": -10.90738,
+   "lng": -37.04883,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "croa-do-gore",
+   "name": {
+    "pt-BR": "Croa do Goré",
+    "en-US": "Croa do Goré",
+    "es-ES": "Croa do Goré"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "Mosqueiro",
+   "categories": [
+    "nature",
+    "beaches",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Banco de areia no rio Vaza-Barris, com bar flutuante.",
+    "en-US": "A sandbar in the Vaza-Barris river, with a floating bar.",
+    "es-ES": "Banco de arena en el río Vaza-Barris, con un bar flotante."
+   },
+   "about": {
+    "pt-BR": "O barco sai da orla do Mosqueiro e chega à areia que só aparece com a maré baixa. Em volta, manguezal e água rasa.",
+    "en-US": "Boats leave from Mosqueiro and reach sand that only shows at low tide. Around it: mangroves and shallow water.",
+    "es-ES": "El barco sale de la orilla del Mosqueiro y llega a la arena que solo aparece con marea baja. Alrededor, manglar y agua poco profunda."
+   },
+   "tips": {
+    "pt-BR": [
+     "Combine com a Ilha dos Namorados",
+     "Veja a maré do dia"
+    ],
+    "en-US": [
+     "Combine it with Ilha dos Namorados",
+     "Check the day's tide"
+    ],
+    "es-ES": [
+     "Combínalo con la Ilha dos Namorados",
+     "Mira la marea del día"
+    ]
+   },
+   "lat": -11.09629,
+   "lng": -37.16057,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "oceanario-de-aracaju"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

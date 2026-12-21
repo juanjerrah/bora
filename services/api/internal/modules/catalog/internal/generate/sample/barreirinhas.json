@@ -1,0 +1,803 @@
+{
+ "tagline": {
+  "pt-BR": "Lençóis Maranhenses",
+  "en-US": "Lençóis Maranhenses",
+  "es-ES": "Lençóis Maranhenses"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 24,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 26,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 26,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Lagoa Azul e Lagoa Bonita",
+   "wikipedia_title": "Q647777"
+  },
+  {
+   "name": "Rio Preguiças",
+   "wikipedia_title": "Q3432618"
+  },
+  {
+   "name": "Atins",
+   "wikipedia_title": "Q14209562"
+  },
+  {
+   "name": "Flutuação no rio Cardosa",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Sobrevoo dos Lençóis Maranhenses",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Beira-Rio de Barreirinhas",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "lagoa-azul-e-lagoa-bonita",
+   "name": {
+    "pt-BR": "Lagoa Azul e Lagoa Bonita",
+    "en-US": "Lagoa Azul and Lagoa Bonita",
+    "es-ES": "Laguna Azul y Laguna Bonita"
+   },
+   "kind": {
+    "pt-BR": "Dunas",
+    "en-US": "Dunes",
+    "es-ES": "Dunas"
+   },
+   "neighborhood": "Parque Nacional dos Lençóis",
+   "categories": [
+    "nature",
+    "adventure",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Dunas brancas com lagoas de chuva até onde a vista alcança.",
+    "en-US": "White dunes with rain-filled lagoons as far as you can see.",
+    "es-ES": "Dunas blancas con lagunas de lluvia hasta donde alcanza la vista."
+   },
+   "about": {
+    "pt-BR": "O 4x4 cruza o rio e a areia até a borda do parque nacional, e dali se segue a pé. A Lagoa Bonita tem a duna mais alta; a Azul é a mais fácil.",
+    "en-US": "A 4x4 crosses the river and sand to the edge of the national park, and you walk from there. Bonita has the tallest dune; Azul is the easier one.",
+    "es-ES": "El 4x4 cruza el río y la arena hasta el borde del parque nacional, y de allí se sigue a pie. La Bonita tiene la duna más alta; la Azul es la más fácil."
+   },
+   "tips": {
+    "pt-BR": [
+     "Junho a agosto costuma ter as lagoas cheias",
+     "Vá no turno da tarde, pelo pôr do sol"
+    ],
+    "en-US": [
+     "Lagoons are usually fullest from June to August",
+     "Take the afternoon trip for sunset"
+    ],
+    "es-ES": [
+     "De junio a agosto las lagunas suelen estar llenas",
+     "Ve por la tarde, por el atardecer"
+    ]
+   },
+   "lat": -2.6833,
+   "lng": -42.938,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 360,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "rio-preguicas",
+    "flutuacao-no-rio-cardosa"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "rio-preguicas",
+   "name": {
+    "pt-BR": "Rio Preguiças",
+    "en-US": "Preguiças River",
+    "es-ES": "Río Preguiças"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Lancha pelo rio, com paradas em Vassouras, Mandacaru e Caburé.",
+    "en-US": "A speedboat downriver, stopping at Vassouras, Mandacaru and Caburé.",
+    "es-ES": "Lancha por el río, con paradas en Vassouras, Mandacaru y Caburé."
+   },
+   "about": {
+    "pt-BR": "O rio passa entre buritis e mangue até o mar. Em Vassouras há macacos e os Pequenos Lençóis; em Mandacaru, um farol com vista; em Caburé, o almoço.",
+    "en-US": "The river runs between buriti palms and mangrove to the sea. Vassouras has monkeys and the Small Lençóis; Mandacaru, a lighthouse; Caburé, lunch.",
+    "es-ES": "El río pasa entre palmas buriti y manglar hasta el mar. En Vassouras hay monos y los Pequeños Lençóis; en Mandacaru, un faro con vista; en Caburé, el almuerzo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Esconda a comida dos macacos",
+     "Suba os degraus do farol"
+    ],
+    "en-US": [
+     "Hide food from the monkeys",
+     "Climb the lighthouse steps"
+    ],
+    "es-ES": [
+     "Esconde la comida de los monos",
+     "Sube los escalones del faro"
+    ]
+   },
+   "lat": -2.68257,
+   "lng": -42.706,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "lagoa-azul-e-lagoa-bonita",
+    "flutuacao-no-rio-cardosa"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "atins",
+   "name": {
+    "pt-BR": "Atins",
+    "en-US": "Atins",
+    "es-ES": "Atins"
+   },
+   "kind": {
+    "pt-BR": "Praia e vila",
+    "en-US": "Beach village",
+    "es-ES": "Playa y pueblo"
+   },
+   "neighborhood": "Atins",
+   "categories": [
+    "beaches",
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Vila de areia onde o rio, o mar e as dunas se encontram.",
+    "en-US": "A sandy village where river, sea and dunes meet.",
+    "es-ES": "Pueblo de arena donde se encuentran el río, el mar y las dunas."
+   },
+   "about": {
+    "pt-BR": "Chega-se de lancha ou 4x4. É base para o kitesurf e para lagoas mais vazias, e o camarão grelhado do Canto do Atins ganhou fama.",
+    "en-US": "You get there by speedboat or 4x4. It's a base for kitesurfing and emptier lagoons, and the grilled shrimp at Canto do Atins is famous.",
+    "es-ES": "Se llega en lancha o 4x4. Es base para el kitesurf y para lagunas más vacías, y el camarón a la parrilla de Canto do Atins ganó fama."
+   },
+   "tips": {
+    "pt-BR": [
+     "Durma ao menos uma noite",
+     "Leve dinheiro em espécie"
+    ],
+    "en-US": [
+     "Stay at least one night",
+     "Bring cash"
+    ],
+    "es-ES": [
+     "Duerme al menos una noche",
+     "Lleva efectivo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 540,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "flutuacao-no-rio-cardosa",
+   "name": {
+    "pt-BR": "Flutuação no rio Cardosa",
+    "en-US": "Cardosa River Tubing",
+    "es-ES": "Flotación en el río Cardosa"
+   },
+   "kind": {
+    "pt-BR": "Rio",
+    "en-US": "River",
+    "es-ES": "Río"
+   },
+   "neighborhood": "Cardosa",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Descida de boia por água transparente, entre a mata.",
+    "en-US": "Tubing down transparent water through the forest.",
+    "es-ES": "Bajada en flotador por agua transparente, entre la selva."
+   },
+   "about": {
+    "pt-BR": "O rio Formiga corre raso e calmo na comunidade de Cardosa. Você só se deixa levar por cerca de uma hora e vê peixes embaixo.",
+    "en-US": "The Formiga river runs shallow and calm at the Cardosa community. You just drift for about an hour, watching fish below.",
+    "es-ES": "El río Formiga corre poco profundo y tranquilo en la comunidad de Cardosa. Solo te dejas llevar cerca de una hora y ves peces debajo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Bom para o dia da chegada ou da saída",
+     "Leve repelente e toalha"
+    ],
+    "en-US": [
+     "Good for arrival or departure day",
+     "Bring repellent and a towel"
+    ],
+    "es-ES": [
+     "Bueno para el día de llegada o salida",
+     "Lleva repelente y toalla"
+    ]
+   },
+   "lat": -2.9611,
+   "lng": -42.765,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "lagoa-azul-e-lagoa-bonita",
+    "rio-preguicas"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "sobrevoo-dos-lencois-maranhenses",
+   "name": {
+    "pt-BR": "Sobrevoo dos Lençóis Maranhenses",
+    "en-US": "Scenic Flight over Lençóis Maranhenses",
+    "es-ES": "Sobrevuelo de los Lençóis Maranhenses"
+   },
+   "kind": {
+    "pt-BR": "Voo panorâmico",
+    "en-US": "Scenic flight",
+    "es-ES": "Vuelo panorámico"
+   },
+   "neighborhood": "",
+   "categories": [
+    "viewpoints",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "De avião pequeno, o desenho inteiro das dunas e lagoas.",
+    "en-US": "From a small plane, the full pattern of dunes and lagoons.",
+    "es-ES": "Desde una avioneta, el dibujo completo de dunas y lagunas."
+   },
+   "about": {
+    "pt-BR": "O voo dura cerca de meia hora e mostra o que não cabe na vista de quem está no chão. Sai do aeroporto da cidade, com poucos lugares.",
+    "en-US": "The flight takes about half an hour and shows what you can't take in from the ground. It leaves from the town airport, with few seats.",
+    "es-ES": "El vuelo dura cerca de media hora y muestra lo que no cabe a la vista desde el suelo. Sale del aeropuerto de la ciudad, con pocas plazas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Voe com as lagoas cheias",
+     "Peça lugar na janela"
+    ],
+    "en-US": [
+     "Fly when lagoons are full",
+     "Ask for a window seat"
+    ],
+    "es-ES": [
+     "Vuela con las lagunas llenas",
+     "Pide asiento de ventana"
+    ]
+   },
+   "lat": -2.7575,
+   "lng": -42.8036,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "beira-rio-de-barreirinhas",
+   "name": {
+    "pt-BR": "Beira-Rio de Barreirinhas",
+    "en-US": "Barreirinhas Riverfront",
+    "es-ES": "Paseo del río de Barreirinhas"
+   },
+   "kind": {
+    "pt-BR": "Orla",
+    "en-US": "Waterfront",
+    "es-ES": "Paseo marítimo"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "food",
+    "nightlife",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "A avenida na margem do Preguiças, com restaurantes e artesanato.",
+    "en-US": "The avenue along the Preguiças, with restaurants and crafts.",
+    "es-ES": "La avenida junto al Preguiças, con restaurantes y artesanía."
+   },
+   "about": {
+    "pt-BR": "É onde todos se encontram depois das dunas. As lojas vendem bolsas e chapéus de fibra de buriti, feitos na região.",
+    "en-US": "It's where everyone meets after the dunes. Shops sell bags and hats of buriti fiber, made locally.",
+    "es-ES": "Es donde todos se encuentran después de las dunas. Las tiendas venden bolsos y sombreros de fibra de buriti, hechos en la zona."
+   },
+   "tips": {
+    "pt-BR": [
+     "Feche aqui os passeios do dia seguinte",
+     "Procure o artesanato de buriti"
+    ],
+    "en-US": [
+     "Book the next day's tours here",
+     "Look for buriti crafts"
+    ],
+    "es-ES": [
+     "Contrata aquí los paseos del día siguiente",
+     "Busca la artesanía de buriti"
+    ]
+   },
+   "lat": -2.75256,
+   "lng": -42.82543,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 150,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 76,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

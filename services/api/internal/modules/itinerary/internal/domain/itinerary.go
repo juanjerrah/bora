@@ -52,11 +52,13 @@ type Itinerary struct {
 // por outro.
 type Change struct{ Remove, Add string }
 
-// Trip é a viagem como a pessoa a descreveu no Refinar, com as mudanças que ela aceitou.
+// Trip é a viagem como a pessoa a descreveu no Refinar, com as mudanças que ela aceitou. Plan,
+// se veio, são os dias montados no mapa; nil deixa os dias como estão.
 type Trip struct {
 	Month, Days int
 	FreeTime    string
 	Changes     []Change
+	Plan        []Item
 }
 
 // Move diz para onde vai um passeio. Period e Index são opcionais.
@@ -123,6 +125,50 @@ func (it *Itinerary) Refine(t Trip) error {
 		}
 	}
 	it.Month, it.Days, it.FreeTime = t.Month, t.Days, t.FreeTime
+	if t.Plan != nil {
+		return it.Arrange(t.Plan)
+	}
+	return nil
+}
+
+// Arrange põe os passeios nos dias do plano, na ordem dele. Quem fica fora do plano vai para
+// "Ainda sem dia". Dentro de um dia, um período que andaria para trás fica com o do anterior.
+// Não muda nada se o plano for inválido.
+func (it *Itinerary) Arrange(plan []Item) error {
+	seen := make(map[string]bool, len(plan))
+	for _, p := range plan {
+		switch {
+		case !it.Has(p.PlaceID):
+			return fmt.Errorf("%w: passeio fora do roteiro", ErrInvalid)
+		case seen[p.PlaceID]:
+			return fmt.Errorf("%w: passeio repetido no plano", ErrInvalid)
+		case p.Day < 1 || p.Day > it.Days:
+			return fmt.Errorf("%w: dia fora do roteiro", ErrInvalid)
+		case !slices.Contains(Periods, p.Period):
+			return fmt.Errorf("%w: período desconhecido", ErrInvalid)
+		}
+		seen[p.PlaceID] = true
+	}
+	items := make([]Item, 0, len(it.Items))
+	for day := 1; day <= it.Days; day++ {
+		last := ""
+		for _, p := range plan {
+			if p.Day != day {
+				continue
+			}
+			if rank(p.Period) < rank(last) {
+				p.Period = last
+			}
+			last = p.Period
+			items = append(items, p)
+		}
+	}
+	for _, item := range it.Items {
+		if !seen[item.PlaceID] {
+			items = append(items, Item{PlaceID: item.PlaceID})
+		}
+	}
+	it.Items = items
 	return nil
 }
 

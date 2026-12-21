@@ -1,0 +1,821 @@
+{
+ "tagline": {
+  "pt-BR": "Surfe e mata",
+  "en-US": "Surf and forest",
+  "es-ES": "Surf y selva"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 21,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 21,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 21,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Prainha",
+   "wikipedia_title": "Q10353178"
+  },
+  {
+   "name": "Praia da Tiririca",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia da Concha",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Engenhoca",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Itacarezinho",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Cachoeira do Tijuípe",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "prainha",
+   "name": {
+    "pt-BR": "Prainha",
+    "en-US": "Prainha Beach",
+    "es-ES": "Prainha"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Praia pequena entre morros de mata, a que se chega por trilha.",
+    "en-US": "A small beach between forested hills, reached by trail.",
+    "es-ES": "Playa pequeña entre cerros de selva, a la que se llega por sendero."
+   },
+   "about": {
+    "pt-BR": "A caminhada sai da praia da Ribeira e cruza a mata atlântica. Na chegada, coqueiros, grama e um mar bom para o surfe.",
+    "en-US": "The walk starts at Ribeira beach and crosses Atlantic Forest. At the end: palms, grass and good surf.",
+    "es-ES": "La caminata sale de la playa de Ribeira y cruza la mata atlántica. Al llegar, cocoteros, hierba y un mar bueno para el surf."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá com guia se não conhece a trilha",
+     "Leve água e volte antes de escurecer"
+    ],
+    "en-US": [
+     "Take a guide if you don't know the trail",
+     "Bring water and return before dark"
+    ],
+    "es-ES": [
+     "Ve con guía si no conoces el sendero",
+     "Lleva agua y vuelve antes de que oscurezca"
+    ]
+   },
+   "lat": -14.308,
+   "lng": -38.9891,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-da-tiririca",
+    "praia-da-concha"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-da-tiririca",
+   "name": {
+    "pt-BR": "Praia da Tiririca",
+    "en-US": "Tiririca Beach",
+    "es-ES": "Playa de Tiririca"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "O pico de surfe da cidade, palco de campeonatos.",
+    "en-US": "The town's main surf break, home to competitions.",
+    "es-ES": "El spot de surf de la ciudad, sede de campeonatos."
+   },
+   "about": {
+    "pt-BR": "Fica no caminho das praias urbanas, a pé do centro. Quem não surfa assiste da areia, com barracas e sombra.",
+    "en-US": "It's on the string of town beaches, walkable from the center. Non-surfers watch from the sand, with beach bars and shade.",
+    "es-ES": "Está en la línea de playas urbanas, a pie del centro. Quien no surfea mira desde la arena, con chiringuitos y sombra."
+   },
+   "tips": {
+    "pt-BR": [
+     "Iniciantes aprendem melhor na praia da Concha ou nas menores",
+     "Cuidado com a correnteza"
+    ],
+    "en-US": [
+     "Beginners do better at smaller beaches",
+     "Mind the current"
+    ],
+    "es-ES": [
+     "Los principiantes aprenden mejor en playas con menos ola",
+     "Cuidado con la corriente"
+    ]
+   },
+   "lat": -14.28607,
+   "lng": -38.9854,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "prainha",
+    "praia-da-concha"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-da-concha",
+   "name": {
+    "pt-BR": "Praia da Concha",
+    "en-US": "Concha Beach",
+    "es-ES": "Playa de Concha"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Concha",
+   "categories": [
+    "beaches",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Mar calmo, barracas e um mirante de pôr do sol na ponta.",
+    "en-US": "Calm sea, beach bars and a sunset point at one end.",
+    "es-ES": "Mar tranquilo, chiringuitos y un mirador de atardecer en la punta."
+   },
+   "about": {
+    "pt-BR": "É a praia mais usada por famílias, perto das pousadas. No canto direito, a ponta do Xaréu junta gente no fim da tarde.",
+    "en-US": "It's the family favorite, close to the inns. At one end, Ponta do Xaréu draws a crowd in the late afternoon.",
+    "es-ES": "Es la playa preferida de las familias, cerca de las posadas. En un extremo, Ponta do Xaréu reúne gente al final de la tarde."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba à ponta do Xaréu para o pôr do sol",
+     "Dá para alugar caiaque"
+    ],
+    "en-US": [
+     "Head to Ponta do Xaréu for sunset",
+     "You can rent kayaks"
+    ],
+    "es-ES": [
+     "Sube a Ponta do Xaréu para el atardecer",
+     "Se alquilan kayaks"
+    ]
+   },
+   "lat": -14.27516,
+   "lng": -38.99045,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "prainha",
+    "praia-da-tiririca"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-engenhoca",
+   "name": {
+    "pt-BR": "Praia de Engenhoca",
+    "en-US": "Engenhoca Beach",
+    "es-ES": "Playa de Engenhoca"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Trilha leve na mata até uma praia de ondas boas para aprender.",
+    "en-US": "An easy forest trail to a beach with learner-friendly waves.",
+    "es-ES": "Sendero suave en la selva hasta una playa con olas buenas para aprender."
+   },
+   "about": {
+    "pt-BR": "A entrada fica na estrada para Ilhéus. A caminhada é curta e sai numa enseada cercada de verde, com um riacho.",
+    "en-US": "The trailhead is on the road to Ilhéus. A short walk ends at a cove ringed by green, with a stream.",
+    "es-ES": "La entrada está en la carretera a Ilhéus. La caminata es corta y llega a una ensenada rodeada de verde, con un arroyo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Junte com Havaizinho e Itacarezinho",
+     "Leve lanche e recolha o lixo"
+    ],
+    "en-US": [
+     "Combine it with Havaizinho and Itacarezinho",
+     "Bring snacks and take your trash"
+    ],
+    "es-ES": [
+     "Combínala con Havaizinho e Itacarezinho",
+     "Lleva comida y recoge tu basura"
+    ]
+   },
+   "lat": -14.35289,
+   "lng": -39.00221,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "prainha",
+    "praia-da-tiririca"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-itacarezinho",
+   "name": {
+    "pt-BR": "Praia de Itacarezinho",
+    "en-US": "Itacarezinho Beach",
+    "es-ES": "Playa de Itacarezinho"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Praia longa entre coqueiros, vista do alto da estrada.",
+    "en-US": "A long palm-lined beach, seen from the road above.",
+    "es-ES": "Playa larga entre cocoteros, vista desde lo alto de la carretera."
+   },
+   "about": {
+    "pt-BR": "Tem alguns quilômetros de areia clara e um restaurante com estrutura. O mar é aberto, bom de ver e com mais força para o banho.",
+    "en-US": "It has a few miles of pale sand and a full-service restaurant. The sea is open: great to look at, rougher to swim.",
+    "es-ES": "Tiene varios kilómetros de arena clara y un restaurante con servicios. El mar es abierto: bonito de ver y más fuerte para bañarse."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pare no mirante da estrada",
+     "Entre no mar perto dos salva-vidas"
+    ],
+    "en-US": [
+     "Stop at the roadside viewpoint",
+     "Swim near the lifeguards"
+    ],
+    "es-ES": [
+     "Para en el mirador de la carretera",
+     "Báñate cerca de los socorristas"
+    ]
+   },
+   "lat": -14.3816,
+   "lng": -39.01009,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "prainha",
+    "praia-da-tiririca"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "cachoeira-do-tijuipe",
+   "name": {
+    "pt-BR": "Cachoeira do Tijuípe",
+    "en-US": "Tijuípe Waterfall",
+    "es-ES": "Cascada de Tijuípe"
+   },
+   "kind": {
+    "pt-BR": "Cachoeira",
+    "en-US": "Waterfall",
+    "es-ES": "Cascada"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Queda larga e baixa, com poço grande para banho.",
+    "en-US": "A low, wide fall with a big pool for swimming.",
+    "es-ES": "Salto ancho y bajo, con una gran poza para bañarse."
+   },
+   "about": {
+    "pt-BR": "Fica na estrada entre Itacaré e Ilhéus, com acesso fácil. A água escura vem da mata e a queda forma uma cortina onde dá para se encostar.",
+    "en-US": "It's on the road between Itacaré and Ilhéus, with easy access. Dark water comes from the forest and falls in a curtain you can lean into.",
+    "es-ES": "Está en la carretera entre Itacaré e Ilhéus, con acceso fácil. El agua oscura viene de la selva y forma una cortina en la que puedes apoyarte."
+   },
+   "tips": {
+    "pt-BR": [
+     "Encaixe na volta das praias do sul",
+     "As pedras escorregam"
+    ],
+    "en-US": [
+     "Fit it in after the southern beaches",
+     "The rocks are slippery"
+    ],
+    "es-ES": [
+     "Encájala a la vuelta de las playas del sur",
+     "Las piedras resbalan"
+    ]
+   },
+   "lat": -14.40784,
+   "lng": -39.05381,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "midday",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 76,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

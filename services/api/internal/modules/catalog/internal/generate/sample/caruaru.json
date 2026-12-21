@@ -1,0 +1,694 @@
+{
+ "tagline": {
+  "pt-BR": "Feira e forró",
+  "en-US": "Market and forró",
+  "es-ES": "Feria y forró"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 20,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 20,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 21,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 20,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 20,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 19,
+   "temp_max_c": 25,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 18,
+   "temp_max_c": 24,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 18,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 19,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 20,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 20,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Feira de Caruaru",
+   "wikipedia_title": "Q10280869"
+  },
+  {
+   "name": "Alto do Moura",
+   "wikipedia_title": "Q9608630"
+  },
+  {
+   "name": "Casa-Museu Mestre Vitalino",
+   "wikipedia_title": "Q56693288"
+  },
+  {
+   "name": "Museu do Barro de Caruaru",
+   "wikipedia_title": "Q56694261"
+  },
+  {
+   "name": "São João de Caruaru",
+   "wikipedia_title": "Q56347608"
+  }
+ ],
+ "details": [
+  {
+   "slug": "feira-de-caruaru",
+   "name": {
+    "pt-BR": "Feira de Caruaru",
+    "en-US": "Caruaru Market",
+    "es-ES": "Feria de Caruaru"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "shopping",
+    "food",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Uma das grandes feiras do país, de couro e barro a ervas e comida.",
+    "en-US": "One of the country's great markets, from leather and clay to herbs and food.",
+    "es-ES": "Una de las grandes ferias del país, de cuero y barro a hierbas y comida."
+   },
+   "about": {
+    "pt-BR": "É patrimônio cultural imaterial brasileiro e já virou música na voz de Luiz Gonzaga. A parte de artesanato funciona no parque 18 de Maio.",
+    "en-US": "It's listed as Brazilian intangible heritage and was sung about by Luiz Gonzaga. The craft section is in Parque 18 de Maio.",
+    "es-ES": "Es patrimonio cultural inmaterial brasileño y fue canción en la voz de Luiz Gonzaga. La parte de artesanía funciona en el Parque 18 de Maio."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá cedo e com sapato confortável",
+     "Pechinchar faz parte"
+    ],
+    "en-US": [
+     "Go early in comfortable shoes",
+     "Haggling is part of it"
+    ],
+    "es-ES": [
+     "Ve temprano y con calzado cómodo",
+     "Regatear es parte del juego"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "alto-do-moura"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "alto-do-moura",
+   "name": {
+    "pt-BR": "Alto do Moura",
+    "en-US": "Alto do Moura",
+    "es-ES": "Alto do Moura"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Alto do Moura",
+   "categories": [
+    "shopping",
+    "history",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Bairro de ceramistas onde as famílias modelam o barro em casa.",
+    "en-US": "A potters' neighborhood where families shape clay at home.",
+    "es-ES": "Barrio de ceramistas donde las familias modelan el barro en casa."
+   },
+   "about": {
+    "pt-BR": "A tradição ganhou nome com Mestre Vitalino, e hoje centenas de artesãos trabalham ali. Os ateliês são abertos, e os restaurantes servem bode.",
+    "en-US": "Mestre Vitalino made the tradition famous, and hundreds of artisans now work here. Studios are open, and restaurants serve goat.",
+    "es-ES": "La tradición se hizo famosa con Mestre Vitalino, y hoy trabajan allí cientos de artesanos. Los talleres están abiertos y los restaurantes sirven chivo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre direto do artesão",
+     "Almoce por lá"
+    ],
+    "en-US": [
+     "Buy straight from the artisan",
+     "Have lunch there"
+    ],
+    "es-ES": [
+     "Compra directamente al artesano",
+     "Almuerza allí"
+    ]
+   },
+   "lat": -8.28981,
+   "lng": -36.02724,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "feira-de-caruaru"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "casa-museu-mestre-vitalino",
+   "name": {
+    "pt-BR": "Casa-Museu Mestre Vitalino",
+    "en-US": "Mestre Vitalino House Museum",
+    "es-ES": "Casa Museo Mestre Vitalino"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Alto do Moura",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A casa de taipa do ceramista que retratou o sertão em barro.",
+    "en-US": "The mud-walled home of the potter who portrayed the backlands in clay.",
+    "es-ES": "La casa de barro del ceramista que retrató el sertón en arcilla."
+   },
+   "about": {
+    "pt-BR": "Vitalino Pereira dos Santos viveu ali até 1963. Estão no lugar ferramentas, o forno e objetos da família.",
+    "en-US": "Vitalino Pereira dos Santos lived here until 1963. His tools, kiln and family belongings are still in place.",
+    "es-ES": "Vitalino Pereira dos Santos vivió allí hasta 1963. Siguen en su lugar las herramientas, el horno y objetos de la familia."
+   },
+   "tips": {
+    "pt-BR": [
+     "Converse com os descendentes",
+     "Fica na rua principal do bairro"
+    ],
+    "en-US": [
+     "Talk to his descendants",
+     "It's on the main street"
+    ],
+    "es-ES": [
+     "Habla con sus descendientes",
+     "Está en la calle principal del barrio"
+    ]
+   },
+   "lat": -8.29128,
+   "lng": -36.02962,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-do-barro-de-caruaru"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-do-barro-de-caruaru",
+   "name": {
+    "pt-BR": "Museu do Barro de Caruaru",
+    "en-US": "Caruaru Clay Museum",
+    "es-ES": "Museo del Barro de Caruaru"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Peças de Vitalino, Galdino e outros mestres da cerâmica.",
+    "en-US": "Pieces by Vitalino, Galdino and other master potters.",
+    "es-ES": "Piezas de Vitalino, Galdino y otros maestros de la cerámica."
+   },
+   "about": {
+    "pt-BR": "Fica no espaço cultural Tancredo Neves, junto do Museu do Forró Luiz Gonzaga. Numa visita só você entende o barro e a música da cidade.",
+    "en-US": "It's in the Tancredo Neves cultural space, alongside the Luiz Gonzaga Forró Museum. One visit covers the city's clay and its music.",
+    "es-ES": "Está en el espacio cultural Tancredo Neves, junto al Museo del Forró Luiz Gonzaga. En una sola visita entiendes el barro y la música de la ciudad."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá antes do Alto do Moura",
+     "Confirme os dias de abertura"
+    ],
+    "en-US": [
+     "Go before Alto do Moura",
+     "Check opening days"
+    ],
+    "es-ES": [
+     "Ve antes del Alto do Moura",
+     "Confirma los días de apertura"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "casa-museu-mestre-vitalino"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "sao-joao-de-caruaru",
+   "name": {
+    "pt-BR": "São João de Caruaru",
+    "en-US": "Caruaru São João Festival",
+    "es-ES": "São João de Caruaru"
+   },
+   "kind": {
+    "pt-BR": "Festa",
+    "en-US": "Festival",
+    "es-ES": "Fiesta"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "nightlife",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Junho inteiro de forró, quadrilha e comida de milho.",
+    "en-US": "All of June with forró, square dancing and corn dishes.",
+    "es-ES": "Todo junio con forró, bailes de cuadrilla y comida de maíz."
+   },
+   "about": {
+    "pt-BR": "É uma das maiores festas juninas do país, com palco no Pátio de Eventos Luiz Gonzaga e programação no Alto do Moura.",
+    "en-US": "It's one of the country's biggest June festivals, with a main stage at Pátio Luiz Gonzaga and more at Alto do Moura.",
+    "es-ES": "Es una de las mayores fiestas de junio del país, con escenario en el Pátio Luiz Gonzaga y programación en el Alto do Moura."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve hotel com meses de antecedência",
+     "Leve agasalho: a noite esfria"
+    ],
+    "en-US": [
+     "Book a hotel months ahead",
+     "Bring a layer: nights get cool"
+    ],
+    "es-ES": [
+     "Reserva hotel con meses de antelación",
+     "Lleva abrigo: la noche refresca"
+    ]
+   },
+   "lat": -8.2833,
+   "lng": -35.9761,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 360,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    6
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Só ganha vida à noite",
+      "en-US": "It only comes alive at night",
+      "es-ES": "Solo cobra vida de noche"
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

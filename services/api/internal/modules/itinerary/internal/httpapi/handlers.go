@@ -25,6 +25,7 @@ func (h *Handler) Register(mux *http.ServeMux) {
 	mux.HandleFunc("GET "+base, authn.RequireAccount(h.list))
 	mux.HandleFunc("GET "+base+"/{destination_id}", authn.RequireAccount(h.get))
 	mux.HandleFunc("PUT "+base+"/{destination_id}/trip", authn.RequireAccount(h.refine))
+	mux.HandleFunc("PUT "+base+"/{destination_id}/plan", authn.RequireAccount(h.arrange))
 	mux.HandleFunc("POST "+base+"/{destination_id}/days", authn.RequireAccount(h.addDay))
 	mux.HandleFunc("DELETE "+base+"/{destination_id}/days/{day}", authn.RequireAccount(h.removeDay))
 	mux.HandleFunc("PUT "+base+"/{destination_id}/items/{place_id}", authn.RequireAccount(h.moveItem))
@@ -132,11 +133,17 @@ func (h *Handler) refine(w http.ResponseWriter, r *http.Request) {
 			Remove string `json:"remove"`
 			Add    string `json:"add"`
 		} `json:"changes"`
+		Plan []stopDTO `json:"plan"`
 	}
 	if !httpx.Decode(w, r, &body) {
 		return
 	}
-	t := domain.Trip{Month: body.Month, Days: body.Days, FreeTime: body.FreeTime, Changes: make([]domain.Change, len(body.Changes))}
+	plan, ok := toPlan(body.Plan)
+	if !ok {
+		h.fail(w, r, domain.ErrInvalid)
+		return
+	}
+	t := domain.Trip{Month: body.Month, Days: body.Days, FreeTime: body.FreeTime, Changes: make([]domain.Change, len(body.Changes)), Plan: plan}
 	for i, c := range body.Changes {
 		for _, id := range []string{c.Remove, c.Add} {
 			if id != "" && !httpx.IsUUID(id) {
@@ -148,6 +155,43 @@ func (h *Handler) refine(w http.ResponseWriter, r *http.Request) {
 	}
 	v, err := h.Svc.Refine(r.Context(), userID(r), destinationID, lang(r), t)
 	h.respond(w, r, v, err)
+}
+
+// stopDTO é um passeio num dia do plano.
+type stopDTO struct {
+	PlaceID string `json:"place_id"`
+	Day     int    `json:"day"`
+	Period  string `json:"period"`
+}
+
+// toPlan converte o plano do corpo. Sem plano no corpo, devolve nil: os dias ficam como estão.
+func toPlan(list []stopDTO) ([]domain.Item, bool) {
+	if list == nil {
+		return nil, true
+	}
+	plan := make([]domain.Item, len(list))
+	for i, s := range list {
+		if !httpx.IsUUID(s.PlaceID) {
+			return nil, false
+		}
+		plan[i] = domain.Item(s)
+	}
+	return plan, true
+}
+
+func (h *Handler) arrange(w http.ResponseWriter, r *http.Request) {
+	var body struct {
+		Plan []stopDTO `json:"plan"`
+	}
+	if !httpx.Decode(w, r, &body) {
+		return
+	}
+	plan, ok := toPlan(body.Plan)
+	if !ok || plan == nil {
+		h.fail(w, r, domain.ErrInvalid)
+		return
+	}
+	h.change(w, r, func(it *domain.Itinerary) error { return it.Arrange(plan) })
 }
 
 func (h *Handler) addDay(w http.ResponseWriter, r *http.Request) {

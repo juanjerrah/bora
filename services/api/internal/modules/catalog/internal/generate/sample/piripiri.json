@@ -1,0 +1,699 @@
+{
+ "tagline": {
+  "pt-BR": "Sete Cidades de pedra",
+  "en-US": "Seven stone cities",
+  "es-ES": "Siete ciudades de piedra"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 34,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 23,
+   "temp_max_c": 36,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 24,
+   "temp_max_c": 37,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 25,
+   "temp_max_c": 38,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 25,
+   "temp_max_c": 36,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Parque Nacional de Sete Cidades",
+   "wikipedia_title": "Q10345244"
+  },
+  {
+   "name": "Cachoeira do Riachão",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Mirante da Segunda Cidade",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Açude Caldeirão",
+   "wikipedia_title": "Q66712989"
+  },
+  {
+   "name": "Opalas de Pedro II",
+   "wikipedia_title": "Q1934329"
+  }
+ ],
+ "details": [
+  {
+   "slug": "parque-nacional-de-sete-cidades",
+   "name": {
+    "pt-BR": "Parque Nacional de Sete Cidades",
+    "en-US": "Sete Cidades National Park",
+    "es-ES": "Parque Nacional de Sete Cidades"
+   },
+   "kind": {
+    "pt-BR": "Parque natural",
+    "en-US": "Nature park",
+    "es-ES": "Parque natural"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Rochas esculpidas pelo tempo que parecem ruínas de cidades.",
+    "en-US": "Rocks shaped by time that look like ruined cities.",
+    "es-ES": "Rocas talladas por el tiempo que parecen ruinas de ciudades."
+   },
+   "about": {
+    "pt-BR": "São sete grupos de formações, com pinturas rupestres e nomes como Biblioteca e Arco do Triunfo. O circuito se faz de carro, bicicleta ou a pé, com guia.",
+    "en-US": "There are seven groups of formations, with rock paintings and names like Library and Triumphal Arch. You tour by car, bike or on foot, with a guide.",
+    "es-ES": "Son siete grupos de formaciones, con pinturas rupestres y nombres como Biblioteca y Arco del Triunfo. El circuito se hace en coche, bici o a pie, con guía."
+   },
+   "tips": {
+    "pt-BR": [
+     "Comece cedo: o calor aperta",
+     "Leve roupa de banho para as piscinas"
+    ],
+    "en-US": [
+     "Start early: it gets hot",
+     "Bring swimwear for the pools"
+    ],
+    "es-ES": [
+     "Empieza temprano: aprieta el calor",
+     "Lleva bañador para las piscinas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "cachoeira-do-riachao",
+    "acude-caldeirao"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "cachoeira-do-riachao",
+   "name": {
+    "pt-BR": "Cachoeira do Riachão",
+    "en-US": "Riachão Waterfall",
+    "es-ES": "Cascada do Riachão"
+   },
+   "kind": {
+    "pt-BR": "Cachoeira",
+    "en-US": "Waterfall",
+    "es-ES": "Cascada"
+   },
+   "neighborhood": "Sete Cidades",
+   "categories": [
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Queda dentro do parque, com poço para se refrescar.",
+    "en-US": "A fall inside the park, with a pool to cool off.",
+    "es-ES": "Salto dentro del parque, con poza para refrescarse."
+   },
+   "about": {
+    "pt-BR": "Tem cerca de 20 metros e só corre com força na época das chuvas. A trilha é curta e pode fechar o passeio pelas pedras.",
+    "en-US": "It's about 20 meters high and only flows strongly in the rainy season. The trail is short and makes a good end to the rock circuit.",
+    "es-ES": "Tiene unos 20 metros y solo corre con fuerza en época de lluvias. El sendero es corto y puede cerrar el paseo por las rocas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de janeiro a junho",
+     "Pergunte na entrada se há água"
+    ],
+    "en-US": [
+     "Go from January to June",
+     "Ask at the gate if it's flowing"
+    ],
+    "es-ES": [
+     "Ve de enero a junio",
+     "Pregunta en la entrada si hay agua"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "midday",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "parque-nacional-de-sete-cidades",
+    "acude-caldeirao"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "mirante-da-segunda-cidade",
+   "name": {
+    "pt-BR": "Mirante da Segunda Cidade",
+    "en-US": "Second City Viewpoint",
+    "es-ES": "Mirador de la Segunda Ciudad"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Sete Cidades",
+   "categories": [
+    "viewpoints",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "O ponto mais alto do circuito, com o parque inteiro à volta.",
+    "en-US": "The highest point on the circuit, with the whole park around.",
+    "es-ES": "El punto más alto del circuito, con todo el parque alrededor."
+   },
+   "about": {
+    "pt-BR": "Uma subida curta leva ao topo da pedra. Dali se entende o desenho das formações e o encontro do cerrado com a caatinga.",
+    "en-US": "A short climb leads to the top of the rock. From there you grasp the layout of the formations and where cerrado meets caatinga.",
+    "es-ES": "Una subida corta lleva a lo alto de la roca. Desde allí se entiende el dibujo de las formaciones y el encuentro del cerrado con la caatinga."
+   },
+   "tips": {
+    "pt-BR": [
+     "Peça ao guia para terminar aqui",
+     "Leve água"
+    ],
+    "en-US": [
+     "Ask your guide to finish here",
+     "Bring water"
+    ],
+    "es-ES": [
+     "Pide al guía terminar aquí",
+     "Lleva agua"
+    ]
+   },
+   "lat": -4.09484,
+   "lng": -41.69646,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "acude-caldeirao",
+   "name": {
+    "pt-BR": "Açude Caldeirão",
+    "en-US": "Caldeirão Reservoir",
+    "es-ES": "Embalse Caldeirão"
+   },
+   "kind": {
+    "pt-BR": "Lago",
+    "en-US": "Lake",
+    "es-ES": "Lago"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "O balneário da cidade, com bares e peixe frito na margem.",
+    "en-US": "The town's swimming spot, with bars and fried fish on the shore.",
+    "es-ES": "El balneario de la ciudad, con bares y pescado frito en la orilla."
+   },
+   "about": {
+    "pt-BR": "Fica a poucos quilômetros do centro e recebe as famílias no fim de semana. É o descanso depois de um dia de trilha.",
+    "en-US": "It's a few kilometers from the center and fills with families on weekends. A good rest after a day of hiking.",
+    "es-ES": "Está a pocos kilómetros del centro y recibe a las familias el fin de semana. Es el descanso después de un día de sendero."
+   },
+   "tips": {
+    "pt-BR": [
+     "Fique na área de banho",
+     "Peça peixe frito com macaxeira"
+    ],
+    "en-US": [
+     "Stay in the swimming area",
+     "Order fried fish with cassava"
+    ],
+    "es-ES": [
+     "Quédate en la zona de baño",
+     "Pide pescado frito con yuca"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "parque-nacional-de-sete-cidades",
+    "cachoeira-do-riachao"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "opalas-de-pedro-ii",
+   "name": {
+    "pt-BR": "Opalas de Pedro II",
+    "en-US": "Pedro II Opals",
+    "es-ES": "Ópalos de Pedro II"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Pedro II",
+   "categories": [
+    "shopping",
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Cidade serrana de casario antigo, conhecida pela opala.",
+    "en-US": "A hill town with old houses, known for its opal.",
+    "es-ES": "Ciudad serrana de casas antiguas, conocida por el ópalo."
+   },
+   "about": {
+    "pt-BR": "Pedro II fica a cerca de 50 km e tem uma das poucas minas de opala nobre do mundo. Você visita joalherias, teares e o mirante do Gritador.",
+    "en-US": "Pedro II is about 50 km away and has one of the world's few precious opal mines. You visit jewelers, looms and the Gritador viewpoint.",
+    "es-ES": "Pedro II está a unos 50 km y tiene una de las pocas minas de ópalo noble del mundo. Visitas joyerías, telares y el mirador do Gritador."
+   },
+   "tips": {
+    "pt-BR": [
+     "Peça certificado da pedra",
+     "Termine no mirante do Gritador"
+    ],
+    "en-US": [
+     "Ask for a certificate for the stone",
+     "End at the Gritador viewpoint"
+    ],
+    "es-ES": [
+     "Pide certificado de la piedra",
+     "Termina en el mirador do Gritador"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

@@ -1,0 +1,931 @@
+{
+ "tagline": {
+  "pt-BR": "Falésias e golfinhos",
+  "en-US": "Cliffs and dolphins",
+  "es-ES": "Acantilados y delfines"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 26,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Baía dos Golfinhos",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia do Amor",
+   "wikipedia_title": "Q10352940"
+  },
+  {
+   "name": "Chapadão da Pipa",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia do Madeiro",
+   "wikipedia_title": "Q10353034"
+  },
+  {
+   "name": "Santuário Ecológico de Pipa",
+   "wikipedia_title": "Q135672498"
+  },
+  {
+   "name": "Lagoa de Guaraíras",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Rua principal de Pipa",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "baia-dos-golfinhos",
+   "name": {
+    "pt-BR": "Baía dos Golfinhos",
+    "en-US": "Dolphin Bay",
+    "es-ES": "Bahía de los Delfines"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Praia de falésia onde golfinhos nadam perto dos banhistas.",
+    "en-US": "A cliff-backed beach where dolphins swim close to bathers.",
+    "es-ES": "Playa de acantilado donde los delfines nadan cerca de los bañistas."
+   },
+   "about": {
+    "pt-BR": "Só se chega pela areia, na maré baixa, a partir da praia do centro. Os golfinhos vêm se alimentar e aparecem quase todo dia.",
+    "en-US": "You can only get there along the sand at low tide, from the main beach. Dolphins come to feed and show up most days.",
+    "es-ES": "Solo se llega por la arena, con marea baja, desde la playa del centro. Los delfines vienen a alimentarse y aparecen casi todos los días."
+   },
+   "tips": {
+    "pt-BR": [
+     "Volte antes de a maré subir",
+     "Não nade atrás dos golfinhos"
+    ],
+    "en-US": [
+     "Head back before the tide rises",
+     "Don't chase the dolphins"
+    ],
+    "es-ES": [
+     "Vuelve antes de que suba la marea",
+     "No nades detrás de los delfines"
+    ]
+   },
+   "lat": -6.22463,
+   "lng": -35.06117,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-do-amor",
+    "praia-do-madeiro"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-do-amor",
+   "name": {
+    "pt-BR": "Praia do Amor",
+    "en-US": "Praia do Amor",
+    "es-ES": "Playa del Amor"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Praia de surfe ao pé de falésias, com escada na rocha.",
+    "en-US": "A surf beach below the cliffs, reached by steps in the rock.",
+    "es-ES": "Playa de surf al pie de acantilados, con escalera en la roca."
+   },
+   "about": {
+    "pt-BR": "O mar tem ondas e pedras, então observe onde os outros entram. Do alto, no Chapadão, a curva da praia lembra um coração.",
+    "en-US": "There are waves and rocks, so watch where others go in. From the Chapadão above, the curve of the beach resembles a heart.",
+    "es-ES": "El mar tiene olas y rocas, así que fíjate por dónde entran los demás. Desde lo alto, en el Chapadão, la curva de la playa recuerda un corazón."
+   },
+   "tips": {
+    "pt-BR": [
+     "Faça aula de surfe na maré certa",
+     "Leve pouco peso para a escada"
+    ],
+    "en-US": [
+     "Take a surf lesson at the right tide",
+     "Travel light for the steps"
+    ],
+    "es-ES": [
+     "Haz clase de surf con la marea adecuada",
+     "Lleva poco peso para la escalera"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "baia-dos-golfinhos",
+    "praia-do-madeiro"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "chapadao-da-pipa",
+   "name": {
+    "pt-BR": "Chapadão da Pipa",
+    "en-US": "Pipa Chapadão",
+    "es-ES": "Chapadão de Pipa"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "",
+   "categories": [
+    "viewpoints",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "O alto plano da falésia vermelha, com o mar inteiro na frente.",
+    "en-US": "The flat red clifftop with the whole sea in front.",
+    "es-ES": "La cima plana del acantilado rojo, con todo el mar delante."
+   },
+   "about": {
+    "pt-BR": "É um campo aberto sobre a Praia do Amor, a pé ou de carro do centro. Muita gente vai ver o dia nascer ou acabar.",
+    "en-US": "It's an open field above Praia do Amor, on foot or by car from the center. Many come to see the day begin or end.",
+    "es-ES": "Es un campo abierto sobre la Playa del Amor, a pie o en coche desde el centro. Mucha gente va a ver el amanecer o el atardecer."
+   },
+   "tips": {
+    "pt-BR": [
+     "Não chegue na beirada: a falésia desmorona",
+     "Leve casaco leve pelo vento"
+    ],
+    "en-US": [
+     "Stay off the edge: the cliff crumbles",
+     "Bring a light jacket for the wind"
+    ],
+    "es-ES": [
+     "No te acerques al borde: el acantilado se desmorona",
+     "Lleva chaqueta ligera por el viento"
+    ]
+   },
+   "lat": -6.23921,
+   "lng": -35.03757,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "lagoa-de-guarairas"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-do-madeiro",
+   "name": {
+    "pt-BR": "Praia do Madeiro",
+    "en-US": "Madeiro Beach",
+    "es-ES": "Playa de Madeiro"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "adventure",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Enseada verde com ondas suaves, boa para aprender a surfar.",
+    "en-US": "A green cove with gentle waves, good for learning to surf.",
+    "es-ES": "Ensenada verde con olas suaves, buena para aprender a surfear."
+   },
+   "about": {
+    "pt-BR": "Desce-se por uma escadaria longa a partir da estrada. Tem barracas, aluguel de prancha e caiaque, e golfinhos no canto que liga à baía.",
+    "en-US": "A long stairway leads down from the road. There are beach bars, board and kayak rentals, and dolphins at the end near the bay.",
+    "es-ES": "Se baja por una escalinata larga desde la carretera. Tiene chiringuitos, alquiler de tablas y kayaks, y delfines en el extremo junto a la bahía."
+   },
+   "tips": {
+    "pt-BR": [
+     "Conte os degraus na volta: são mais de cem",
+     "Vá cedo para achar vaga"
+    ],
+    "en-US": [
+     "Mind the climb back: over a hundred steps",
+     "Come early to park"
+    ],
+    "es-ES": [
+     "Cuenta con la subida: más de cien escalones",
+     "Ve temprano para aparcar"
+    ]
+   },
+   "lat": -6.21737,
+   "lng": -35.07516,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "baia-dos-golfinhos",
+    "praia-do-amor"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "santuario-ecologico-de-pipa",
+   "name": {
+    "pt-BR": "Santuário Ecológico de Pipa",
+    "en-US": "Pipa Ecological Sanctuary",
+    "es-ES": "Santuario Ecológico de Pipa"
+   },
+   "kind": {
+    "pt-BR": "Parque natural",
+    "en-US": "Nature park",
+    "es-ES": "Parque natural"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Trilhas curtas na mata que terminam em mirantes sobre a baía.",
+    "en-US": "Short forest trails that end at viewpoints over the bay.",
+    "es-ES": "Senderos cortos en la selva que terminan en miradores sobre la bahía."
+   },
+   "about": {
+    "pt-BR": "É uma reserva particular com caminhos sinalizados. Dos mirantes dá para ver tartarugas e golfinhos na água lá embaixo.",
+    "en-US": "It's a private reserve with marked paths. From the viewpoints you can spot turtles and dolphins in the water below.",
+    "es-ES": "Es una reserva privada con caminos señalizados. Desde los miradores se ven tortugas y delfines en el agua de abajo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve repelente e binóculo",
+     "Vá antes das 16h para fazer tudo"
+    ],
+    "en-US": [
+     "Bring repellent and binoculars",
+     "Allow daylight for every trail"
+    ],
+    "es-ES": [
+     "Lleva repelente y prismáticos",
+     "Ve con luz para hacerlo todo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "lagoa-de-guarairas",
+   "name": {
+    "pt-BR": "Lagoa de Guaraíras",
+    "en-US": "Guaraíras Lagoon",
+    "es-ES": "Laguna de Guaraíras"
+   },
+   "kind": {
+    "pt-BR": "Lagoa",
+    "en-US": "Lagoon",
+    "es-ES": "Laguna"
+   },
+   "neighborhood": "Tibau do Sul",
+   "categories": [
+    "viewpoints",
+    "nature",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "O pôr do sol na água, visto dos deques de Tibau do Sul.",
+    "en-US": "Sunset over the water, seen from Tibau do Sul's decks.",
+    "es-ES": "El atardecer sobre el agua, visto desde las terrazas de Tibau do Sul."
+   },
+   "about": {
+    "pt-BR": "A lagoa se abre para o mar e tem bares suspensos na margem. Dá para sair de barco ou caiaque e voltar com o céu laranja.",
+    "en-US": "The lagoon opens to the sea and has bars on stilts at its edge. You can go out by boat or kayak and return under an orange sky.",
+    "es-ES": "La laguna se abre al mar y tiene bares elevados en la orilla. Se puede salir en barco o kayak y volver con el cielo naranja."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve mesa em alta temporada",
+     "Leve repelente"
+    ],
+    "en-US": [
+     "Book a table in high season",
+     "Bring repellent"
+    ],
+    "es-ES": [
+     "Reserva mesa en temporada alta",
+     "Lleva repelente"
+    ]
+   },
+   "lat": -6.18731,
+   "lng": -35.11096,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "chapadao-da-pipa"
+   ],
+   "popularity": 76,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "rua-principal-de-pipa",
+   "name": {
+    "pt-BR": "Rua principal de Pipa",
+    "en-US": "Pipa Main Street",
+    "es-ES": "Calle principal de Pipa"
+   },
+   "kind": {
+    "pt-BR": "Rua",
+    "en-US": "Street",
+    "es-ES": "Calle"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "nightlife",
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "A avenida Baía dos Golfinhos: restaurantes, lojas e bares até tarde.",
+    "en-US": "Baía dos Golfinhos avenue: restaurants, shops and bars until late.",
+    "es-ES": "La avenida Baía dos Golfinhos: restaurantes, tiendas y bares hasta tarde."
+   },
+   "about": {
+    "pt-BR": "A vila de pescadores virou ponto de encontro de gente do mundo todo. À noite a rua enche, e cada beco tem uma cozinha diferente.",
+    "en-US": "The fishing village became a meeting point for people from all over. At night the street fills up, and every alley has a different kitchen.",
+    "es-ES": "El pueblo de pescadores se volvió punto de encuentro de gente de todo el mundo. De noche la calle se llena, y cada callejón tiene una cocina distinta."
+   },
+   "tips": {
+    "pt-BR": [
+     "Deixe o carro na pousada",
+     "Olhe os becos laterais"
+    ],
+    "en-US": [
+     "Leave the car at your inn",
+     "Check the side alleys"
+    ],
+    "es-ES": [
+     "Deja el coche en la posada",
+     "Mira los callejones laterales"
+    ]
+   },
+   "lat": -6.23761,
+   "lng": -35.04118,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 240,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Só ganha vida à noite",
+      "en-US": "It only comes alive at night",
+      "es-ES": "Solo cobra vida de noche"
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 72,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

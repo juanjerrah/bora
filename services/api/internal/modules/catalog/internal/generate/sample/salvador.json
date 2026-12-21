@@ -158,6 +158,34 @@
   {
    "name": "Praia do Forte",
    "wikipedia_title": "Praia do Forte"
+  },
+  {
+   "name": "Mercado Modelo",
+   "wikipedia_title": "Q3306262"
+  },
+  {
+   "name": "Igreja e Convento de São Francisco",
+   "wikipedia_title": "Q3279443"
+  },
+  {
+   "name": "Praia do Porto da Barra",
+   "wikipedia_title": "Q7232174"
+  },
+  {
+   "name": "Casa do Rio Vermelho",
+   "wikipedia_title": "Q18242637"
+  },
+  {
+   "name": "Rio Vermelho",
+   "wikipedia_title": "Q7335354"
+  },
+  {
+   "name": "Praia de Itapuã",
+   "wikipedia_title": "Q10352803"
+  },
+  {
+   "name": "Ilha dos Frades",
+   "wikipedia_title": "Q20056100"
   }
  ],
  "details": [
@@ -700,6 +728,760 @@
     "season": "high",
     "period_fit": "medium",
     "texts": "high"
+   }
+  },
+  {
+   "slug": "mercado-modelo",
+   "name": {
+    "pt-BR": "Mercado Modelo",
+    "en-US": "Mercado Modelo",
+    "es-ES": "Mercado Modelo"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Comércio",
+   "categories": [
+    "shopping",
+    "history",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Artesanato baiano no antigo prédio da alfândega.",
+    "en-US": "Bahian crafts in the old customs house.",
+    "es-ES": "Artesanía bahiana en el antiguo edificio de la aduana."
+   },
+   "about": {
+    "pt-BR": "Fica em frente ao Elevador Lacerda, com centenas de lojas de renda, berimbau e fitinhas. Costuma haver roda de capoeira do lado de fora.",
+    "en-US": "It faces the Lacerda Elevator, with hundreds of stalls of lace, berimbaus and ribbons. There's often capoeira outside.",
+    "es-ES": "Está frente al Elevador Lacerda, con cientos de tiendas de encaje, berimbaus y cintas. Suele haber rueda de capoeira fuera."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pechinche com calma",
+     "Quem fotografa a capoeira deixa uma contribuição"
+    ],
+    "en-US": [
+     "Haggle calmly",
+     "If you photograph capoeira, leave a tip"
+    ],
+    "es-ES": [
+     "Regatea con calma",
+     "Si fotografías la capoeira, deja una propina"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "igreja-e-convento-de-sao-francisco",
+   "name": {
+    "pt-BR": "Igreja e Convento de São Francisco",
+    "en-US": "Church and Convent of São Francisco",
+    "es-ES": "Iglesia y Convento de São Francisco"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Pelourinho",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Interior barroco coberto de talha dourada, no centro histórico.",
+    "en-US": "A baroque interior covered in gilded woodwork, in the old town.",
+    "es-ES": "Interior barroco cubierto de talla dorada, en el centro histórico."
+   },
+   "about": {
+    "pt-BR": "É do século 18 e um dos exemplos mais ricos do barroco brasileiro. O claustro tem painéis de azulejos portugueses.",
+    "en-US": "It's from the 18th century and one of the richest examples of Brazilian baroque. The cloister has Portuguese tile panels.",
+    "es-ES": "Es del siglo XVIII y uno de los ejemplos más ricos del barroco brasileño. El claustro tiene paneles de azulejos portugueses."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confirme antes se a igreja está aberta à visita",
+     "Junte com o Pelourinho"
+    ],
+    "en-US": [
+     "Check first that the church is open",
+     "Pair it with Pelourinho"
+    ],
+    "es-ES": [
+     "Confirma antes si la iglesia está abierta",
+     "Combínala con el Pelourinho"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "pelourinho",
+    "igreja-do-senhor-do-bonfim"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-do-porto-da-barra",
+   "name": {
+    "pt-BR": "Praia do Porto da Barra",
+    "en-US": "Porto da Barra Beach",
+    "es-ES": "Playa de Porto da Barra"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Barra",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Enseada de mar calmo voltada para o pôr do sol.",
+    "en-US": "A calm cove facing the sunset.",
+    "es-ES": "Ensenada de mar tranquilo de cara al atardecer."
+   },
+   "about": {
+    "pt-BR": "Fica dentro da baía, entre dois fortes, e por isso quase não tem onda. É pequena, cheia e muito querida pela cidade.",
+    "en-US": "It's inside the bay, between two forts, so there are hardly any waves. It's small, crowded and much loved by locals.",
+    "es-ES": "Está dentro de la bahía, entre dos fuertes, por lo que casi no tiene olas. Es pequeña, concurrida y muy querida por la ciudad."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá cedo ou em dia de semana",
+     "Leve só o necessário"
+    ],
+    "en-US": [
+     "Go early or on a weekday",
+     "Bring only essentials"
+    ],
+    "es-ES": [
+     "Ve temprano o entre semana",
+     "Lleva solo lo necesario"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 240,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-do-forte",
+    "praia-de-itapua"
+   ],
+   "popularity": 76,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "casa-do-rio-vermelho",
+   "name": {
+    "pt-BR": "Casa do Rio Vermelho",
+    "en-US": "Casa do Rio Vermelho",
+    "es-ES": "Casa do Rio Vermelho"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Rio Vermelho",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A casa onde viveram Jorge Amado e Zélia Gattai.",
+    "en-US": "The home of writers Jorge Amado and Zélia Gattai.",
+    "es-ES": "La casa donde vivieron Jorge Amado y Zélia Gattai."
+   },
+   "about": {
+    "pt-BR": "Os cômodos guardam objetos, cartas e vídeos do casal, que recebia gente do mundo todo. As cinzas dos dois estão no jardim.",
+    "en-US": "The rooms keep belongings, letters and videos of the couple, who hosted people from all over. Their ashes rest in the garden.",
+    "es-ES": "Las habitaciones guardan objetos, cartas y videos de la pareja, que recibía a gente de todo el mundo. Sus cenizas están en el jardín."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve tempo para os vídeos",
+     "Emende com um acarajé no Rio Vermelho"
+    ],
+    "en-US": [
+     "Leave time for the videos",
+     "Follow with acarajé in Rio Vermelho"
+    ],
+    "es-ES": [
+     "Reserva tiempo para los videos",
+     "Sigue con un acarajé en Rio Vermelho"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 72,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "rio-vermelho",
+   "name": {
+    "pt-BR": "Rio Vermelho",
+    "en-US": "Rio Vermelho",
+    "es-ES": "Rio Vermelho"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Rio Vermelho",
+   "categories": [
+    "nightlife",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "O bairro boêmio, com acarajé nas praças e bares até tarde.",
+    "en-US": "The bohemian quarter, with acarajé on the squares and late bars.",
+    "es-ES": "El barrio bohemio, con acarajé en las plazas y bares hasta tarde."
+   },
+   "about": {
+    "pt-BR": "O largo de Santana e o da Mariquita juntam baianas de acarajé e mesas na rua. Em 2 de fevereiro, a festa de Iemanjá sai da praia do bairro.",
+    "en-US": "Santana and Mariquita squares gather acarajé sellers and outdoor tables. On February 2, the Iemanjá festival leaves from its beach.",
+    "es-ES": "Las plazas de Santana y de la Mariquita reúnen vendedoras de acarajé y mesas en la calle. El 2 de febrero, la fiesta de Iemanjá sale de su playa."
+   },
+   "tips": {
+    "pt-BR": [
+     "Diga se quer com ou sem pimenta",
+     "Volte de carro à noite"
+    ],
+    "en-US": [
+     "Say if you want it spicy",
+     "Take a car back at night"
+    ],
+    "es-ES": [
+     "Di si lo quieres con o sin picante",
+     "Vuelve en coche de noche"
+    ]
+   },
+   "lat": -13.01364,
+   "lng": -38.48859,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Só ganha vida à noite",
+      "en-US": "It only comes alive at night",
+      "es-ES": "Solo cobra vida de noche"
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 68,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-itapua",
+   "name": {
+    "pt-BR": "Praia de Itapuã",
+    "en-US": "Itapuã Beach",
+    "es-ES": "Playa de Itapuã"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Itapuã",
+   "categories": [
+    "beaches",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A praia cantada por Vinicius e Caymmi, com farol e coqueiros.",
+    "en-US": "The beach sung by Vinicius and Caymmi, with a lighthouse and palms.",
+    "es-ES": "La playa cantada por Vinicius y Caymmi, con faro y cocoteros."
+   },
+   "about": {
+    "pt-BR": "Fica no norte da orla, com piscinas na maré baixa e o farol listrado. Perto dali está a lagoa do Abaeté, de água escura e areia branca.",
+    "en-US": "It's at the northern end of the seafront, with low-tide pools and a striped lighthouse. Abaeté lagoon, with dark water and white sand, is nearby.",
+    "es-ES": "Está al norte de la costa, con piscinas en marea baja y el faro a rayas. Cerca queda la laguna do Abaeté, de agua oscura y arena blanca."
+   },
+   "tips": {
+    "pt-BR": [
+     "Junte com a lagoa do Abaeté",
+     "Vá na maré baixa"
+    ],
+    "en-US": [
+     "Combine it with Abaeté lagoon",
+     "Go at low tide"
+    ],
+    "es-ES": [
+     "Combínala con la laguna do Abaeté",
+     "Ve con marea baja"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-do-forte",
+    "praia-do-porto-da-barra"
+   ],
+   "popularity": 64,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "ilha-dos-frades",
+   "name": {
+    "pt-BR": "Ilha dos Frades",
+    "en-US": "Frades Island",
+    "es-ES": "Isla de los Frailes"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Baía de Todos-os-Santos",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Dia de barco pela baía, com praia limpa e igrejinha no alto.",
+    "en-US": "A boat day in the bay, with a clean beach and a hilltop chapel.",
+    "es-ES": "Día de barco por la bahía, con playa limpia e iglesita en lo alto."
+   },
+   "about": {
+    "pt-BR": "A praia de Ponta de Nossa Senhora tem água clara e regras de limite de gente. Os passeios costumam incluir Itaparica no mesmo dia.",
+    "en-US": "Ponta de Nossa Senhora beach has clear water and visitor limits. Tours often include Itaparica the same day.",
+    "es-ES": "La playa de Ponta de Nossa Senhora tiene agua clara y límite de visitantes. Los paseos suelen incluir Itaparica el mismo día."
+   },
+   "tips": {
+    "pt-BR": [
+     "Saia do Terminal Náutico pela manhã",
+     "Leve protetor e água"
+    ],
+    "en-US": [
+     "Leave from the Nautical Terminal in the morning",
+     "Bring sunscreen and water"
+    ],
+    "es-ES": [
+     "Sal del Terminal Náutico por la mañana",
+     "Lleva protector y agua"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-do-forte",
+    "praia-do-porto-da-barra"
+   ],
+   "popularity": 60,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
    }
   }
  ]

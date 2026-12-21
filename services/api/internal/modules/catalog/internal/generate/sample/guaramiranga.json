@@ -1,0 +1,695 @@
+{
+ "tagline": {
+  "pt-BR": "Serra fresca",
+  "en-US": "Cool hills",
+  "es-ES": "Sierra fresca"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 19,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 18,
+   "temp_max_c": 25,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 18,
+   "temp_max_c": 25,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 19,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 18,
+   "temp_max_c": 24,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 17,
+   "temp_max_c": 24,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 17,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 17,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 18,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 18,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 19,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Pico Alto",
+   "wikipedia_title": "Q7191004"
+  },
+  {
+   "name": "Centro de Guaramiranga",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Mosteiro dos Jesuítas",
+   "wikipedia_title": "Q135734928"
+  },
+  {
+   "name": "Cachoeiras de Pacoti",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Fazendas de café da serra",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "pico-alto",
+   "name": {
+    "pt-BR": "Pico Alto",
+    "en-US": "Pico Alto",
+    "es-ES": "Pico Alto"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "",
+   "categories": [
+    "viewpoints",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Um dos pontos mais altos do Ceará, a mais de 1.100 metros.",
+    "en-US": "One of Ceará's highest points, at over 1,100 meters.",
+    "es-ES": "Uno de los puntos más altos de Ceará, a más de 1.100 metros."
+   },
+   "about": {
+    "pt-BR": "Chega-se de carro quase até o topo, no meio da mata. Em dia limpo a vista alcança o sertão de um lado e a serra do outro.",
+    "en-US": "You can drive almost to the top, through forest. On a clear day you see the dry backlands on one side and the hills on the other.",
+    "es-ES": "Se llega en coche casi hasta la cima, entre la selva. En día despejado se ve el sertón de un lado y la sierra del otro."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve casaco",
+     "Se houver neblina, espere: ela passa"
+    ],
+    "en-US": [
+     "Bring a jacket",
+     "If it's foggy, wait: it clears"
+    ],
+    "es-ES": [
+     "Lleva chaqueta",
+     "Si hay niebla, espera: se va"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "centro-de-guaramiranga",
+   "name": {
+    "pt-BR": "Centro de Guaramiranga",
+    "en-US": "Guaramiranga Town Center",
+    "es-ES": "Centro de Guaramiranga"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "food",
+    "nightlife",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Igrejinhas, chocolate quente e fondue num clima de 18 graus.",
+    "en-US": "Little churches, hot chocolate and fondue in cool air.",
+    "es-ES": "Iglesitas, chocolate caliente y fondue con clima fresco."
+   },
+   "about": {
+    "pt-BR": "A cidade tem poucos milhares de moradores e enche nos fins de semana. No carnaval, o festival de jazz e blues troca a folia por música ao vivo.",
+    "en-US": "The town has a few thousand residents and fills on weekends. At carnival, a jazz and blues festival swaps the revelry for live music.",
+    "es-ES": "La ciudad tiene pocos miles de habitantes y se llena los fines de semana. En carnaval, el festival de jazz y blues cambia la fiesta por música en vivo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve hotel no carnaval",
+     "Suba à igreja de Fátima"
+    ],
+    "en-US": [
+     "Book hotels for carnival",
+     "Walk up to Fátima church"
+    ],
+    "es-ES": [
+     "Reserva hotel en carnaval",
+     "Sube a la iglesia de Fátima"
+    ]
+   },
+   "lat": -4.26278,
+   "lng": -38.93278,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 150,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "fazendas-de-cafe-da-serra"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "mosteiro-dos-jesuitas",
+   "name": {
+    "pt-BR": "Mosteiro dos Jesuítas",
+    "en-US": "Jesuit Monastery",
+    "es-ES": "Monasterio de los Jesuitas"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Baturité",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Antigo colégio jesuíta na subida da serra, em Baturité.",
+    "en-US": "A former Jesuit school on the road up, in Baturité.",
+    "es-ES": "Antiguo colegio jesuita en la subida de la sierra, en Baturité."
+   },
+   "about": {
+    "pt-BR": "O casarão de pedra do começo do século 20 tem corredores longos, jardins e vista do vale. Também funciona como hospedagem.",
+    "en-US": "The early 20th-century stone building has long corridors, gardens and valley views. It also takes overnight guests.",
+    "es-ES": "El caserón de piedra de comienzos del siglo XX tiene largos corredores, jardines y vista del valle. También funciona como alojamiento."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pare na subida ou na volta",
+     "Tome um café com vista"
+    ],
+    "en-US": [
+     "Stop on the way up or down",
+     "Have a coffee with a view"
+    ],
+    "es-ES": [
+     "Para en la subida o en la vuelta",
+     "Toma un café con vista"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "cachoeiras-de-pacoti",
+   "name": {
+    "pt-BR": "Cachoeiras de Pacoti",
+    "en-US": "Pacoti Waterfalls",
+    "es-ES": "Cascadas de Pacoti"
+   },
+   "kind": {
+    "pt-BR": "Cachoeira",
+    "en-US": "Waterfall",
+    "es-ES": "Cascada"
+   },
+   "neighborhood": "Pacoti",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Quedas pequenas em sítios da serra, com banho frio.",
+    "en-US": "Small falls on hill farms, for a cold swim.",
+    "es-ES": "Saltos pequeños en fincas de la sierra, con baño frío."
+   },
+   "about": {
+    "pt-BR": "Ficam em propriedades abertas a visitantes, na cidade vizinha. A água é farta na época das chuvas e pode sumir no fim do ano.",
+    "en-US": "They're on farms open to visitors in the neighboring town. Water is plentiful in the rainy season and may vanish late in the year.",
+    "es-ES": "Están en fincas abiertas a visitantes, en la ciudad vecina. El agua abunda en época de lluvias y puede desaparecer a fin de año."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de janeiro a junho",
+     "Pergunte na pousada quais têm água"
+    ],
+    "en-US": [
+     "Go from January to June",
+     "Ask your inn which have water"
+    ],
+    "es-ES": [
+     "Ve de enero a junio",
+     "Pregunta en la posada cuáles tienen agua"
+    ]
+   },
+   "lat": -4.20664,
+   "lng": -38.89405,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "fazendas-de-cafe-da-serra",
+   "name": {
+    "pt-BR": "Fazendas de café da serra",
+    "en-US": "Hill Coffee Farms",
+    "es-ES": "Fincas de café de la sierra"
+   },
+   "kind": {
+    "pt-BR": "Fazenda",
+    "en-US": "Farm",
+    "es-ES": "Hacienda"
+   },
+   "neighborhood": "Mulungu",
+   "categories": [
+    "food",
+    "nature",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Café sombreado que cresce no meio da mata, com visita e prova.",
+    "en-US": "Shade-grown coffee in the forest, with a tour and tasting.",
+    "es-ES": "Café de sombra que crece en la selva, con visita y cata."
+   },
+   "about": {
+    "pt-BR": "O café chegou à serra de Baturité no século 19 e se adaptou à sombra das árvores. Sítios da Rota do Café Verde mostram casarões, colheita e torra.",
+    "en-US": "Coffee reached the Baturité hills in the 19th century and adapted to the shade. Farms on the Green Coffee Route show old houses, harvest and roasting.",
+    "es-ES": "El café llegó a la sierra de Baturité en el siglo XIX y se adaptó a la sombra. Fincas de la Ruta del Café Verde muestran casonas, cosecha y tueste."
+   },
+   "tips": {
+    "pt-BR": [
+     "Agende a visita",
+     "Leve café para casa"
+    ],
+    "en-US": [
+     "Book the visit",
+     "Take some coffee home"
+    ],
+    "es-ES": [
+     "Reserva la visita",
+     "Llévate café a casa"
+    ]
+   },
+   "lat": -4.27698,
+   "lng": -38.93206,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "centro-de-guaramiranga"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

@@ -57,4 +57,20 @@ export function prefetchPhotos(photos: Photo[], size: Size) {
   Image.prefetch(photos.map((p) => uriOf(p, size)), { cachePolicy: 'disk', headers }).catch(() => undefined);
 }
 
+/**
+ * Endereço da foto já baixada no aparelho, para quem não pode usar o expo-image (o pin do mapa). O Image
+ * do React Native não manda o User-Agent no Android, e a Wikimedia responde 403. Vazio se não deu.
+ */
+export async function localPhoto(photo: Photo, size: Size): Promise<string | undefined> {
+  const uri = uriOf(photo, size);
+  try {
+    let path = await Image.getCachePathAsync(uri);
+    if (!path && (await Image.prefetch(uri, { cachePolicy: 'disk', headers }))) path = await Image.getCachePathAsync(uri);
+    if (!path) return undefined;
+    return path.startsWith('file://') ? path : `file://${path}`;
+  } catch {
+    return undefined;
+  }
+}
+
 const styles = StyleSheet.create({ box: { overflow: 'hidden' } });

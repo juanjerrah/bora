@@ -1,0 +1,700 @@
+{
+ "tagline": {
+  "pt-BR": "Roliúde nordestina",
+  "en-US": "Brazil's \"Roliúde\"",
+  "es-ES": "La \"Roliúde\" nordestina"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 22,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 22,
+   "temp_max_c": 33,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 22,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 22,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 21,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 20,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 19,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 19,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 19,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 20,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 21,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 22,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Lajedo de Pai Mateus",
+   "wikipedia_title": "Q10316082"
+  },
+  {
+   "name": "Saca de Lã",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Letreiro Roliúde Nordestina",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Centro de Cabaceiras",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Ateliês de couro da Ribeira",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "lajedo-de-pai-mateus",
+   "name": {
+    "pt-BR": "Lajedo de Pai Mateus",
+    "en-US": "Lajedo de Pai Mateus",
+    "es-ES": "Lajedo de Pai Mateus"
+   },
+   "kind": {
+    "pt-BR": "Sítio natural",
+    "en-US": "Natural site",
+    "es-ES": "Sitio natural"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "viewpoints",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Dezenas de pedras redondas soltas sobre uma laje enorme.",
+    "en-US": "Dozens of round boulders resting on one huge slab.",
+    "es-ES": "Decenas de piedras redondas sueltas sobre una losa enorme."
+   },
+   "about": {
+    "pt-BR": "A erosão arredondou os blocos de granito, e alguns formam abrigos, como a Pedra do Capacete. Conta-se que ali viveu um curandeiro, o Pai Mateus.",
+    "en-US": "Erosion rounded the granite blocks, and some form shelters, like Helmet Rock. A healer called Pai Mateus is said to have lived there.",
+    "es-ES": "La erosión redondeó los bloques de granito, y algunos forman refugios, como la Piedra del Casco. Se cuenta que allí vivió un curandero, Pai Mateus."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá com guia, no fim da tarde",
+     "Leve água e lanterna"
+    ],
+    "en-US": [
+     "Go with a guide in late afternoon",
+     "Bring water and a flashlight"
+    ],
+    "es-ES": [
+     "Ve con guía, al final de la tarde",
+     "Lleva agua y linterna"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 210,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "saca-de-la"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "saca-de-la",
+   "name": {
+    "pt-BR": "Saca de Lã",
+    "en-US": "Saca de Lã",
+    "es-ES": "Saca de Lã"
+   },
+   "kind": {
+    "pt-BR": "Sítio natural",
+    "en-US": "Natural site",
+    "es-ES": "Sitio natural"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Pilha de blocos retangulares que parece montada à mão.",
+    "en-US": "A stack of rectangular blocks that looks built by hand.",
+    "es-ES": "Pila de bloques rectangulares que parece hecha a mano."
+   },
+   "about": {
+    "pt-BR": "As pedras lembram fardos de algodão empilhados, daí o nome. A trilha cruza a caatinga e o leito do rio, e dá para subir com guia.",
+    "en-US": "The rocks look like stacked cotton bales, hence the name. The trail crosses caatinga and a riverbed, and you can climb with a guide.",
+    "es-ES": "Las piedras recuerdan fardos de algodón apilados, de ahí el nombre. El sendero cruza la caatinga y el lecho del río, y se puede subir con guía."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá cedo por causa do calor",
+     "Use calça e tênis"
+    ],
+    "en-US": [
+     "Go early because of the heat",
+     "Wear long pants and sneakers"
+    ],
+    "es-ES": [
+     "Ve temprano por el calor",
+     "Usa pantalón largo y zapatillas"
+    ]
+   },
+   "lat": -7.37537,
+   "lng": -36.3235,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "lajedo-de-pai-mateus"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "letreiro-roliude-nordestina",
+   "name": {
+    "pt-BR": "Letreiro Roliúde Nordestina",
+    "en-US": "Roliúde Nordestina Sign",
+    "es-ES": "Letrero Roliúde Nordestina"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O letreiro no morro que brinca com o de Hollywood.",
+    "en-US": "The hillside sign that plays on Hollywood's.",
+    "es-ES": "El letrero en el cerro que juega con el de Hollywood."
+   },
+   "about": {
+    "pt-BR": "Cabaceiras chove pouco e tem luz o ano todo, por isso virou cenário de dezenas de filmes, como \"O Auto da Compadecida\". Do letreiro se vê a cidade inteira.",
+    "en-US": "Cabaceiras gets little rain and year-round light, so dozens of films were shot here, including \"O Auto da Compadecida\". The sign overlooks the whole town.",
+    "es-ES": "En Cabaceiras llueve poco y hay luz todo el año, por eso fue escenario de decenas de películas, como \"O Auto da Compadecida\". Desde el letrero se ve toda la ciudad."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba no fim da tarde",
+     "Reveja o filme antes da viagem"
+    ],
+    "en-US": [
+     "Go up in late afternoon",
+     "Watch the film before the trip"
+    ],
+    "es-ES": [
+     "Sube al final de la tarde",
+     "Mira la película antes del viaje"
+    ]
+   },
+   "lat": -7.47129,
+   "lng": -36.28907,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "centro-de-cabaceiras",
+   "name": {
+    "pt-BR": "Centro de Cabaceiras",
+    "en-US": "Cabaceiras Town Center",
+    "es-ES": "Centro de Cabaceiras"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Casas coloridas, igreja e memorial do cinema, tudo a pé.",
+    "en-US": "Colorful houses, a church and a film memorial, all on foot.",
+    "es-ES": "Casas de colores, iglesia y memorial del cine, todo a pie."
+   },
+   "about": {
+    "pt-BR": "A praça e a igreja de Nossa Senhora da Conceição aparecem em várias cenas. O memorial cinematográfico guarda fotos e histórias das filmagens.",
+    "en-US": "The square and the church of Nossa Senhora da Conceição appear in many scenes. The film memorial keeps photos and stories from the shoots.",
+    "es-ES": "La plaza y la iglesia de Nossa Senhora da Conceição aparecen en varias escenas. El memorial del cine guarda fotos e historias de los rodajes."
+   },
+   "tips": {
+    "pt-BR": [
+     "Converse com quem foi figurante",
+     "Vá cedo, antes do calor"
+    ],
+    "en-US": [
+     "Chat with locals who were extras",
+     "Go early, before the heat"
+    ],
+    "es-ES": [
+     "Habla con vecinos que fueron extras",
+     "Ve temprano, antes del calor"
+    ]
+   },
+   "lat": -7.48944,
+   "lng": -36.28725,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "atelies-de-couro-da-ribeira",
+   "name": {
+    "pt-BR": "Ateliês de couro da Ribeira",
+    "en-US": "Ribeira Leather Workshops",
+    "es-ES": "Talleres de cuero de Ribeira"
+   },
+   "kind": {
+    "pt-BR": "Compras",
+    "en-US": "Shopping",
+    "es-ES": "Compras"
+   },
+   "neighborhood": "Ribeira",
+   "categories": [
+    "shopping",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Distrito que curte e costura couro de bode há gerações.",
+    "en-US": "A district that has tanned and sewn goat leather for generations.",
+    "es-ES": "Distrito que curte y cose cuero de chivo desde hace generaciones."
+   },
+   "about": {
+    "pt-BR": "Na Ribeira, uma cooperativa faz sandálias, bolsas e chapéus com curtimento vegetal. Você vê o processo e compra de quem fez.",
+    "en-US": "In Ribeira, a cooperative makes sandals, bags and hats from vegetable-tanned leather. You see the process and buy from the makers.",
+    "es-ES": "En Ribeira, una cooperativa hace sandalias, bolsos y sombreros con curtido vegetal. Ves el proceso y compras a quien lo hizo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá em dia útil",
+     "Encaixe na ida ao Lajedo"
+    ],
+    "en-US": [
+     "Go on a weekday",
+     "Fit it in on the way to the Lajedo"
+    ],
+    "es-ES": [
+     "Ve en día laborable",
+     "Encájalo de camino al Lajedo"
+    ]
+   },
+   "lat": -7.4077,
+   "lng": -36.32283,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

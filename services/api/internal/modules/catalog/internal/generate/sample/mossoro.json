@@ -1,0 +1,692 @@
+{
+ "tagline": {
+  "pt-BR": "Terra que venceu Lampião",
+  "en-US": "The town that beat Lampião",
+  "es-ES": "La que venció a Lampião"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 34,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito calor e chuva de vez em quando",
+    "en-US": "Very hot with occasional rain",
+    "es-ES": "Mucho calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 34,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito calor e chuva de vez em quando",
+    "en-US": "Very hot with occasional rain",
+    "es-ES": "Mucho calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 22,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 23,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 23,
+   "temp_max_c": 36,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 24,
+   "temp_max_c": 36,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Memorial da Resistência",
+   "wikipedia_title": "Q10328555"
+  },
+  {
+   "name": "Igreja de São Vicente",
+   "wikipedia_title": "Q10300874"
+  },
+  {
+   "name": "Museu Lauro da Escóssia",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Teatro Dix-Huit Rosado",
+   "wikipedia_title": "Q10378874"
+  },
+  {
+   "name": "Mossoró Cidade Junina",
+   "wikipedia_title": "Q10332600"
+  }
+ ],
+ "details": [
+  {
+   "slug": "memorial-da-resistencia",
+   "name": {
+    "pt-BR": "Memorial da Resistência",
+    "en-US": "Resistance Memorial",
+    "es-ES": "Memorial de la Resistencia"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "A história do dia em que a cidade expulsou o bando de Lampião.",
+    "en-US": "The story of the day the town drove off Lampião's gang.",
+    "es-ES": "La historia del día en que la ciudad expulsó a la banda de Lampião."
+   },
+   "about": {
+    "pt-BR": "Em 13 de junho de 1927 moradores armados resistiram ao ataque dos cangaceiros. O memorial tem painéis, fotos e figuras dos personagens.",
+    "en-US": "On June 13, 1927, armed residents fought off the outlaws' attack. The memorial has panels, photos and figures of the people involved.",
+    "es-ES": "El 13 de junio de 1927 vecinos armados resistieron el ataque de los cangaceiros. El memorial tiene paneles, fotos y figuras de los personajes."
+   },
+   "tips": {
+    "pt-BR": [
+     "Siga até a igreja de São Vicente",
+     "Em junho há espetáculo ao ar livre"
+    ],
+    "en-US": [
+     "Continue to São Vicente church",
+     "There's an outdoor show in June"
+    ],
+    "es-ES": [
+     "Sigue hasta la iglesia de São Vicente",
+     "En junio hay espectáculo al aire libre"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "igreja-de-sao-vicente"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "igreja-de-sao-vicente",
+   "name": {
+    "pt-BR": "Igreja de São Vicente",
+    "en-US": "Church of São Vicente",
+    "es-ES": "Iglesia de São Vicente"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A igreja que ainda tem marcas de bala do ataque de 1927.",
+    "en-US": "The church that still bears bullet marks from the 1927 attack.",
+    "es-ES": "La iglesia que aún conserva marcas de bala del ataque de 1927."
+   },
+   "about": {
+    "pt-BR": "Da torre, os defensores atiraram no bando de Lampião. Em junho, o adro recebe a peça \"Chuva de Bala no País de Mossoró\".",
+    "en-US": "Defenders fired at Lampião's gang from its tower. In June the forecourt hosts the play \"Chuva de Bala no País de Mossoró\".",
+    "es-ES": "Desde la torre, los defensores dispararon a la banda de Lampião. En junio, el atrio recibe la obra \"Chuva de Bala no País de Mossoró\"."
+   },
+   "tips": {
+    "pt-BR": [
+     "Procure as marcas na torre",
+     "Junte com o memorial"
+    ],
+    "en-US": [
+     "Look for the marks on the tower",
+     "Pair it with the memorial"
+    ],
+    "es-ES": [
+     "Busca las marcas en la torre",
+     "Combínala con el memorial"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 20,
+   "duration_max_minutes": 40,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "memorial-da-resistencia"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-lauro-da-escossia",
+   "name": {
+    "pt-BR": "Museu Lauro da Escóssia",
+    "en-US": "Lauro da Escóssia Museum",
+    "es-ES": "Museo Lauro da Escóssia"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A antiga cadeia, com peças do cangaço e da cidade.",
+    "en-US": "The old jail, with outlaw-era and local pieces.",
+    "es-ES": "La antigua cárcel, con piezas del cangaço y de la ciudad."
+   },
+   "about": {
+    "pt-BR": "O prédio do século 19 guarda objetos indígenas, documentos e itens do ataque de 1927. Jararaca, um dos cangaceiros, ficou preso na cidade.",
+    "en-US": "The 19th-century building keeps Indigenous objects, documents and items from the 1927 attack. Jararaca, one of the outlaws, was jailed in town.",
+    "es-ES": "El edificio del siglo XIX guarda objetos indígenas, documentos y piezas del ataque de 1927. Jararaca, uno de los cangaceiros, estuvo preso en la ciudad."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confirme se está aberto",
+     "Dá para ir a pé do memorial"
+    ],
+    "en-US": [
+     "Check that it's open",
+     "It's walkable from the memorial"
+    ],
+    "es-ES": [
+     "Confirma que esté abierto",
+     "Se llega a pie desde el memorial"
+    ]
+   },
+   "lat": -5.19074,
+   "lng": -37.3379,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "teatro-dix-huit-rosado",
+   "name": {
+    "pt-BR": "Teatro Dix-Huit Rosado",
+    "en-US": "Dix-Huit Rosado Theater",
+    "es-ES": "Teatro Dix-Huit Rosado"
+   },
+   "kind": {
+    "pt-BR": "Teatro",
+    "en-US": "Theater",
+    "es-ES": "Teatro"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "nightlife",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O palco principal da cidade, na avenida dos eventos.",
+    "en-US": "The city's main stage, on its events avenue.",
+    "es-ES": "El principal escenario de la ciudad, en la avenida de los eventos."
+   },
+   "about": {
+    "pt-BR": "Recebe música, dança e teatro, com destaque para os grupos do estado. Fica no corredor cultural da avenida Rio Branco, com praças e bares.",
+    "en-US": "It hosts music, dance and theater, with a focus on the state's groups. It's on the Rio Branco avenue cultural strip, with squares and bars.",
+    "es-ES": "Recibe música, danza y teatro, con protagonismo de los grupos del estado. Está en el corredor cultural de la avenida Rio Branco, con plazas y bares."
+   },
+   "tips": {
+    "pt-BR": [
+     "Veja a agenda antes de ir",
+     "Jante na praça de alimentação ao lado"
+    ],
+    "en-US": [
+     "Check the program first",
+     "Eat at the food court next door"
+    ],
+    "es-ES": [
+     "Mira la agenda antes de ir",
+     "Cena en la zona de comidas de al lado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 150,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "mossoro-cidade-junina"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "mossoro-cidade-junina",
+   "name": {
+    "pt-BR": "Mossoró Cidade Junina",
+    "en-US": "Mossoró June Festival",
+    "es-ES": "Mossoró Cidade Junina"
+   },
+   "kind": {
+    "pt-BR": "Festa",
+    "en-US": "Festival",
+    "es-ES": "Fiesta"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "nightlife",
+    "food",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Um mês de São João, com o espetáculo da resistência.",
+    "en-US": "A month of São João, with the resistance play.",
+    "es-ES": "Un mes de São João, con el espectáculo de la resistencia."
+   },
+   "about": {
+    "pt-BR": "A festa ocupa a Estação das Artes e a avenida Rio Branco com shows, quadrilhas e comida. O Pingo da Mei Dia, bloco de rua, abre a programação.",
+    "en-US": "The party fills Estação das Artes and Rio Branco avenue with concerts, square dancing and food. A street parade, Pingo da Mei Dia, opens the program.",
+    "es-ES": "La fiesta ocupa la Estação das Artes y la avenida Rio Branco con conciertos, cuadrillas y comida. Un desfile callejero, Pingo da Mei Dia, abre la programación."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve hotel cedo",
+     "Veja uma sessão do Chuva de Bala"
+    ],
+    "en-US": [
+     "Book hotels early",
+     "Catch a Chuva de Bala performance"
+    ],
+    "es-ES": [
+     "Reserva hotel pronto",
+     "Mira una función de Chuva de Bala"
+    ]
+   },
+   "lat": -5.18929,
+   "lng": -37.34431,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 360,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    6
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Só ganha vida à noite",
+      "en-US": "It only comes alive at night",
+      "es-ES": "Solo cobra vida de noche"
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "teatro-dix-huit-rosado"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

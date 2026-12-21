@@ -1,4 +1,4 @@
-import type { Itinerary, ItineraryMove } from '@bora/api-client';
+import type { Itinerary, ItineraryMove, PlanStop, Trip } from '@bora/api-client';
 import { useMutation, useQuery } from '@tanstack/react-query';
 
 import { call } from '@/shared/api/call';
@@ -69,5 +69,31 @@ export function useChangeItinerary(destinationId: string) {
       if (c.type === 'remove') void refreshUserData('deck', 'swipe');
     },
     onError: () => queryClient.invalidateQueries({ queryKey: key }),
+  });
+}
+
+/**
+ * Grava os dias montados no mapa. Com `trip`, vindo do Refinar, grava junto a viagem e as
+ * mudanças aceitas (RF-47); sem ela, só os dias.
+ */
+export function useSaveDays(destinationId: string, onDone: () => void) {
+  const lang = useLanguage();
+  const key = useItineraryKey(destinationId);
+  return useMutation({
+    scope: { id: `itinerary-${destinationId}` },
+    mutationFn: ({ plan, trip }: { plan: PlanStop[]; trip?: Omit<Trip, 'plan'> }) => {
+      const params = { path: { destination_id: destinationId }, query: { lang } };
+      return call(
+        trip
+          ? authApi.PUT('/v1/itinerary/itineraries/{destination_id}/trip', { params, body: { ...trip, plan } })
+          : authApi.PUT('/v1/itinerary/itineraries/{destination_id}/plan', { params, body: { plan } }),
+      );
+    },
+    // Sai da tela antes de guardar: o Refinar, logo atrás, não existe com o roteiro vazio.
+    onSuccess: (itinerary, { trip }) => {
+      onDone();
+      storeItinerary(key, itinerary);
+      if (trip?.changes.length) void refreshUserData('deck', 'swipe');
+    },
   });
 }

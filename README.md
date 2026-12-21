@@ -97,7 +97,7 @@ O catálogo (cidades, passeios e fotos) é carregado por IA e só aparece no app
 
 ```bash
 # no .env: ADMIN_EMAILS=voce@exemplo.com e, para a carga real, ANTHROPIC_API_KEY
-make dev        # API e worker, já com as 50 cidades cadastradas como rascunho
+make dev        # API e worker, já com as 103 cidades cadastradas como rascunho
 make admin      # http://localhost:5173 — entre com o e-mail de ADMIN_EMAILS
 ```
 
@@ -108,7 +108,9 @@ make admin      # http://localhost:5173 — entre com o e-mail de ADMIN_EMAILS
    longe da cidade, sem foto, confiança baixa).
 3. Abra a cidade e marque **Aprovada para o app**. Ela aparece quando também tem um passeio aprovado.
 
-- **Sem `ANTHROPIC_API_KEY`** o worker usa a amostra do repositório: as 50 cidades, com 5 ou 6 passeios cada.
+- **Sem `ANTHROPIC_API_KEY`** o worker usa a amostra do repositório: 103 cidades, 53 delas do
+  Nordeste, com 4 a 12 passeios cada. Parte das coordenadas do Nordeste vem do OpenStreetMap (ODbL, exige crédito).
+- **Países e estados:** todos os da ISO 3166 já estão no banco; cada um só aparece no app quando tem uma cidade publicada.
 - **Custo:** o painel mostra os tokens de cada carga. Comece por uma cidade para medir.
 - **Repetir a carga é seguro:** só acrescenta passeios que faltam e fotos a rascunhos sem foto.
 - **Prompts e esquemas** têm versão, em `internal/modules/catalog/internal/generate/prompts`.

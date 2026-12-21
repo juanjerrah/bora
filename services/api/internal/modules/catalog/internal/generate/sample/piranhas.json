@@ -1,0 +1,696 @@
+{
+ "tagline": {
+  "pt-BR": "Sertão e São Francisco",
+  "en-US": "Backlands and river",
+  "es-ES": "Sertón y São Francisco"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 34,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito calor e chuva de vez em quando",
+    "en-US": "Very hot with occasional rain",
+    "es-ES": "Mucho calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 33,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 21,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 20,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 20,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 20,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 22,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 23,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 23,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Centro histórico de Piranhas",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Mirante Secular",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Museu do Sertão",
+   "wikipedia_title": "Q40939378"
+  },
+  {
+   "name": "Prainha de Piranhas",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Entremontes",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "centro-historico-de-piranhas",
+   "name": {
+    "pt-BR": "Centro histórico de Piranhas",
+    "en-US": "Piranhas Old Town",
+    "es-ES": "Centro histórico de Piranhas"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Casinhas coloridas numa encosta à beira do São Francisco.",
+    "en-US": "Colorful cottages on a slope above the São Francisco.",
+    "es-ES": "Casitas de colores en una ladera junto al São Francisco."
+   },
+   "about": {
+    "pt-BR": "A cidade cresceu com a navegação e a ferrovia, e o conjunto é tombado. À noite, as mesas ocupam a rua principal, com música ao vivo.",
+    "en-US": "The town grew with river traffic and the railway, and is heritage-listed. At night, tables fill the main street, with live music.",
+    "es-ES": "La ciudad creció con la navegación y el ferrocarril, y el conjunto está protegido. De noche, las mesas ocupan la calle principal, con música en vivo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Hospede-se na parte antiga",
+     "Vá de tênis: há muita ladeira"
+    ],
+    "en-US": [
+     "Stay in the old part",
+     "Wear sneakers: it's hilly"
+    ],
+    "es-ES": [
+     "Alójate en la parte antigua",
+     "Ve con zapatillas: hay muchas cuestas"
+    ]
+   },
+   "lat": -9.62499,
+   "lng": -37.75396,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "mirante-secular",
+   "name": {
+    "pt-BR": "Mirante Secular",
+    "en-US": "Mirante Secular",
+    "es-ES": "Mirante Secular"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Escadaria longa até o alto, com o rio e o casario embaixo.",
+    "en-US": "A long stairway to the top, with river and rooftops below.",
+    "es-ES": "Escalinata larga hasta lo alto, con el río y las casas abajo."
+   },
+   "about": {
+    "pt-BR": "São centenas de degraus até o obelisco que marca a virada do século 20. O pôr do sol cai atrás dos morros da caatinga.",
+    "en-US": "Hundreds of steps lead to an obelisk marking the turn of the 20th century. The sun sets behind the caatinga hills.",
+    "es-ES": "Son cientos de escalones hasta el obelisco que marca el paso al siglo XX. El sol se pone tras los cerros de la caatinga."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba devagar e leve água",
+     "Também se chega de carro por trás"
+    ],
+    "en-US": [
+     "Take it slow and bring water",
+     "You can also drive up the back way"
+    ],
+    "es-ES": [
+     "Sube despacio y lleva agua",
+     "También se llega en coche por detrás"
+    ]
+   },
+   "lat": -9.62565,
+   "lng": -37.75679,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-do-sertao",
+   "name": {
+    "pt-BR": "Museu do Sertão",
+    "en-US": "Sertão Museum",
+    "es-ES": "Museo del Sertão"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O cangaço e o sertão contados na antiga estação de trem.",
+    "en-US": "Outlaws and backland life, told in the old train station.",
+    "es-ES": "El cangaço y el sertón contados en la antigua estación de tren."
+   },
+   "about": {
+    "pt-BR": "Tem fotos do bando de Lampião, utensílios e peças da ferrovia. Foi na escadaria da prefeitura, ali perto, que as cabeças do bando foram expostas em 1938.",
+    "en-US": "It has photos of Lampião's gang, tools and railway pieces. The gang's heads were displayed on the nearby town hall steps in 1938.",
+    "es-ES": "Tiene fotos de la banda de Lampião, utensilios y piezas del ferrocarril. En la escalinata del ayuntamiento, muy cerca, expusieron las cabezas de la banda en 1938."
+   },
+   "tips": {
+    "pt-BR": [
+     "Visite antes da Rota do Cangaço",
+     "É pequeno: meia hora basta"
+    ],
+    "en-US": [
+     "See it before the Cangaço Route",
+     "It's small: half an hour is enough"
+    ],
+    "es-ES": [
+     "Visítalo antes de la Ruta del Cangaço",
+     "Es pequeño: media hora basta"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 60,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "prainha-de-piranhas",
+   "name": {
+    "pt-BR": "Prainha de Piranhas",
+    "en-US": "Piranhas River Beach",
+    "es-ES": "Prainha de Piranhas"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "beaches",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Praia de rio na beira da cidade, com água fria e clara.",
+    "en-US": "A river beach at the edge of town, with cold, clear water.",
+    "es-ES": "Playa de río junto a la ciudad, con agua fría y clara."
+   },
+   "about": {
+    "pt-BR": "A água sai do fundo da represa de Xingó e chega gelada, boa contra o calor do sertão. Há bares com mesa na areia.",
+    "en-US": "The water comes from deep in the Xingó reservoir and arrives chilly, welcome in the backland heat. Bars set tables on the sand.",
+    "es-ES": "El agua sale del fondo de la presa de Xingó y llega fría, buena contra el calor del sertón. Hay bares con mesas en la arena."
+   },
+   "tips": {
+    "pt-BR": [
+     "Fique na área demarcada: a correnteza engana",
+     "Vá depois do almoço"
+    ],
+    "en-US": [
+     "Stay in the marked area: the current is deceptive",
+     "Go after lunch"
+    ],
+    "es-ES": [
+     "Quédate en la zona marcada: la corriente engaña",
+     "Ve después del almuerzo"
+    ]
+   },
+   "lat": -9.62626,
+   "lng": -37.75516,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "entremontes",
+   "name": {
+    "pt-BR": "Entremontes",
+    "en-US": "Entremontes",
+    "es-ES": "Entremontes"
+   },
+   "kind": {
+    "pt-BR": "Vila",
+    "en-US": "Village",
+    "es-ES": "Pueblo"
+   },
+   "neighborhood": "Entremontes",
+   "categories": [
+    "shopping",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Povoado de bordadeiras do redendê, às margens do rio.",
+    "en-US": "A riverside village of redendê embroiderers.",
+    "es-ES": "Pueblo de bordadoras de redendê, a orillas del río."
+   },
+   "about": {
+    "pt-BR": "Chega-se de barco ou por estrada de terra. As casas vendem o bordado feito ali, e dom Pedro II passou pelo lugar no século 19.",
+    "en-US": "You get there by boat or dirt road. Homes sell embroidery made on site, and Emperor Pedro II passed through in the 19th century.",
+    "es-ES": "Se llega en barco o por camino de tierra. Las casas venden el bordado hecho allí, y el emperador Pedro II pasó por el lugar en el siglo XIX."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre direto das bordadeiras",
+     "Vá de barco se puder"
+    ],
+    "en-US": [
+     "Buy directly from the makers",
+     "Go by boat if you can"
+    ],
+    "es-ES": [
+     "Compra directamente a las bordadoras",
+     "Ve en barco si puedes"
+    ]
+   },
+   "lat": -9.66992,
+   "lng": -37.65855,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

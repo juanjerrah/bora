@@ -1,6 +1,7 @@
 import type { Destination, Photo, PlaceDetail } from '@bora/api-client';
 import { act, fireEvent, screen, waitFor } from '@testing-library/react-native';
 import { screen as routerScreen } from 'expo-router/testing-library';
+import * as Localization from 'expo-localization';
 import * as Location from 'expo-location';
 import { Linking } from 'react-native';
 
@@ -13,6 +14,7 @@ import { fakeApi, makeUser, problem } from './fakeApi';
 import { openApp, store } from './openApp';
 
 const device = (Location as unknown as { __device: { granted: boolean; canAskAgain: boolean } }).__device;
+const settings = (Localization as unknown as { __settings: { regionCode: string; timeZone: string } }).__settings;
 const path = () => (routerScreen as unknown as { getPathname(): string }).getPathname();
 const button = (name: string | RegExp) => screen.findByRole('button', { name });
 
@@ -44,6 +46,7 @@ beforeEach(() => {
   store.clear();
   useRecentSearches.setState({ items: [], loaded: false });
   Object.assign(device, { granted: false, canAskAgain: true });
+  Object.assign(settings, { regionCode: 'BR', timeZone: 'America/Sao_Paulo' });
   fakeApi.routes['GET /v1/catalog/home'] = ok({
     country: { code: 'BR', name: 'Brasil', locative: 'no Brasil' }, popular: [rio], world: [paris, rio],
   });
@@ -66,6 +69,17 @@ test('Início sem localização: listas do país do aparelho e o convite; permit
   expect(await screen.findByText('650 m · 8 min a pé')).toBeTruthy();
   expect(screen.getByText('Você está no Brasil')).toBeTruthy();
   expect(screen.queryByText('Descubra o que está perto')).toBeNull();
+});
+
+test.each([
+  ['US', 'America/Sao_Paulo', 'BR'],
+  ['US', 'America/New_York', 'US'],
+  ['BR', 'Europe/Paris', 'BR'],
+])('sem localização, região %s e fuso %s pedem as listas de %s', async (regionCode, timeZone, country) => {
+  Object.assign(settings, { regionCode, timeZone });
+  await open();
+  await screen.findByText('Mais visitadas do mundo');
+  expect(fakeApi.calls.find((c) => c.route === 'GET /v1/catalog/home')!.query.get('country')).toBe(country);
 });
 
 test('card de "Populares" mostra a foto de capa da cidade', async () => {

@@ -1,0 +1,704 @@
+{
+ "tagline": {
+  "pt-BR": "Vila sem carros",
+  "en-US": "A car-free village",
+  "es-ES": "Pueblo sin coches"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 21,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 22,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Vila de Caraíva",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Caraíva",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Rio Caraíva",
+   "wikipedia_title": "Q5037821"
+  },
+  {
+   "name": "Ponta do Corumbau",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Parque Nacional do Monte Pascoal",
+   "wikipedia_title": "Q10345249"
+  }
+ ],
+ "details": [
+  {
+   "slug": "vila-de-caraiva",
+   "name": {
+    "pt-BR": "Vila de Caraíva",
+    "en-US": "Caraíva Village",
+    "es-ES": "Pueblo de Caraíva"
+   },
+   "kind": {
+    "pt-BR": "Vila",
+    "en-US": "Village",
+    "es-ES": "Pueblo"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "Ruas de areia sem carros, casas coloridas e barco para chegar.",
+    "en-US": "Sandy car-free lanes, colorful houses and a boat to get in.",
+    "es-ES": "Calles de arena sin coches, casas de colores y un barco para llegar."
+   },
+   "about": {
+    "pt-BR": "Você deixa o carro na outra margem e atravessa o rio de canoa. Dentro da vila anda-se a pé ou de charrete, e à noite o forró é o programa.",
+    "en-US": "You leave the car on the far bank and cross the river by canoe. In the village you walk or take a cart, and forró fills the evenings.",
+    "es-ES": "Dejas el coche en la otra orilla y cruzas el río en canoa. En el pueblo se camina o se va en carreta, y de noche el plan es el forró."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve pouca bagagem: tudo vai pela areia",
+     "Tenha uma lanterna para a noite"
+    ],
+    "en-US": [
+     "Pack light: everything goes over sand",
+     "Bring a flashlight for the night"
+    ],
+    "es-ES": [
+     "Lleva poco equipaje: todo va por la arena",
+     "Ten una linterna para la noche"
+    ]
+   },
+   "lat": -16.80552,
+   "lng": -39.14766,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "any",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-caraiva",
+   "name": {
+    "pt-BR": "Praia de Caraíva",
+    "en-US": "Caraíva Beach",
+    "es-ES": "Playa de Caraíva"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "De um lado o rio, do outro o mar aberto, com barracas na ponta.",
+    "en-US": "River on one side, open sea on the other, with bars at the tip.",
+    "es-ES": "A un lado el río, al otro el mar abierto, con chiringuitos en la punta."
+   },
+   "about": {
+    "pt-BR": "No encontro do rio com o mar você escolhe entre água doce e salgada. Andando para o sul, a praia fica vazia até a Barra Velha.",
+    "en-US": "Where river meets sea you can choose fresh or salt water. Walk south and the beach empties out toward Barra Velha.",
+    "es-ES": "Donde el río se encuentra con el mar eliges entre agua dulce y salada. Hacia el sur, la playa queda vacía hasta Barra Velha."
+   },
+   "tips": {
+    "pt-BR": [
+     "O fim de tarde no rio é o mais bonito",
+     "Atenção à correnteza na foz"
+    ],
+    "en-US": [
+     "Late afternoon by the river is the prettiest",
+     "Watch the current at the river mouth"
+    ],
+    "es-ES": [
+     "El final de la tarde junto al río es lo más bonito",
+     "Cuidado con la corriente en la desembocadura"
+    ]
+   },
+   "lat": -16.81022,
+   "lng": -39.14542,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "ponta-do-corumbau"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "rio-caraiva",
+   "name": {
+    "pt-BR": "Rio Caraíva",
+    "en-US": "Caraíva River",
+    "es-ES": "Río Caraíva"
+   },
+   "kind": {
+    "pt-BR": "Rio",
+    "en-US": "River",
+    "es-ES": "Río"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Descida de boia pelo rio, entre o mangue e a mata.",
+    "en-US": "Float down the river on a tube, between mangrove and forest.",
+    "es-ES": "Bajada en flotador por el río, entre manglar y selva."
+   },
+   "about": {
+    "pt-BR": "O barco leva você rio acima e a correnteza traz de volta, devagar. Também dá para ir de caiaque ou só tomar banho perto da vila.",
+    "en-US": "A boat takes you upriver and the current brings you back, slowly. You can also kayak or just swim near the village.",
+    "es-ES": "Una barca te lleva río arriba y la corriente te trae de vuelta, despacio. También puedes ir en kayak o solo bañarte cerca del pueblo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Combine o horário pela maré",
+     "Leve só o que pode molhar"
+    ],
+    "en-US": [
+     "Time it with the tide",
+     "Bring only what can get wet"
+    ],
+    "es-ES": [
+     "Ajusta la hora a la marea",
+     "Lleva solo lo que se pueda mojar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "parque-nacional-do-monte-pascoal"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "ponta-do-corumbau",
+   "name": {
+    "pt-BR": "Ponta do Corumbau",
+    "en-US": "Ponta do Corumbau",
+    "es-ES": "Ponta do Corumbau"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Uma língua de areia que entra no mar na maré baixa.",
+    "en-US": "A tongue of sand that reaches into the sea at low tide.",
+    "es-ES": "Una lengua de arena que entra en el mar con marea baja."
+   },
+   "about": {
+    "pt-BR": "Fica ao sul de Caraíva, no município do Prado, e se chega de barco ou de buggy pela praia. O mar é calmo e há restaurantes de peixe na ponta.",
+    "en-US": "South of Caraíva, in Prado municipality, it's reached by boat or by buggy along the beach. The sea is calm and there are fish restaurants at the point.",
+    "es-ES": "Está al sur de Caraíva, en el municipio de Prado, y se llega en barco o en buggy por la playa. El mar es tranquilo y hay restaurantes de pescado en la punta."
+   },
+   "tips": {
+    "pt-BR": [
+     "O buggy depende da maré baixa",
+     "Leve protetor e água"
+    ],
+    "en-US": [
+     "Buggies depend on low tide",
+     "Bring sunscreen and water"
+    ],
+    "es-ES": [
+     "El buggy depende de la marea baja",
+     "Lleva protector solar y agua"
+    ]
+   },
+   "lat": -16.89678,
+   "lng": -39.11188,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-caraiva"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "parque-nacional-do-monte-pascoal",
+   "name": {
+    "pt-BR": "Parque Nacional do Monte Pascoal",
+    "en-US": "Monte Pascoal National Park",
+    "es-ES": "Parque Nacional de Monte Pascoal"
+   },
+   "kind": {
+    "pt-BR": "Parque natural",
+    "en-US": "Nature park",
+    "es-ES": "Parque natural"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O morro avistado pela frota de Cabral em 1500, hoje terra pataxó.",
+    "en-US": "The hill sighted by Cabral's fleet in 1500, now Pataxó land.",
+    "es-ES": "El monte avistado por la flota de Cabral en 1500, hoy tierra pataxó."
+   },
+   "about": {
+    "pt-BR": "A trilha até o alto passa por mata atlântica e é feita com guia indígena. Do topo se vê a floresta até o mar.",
+    "en-US": "The trail to the top runs through Atlantic Forest and is led by Indigenous guides. From the summit you see forest all the way to the sea.",
+    "es-ES": "El sendero hasta la cima pasa por mata atlántica y se hace con guía indígena. Desde lo alto se ve la selva hasta el mar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Combine o guia antes de sair",
+     "A subida é íngreme: vá de tênis"
+    ],
+    "en-US": [
+     "Arrange a guide before setting out",
+     "The climb is steep: wear sneakers"
+    ],
+    "es-ES": [
+     "Acuerda el guía antes de salir",
+     "La subida es empinada: ve con zapatillas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "rio-caraiva"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

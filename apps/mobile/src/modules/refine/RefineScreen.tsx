@@ -1,4 +1,4 @@
-import type { Itinerary } from '@bora/api-client';
+import type { Analysis, Itinerary } from '@bora/api-client';
 import { Redirect, Stack, useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
 import { type ReactNode, useCallback, useState } from 'react';
 import { BackHandler, Pressable, ScrollView, StyleSheet, View } from 'react-native';
@@ -6,22 +6,22 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button, colors, hitTarget, Icon, radius, screenPadding, Skeleton, spacing, Text } from '@bora/ui';
 
-import { errorKey } from '@/shared/api/call';
 import { BackButton } from '@/shared/BackButton';
+import { setDaysDraft } from '@/shared/daysDraft';
 import { useTranslation } from '@/shared/i18n';
 import { useItinerary } from '@/shared/itinerary';
 import { LoadError } from '@/shared/LoadError';
 
 import { AnalysisStep } from './AnalysisStep';
 import { FreeTimeStep } from './FreeTimeStep';
-import { useAnalysis, useApplyTrip } from './queries';
+import { useAnalysis } from './queries';
 import { type Change, type TripDraft } from './trip';
 import { WhenStep } from './WhenStep';
 
 const steps = [1, 2, 3] as const;
 type Step = (typeof steps)[number];
 
-/** Refinar roteiro: quando, tempo livre e análise (RF-40 a RF-47). */
+/** Refinar roteiro: quando, tempo livre e análise (RF-40 a RF-46). Os dias se montam no mapa, que grava tudo (RF-47). */
 export function RefineScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const { data, error, refetch } = useItinerary(id);
@@ -47,9 +47,17 @@ function Refine({ itinerary }: { itinerary: Itinerary }) {
   const [step, setStep] = useState<Step>(1);
   const [trip, setTrip] = useState<TripDraft>(() => ({ month: month ?? new Date().getMonth() + 1, days, freeTime: free_time ?? 'full_day' }));
   const [changes, setChanges] = useState<Change[]>([]);
-  const apply = useApplyTrip(destination.id, () =>
-    router.canGoBack() ? router.back() : router.replace({ pathname: '/roteiro/[id]', params: { id: destination.id } }),
-  );
+  // Os dias montados vão para o mapa como rascunho: lá a pessoa ajusta e salva.
+  const buildDays = (analysis: Analysis) => {
+    setDaysDraft({
+      destinationId: destination.id,
+      trip: { month: trip.month, days: trip.days, free_time: trip.freeTime },
+      changes: changes.map((c) => ({ remove: c.remove?.id, add: c.add?.id })),
+      items: draftItems(analysis),
+      suggestions: analysis.suggestions,
+    });
+    router.push({ pathname: '/roteiro/[id]/mapa', params: { id: destination.id, from: 'refinar' } });
+  };
   const update = (over: Partial<TripDraft>) => setTrip((now) => ({ ...now, ...over }));
   const back = useCallback(() => setStep((s) => (s === 3 ? 2 : 1)), []);
 
@@ -87,14 +95,13 @@ function Refine({ itinerary }: { itinerary: Itinerary }) {
         <Frame
           {...frame}
           footer={
-            <>
-              {apply.error ? (
-                <Text variant="bodySmall" color="danger" accessibilityRole="alert">
-                  {t(errorKey(apply.error))}
-                </Text>
-              ) : null}
-              <Button label={t('refine.apply')} size="lg" disabled={!ready} loading={apply.isPending} onPress={() => apply.mutate({ trip, changes })} />
-            </>
+            <Button
+              label={t('refine.buildDays')}
+              icon="map"
+              size="lg"
+              disabled={!ready}
+              onPress={() => analysis.data && buildDays(analysis.data)}
+            />
           }
         >
           {analysis.data ? (
@@ -121,6 +128,17 @@ function Refine({ itinerary }: { itinerary: Itinerary }) {
       )}
     </Review>
   );
+}
+
+/** Os passeios como ficariam: os dias que as regras montaram e, sem dia, o resto. */
+function draftItems({ items, plan }: Analysis) {
+  const byId = new Map(items.map((i) => [i.place.id, i.place]));
+  const planned = plan.flatMap((s) => {
+    const place = byId.get(s.place_id);
+    return place ? [{ place, day: s.day, period: s.period }] : [];
+  });
+  const rest = items.filter((i) => !plan.some((s) => s.place_id === i.place.id)).map((i) => ({ place: i.place, day: null, period: null }));
+  return [...planned, ...rest];
 }
 
 type ReviewProps = {

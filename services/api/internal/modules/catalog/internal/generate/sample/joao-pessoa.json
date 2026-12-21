@@ -1,0 +1,925 @@
+{
+ "tagline": {
+  "pt-BR": "Onde o sol nasce antes",
+  "en-US": "Where the sun rises first",
+  "es-ES": "Donde el sol sale primero"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Farol do Cabo Branco e Ponta do Seixas",
+   "wikipedia_title": "Q5015722"
+  },
+  {
+   "name": "Praia de Tambaú",
+   "wikipedia_title": "Q10352907"
+  },
+  {
+   "name": "Centro Cultural São Francisco",
+   "wikipedia_title": "Q18483719"
+  },
+  {
+   "name": "Pôr do sol na Praia do Jacaré",
+   "wikipedia_title": "Q10353165"
+  },
+  {
+   "name": "Picãozinho",
+   "wikipedia_title": "Q10349644"
+  },
+  {
+   "name": "Areia Vermelha",
+   "wikipedia_title": "Q28137214"
+  },
+  {
+   "name": "Estação Cabo Branco",
+   "wikipedia_title": "Q615457"
+  }
+ ],
+ "details": [
+  {
+   "slug": "farol-do-cabo-branco-e-ponta-do-seixas",
+   "name": {
+    "pt-BR": "Farol do Cabo Branco e Ponta do Seixas",
+    "en-US": "Cabo Branco Lighthouse and Ponta do Seixas",
+    "es-ES": "Faro de Cabo Branco y Ponta do Seixas"
+   },
+   "kind": {
+    "pt-BR": "Farol",
+    "en-US": "Lighthouse",
+    "es-ES": "Faro"
+   },
+   "neighborhood": "Cabo Branco",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O ponto mais a leste das Américas, com farol e vista da falésia.",
+    "en-US": "The easternmost point of the Americas, with a lighthouse and cliff views.",
+    "es-ES": "El punto más oriental de América, con faro y vista del acantilado."
+   },
+   "about": {
+    "pt-BR": "A Ponta do Seixas é a praia que marca o extremo; o farol, no alto, tem uma base que lembra uma planta de sisal. É um dos primeiros lugares do continente a ver o sol nascer.",
+    "en-US": "Ponta do Seixas is the beach that marks the extreme; the lighthouse above has a base shaped like a sisal plant. It's one of the first places on the continent to see sunrise.",
+    "es-ES": "Ponta do Seixas es la playa que marca el extremo; el faro, en lo alto, tiene una base que recuerda una planta de sisal. Es uno de los primeros lugares del continente en ver salir el sol."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá para o nascer do sol",
+     "Fique atrás das cercas: a falésia cede"
+    ],
+    "en-US": [
+     "Go for sunrise",
+     "Stay behind the fences: the cliff erodes"
+    ],
+    "es-ES": [
+     "Ve al amanecer",
+     "Quédate tras las vallas: el acantilado cede"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "por-do-sol-na-praia-do-jacare"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-tambau",
+   "name": {
+    "pt-BR": "Praia de Tambaú",
+    "en-US": "Tambaú Beach",
+    "es-ES": "Playa de Tambaú"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Tambaú",
+   "categories": [
+    "beaches",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "A praia central, com feirinha, tapioca e saída de barcos.",
+    "en-US": "The central beach, with a craft market, tapioca and boat departures.",
+    "es-ES": "La playa central, con mercadillo, tapioca y salida de barcos."
+   },
+   "about": {
+    "pt-BR": "O calçadão de Tambaú e Cabo Branco fecha para carros de manhã cedo e vira pista de caminhada. À noite, a feirinha e os restaurantes tomam conta.",
+    "en-US": "The Tambaú–Cabo Branco promenade closes to cars early in the morning for walkers. At night the market and restaurants take over.",
+    "es-ES": "El paseo de Tambaú y Cabo Branco cierra al tráfico por la mañana temprano para caminar. De noche mandan el mercadillo y los restaurantes."
+   },
+   "tips": {
+    "pt-BR": [
+     "Caminhe cedo na orla",
+     "Compre renda e algodão colorido no Mercado de Artesanato"
+    ],
+    "en-US": [
+     "Walk the seafront early",
+     "Buy lace and colored cotton at the craft market"
+    ],
+    "es-ES": [
+     "Camina temprano por el paseo",
+     "Compra encaje y algodón de color en el mercado de artesanía"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "any",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "areia-vermelha"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "centro-cultural-sao-francisco",
+   "name": {
+    "pt-BR": "Centro Cultural São Francisco",
+    "en-US": "São Francisco Cultural Center",
+    "es-ES": "Centro Cultural São Francisco"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Igreja e convento barrocos com azulejos, ouro e teto pintado.",
+    "en-US": "A baroque church and convent with tiles, gold and a painted ceiling.",
+    "es-ES": "Iglesia y convento barrocos con azulejos, oro y techo pintado."
+   },
+   "about": {
+    "pt-BR": "É um dos conjuntos barrocos mais admirados do país, começado no fim do século 16. O adro com muros de azulejo leva à fachada e ao cruzeiro.",
+    "en-US": "It's among the country's most admired baroque ensembles, begun in the late 16th century. A tiled forecourt leads to the facade and a stone cross.",
+    "es-ES": "Es uno de los conjuntos barrocos más admirados del país, empezado a finales del siglo XVI. El atrio con muros de azulejo lleva a la fachada y al crucero."
+   },
+   "tips": {
+    "pt-BR": [
+     "Faça a visita guiada",
+     "Desça depois à praça Antenor Navarro"
+    ],
+    "en-US": [
+     "Take the guided tour",
+     "Walk down to Antenor Navarro square after"
+    ],
+    "es-ES": [
+     "Haz la visita guiada",
+     "Baja después a la plaza Antenor Navarro"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "por-do-sol-na-praia-do-jacare",
+   "name": {
+    "pt-BR": "Pôr do sol na Praia do Jacaré",
+    "en-US": "Jacaré River Beach Sunset",
+    "es-ES": "Atardecer en Praia do Jacaré"
+   },
+   "kind": {
+    "pt-BR": "Rio",
+    "en-US": "River",
+    "es-ES": "Río"
+   },
+   "neighborhood": "Cabedelo",
+   "categories": [
+    "viewpoints",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "O sol se põe no rio Paraíba ao som do Bolero de Ravel no sax.",
+    "en-US": "The sun sets over the Paraíba river to Ravel's Boléro on sax.",
+    "es-ES": "El sol se pone en el río Paraíba al son del Bolero de Ravel en saxo."
+   },
+   "about": {
+    "pt-BR": "O saxofonista toca numa canoa enquanto os barcos e bares param para ouvir. Fica em Cabedelo, cidade colada em João Pessoa, com lojas de artesanato em volta.",
+    "en-US": "The saxophonist plays from a canoe while boats and bars stop to listen. It's in Cabedelo, next to João Pessoa, with craft shops around.",
+    "es-ES": "El saxofonista toca en una canoa mientras barcos y bares se detienen a escuchar. Está en Cabedelo, junto a João Pessoa, con tiendas de artesanía alrededor."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue uma hora antes",
+     "De barco a vista é mais livre"
+    ],
+    "en-US": [
+     "Arrive an hour ahead",
+     "The view is clearer from a boat"
+    ],
+    "es-ES": [
+     "Llega una hora antes",
+     "Desde el barco la vista es más libre"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "farol-do-cabo-branco-e-ponta-do-seixas"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "picaozinho",
+   "name": {
+    "pt-BR": "Picãozinho",
+    "en-US": "Picãozinho Reef",
+    "es-ES": "Picãozinho"
+   },
+   "kind": {
+    "pt-BR": "Piscinas naturais",
+    "en-US": "Natural pools",
+    "es-ES": "Piscinas naturales"
+   },
+   "neighborhood": "Tambaú",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Piscinas de recife a cerca de 1,5 km da praia de Tambaú.",
+    "en-US": "Reef pools about 1.5 km off Tambaú beach.",
+    "es-ES": "Piscinas de arrecife a cerca de 1,5 km de la playa de Tambaú."
+   },
+   "about": {
+    "pt-BR": "O catamarã sai na maré baixa e ancora perto dos corais, onde se nada com snorkel. O número de visitantes por dia é limitado.",
+    "en-US": "The catamaran leaves at low tide and anchors near the coral for snorkeling. Daily visitor numbers are limited.",
+    "es-ES": "El catamarán sale con marea baja y ancla cerca de los corales, donde se nada con snorkel. El número diario de visitantes es limitado."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compare com as piscinas do Seixas",
+     "Reserve conforme a maré"
+    ],
+    "en-US": [
+     "Compare with the Seixas pools",
+     "Book around the tide"
+    ],
+    "es-ES": [
+     "Compara con las piscinas de Seixas",
+     "Reserva según la marea"
+    ]
+   },
+   "lat": -7.13133,
+   "lng": -34.79656,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "areia-vermelha",
+   "name": {
+    "pt-BR": "Areia Vermelha",
+    "en-US": "Areia Vermelha Sandbar",
+    "es-ES": "Areia Vermelha"
+   },
+   "kind": {
+    "pt-BR": "Ilha",
+    "en-US": "Island",
+    "es-ES": "Isla"
+   },
+   "neighborhood": "Cabedelo",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Banco de areia avermelhada que surge no mar na maré baixa.",
+    "en-US": "A reddish sandbar that rises from the sea at low tide.",
+    "es-ES": "Banco de arena rojiza que surge en el mar con marea baja."
+   },
+   "about": {
+    "pt-BR": "Barcos saem de Camboinha, em Cabedelo, para esse parque marinho. Em volta há corais e água rasa; em poucas horas o mar cobre tudo de novo.",
+    "en-US": "Boats leave from Camboinha, in Cabedelo, for this marine park. There's coral and shallow water around; within hours the sea covers it again.",
+    "es-ES": "Los barcos salen de Camboinha, en Cabedelo, hacia este parque marino. Alrededor hay corales y agua poco profunda; en pocas horas el mar lo cubre de nuevo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve guarda-sol pequeno e água",
+     "Recolha todo o lixo"
+    ],
+    "en-US": [
+     "Bring a small umbrella and water",
+     "Take all your trash back"
+    ],
+    "es-ES": [
+     "Lleva sombrilla pequeña y agua",
+     "Llévate toda la basura"
+    ]
+   },
+   "lat": -7.01056,
+   "lng": -34.81694,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-tambau"
+   ],
+   "popularity": 76,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "estacao-cabo-branco",
+   "name": {
+    "pt-BR": "Estação Cabo Branco",
+    "en-US": "Cabo Branco Station",
+    "es-ES": "Estação Cabo Branco"
+   },
+   "kind": {
+    "pt-BR": "Centro cultural",
+    "en-US": "Cultural center",
+    "es-ES": "Centro cultural"
+   },
+   "neighborhood": "Altiplano",
+   "categories": [
+    "museums",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Centro de ciência e arte projetado por Oscar Niemeyer.",
+    "en-US": "A science and arts center designed by Oscar Niemeyer.",
+    "es-ES": "Centro de ciencia y arte diseñado por Oscar Niemeyer."
+   },
+   "about": {
+    "pt-BR": "A torre espelhada em forma de octógono fica sobre um espelho d'água. Há exposições e um terraço com vista do mar e da mata.",
+    "en-US": "The mirrored octagonal tower stands over a reflecting pool. There are exhibitions and a terrace with sea and forest views.",
+    "es-ES": "La torre de espejo, en forma de octógono, está sobre un estanque. Hay exposiciones y una terraza con vista al mar y a la selva."
+   },
+   "tips": {
+    "pt-BR": [
+     "Fica a poucos minutos do farol",
+     "Suba ao terraço"
+    ],
+    "en-US": [
+     "It's minutes from the lighthouse",
+     "Go up to the terrace"
+    ],
+    "es-ES": [
+     "Está a pocos minutos del faro",
+     "Sube a la terraza"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 72,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

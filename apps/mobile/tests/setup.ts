@@ -14,7 +14,15 @@ jest.mock('expo-secure-store', () => {
   };
 });
 
-jest.mock('expo-localization', () => ({ getLocales: () => [{ languageCode: 'pt', regionCode: 'BR' }] }));
+/** Região e fuso do aparelho; cada teste pode trocar. */
+jest.mock('expo-localization', () => {
+  const settings = { regionCode: 'BR', timeZone: 'America/Sao_Paulo' };
+  return {
+    __settings: settings,
+    getLocales: () => [{ languageCode: 'pt', regionCode: settings.regionCode }],
+    getCalendars: () => [{ timeZone: settings.timeZone }],
+  };
+});
 
 /** Cada teste muda o que o aparelho responde. Começa sem permissão, podendo pedir. */
 jest.mock('expo-location', () => {
@@ -46,8 +54,21 @@ jest.mock('react-native-maps', () => {
     React.useImperativeHandle(ref, () => ({ fitToCoordinates: jest.fn(), animateCamera }));
     return React.createElement(View, null, children, showsUserLocation ? React.createElement(View, { testID: 'minha-localizacao' }) : null);
   };
-  const Marker = ({ children, onPress, accessibilityLabel }: { children?: React.ReactNode; onPress?: () => void; accessibilityLabel?: string }) =>
-    React.createElement(Pressable, { accessibilityRole: 'button', accessibilityLabel: `Pino ${accessibilityLabel}`, onPress }, children);
+  const redraw = jest.fn();
+  const Marker = ({
+    children,
+    ref,
+    onPress,
+    accessibilityLabel,
+  }: {
+    children?: React.ReactNode;
+    ref?: React.Ref<unknown>;
+    onPress?: () => void;
+    accessibilityLabel?: string;
+  }) => {
+    React.useImperativeHandle(ref, () => ({ redraw: () => redraw(accessibilityLabel) }));
+    return React.createElement(Pressable, { accessibilityRole: 'button', accessibilityLabel: `Pino ${accessibilityLabel}`, onPress }, children);
+  };
   const Polyline = ({ coordinates }: { coordinates: unknown[] }) => React.createElement(View, { testID: `rota-${coordinates.length}` });
-  return { __esModule: true, __animateCamera: animateCamera, default: MapView, Marker, Polyline };
+  return { __esModule: true, __animateCamera: animateCamera, __redraw: redraw, default: MapView, Marker, Polyline };
 });

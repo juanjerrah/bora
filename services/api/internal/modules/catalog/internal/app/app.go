@@ -43,6 +43,12 @@ type Catalog interface {
 	Destinations(ctx context.Context, f DestinationFilter) ([]domain.Destination, error)
 	Destination(ctx context.Context, id string) (domain.Destination, error)
 	Countries(ctx context.Context) ([]Country, error)
+	// LiveCities lista as cidades publicadas, da mais para a menos popular.
+	LiveCities(ctx context.Context) ([]domain.Destination, error)
+	// Trending lista as cidades mais abertas pela busca desde since; no empate, as mais populares.
+	Trending(ctx context.Context, since time.Time, limit int) ([]domain.Destination, error)
+	// AddSearchHit conta uma abertura pela busca. Só cidade publicada conta; o resto é ignorado.
+	AddSearchHit(ctx context.Context, destinationID string) error
 	Search(ctx context.Context, normalized string, limit int) ([]domain.Destination, error)
 	Places(ctx context.Context, destinationID string, limit, offset int) ([]domain.Place, int, error)
 	Place(ctx context.Context, id string) (domain.Place, error)
@@ -122,8 +128,52 @@ func (s *Service) Home(ctx context.Context, countryCode string) (Home, error) {
 	return h, err
 }
 
+// WorldRegion é uma região do mundo com as principais cidades dela.
+type WorldRegion struct {
+	Code   string
+	Cities []domain.Destination
+}
+
+// Explore é a busca antes de digitar: "Destinos em alta" e "Pelo mundo".
+type Explore struct {
+	Trending []domain.Destination
+	Regions  []WorldRegion
+}
+
+// Limites de Explore: 5 em alta, como no design, e até 6 cidades por região.
+const (
+	trendingLimit  = 5
+	trendingWindow = 7 * 24 * time.Hour
+	regionCities   = 6
+)
+
+// Explore monta a busca antes de digitar. Uma região sem cidade publicada não aparece.
+func (s *Service) Explore(ctx context.Context, now time.Time) (Explore, error) {
+	var e Explore
+	var err error
+	if e.Trending, err = s.Trending(ctx, now.Add(-trendingWindow), trendingLimit); err != nil {
+		return e, err
+	}
+	cities, err := s.LiveCities(ctx)
+	if err != nil {
+		return e, err
+	}
+	by := map[string][]domain.Destination{}
+	for _, c := range cities {
+		if r := domain.WorldRegion(c.CountryCode); r != "" && len(by[r]) < regionCities {
+			by[r] = append(by[r], c)
+		}
+	}
+	for _, code := range domain.WorldRegions {
+		if len(by[code]) > 0 {
+			e.Regions = append(e.Regions, WorldRegion{Code: code, Cities: by[code]})
+		}
+	}
+	return e, nil
+}
+
 // nearbyRadiusM limita "Perto de você" ao que dá para fazer no dia.
-const nearbyRadiusM = 50_000
+const nearbyRadiusM = 100_000
 
 // NearbyPlaces devolve os passeios próximos, do mais perto para o mais longe (RF-12).
 func (s *Service) NearbyPlaces(ctx context.Context, at domain.Point, limit int) ([]domain.Place, error) {

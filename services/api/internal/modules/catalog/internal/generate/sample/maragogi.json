@@ -1,0 +1,706 @@
+{
+ "tagline": {
+  "pt-BR": "Galés e mar claro",
+  "en-US": "Galés reefs, clear sea",
+  "es-ES": "Galés y mar claro"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 22,
+   "temp_max_c": 26,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Galés de Maragogi",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Antunes",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Caminho de Moisés",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Japaratinga",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Peroba",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "gales-de-maragogi",
+   "name": {
+    "pt-BR": "Galés de Maragogi",
+    "en-US": "Maragogi Galés",
+    "es-ES": "Galés de Maragogi"
+   },
+   "kind": {
+    "pt-BR": "Piscinas naturais",
+    "en-US": "Natural pools",
+    "es-ES": "Piscinas naturales"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "beaches",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Grandes piscinas entre corais, a uns 6 km da costa.",
+    "en-US": "Large pools among coral, about 6 km offshore.",
+    "es-ES": "Grandes piscinas entre corales, a unos 6 km de la costa."
+   },
+   "about": {
+    "pt-BR": "Ficam na Área de Proteção Ambiental Costa dos Corais, a maior unidade marinha do tipo no país. O número de barcos é limitado e a maré manda no horário.",
+    "en-US": "They're in the Costa dos Corais protected area, one of the country's largest marine reserves. Boat numbers are capped and tides set the time.",
+    "es-ES": "Están en el área protegida Costa dos Corais, una de las mayores reservas marinas del país. El número de barcos es limitado y la marea marca la hora."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve para o dia de maré mais baixa",
+     "Mergulho com cilindro é opcional e cobrado à parte"
+    ],
+    "en-US": [
+     "Book for the lowest tide day",
+     "Scuba is optional and extra"
+    ],
+    "es-ES": [
+     "Reserva para el día de marea más baja",
+     "El buceo con botella es opcional y aparte"
+    ]
+   },
+   "lat": -9.01991,
+   "lng": -35.22439,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-antunes",
+   "name": {
+    "pt-BR": "Praia de Antunes",
+    "en-US": "Antunes Beach",
+    "es-ES": "Playa de Antunes"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Mar raso e transparente, com coqueiros quase na água.",
+    "en-US": "Shallow, clear sea with palms almost in the water.",
+    "es-ES": "Mar poco profundo y transparente, con cocoteros casi en el agua."
+   },
+   "about": {
+    "pt-BR": "Fica ao norte do centro, entre Barra Grande e Ponta de Mangue. Na maré baixa dá para andar muito longe sem perder o pé.",
+    "en-US": "It's north of town, between Barra Grande and Ponta de Mangue. At low tide you can walk far out without losing your footing.",
+    "es-ES": "Está al norte del centro, entre Barra Grande y Ponta de Mangue. Con marea baja se puede andar muy lejos haciendo pie."
+   },
+   "tips": {
+    "pt-BR": [
+     "Estacione no acesso público e entre a pé",
+     "Leve água: há trechos sem barraca"
+    ],
+    "en-US": [
+     "Park at the public access and walk in",
+     "Bring water: some stretches have no bars"
+    ],
+    "es-ES": [
+     "Aparca en el acceso público y entra a pie",
+     "Lleva agua: hay tramos sin chiringuitos"
+    ]
+   },
+   "lat": -8.97455,
+   "lng": -35.18004,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "caminho-de-moises",
+    "praia-de-japaratinga"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "caminho-de-moises",
+   "name": {
+    "pt-BR": "Caminho de Moisés",
+    "en-US": "Moses' Path",
+    "es-ES": "Camino de Moisés"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Barra Grande",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Banco de areia que aparece na maré baixa e avança mar adentro.",
+    "en-US": "A sandbar that emerges at low tide and stretches out to sea.",
+    "es-ES": "Banco de arena que aparece con marea baja y avanza mar adentro."
+   },
+   "about": {
+    "pt-BR": "Na praia de Barra Grande a água recua e deixa um caminho de areia de centenas de metros. Você vai a pé, com o mar dos dois lados.",
+    "en-US": "At Barra Grande beach the water pulls back and leaves a sand path hundreds of meters long. You walk it with sea on both sides.",
+    "es-ES": "En la playa de Barra Grande el agua se retira y deja un camino de arena de cientos de metros. Lo recorres a pie, con mar a ambos lados."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confira a maré: some em poucas horas",
+     "Volte antes de a água subir"
+    ],
+    "en-US": [
+     "Check the tide: it vanishes within hours",
+     "Turn back before the water rises"
+    ],
+    "es-ES": [
+     "Mira la marea: desaparece en pocas horas",
+     "Vuelve antes de que suba el agua"
+    ]
+   },
+   "lat": -8.99097,
+   "lng": -35.19142,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-antunes",
+    "praia-de-japaratinga"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-japaratinga",
+   "name": {
+    "pt-BR": "Praia de Japaratinga",
+    "en-US": "Japaratinga Beach",
+    "es-ES": "Playa de Japaratinga"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Japaratinga",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "A cidade vizinha, mais quieta, com quilômetros de areia vazia.",
+    "en-US": "The quieter town next door, with miles of empty sand.",
+    "es-ES": "El pueblo vecino, más tranquilo, con kilómetros de arena vacía."
+   },
+   "about": {
+    "pt-BR": "A estrada segue o mar e passa por Bitingui e Barreiras do Boqueirão, onde há bicas de água doce. É boa para um dia de carro sem pressa.",
+    "en-US": "The road follows the sea past Bitingui and Barreiras do Boqueirão, which has freshwater spouts. Good for an unhurried day by car.",
+    "es-ES": "La carretera sigue el mar y pasa por Bitingui y Barreiras do Boqueirão, donde hay caños de agua dulce. Buena para un día en coche sin prisa."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pare na bica do Boqueirão",
+     "Siga até Porto de Pedras pela balsa"
+    ],
+    "en-US": [
+     "Stop at the Boqueirão spout",
+     "Continue to Porto de Pedras by ferry"
+    ],
+    "es-ES": [
+     "Para en el caño de Boqueirão",
+     "Sigue a Porto de Pedras en balsa"
+    ]
+   },
+   "lat": -9.08964,
+   "lng": -35.25726,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-antunes",
+    "caminho-de-moises"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-peroba",
+   "name": {
+    "pt-BR": "Praia de Peroba",
+    "en-US": "Peroba Beach",
+    "es-ES": "Playa de Peroba"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "A última praia de Alagoas ao norte, com vila de pescadores.",
+    "en-US": "Alagoas' northernmost beach, with a fishing village.",
+    "es-ES": "La última playa de Alagoas al norte, con pueblo de pescadores."
+   },
+   "about": {
+    "pt-BR": "O mar segue raso e morno, protegido pelos recifes, e há menos gente que nas praias do centro. Do outro lado do rio já é Pernambuco.",
+    "en-US": "The sea stays shallow and warm behind the reefs, with fewer people than in town. Across the river lies Pernambuco.",
+    "es-ES": "El mar sigue poco profundo y templado, protegido por los arrecifes, y hay menos gente que en el centro. Al otro lado del río ya es Pernambuco."
+   },
+   "tips": {
+    "pt-BR": [
+     "Combine com Antunes no mesmo dia",
+     "Almoce peixe na vila"
+    ],
+    "en-US": [
+     "Combine with Antunes the same day",
+     "Have fish for lunch in the village"
+    ],
+    "es-ES": [
+     "Combínala con Antunes el mismo día",
+     "Almuerza pescado en el pueblo"
+    ]
+   },
+   "lat": -8.93689,
+   "lng": -35.1677,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-antunes",
+    "caminho-de-moises"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

@@ -1,0 +1,709 @@
+{
+ "tagline": {
+  "pt-BR": "Recôncavo e tradição",
+  "en-US": "Recôncavo heritage",
+  "es-ES": "Recôncavo y tradición"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 22,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 22,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 22,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 20,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 20,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 20,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 21,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 22,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 22,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Centro histórico de Cachoeira",
+   "wikipedia_title": "Q54257327"
+  },
+  {
+   "name": "Conjunto do Carmo",
+   "wikipedia_title": "Q61729132"
+  },
+  {
+   "name": "Irmandade da Boa Morte",
+   "wikipedia_title": "Q7100531"
+  },
+  {
+   "name": "Ponte Dom Pedro II",
+   "wikipedia_title": "Q57751998"
+  },
+  {
+   "name": "Centro Cultural Dannemann",
+   "wikipedia_title": "Q61963557"
+  }
+ ],
+ "details": [
+  {
+   "slug": "centro-historico-de-cachoeira",
+   "name": {
+    "pt-BR": "Centro histórico de Cachoeira",
+    "en-US": "Cachoeira Old Town",
+    "es-ES": "Centro histórico de Cachoeira"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Igrejas e sobrados coloniais na beira do rio Paraguaçu.",
+    "en-US": "Colonial churches and townhouses on the Paraguaçu river.",
+    "es-ES": "Iglesias y casonas coloniales a orillas del río Paraguaçu."
+   },
+   "about": {
+    "pt-BR": "A cidade foi um porto rico do açúcar e do fumo e teve papel na independência da Bahia. O conjunto é tombado e se percorre a pé.",
+    "en-US": "The town was a wealthy sugar and tobacco port and played a part in Bahia's independence. Its center is heritage-listed and walkable.",
+    "es-ES": "La ciudad fue un puerto rico del azúcar y el tabaco y tuvo un papel en la independencia de Bahía. El conjunto está protegido y se recorre a pie."
+   },
+   "tips": {
+    "pt-BR": [
+     "Comece pela praça da Aclamação",
+     "Faz calor: vá cedo"
+    ],
+    "en-US": [
+     "Start at Aclamação square",
+     "It gets hot: go early"
+    ],
+    "es-ES": [
+     "Empieza por la plaza da Aclamação",
+     "Hace calor: ve temprano"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [
+    "conjunto-do-carmo",
+    "irmandade-da-boa-morte"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "conjunto-do-carmo",
+   "name": {
+    "pt-BR": "Conjunto do Carmo",
+    "en-US": "Carmo Complex",
+    "es-ES": "Conjunto del Carmen"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Igreja e convento barrocos, com imagens de traços orientais.",
+    "en-US": "A baroque church and convent, with statues bearing East Asian features.",
+    "es-ES": "Iglesia y convento barrocos, con imágenes de rasgos orientales."
+   },
+   "about": {
+    "pt-BR": "A Ordem Terceira tem altares dourados e imagens de Cristo ligadas a Macau. O antigo convento ao lado abriga uma pousada.",
+    "en-US": "The Third Order church has gilded altars and Christ figures linked to Macau. The old convent next door houses an inn.",
+    "es-ES": "La Orden Tercera tiene altares dorados e imágenes de Cristo vinculadas a Macao. El antiguo convento de al lado alberga una posada."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confirme a visita na véspera",
+     "Peça a explicação do guia local"
+    ],
+    "en-US": [
+     "Confirm the visit the day before",
+     "Ask the local guide to explain"
+    ],
+    "es-ES": [
+     "Confirma la visita el día antes",
+     "Pide la explicación del guía local"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "centro-historico-de-cachoeira",
+    "irmandade-da-boa-morte"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "irmandade-da-boa-morte",
+   "name": {
+    "pt-BR": "Irmandade da Boa Morte",
+    "en-US": "Sisterhood of the Good Death",
+    "es-ES": "Hermandad de la Buena Muerte"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "A casa de uma irmandade de mulheres negras com raízes no século 19.",
+    "en-US": "The home of a Black women's sisterhood with 19th-century roots.",
+    "es-ES": "La casa de una hermandad de mujeres negras con raíces en el siglo XIX."
+   },
+   "about": {
+    "pt-BR": "O grupo juntava dinheiro para comprar alforrias e mistura devoção católica e candomblé. A sede tem um memorial, e a festa em agosto leva a cidade para a rua.",
+    "en-US": "The group raised money to buy freedom for the enslaved and blends Catholic devotion with candomblé. Its house has a memorial, and the August festival fills the streets.",
+    "es-ES": "El grupo reunía dinero para comprar la libertad de esclavizados y mezcla devoción católica y candomblé. La sede tiene un memorial, y la fiesta de agosto llena las calles."
+   },
+   "tips": {
+    "pt-BR": [
+     "Em agosto, reserve hospedagem com meses de antecedência",
+     "Vista-se com discrição"
+    ],
+    "en-US": [
+     "For August, book lodging months ahead",
+     "Dress modestly"
+    ],
+    "es-ES": [
+     "Para agosto, reserva alojamiento con meses de antelación",
+     "Viste con discreción"
+    ]
+   },
+   "lat": -12.60378,
+   "lng": -38.96387,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "centro-historico-de-cachoeira",
+    "conjunto-do-carmo"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "ponte-dom-pedro-ii",
+   "name": {
+    "pt-BR": "Ponte Dom Pedro II",
+    "en-US": "Dom Pedro II Bridge",
+    "es-ES": "Puente Dom Pedro II"
+   },
+   "kind": {
+    "pt-BR": "Ponte",
+    "en-US": "Bridge",
+    "es-ES": "Puente"
+   },
+   "neighborhood": "",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Ponte de ferro do século 19 que liga Cachoeira a São Félix.",
+    "en-US": "A 19th-century iron bridge linking Cachoeira and São Félix.",
+    "es-ES": "Puente de hierro del siglo XIX que une Cachoeira y São Félix."
+   },
+   "about": {
+    "pt-BR": "Trens, carros e gente dividem a mesma estrutura sobre o Paraguaçu. Da outra margem você tem a melhor vista do casario de Cachoeira.",
+    "en-US": "Trains, cars and people share the same structure over the Paraguaçu. The far bank gives the best view of Cachoeira's old houses.",
+    "es-ES": "Trenes, coches y personas comparten la misma estructura sobre el Paraguaçu. Desde la otra orilla tienes la mejor vista de las casas de Cachoeira."
+   },
+   "tips": {
+    "pt-BR": [
+     "Cruze a pé até São Félix",
+     "Cuidado com o vão entre as tábuas"
+    ],
+    "en-US": [
+     "Walk across to São Félix",
+     "Watch the gaps between planks"
+    ],
+    "es-ES": [
+     "Cruza a pie hasta São Félix",
+     "Cuidado con los huecos entre las tablas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 20,
+   "duration_max_minutes": 45,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "centro-historico-de-cachoeira",
+    "conjunto-do-carmo"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "centro-cultural-dannemann",
+   "name": {
+    "pt-BR": "Centro Cultural Dannemann",
+    "en-US": "Dannemann Cultural Center",
+    "es-ES": "Centro Cultural Dannemann"
+   },
+   "kind": {
+    "pt-BR": "Centro cultural",
+    "en-US": "Cultural center",
+    "es-ES": "Centro cultural"
+   },
+   "neighborhood": "São Félix",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Veja charutos sendo enrolados à mão, numa casa à beira do rio.",
+    "en-US": "Watch cigars being rolled by hand in a riverside building.",
+    "es-ES": "Mira cómo se enrollan puros a mano, en una casa junto al río."
+   },
+   "about": {
+    "pt-BR": "Fica em São Félix, logo depois da ponte, no prédio ligado à antiga fábrica de charutos. Além da oficina, há exposições de arte.",
+    "en-US": "It's in São Félix, just over the bridge, in a building tied to the old cigar factory. Besides the workshop there are art shows.",
+    "es-ES": "Está en São Félix, justo pasado el puente, en el edificio ligado a la antigua fábrica de puros. Además del taller hay exposiciones de arte."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá em dia útil para ver as charuteiras",
+     "Junte com a travessia da ponte"
+    ],
+    "en-US": [
+     "Go on a weekday to see the rollers",
+     "Pair it with the bridge walk"
+    ],
+    "es-ES": [
+     "Ve en día laborable para ver a las torcedoras",
+     "Combínalo con el cruce del puente"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "centro-historico-de-cachoeira",
+    "conjunto-do-carmo"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

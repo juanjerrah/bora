@@ -85,6 +85,9 @@ type Place struct {
 	// Alternatives são slugs do mesmo destino, da melhor troca para a pior.
 	Alternatives []string
 	Popularity   int
+	// BestTime é o melhor horário do catálogo; Lat e Lng, o ponto no mapa. Servem para montar os dias.
+	BestTime string
+	Lat, Lng float64
 	// View é o passeio no formato da API pública, repassado como veio.
 	View any
 }
@@ -165,6 +168,8 @@ type Analysis struct {
 	Items       []Item
 	Capacity    Capacity
 	Suggestions []Place
+	// Plan são os dias montados com o que faz sentido (ver Plan).
+	Plan []Stop
 }
 
 // Analyze julga os passeios do roteiro. live são os publicados no destino, de onde saem trocas e
@@ -199,6 +204,7 @@ func Analyze(chosen, live []Place, seen map[string]bool, t Trip) Analysis {
 	needed := used.days(t.FreeTime)
 	a.Capacity = Capacity{DaysNeeded: needed, FreeDays: t.Days - needed}
 	a.Suggestions = suggest(others, seen, used, t)
+	a.Plan = Plan(a.Items, t)
 	return a
 }
 

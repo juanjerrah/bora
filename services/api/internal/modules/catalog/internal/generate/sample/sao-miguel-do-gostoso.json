@@ -1,0 +1,705 @@
+{
+ "tagline": {
+  "pt-BR": "Vento e sossego",
+  "en-US": "Wind and calm",
+  "es-ES": "Viento y calma"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Praia de Ponta do Santo Cristo",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Tourinhos",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Farol do Calcanhar",
+   "wikipedia_title": "Q3073384"
+  },
+  {
+   "name": "Parrachos de Perobas",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia do Marco",
+   "wikipedia_title": "Q10325323"
+  }
+ ],
+ "details": [
+  {
+   "slug": "praia-de-ponta-do-santo-cristo",
+   "name": {
+    "pt-BR": "Praia de Ponta do Santo Cristo",
+    "en-US": "Ponta do Santo Cristo Beach",
+    "es-ES": "Playa de Ponta do Santo Cristo"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "O ponto do kitesurf e do windsurfe, com escolas na areia.",
+    "en-US": "The spot for kitesurfing and windsurfing, with schools on the sand.",
+    "es-ES": "El lugar del kitesurf y el windsurf, con escuelas en la arena."
+   },
+   "about": {
+    "pt-BR": "O vento sopra forte e constante no segundo semestre e atrai velejadores do mundo todo. Quem não veleja assiste das espreguiçadeiras.",
+    "en-US": "Wind blows strong and steady in the second half of the year, drawing riders from around the world. Non-riders watch from loungers.",
+    "es-ES": "El viento sopla fuerte y constante en el segundo semestre y atrae a deportistas de todo el mundo. Quien no navega mira desde las tumbonas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Para aprender, reserve vários dias",
+     "O vento é melhor de agosto a janeiro"
+    ],
+    "en-US": [
+     "To learn, set aside several days",
+     "Winds are best from August to January"
+    ],
+    "es-ES": [
+     "Para aprender, reserva varios días",
+     "El viento es mejor de agosto a enero"
+    ]
+   },
+   "lat": -5.11927,
+   "lng": -35.62357,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 300,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-tourinhos",
+    "praia-do-marco"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-tourinhos",
+   "name": {
+    "pt-BR": "Praia de Tourinhos",
+    "en-US": "Tourinhos Beach",
+    "es-ES": "Playa de Tourinhos"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "viewpoints",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Baía de mar calmo com rochas onduladas e pôr do sol na água.",
+    "en-US": "A calm bay with wavy rocks and sunset over the water.",
+    "es-ES": "Bahía de mar tranquilo con rocas onduladas y atardecer en el agua."
+   },
+   "about": {
+    "pt-BR": "As formações são dunas antigas que viraram pedra. Fica a alguns quilômetros do centro, por estrada de terra, e tem poucas barracas.",
+    "en-US": "The formations are ancient dunes turned to stone. It's a few kilometers from town on a dirt road, with a handful of beach bars.",
+    "es-ES": "Las formaciones son dunas antiguas convertidas en piedra. Está a unos kilómetros del centro, por camino de tierra, con pocos chiringuitos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de buggy ou carro alto",
+     "Fique até o sol sumir"
+    ],
+    "en-US": [
+     "Go by buggy or high-clearance car",
+     "Stay until the sun is gone"
+    ],
+    "es-ES": [
+     "Ve en buggy o coche alto",
+     "Quédate hasta que se ponga el sol"
+    ]
+   },
+   "lat": -5.10117,
+   "lng": -35.71435,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-ponta-do-santo-cristo",
+    "praia-do-marco"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "farol-do-calcanhar",
+   "name": {
+    "pt-BR": "Farol do Calcanhar",
+    "en-US": "Calcanhar Lighthouse",
+    "es-ES": "Faro del Calcanhar"
+   },
+   "kind": {
+    "pt-BR": "Farol",
+    "en-US": "Lighthouse",
+    "es-ES": "Faro"
+   },
+   "neighborhood": "Touros",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Um dos faróis mais altos do Brasil, na esquina do continente.",
+    "en-US": "One of Brazil's tallest lighthouses, at the corner of the continent.",
+    "es-ES": "Uno de los faros más altos de Brasil, en la esquina del continente."
+   },
+   "about": {
+    "pt-BR": "Fica em Touros, onde a costa vira de leste para norte. A torre listrada de preto e branco tem 62 metros e marca o início da BR-101.",
+    "en-US": "It's in Touros, where the coast turns from east to north. The black and white tower is 62 meters tall, near the start of the BR-101 highway.",
+    "es-ES": "Está en Touros, donde la costa gira de este a norte. La torre a rayas blancas y negras mide 62 metros, cerca del inicio de la BR-101."
+   },
+   "tips": {
+    "pt-BR": [
+     "A subida só abre em alguns dias",
+     "Junte com Perobas"
+    ],
+    "en-US": [
+     "The climb opens only on some days",
+     "Pair it with Perobas"
+    ],
+    "es-ES": [
+     "La subida abre solo algunos días",
+     "Combínalo con Perobas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "parrachos-de-perobas",
+   "name": {
+    "pt-BR": "Parrachos de Perobas",
+    "en-US": "Perobas Reefs",
+    "es-ES": "Arrecifes de Perobas"
+   },
+   "kind": {
+    "pt-BR": "Piscinas naturais",
+    "en-US": "Natural pools",
+    "es-ES": "Piscinas naturales"
+   },
+   "neighborhood": "Touros",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Mergulho de snorkel em recifes rasos, com menos gente.",
+    "en-US": "Snorkeling on shallow reefs, with fewer people.",
+    "es-ES": "Snorkel en arrecifes poco profundos, con menos gente."
+   },
+   "about": {
+    "pt-BR": "Lanchas saem da praia de Perobas, em Touros, quando a maré baixa. A água é clara e a profundidade permite ficar em pé em vários pontos.",
+    "en-US": "Speedboats leave Perobas beach, in Touros, at low tide. The water is clear and shallow enough to stand in many places.",
+    "es-ES": "Las lanchas salen de la playa de Perobas, en Touros, con marea baja. El agua es clara y en muchos puntos se hace pie."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confirme o horário na véspera",
+     "Vá de camiseta: o sol queima"
+    ],
+    "en-US": [
+     "Confirm the time the day before",
+     "Wear a shirt: the sun burns"
+    ],
+    "es-ES": [
+     "Confirma la hora el día antes",
+     "Ve con camiseta: el sol quema"
+    ]
+   },
+   "lat": -5.25216,
+   "lng": -35.3949,
+   "duration_min_minutes": 150,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-do-marco",
+   "name": {
+    "pt-BR": "Praia do Marco",
+    "en-US": "Marco Beach",
+    "es-ES": "Playa del Marco"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Pedra Grande",
+   "categories": [
+    "beaches",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Praia deserta onde os portugueses fincaram um marco em 1501.",
+    "en-US": "A deserted beach where the Portuguese set a stone marker in 1501.",
+    "es-ES": "Playa desierta donde los portugueses clavaron un marco en 1501."
+   },
+   "about": {
+    "pt-BR": "O marco de posse original está preservado em Natal; na praia há uma réplica. O passeio de buggy até lá passa por dunas e vilas.",
+    "en-US": "The original possession stone is kept in Natal; a replica stands at the beach. The buggy ride there passes dunes and villages.",
+    "es-ES": "El marco de posesión original se conserva en Natal; en la playa hay una réplica. El paseo en buggy hasta allí pasa por dunas y pueblos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve água e lanche",
+     "Vá na maré baixa"
+    ],
+    "en-US": [
+     "Bring water and snacks",
+     "Go at low tide"
+    ],
+    "es-ES": [
+     "Lleva agua y comida",
+     "Ve con marea baja"
+    ]
+   },
+   "lat": -5.07804,
+   "lng": -35.79131,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-ponta-do-santo-cristo",
+    "praia-de-tourinhos"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

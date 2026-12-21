@@ -31,7 +31,7 @@ type Outline struct {
 // Candidate é um passeio escolhido, ainda sem textos.
 type Candidate struct {
 	Name           string `json:"name"`
-	WikipediaTitle string `json:"wikipedia_title"` // vazio se não houver artigo em inglês
+	WikipediaTitle string `json:"wikipedia_title"` // em inglês, ou o item do Wikidata (Q123); vazio se não houver
 }
 
 // Facts é o que a Wikipedia diz do passeio; acompanha o pedido de textos.

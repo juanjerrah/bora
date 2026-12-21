@@ -1,0 +1,704 @@
+{
+ "tagline": {
+  "pt-BR": "Serra da Capivara",
+  "en-US": "Serra da Capivara",
+  "es-ES": "Serra da Capivara"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 22,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 22,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 22,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 22,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 22,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 21,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 20,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 21,
+   "temp_max_c": 34,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 35,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 24,
+   "temp_max_c": 37,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 23,
+   "temp_max_c": 33,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 23,
+   "temp_max_c": 33,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Parque Nacional Serra da Capivara",
+   "wikipedia_title": "Q267394"
+  },
+  {
+   "name": "Boqueirão da Pedra Furada",
+   "wikipedia_title": "Q2473573"
+  },
+  {
+   "name": "Museu do Homem Americano",
+   "wikipedia_title": "Q10333901"
+  },
+  {
+   "name": "Museu da Natureza",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Cerâmica Serra da Capivara",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "parque-nacional-serra-da-capivara",
+   "name": {
+    "pt-BR": "Parque Nacional Serra da Capivara",
+    "en-US": "Serra da Capivara National Park",
+    "es-ES": "Parque Nacional Serra da Capivara"
+   },
+   "kind": {
+    "pt-BR": "Sítio arqueológico",
+    "en-US": "Archaeological site",
+    "es-ES": "Sitio arqueológico"
+   },
+   "neighborhood": "",
+   "categories": [
+    "history",
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Milhares de pinturas rupestres em paredões de arenito.",
+    "en-US": "Thousands of rock paintings on sandstone walls.",
+    "es-ES": "Miles de pinturas rupestres en paredes de arenisca."
+   },
+   "about": {
+    "pt-BR": "Patrimônio da Unesco, reúne uma das maiores concentrações de arte rupestre das Américas. As cenas mostram caça, dança, parto e bichos, em circuitos com passarela.",
+    "en-US": "A UNESCO site with one of the largest concentrations of rock art in the Americas. Scenes show hunting, dancing, childbirth and animals, along boardwalk circuits.",
+    "es-ES": "Patrimonio de la Unesco, reúne una de las mayores concentraciones de arte rupestre de América. Las escenas muestran caza, danza, partos y animales, en circuitos con pasarela."
+   },
+   "tips": {
+    "pt-BR": [
+     "Guia credenciado é obrigatório",
+     "Reserve pelo menos dois dias"
+    ],
+    "en-US": [
+     "An accredited guide is required",
+     "Set aside at least two days"
+    ],
+    "es-ES": [
+     "El guía acreditado es obligatorio",
+     "Reserva al menos dos días"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 540,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "boqueirao-da-pedra-furada"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "boqueirao-da-pedra-furada",
+   "name": {
+    "pt-BR": "Boqueirão da Pedra Furada",
+    "en-US": "Boqueirão da Pedra Furada",
+    "es-ES": "Boqueirão da Pedra Furada"
+   },
+   "kind": {
+    "pt-BR": "Sítio arqueológico",
+    "en-US": "Archaeological site",
+    "es-ES": "Sitio arqueológico"
+   },
+   "neighborhood": "",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "O paredão mais pintado do parque, perto do arco de pedra.",
+    "en-US": "The park's most painted wall, near the stone arch.",
+    "es-ES": "La pared más pintada del parque, cerca del arco de piedra."
+   },
+   "about": {
+    "pt-BR": "Foi a escavação que abriu o debate sobre quando chegaram os primeiros habitantes das Américas. Alguns dias há visita noturna, com o paredão iluminado.",
+    "en-US": "This is the dig that opened the debate on when the first people reached the Americas. Some nights the wall is lit for visits.",
+    "es-ES": "Es la excavación que abrió el debate sobre cuándo llegaron los primeros habitantes de América. Algunas noches hay visita con la pared iluminada."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pergunte pela visita noturna",
+     "Veja o arco da Pedra Furada no fim da tarde"
+    ],
+    "en-US": [
+     "Ask about night visits",
+     "See the Pedra Furada arch in late afternoon"
+    ],
+    "es-ES": [
+     "Pregunta por la visita nocturna",
+     "Mira el arco de Pedra Furada al final de la tarde"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "parque-nacional-serra-da-capivara"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-do-homem-americano",
+   "name": {
+    "pt-BR": "Museu do Homem Americano",
+    "en-US": "Museum of the American Man",
+    "es-ES": "Museo del Hombre Americano"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O que as escavações acharam: ferramentas, ossos e cerâmica.",
+    "en-US": "What the digs found: tools, bones and pottery.",
+    "es-ES": "Lo que hallaron las excavaciones: herramientas, huesos y cerámica."
+   },
+   "about": {
+    "pt-BR": "Foi criado pela fundação da arqueóloga Niède Guidon, que dedicou a vida ao parque. Ajuda a entender as pinturas antes de ir ao campo.",
+    "en-US": "It was created by the foundation of archaeologist Niède Guidon, who devoted her life to the park. It helps make sense of the paintings before you go.",
+    "es-ES": "Lo creó la fundación de la arqueóloga Niède Guidon, que dedicó su vida al parque. Ayuda a entender las pinturas antes de ir al campo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Visite no primeiro dia",
+     "Bom para as horas de sol forte"
+    ],
+    "en-US": [
+     "Visit on day one",
+     "Good for the hottest hours"
+    ],
+    "es-ES": [
+     "Visítalo el primer día",
+     "Bueno para las horas de más sol"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-da-natureza"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-da-natureza",
+   "name": {
+    "pt-BR": "Museu da Natureza",
+    "en-US": "Museum of Nature",
+    "es-ES": "Museo de la Naturaleza"
+   },
+   "kind": {
+    "pt-BR": "Museu de ciência",
+    "en-US": "Science museum",
+    "es-ES": "Museo de ciencia"
+   },
+   "neighborhood": "Coronel José Dias",
+   "categories": [
+    "museums",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Prédio em espiral que conta a história do clima e dos bichos gigantes.",
+    "en-US": "A spiral building that tells the story of climate and giant animals.",
+    "es-ES": "Edificio en espiral que cuenta la historia del clima y los animales gigantes."
+   },
+   "about": {
+    "pt-BR": "Abriu em 2018, em Coronel José Dias, na entrada do parque. Tem réplicas da megafauna, fósseis e experiências interativas.",
+    "en-US": "It opened in 2018 in Coronel José Dias, at the park entrance. It has megafauna replicas, fossils and interactive displays.",
+    "es-ES": "Abrió en 2018 en Coronel José Dias, en la entrada del parque. Tiene réplicas de megafauna, fósiles y experiencias interactivas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba até o fim da espiral",
+     "Combine com a Pedra Furada"
+    ],
+    "en-US": [
+     "Go all the way up the spiral",
+     "Combine it with Pedra Furada"
+    ],
+    "es-ES": [
+     "Sube hasta el final de la espiral",
+     "Combínalo con Pedra Furada"
+    ]
+   },
+   "lat": -8.83399,
+   "lng": -42.53976,
+   "duration_min_minutes": 75,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-do-homem-americano"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "ceramica-serra-da-capivara",
+   "name": {
+    "pt-BR": "Cerâmica Serra da Capivara",
+    "en-US": "Serra da Capivara Pottery",
+    "es-ES": "Cerámica Serra da Capivara"
+   },
+   "kind": {
+    "pt-BR": "Compras",
+    "en-US": "Shopping",
+    "es-ES": "Compras"
+   },
+   "neighborhood": "Barreirinho",
+   "categories": [
+    "shopping",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Oficina que leva os desenhos rupestres para pratos e canecas.",
+    "en-US": "A workshop that puts the rock drawings on plates and mugs.",
+    "es-ES": "Taller que lleva los dibujos rupestres a platos y tazas."
+   },
+   "about": {
+    "pt-BR": "Emprega moradores do entorno do parque e exporta para várias lojas. Você acompanha a modelagem, a pintura e o forno.",
+    "en-US": "It employs people from around the park and supplies many shops. You can follow the shaping, painting and firing.",
+    "es-ES": "Emplea a vecinos del entorno del parque y vende a muchas tiendas. Puedes seguir el modelado, la pintura y el horno."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá em dia útil para ver a produção",
+     "Há loja com peças de segunda linha"
+    ],
+    "en-US": [
+     "Go on a weekday to see production",
+     "The shop sells seconds"
+    ],
+    "es-ES": [
+     "Ve en día laborable para ver la producción",
+     "Hay tienda con piezas de segunda"
+    ]
+   },
+   "lat": -8.81884,
+   "lng": -42.51518,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

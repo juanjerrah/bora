@@ -102,6 +102,13 @@ const glyphs = {
     </>
   ),
   grip: <Path d="M9 6h.01M9 12h.01M9 18h.01M15 6h.01M15 12h.01M15 18h.01" />,
+  more: <Path d="M6 12h.01M12 12h.01M18 12h.01" />,
+  trending: (
+    <>
+      <Path d="M3 17 9 11l4 4 8-8" />
+      <Path d="M15 7h6v6" />
+    </>
+  ),
   thumbsUp: (
     <>
       <Path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z" />
@@ -130,6 +137,20 @@ const glyphs = {
   ),
   logOut: <Path d="M14 4H6a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h8M10 12h10M17 8.5l3.5 3.5-3.5 3.5" />,
   sunset: <Path d="M3 18h18M7 14a5 5 0 0 1 10 0M12 3v4M5 7l1.5 1.5M19 7l-1.5 1.5M8 21h8" />,
+  umbrella: <Path d="M4 12a8 8 0 0 1 16 0zM12 4V3M12 12v9M8 21h8" />,
+  tree: <Path d="M12 3 6.5 10.5H9L5 17h14l-4-6.5h2.5zM12 17v4" />,
+  museum: <Path d="M3 9l9-5 9 5zM6 9v8M10 9v8M14 9v8M18 9v8M4 20h16" />,
+  fork: <Path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 0-3 3-3 6s1 4 3 4v8" />,
+  mountain: <Path d="M3 19 9.5 7l4 7.5 2-3.5L21 19z" />,
+  castle: <Path d="M5 21V6h3v3h2.5V6h3v3H16V6h3v15zM10 21v-4a2 2 0 0 1 4 0v4" />,
+  palette: (
+    <>
+      <Path d="M12 3a9 9 0 0 0 0 18c1.6 0 2.2-1.2 1.7-2.4-.6-1.4.3-2.6 1.8-2.6H18a3 3 0 0 0 3-3c0-5.5-4-10-9-10z" />
+      <Path d="M7.5 12h.01M10 7.5h.01M15 8h.01" />
+    </>
+  ),
+  moon: <Path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5z" />,
+  bag: <Path d="M5 8h14l-1 12H6zM9 11V7a3 3 0 0 1 6 0v4" />,
   arrowLeft: <Path d="M19 12H5M11 18l-6-6 6-6" />,
 } as const;
 

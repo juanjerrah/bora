@@ -1,18 +1,19 @@
-import type { Destination } from '@bora/api-client';
+import type { Destination, Explore } from '@bora/api-client';
 import { useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { colors, fontFamily, hitTarget, Icon, radius, screenPadding, Skeleton, spacing, Text, tintAt, tints } from '@bora/ui';
+import { colors, fontFamily, hitTarget, Icon, radius, screenPadding, Skeleton, spacing, Text, tintAt } from '@bora/ui';
 
 import { BackButton } from '@/shared/BackButton';
 import { useTranslation } from '@/shared/i18n';
 import { LoadError } from '@/shared/LoadError';
+import { PlacePhoto } from '@/shared/PlacePhoto';
 
 import { destinationHref, whereIs } from './links';
 import { splitMatch } from './match';
-import { useCountries, useSearch } from './queries';
+import { countSearchHit, useExplore, useSearch } from './queries';
 import { addRecentSearch, loadRecentSearches, useRecentSearches } from './recentSearches';
 
 const debounceMs = 250;
@@ -45,8 +46,10 @@ export function SearchScreen() {
 
   function open(d: Destination) {
     void addRecentSearch(d);
+    if (d.kind === 'city') countSearchHit(d.id);
     router.push(destinationHref(d));
   }
+  const go = (d: Destination) => router.push(destinationHref(d));
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
@@ -115,7 +118,7 @@ export function SearchScreen() {
           </Section>
         ) : null}
 
-        {!results?.length ? <Countries onOpen={(id, title) => router.push({ pathname: '/destinos', params: { parent: id, title } })} /> : null}
+        {!searching ? <Discover onOpen={go} /> : null}
       </ScrollView>
     </SafeAreaView>
   );
@@ -162,30 +165,108 @@ function Result({ destination: d, query, onPress }: { destination: Destination; 
   );
 }
 
-function Countries({ onOpen }: { onOpen: (id: string, name: string) => void }) {
+/** Antes de digitar: os destinos em alta e as principais cidades de cada região do mundo. */
+function Discover({ onOpen }: { onOpen: (d: Destination) => void }) {
   const { t } = useTranslation();
-  const { data } = useCountries();
+  const { data } = useExplore();
   // É um atalho: se falhar, a busca continua funcionando sem ele.
-  if (!data?.length) return null;
+  if (!data) return null;
   return (
-    <Section title={t('search.byCountry')}>
+    <>
+      {data.trending.length ? <Trending list={data.trending} onOpen={onOpen} /> : null}
+      {data.regions.length ? (
+        <View style={styles.section}>
+          <View>
+            <Text variant="heading" accessibilityRole="header">
+              {t('search.world')}
+            </Text>
+            <Text variant="caption" color="muted">
+              {t('search.worldHelp')}
+            </Text>
+          </View>
+          {data.regions.map((region, i) => (
+            <Region key={region.code} region={region} tint={tintAt(i)} onOpen={onOpen} />
+          ))}
+        </View>
+      ) : null}
+    </>
+  );
+}
+
+function Trending({ list, onOpen }: { list: Destination[]; onOpen: (d: Destination) => void }) {
+  const { t } = useTranslation();
+  return (
+    <View>
+      <View style={styles.titleRow}>
+        <Icon name="trending" size={20} strokeWidth={2.2} color={colors.primary} />
+        <Text variant="heading" accessibilityRole="header">
+          {t('search.trending')}
+        </Text>
+      </View>
+      <Text variant="caption" color="muted" style={styles.help}>
+        {t('search.trendingHelp')}
+      </Text>
+      {list.map((d, i) => {
+        const about = [d.country_name, d.tagline].filter(Boolean).join(' · ');
+        return (
+          <Pressable
+            key={d.id}
+            accessibilityRole="button"
+            accessibilityLabel={`${i + 1}. ${d.name}, ${about}`}
+            onPress={() => onOpen(d)}
+            style={({ pressed }) => [styles.trend, pressed && styles.pressed]}
+          >
+            <Text variant="bodyStrong" color="muted" style={styles.rank}>
+              {i + 1}
+            </Text>
+            <PlacePhoto photo={d.cover_photo ?? undefined} seed={d.id} style={styles.trendThumb} />
+            <View style={styles.flex}>
+              <Text numberOfLines={1} style={styles.name}>
+                {d.name}
+              </Text>
+              <Text variant="caption" color="muted" numberOfLines={1}>
+                {about}
+              </Text>
+            </View>
+            <Icon name="chevronRight" size={20} color={colors.subtle} />
+          </Pressable>
+        );
+      })}
+    </View>
+  );
+}
+
+type RegionProps = { region: Explore['regions'][number]; tint: ReturnType<typeof tintAt>; onOpen: (d: Destination) => void };
+
+function Region({ region, tint, onOpen }: RegionProps) {
+  const { t } = useTranslation();
+  return (
+    <View style={styles.region}>
+      <Text variant="micro" color="primary" style={styles.overline} accessibilityRole="header">
+        {t(`worldRegions.${region.code}`)}
+      </Text>
       <View style={styles.grid}>
-        {data.map((c, i) => (
+        {region.cities.map((c) => (
           <Pressable
             key={c.id}
             accessibilityRole="button"
-            accessibilityLabel={`${c.name}: ${c.cities.join(', ')}`}
-            onPress={() => onOpen(c.id, c.name)}
-            style={({ pressed }) => [styles.country, { backgroundColor: tints[tintAt(i)].tint }, pressed && styles.pressed]}
+            accessibilityLabel={`${c.name}, ${c.country_name}`}
+            onPress={() => onOpen(c)}
+            style={({ pressed }) => [styles.city, pressed && styles.pressed]}
           >
-            <Text variant="bodyStrong">{c.name}</Text>
-            <Text variant="caption" color="inkSecondary" numberOfLines={2}>
-              {c.cities.join(', ')}
-            </Text>
+            <PlacePhoto photo={c.cover_photo ?? undefined} seed={c.id} tint={tint} style={styles.cityThumb} />
+            <View style={styles.flex}>
+              <Text variant="label" numberOfLines={1}>
+                {c.name}
+              </Text>
+              <Text variant="caption" color="muted" numberOfLines={1}>
+                {c.country_name}
+              </Text>
+            </View>
           </Pressable>
         ))}
       </View>
-    </Section>
+    </View>
   );
 }
 
@@ -232,7 +313,25 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: colors.border,
   },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.md },
-  country: { flexBasis: '46%', flexGrow: 1, minHeight: 84, padding: 14, borderRadius: radius.lg, gap: spacing.xs },
+  titleRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  help: { marginTop: spacing.xxs, marginBottom: spacing.xs },
+  trend: { flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 64, borderBottomWidth: 1, borderBottomColor: colors.divider },
+  rank: { width: 18, fontSize: 14 },
+  trendThumb: { width: 46, height: 46, borderRadius: radius.md },
+  region: { gap: 10, marginTop: spacing.sm },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
+  city: {
+    flexBasis: '47%',
+    flexGrow: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    minHeight: 56,
+    paddingLeft: spacing.sm,
+    paddingRight: 10,
+    borderRadius: radius.lg,
+    backgroundColor: colors.surfaceAlt,
+  },
+  cityThumb: { width: 36, height: 36, borderRadius: radius.md - 2 },
   pressed: { opacity: 0.75 },
 });

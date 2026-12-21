@@ -1,0 +1,811 @@
+{
+ "tagline": {
+  "pt-BR": "Dunas e lagoas",
+  "en-US": "Dunes and lagoons",
+  "es-ES": "Dunas y lagunas"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 24,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 24,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 24,
+   "temp_max_c": 34,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 25,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Duna do Pôr do Sol",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Pedra Furada",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Lagoa do Paraíso",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Passeio do lado oeste",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Árvore da Preguiça",
+   "wikipedia_title": "Q118150883"
+  },
+  {
+   "name": "Vila de Jericoacoara",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "duna-do-por-do-sol",
+   "name": {
+    "pt-BR": "Duna do Pôr do Sol",
+    "en-US": "Sunset Dune",
+    "es-ES": "Duna del Atardecer"
+   },
+   "kind": {
+    "pt-BR": "Dunas",
+    "en-US": "Dunes",
+    "es-ES": "Dunas"
+   },
+   "neighborhood": "Vila",
+   "categories": [
+    "viewpoints",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "A cidade toda sobe a duna para ver o sol cair no mar.",
+    "en-US": "The whole village climbs the dune to watch the sun drop into the sea.",
+    "es-ES": "Todo el pueblo sube la duna para ver caer el sol en el mar."
+   },
+   "about": {
+    "pt-BR": "É um dos poucos lugares do Brasil em que o sol se põe na água. A duna se move com o vento e está mais baixa que em outros tempos.",
+    "en-US": "It's one of the few places in Brazil where the sun sets over the sea. The dune shifts with the wind and is lower than it used to be.",
+    "es-ES": "Es uno de los pocos lugares de Brasil donde el sol se pone en el mar. La duna se mueve con el viento y está más baja que antes."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba meia hora antes",
+     "Desça pela praia e veja a capoeira"
+    ],
+    "en-US": [
+     "Climb half an hour early",
+     "Walk down to the beach for capoeira"
+    ],
+    "es-ES": [
+     "Sube media hora antes",
+     "Baja por la playa y mira la capoeira"
+    ]
+   },
+   "lat": -2.80359,
+   "lng": -40.51879,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "pedra-furada",
+   "name": {
+    "pt-BR": "Pedra Furada",
+    "en-US": "Pedra Furada",
+    "es-ES": "Pedra Furada"
+   },
+   "kind": {
+    "pt-BR": "Sítio natural",
+    "en-US": "Natural site",
+    "es-ES": "Sitio natural"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "O arco de pedra na beira do mar, símbolo de Jeri.",
+    "en-US": "The rock arch at the sea's edge, Jeri's emblem.",
+    "es-ES": "El arco de roca junto al mar, símbolo de Jeri."
+   },
+   "about": {
+    "pt-BR": "A caminhada pela praia na maré baixa leva uns 40 minutos; por cima, há a trilha do Serrote. Em julho o sol se põe alinhado com o furo.",
+    "en-US": "The beach walk at low tide takes about 40 minutes; above, there's the Serrote trail. In July the sun sets in line with the hole.",
+    "es-ES": "La caminata por la playa con marea baja lleva unos 40 minutos; por arriba está el sendero del Serrote. En julio el sol se pone alineado con el agujero."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá pela praia e volte pelo morro",
+     "Há fila para foto no fim da tarde"
+    ],
+    "en-US": [
+     "Go by the beach, return over the hill",
+     "There's a photo line in late afternoon"
+    ],
+    "es-ES": [
+     "Ve por la playa y vuelve por el cerro",
+     "Hay fila para la foto al final de la tarde"
+    ]
+   },
+   "lat": -2.78459,
+   "lng": -40.50094,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "arvore-da-preguica"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "lagoa-do-paraiso",
+   "name": {
+    "pt-BR": "Lagoa do Paraíso",
+    "en-US": "Paraíso Lagoon",
+    "es-ES": "Laguna del Paraíso"
+   },
+   "kind": {
+    "pt-BR": "Lagoa",
+    "en-US": "Lagoon",
+    "es-ES": "Laguna"
+   },
+   "neighborhood": "Jijoca",
+   "categories": [
+    "beaches",
+    "nature",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Redes dentro da água doce e clara, com barracas na margem.",
+    "en-US": "Hammocks in clear fresh water, with bars along the shore.",
+    "es-ES": "Hamacas dentro del agua dulce y clara, con chiringuitos en la orilla."
+   },
+   "about": {
+    "pt-BR": "É a mesma lagoa de Jijoca, com nomes diferentes em cada margem. A água é parada e rasa, e o vento faz a alegria de quem veleja.",
+    "en-US": "It's the same Jijoca lagoon, with different names on each shore. The water is still and shallow, and the wind pleases sailors.",
+    "es-ES": "Es la misma laguna de Jijoca, con nombres distintos en cada orilla. El agua es quieta y poco profunda, y el viento alegra a quien navega."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compare os clubes da margem antes de ir",
+     "A lagoa enche depois das chuvas"
+    ],
+    "en-US": [
+     "Compare the shore clubs first",
+     "The lagoon is fullest after the rains"
+    ],
+    "es-ES": [
+     "Compara los clubes de la orilla antes de ir",
+     "La laguna se llena tras las lluvias"
+    ]
+   },
+   "lat": -2.90912,
+   "lng": -40.43109,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "midday",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "passeio-do-lado-oeste",
+   "name": {
+    "pt-BR": "Passeio do lado oeste",
+    "en-US": "West Side Buggy Tour",
+    "es-ES": "Paseo por el lado oeste"
+   },
+   "kind": {
+    "pt-BR": "Passeio de buggy",
+    "en-US": "Buggy ride",
+    "es-ES": "Paseo en buggy"
+   },
+   "neighborhood": "Tatajuba",
+   "categories": [
+    "adventure",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Buggy por mangue seco, dunas e lagoa até Tatajuba.",
+    "en-US": "A buggy through dry mangrove, dunes and lagoons to Tatajuba.",
+    "es-ES": "Buggy por manglar seco, dunas y laguna hasta Tatajuba."
+   },
+   "about": {
+    "pt-BR": "O caminho cruza o rio Guriú de balsa e passa pela vila que a duna engoliu. Há parada para ver cavalos-marinhos e outra para escorregar na areia.",
+    "en-US": "The route crosses the Guriú river by raft and passes the village swallowed by a dune. There's a seahorse stop and another for sand sliding.",
+    "es-ES": "El camino cruza el río Guriú en balsa y pasa por el pueblo que la duna se tragó. Hay parada para ver caballitos de mar y otra para deslizarse en la arena."
+   },
+   "tips": {
+    "pt-BR": [
+     "Divida o buggy com outras pessoas",
+     "Leve óculos e lenço contra a areia"
+    ],
+    "en-US": [
+     "Share the buggy with others",
+     "Bring glasses and a scarf against sand"
+    ],
+    "es-ES": [
+     "Comparte el buggy",
+     "Lleva gafas y pañuelo contra la arena"
+    ]
+   },
+   "lat": -2.85907,
+   "lng": -40.6949,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "arvore-da-preguica",
+   "name": {
+    "pt-BR": "Árvore da Preguiça",
+    "en-US": "Lazy Tree",
+    "es-ES": "Árbol de la Pereza"
+   },
+   "kind": {
+    "pt-BR": "Sítio natural",
+    "en-US": "Natural site",
+    "es-ES": "Sitio natural"
+   },
+   "neighborhood": "Preá",
+   "categories": [
+    "nature",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Árvore deitada pelo vento, na praia a caminho do Preá.",
+    "en-US": "A tree bent flat by the wind, on the beach toward Preá.",
+    "es-ES": "Árbol tumbado por el viento, en la playa camino de Preá."
+   },
+   "about": {
+    "pt-BR": "É um mangue-de-botão que cresceu na horizontal. Quase todo passeio do lado leste para ali para uma foto.",
+    "en-US": "It's a buttonwood mangrove that grew sideways. Nearly every east side tour stops there for a photo.",
+    "es-ES": "Es un mangle botón que creció en horizontal. Casi todos los paseos del lado este paran allí para una foto."
+   },
+   "tips": {
+    "pt-BR": [
+     "Não suba no tronco",
+     "Encaixe na ida à lagoa"
+    ],
+    "en-US": [
+     "Don't climb the trunk",
+     "Fit it in on the way to the lagoon"
+    ],
+    "es-ES": [
+     "No subas al tronco",
+     "Encájalo de camino a la laguna"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 15,
+   "duration_max_minutes": 40,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "pedra-furada"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "vila-de-jericoacoara",
+   "name": {
+    "pt-BR": "Vila de Jericoacoara",
+    "en-US": "Jericoacoara Village",
+    "es-ES": "Pueblo de Jericoacoara"
+   },
+   "kind": {
+    "pt-BR": "Vila",
+    "en-US": "Village",
+    "es-ES": "Pueblo"
+   },
+   "neighborhood": "Vila",
+   "categories": [
+    "nightlife",
+    "food",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Ruas de areia, sem postes, com restaurantes e forró.",
+    "en-US": "Sandy streets, no lampposts, with restaurants and forró.",
+    "es-ES": "Calles de arena, sin farolas, con restaurantes y forró."
+   },
+   "about": {
+    "pt-BR": "A vila fica dentro de um parque nacional e só entra carro autorizado. À noite, as barracas de drinques na rua principal aquecem a festa.",
+    "en-US": "The village sits inside a national park and only authorized cars enter. At night, cocktail stalls on the main street warm up the party.",
+    "es-ES": "El pueblo está dentro de un parque nacional y solo entran coches autorizados. De noche, los puestos de cócteles de la calle principal animan la fiesta."
+   },
+   "tips": {
+    "pt-BR": [
+     "Ande de chinelo: é tudo areia",
+     "Pague a taxa de turismo antes de chegar"
+    ],
+    "en-US": [
+     "Wear flip-flops: it's all sand",
+     "Pay the tourism fee before arriving"
+    ],
+    "es-ES": [
+     "Ve en chanclas: todo es arena",
+     "Paga la tasa turística antes de llegar"
+    ]
+   },
+   "lat": -2.79517,
+   "lng": -40.51523,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 240,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 76,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

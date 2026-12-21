@@ -1,0 +1,690 @@
+{
+ "tagline": {
+  "pt-BR": "Cidade das flores",
+  "en-US": "City of flowers",
+  "es-ES": "Ciudad de las flores"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 18,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 19,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 19,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 18,
+   "temp_max_c": 24,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 17,
+   "temp_max_c": 22,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 16,
+   "temp_max_c": 22,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 16,
+   "temp_max_c": 23,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 16,
+   "temp_max_c": 24,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 17,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 18,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 18,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Relógio das Flores",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Parque Euclides Dourado",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Santuário Mãe Rainha",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Cristo do Magano",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Festival de Inverno de Garanhuns",
+   "wikipedia_title": "Q10281990"
+  }
+ ],
+ "details": [
+  {
+   "slug": "relogio-das-flores",
+   "name": {
+    "pt-BR": "Relógio das Flores",
+    "en-US": "Flower Clock",
+    "es-ES": "Reloj de las Flores"
+   },
+   "kind": {
+    "pt-BR": "Jardim",
+    "en-US": "Garden",
+    "es-ES": "Jardín"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "nature",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Relógio com mostrador plantado, símbolo da cidade.",
+    "en-US": "A clock with a planted face, the town's symbol.",
+    "es-ES": "Reloj con esfera plantada, símbolo de la ciudad."
+   },
+   "about": {
+    "pt-BR": "Fica na praça Tavares Correia e muda de cor conforme as mudas da estação. É parada rápida, com cafés por perto.",
+    "en-US": "It's on Tavares Correia square and changes color with each season's plants. A quick stop, with cafés nearby.",
+    "es-ES": "Está en la plaza Tavares Correia y cambia de color según las plantas de la estación. Parada rápida, con cafés cerca."
+   },
+   "tips": {
+    "pt-BR": [
+     "Junte com um café no centro",
+     "A foto fica melhor do lado da praça"
+    ],
+    "en-US": [
+     "Pair it with coffee downtown",
+     "The best photo is from the square"
+    ],
+    "es-ES": [
+     "Combínalo con un café en el centro",
+     "La mejor foto es desde la plaza"
+    ]
+   },
+   "lat": -8.88168,
+   "lng": -36.4769,
+   "duration_min_minutes": 15,
+   "duration_max_minutes": 40,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "parque-euclides-dourado"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "parque-euclides-dourado",
+   "name": {
+    "pt-BR": "Parque Euclides Dourado",
+    "en-US": "Euclides Dourado Park",
+    "es-ES": "Parque Euclides Dourado"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Heliópolis",
+   "categories": [
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "O parque dos eucaliptos, onde a cidade caminha de manhã.",
+    "en-US": "The eucalyptus park, where locals take their morning walk.",
+    "es-ES": "El parque de los eucaliptos, donde la ciudad camina por la mañana."
+   },
+   "about": {
+    "pt-BR": "Tem pista de caminhada, quadras e biblioteca, sob árvores altas. Durante o festival de inverno, recebe parte da programação.",
+    "en-US": "It has walking tracks, courts and a library under tall trees. During the winter festival it hosts part of the program.",
+    "es-ES": "Tiene pista para caminar, canchas y biblioteca, bajo árboles altos. Durante el festival de invierno recibe parte de la programación."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve casaco leve de manhã",
+     "Bom com criança"
+    ],
+    "en-US": [
+     "Bring a light jacket in the morning",
+     "Good with kids"
+    ],
+    "es-ES": [
+     "Lleva chaqueta ligera por la mañana",
+     "Bueno con niños"
+    ]
+   },
+   "lat": -8.88348,
+   "lng": -36.48486,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "relogio-das-flores"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "santuario-mae-rainha",
+   "name": {
+    "pt-BR": "Santuário Mãe Rainha",
+    "en-US": "Mãe Rainha Sanctuary",
+    "es-ES": "Santuario Mãe Rainha"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Santuário no alto, com jardins e vista das colinas.",
+    "en-US": "A hilltop sanctuary with gardens and views of the hills.",
+    "es-ES": "Santuario en lo alto, con jardines y vista de las colinas."
+   },
+   "about": {
+    "pt-BR": "É ligado ao movimento de Schoenstatt e recebe romeiros o ano todo. Mesmo quem não é religioso vai pelo silêncio e pela paisagem.",
+    "en-US": "It belongs to the Schoenstatt movement and welcomes pilgrims year-round. Even non-religious visitors come for the quiet and the landscape.",
+    "es-ES": "Está ligado al movimiento de Schoenstatt y recibe peregrinos todo el año. Aunque no seas religioso, vale por el silencio y el paisaje."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá no fim da tarde",
+     "Fale baixo"
+    ],
+    "en-US": [
+     "Go in late afternoon",
+     "Keep your voice down"
+    ],
+    "es-ES": [
+     "Ve al final de la tarde",
+     "Habla bajo"
+    ]
+   },
+   "lat": -8.88615,
+   "lng": -36.45269,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cristo-do-magano"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "cristo-do-magano",
+   "name": {
+    "pt-BR": "Cristo do Magano",
+    "en-US": "Cristo do Magano",
+    "es-ES": "Cristo do Magano"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Magano",
+   "categories": [
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "O ponto mais alto da cidade, com o Cristo e o horizonte do agreste.",
+    "en-US": "The highest point in town, with a Christ statue and wide horizons.",
+    "es-ES": "El punto más alto de la ciudad, con el Cristo y el horizonte del agreste."
+   },
+   "about": {
+    "pt-BR": "A colina do Magano passa de mil metros de altitude. Lá de cima se veem os bairros espalhados pelas sete colinas.",
+    "en-US": "Magano hill rises over a thousand meters above sea level. From the top you see neighborhoods spread over the seven hills.",
+    "es-ES": "La colina de Magano supera los mil metros de altitud. Desde arriba se ven los barrios repartidos por las siete colinas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de carro",
+     "Leve casaco: venta e faz frio"
+    ],
+    "en-US": [
+     "Go by car",
+     "Bring a jacket: it's windy and cool"
+    ],
+    "es-ES": [
+     "Ve en coche",
+     "Lleva chaqueta: hace viento y frío"
+    ]
+   },
+   "lat": -8.88242,
+   "lng": -36.50399,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para ir, mas o melhor é o fim da tarde",
+      "en-US": "You can go, but late afternoon is best",
+      "es-ES": "Se puede ir, pero lo mejor es el final de la tarde"
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "santuario-mae-rainha"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "festival-de-inverno-de-garanhuns",
+   "name": {
+    "pt-BR": "Festival de Inverno de Garanhuns",
+    "en-US": "Garanhuns Winter Festival",
+    "es-ES": "Festival de Invierno de Garanhuns"
+   },
+   "kind": {
+    "pt-BR": "Festa",
+    "en-US": "Festival",
+    "es-ES": "Fiesta"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "nightlife",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Dias de shows gratuitos, teatro e frio em julho.",
+    "en-US": "Days of free concerts, theater and cool weather in July.",
+    "es-ES": "Días de conciertos gratuitos, teatro y frío en julio."
+   },
+   "about": {
+    "pt-BR": "O festival ocupa praças e parques com música de todo tipo, circo, cinema e literatura. A cidade enche e as noites ficam frias para os padrões do Nordeste.",
+    "en-US": "The festival fills squares and parks with all kinds of music, circus, film and literature. The town gets busy and nights are cold by Northeast standards.",
+    "es-ES": "El festival ocupa plazas y parques con todo tipo de música, circo, cine y literatura. La ciudad se llena y las noches son frías para el Nordeste."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve hospedagem cedo",
+     "Leve agasalho de verdade"
+    ],
+    "en-US": [
+     "Book lodging early",
+     "Bring a real jacket"
+    ],
+    "es-ES": [
+     "Reserva alojamiento pronto",
+     "Lleva abrigo de verdad"
+    ]
+   },
+   "lat": -8.88718,
+   "lng": -36.49073,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 360,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    7
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Só ganha vida à noite",
+      "en-US": "It only comes alive at night",
+      "es-ES": "Solo cobra vida de noche"
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

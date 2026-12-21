@@ -290,6 +290,41 @@ test('mapa: com a localização bloqueada, o botão leva aos ajustes', async () 
   expect(screen.queryByTestId('minha-localizacao')).toBeNull();
 });
 
+/** Abre o mapa a partir do Meu roteiro e troca a ordem do dia, sem salvar. */
+async function changeOnMap() {
+  const body = itinerary(1, item(cristo, 1, 'morning'), item(ipanema, 1, 'sunset'));
+  fakeApi.routes['GET /v1/itinerary/itineraries/rio'] = () => ({ status: 200, body });
+  await openApp(makeUser(), '/roteiro/rio');
+  await press('Ver no mapa');
+  await press('Opções de Cristo');
+  await press('↓ Descer');
+  expect(await screen.findByText('Ordem do dia 1 alterada.')).toBeTruthy();
+}
+
+test('mapa: salvar as mudanças grava e volta ao roteiro, sem perguntar', async () => {
+  const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => undefined);
+  alert.mockClear();
+  const saved = itinerary(1, item(ipanema, 1, 'morning'), item(cristo, 1, 'sunset'));
+  fakeApi.routes['PUT /v1/itinerary/itineraries/rio/plan'] = () => ({ status: 200, body: saved });
+  await changeOnMap();
+  await press('Salvar');
+  await waitFor(() => expect(path()).toBe('/roteiro/rio'));
+  expect(fakeApi.count('PUT /v1/itinerary/itineraries/rio/plan')).toBe(1);
+  expect(alert).not.toHaveBeenCalled();
+});
+
+test('mapa: sair com mudanças pergunta uma vez; "Sair sem salvar" sai', async () => {
+  const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => undefined);
+  alert.mockClear();
+  await changeOnMap();
+  await press('Voltar');
+  await waitFor(() => expect(alert).toHaveBeenCalledTimes(1));
+  expect(path()).toBe('/roteiro/rio/mapa');
+  await act(async () => alert.mock.calls[0]![2]!.find((b) => b.text === 'Sair sem salvar')!.onPress!());
+  await waitFor(() => expect(path()).toBe('/roteiro/rio'));
+  expect(alert).toHaveBeenCalledTimes(1);
+});
+
 test('regras locais do baralho e da ordem do dia', () => {
   const deck: LocalDeck = { total: 3, seen: 0, added: 0, skipped: 0, places: all, history: [] };
   const swiped = applySwipe(applySwipe(deck, 'p1', 'add'), 'p2', 'skip');

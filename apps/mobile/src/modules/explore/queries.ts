@@ -38,13 +38,18 @@ export function useSearch(q: string) {
   });
 }
 
-export function useCountries() {
+/** A busca antes de digitar: destinos em alta e as cidades de cada região do mundo. */
+export function useExplore() {
   const lang = useLanguage();
   return useQuery({
-    queryKey: ['countries', lang],
-    queryFn: () => call(api.GET('/v1/catalog/countries', { params: { query: { lang } } })),
-    select: (d) => d.countries,
+    queryKey: ['explore', lang],
+    queryFn: () => call(api.GET('/v1/catalog/explore', { params: { query: { lang } } })),
   });
+}
+
+/** Conta que a cidade foi aberta pela busca, para "Destinos em alta". Falhar não atrapalha ninguém. */
+export function countSearchHit(id: string) {
+  void api.POST('/v1/catalog/destinations/{id}/search-hits', { params: { path: { id } } }).catch(() => undefined);
 }
 
 export type DestinationFilter = { world?: true; country?: string; parent?: string };

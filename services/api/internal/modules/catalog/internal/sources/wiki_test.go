@@ -52,6 +52,56 @@ func TestArticles(t *testing.T) {
 	}
 }
 
+func TestArticlesPeloItemDoWikidata(t *testing.T) {
+	c := client(t, func(w http.ResponseWriter, r *http.Request) {
+		if r.URL.Path != "/data" {
+			t.Errorf("só o Wikidata deveria ser consultado: %s", r.URL)
+		}
+		_, _ = w.Write([]byte(`{"entities":{
+			"Q7":{"sitelinks":{"enwiki":{"title":"Some Beach"}},"claims":{"P625":[{"mainsnak":{"datavalue":{"value":{"latitude":-16.5,"longitude":-39.1}}}}]}},
+			"Q8":{"claims":{}},
+			"Q9":{"id":"Q9","missing":""}}}`))
+	})
+	got, err := c.Articles(context.Background(), []string{"Q7", "Q8", "Q9"})
+	if err != nil || len(got) != 2 {
+		t.Fatalf("item inexistente fica fora: %v, erro %v", got, err)
+	}
+	if a := got["Q7"]; a.Title != "Some Beach" || a.WikidataID != "Q7" || a.Geo == nil || a.Geo.Lat != -16.5 || a.GeoSource != "wikidata" {
+		t.Errorf("item com artigo e coordenada: %+v", a)
+	}
+	if a := got["Q8"]; a.Title != "" || a.Geo != nil || a.GeoSource != "" {
+		t.Errorf("item sem coordenada: %+v", a)
+	}
+}
+
+func TestPhotosPeloNomeSoSemFotoLigada(t *testing.T) {
+	searches := 0
+	c := client(t, func(w http.ResponseWriter, r *http.Request) {
+		switch q := r.URL.Query(); {
+		case r.URL.Path == "/data":
+			_, _ = w.Write([]byte(`{"entities":{"Q1":{"claims":{"P18":[{"mainsnak":{"datavalue":{"value":"a.jpg"}}}]}}}}`))
+		case r.URL.Path != "/commons":
+			_, _ = w.Write([]byte(`{}`))
+		case q.Get("gsrsearch") == `filetype:bitmap "Praia" "Cidade"`:
+			searches++
+			_, _ = w.Write([]byte(`{"query":{"pages":[` + commonsFile("nome.jpg", "cc0", "", "") + `]}}`))
+		case q.Get("titles") != "":
+			_, _ = w.Write([]byte(`{"query":{"pages":[` + commonsFile("a.jpg", "cc0", "", "") + `]}}`))
+		default:
+			_, _ = w.Write([]byte(`{}`))
+		}
+	})
+	for _, k := range []struct {
+		id, page string
+		searches int
+	}{{"Q1", "https://commons/a.jpg", 0}, {"", "https://commons/nome.jpg", 1}} {
+		got, err := c.Photos(context.Background(), PhotoQuery{WikidataID: k.id, Local: `"Praia" "Cidade"`, Limit: 4})
+		if err != nil || len(got) != 1 || got[0].PageURL != k.page || searches != k.searches {
+			t.Errorf("item %q: %+v, %d buscas, erro %v", k.id, got, searches, err)
+		}
+	}
+}
+
 func commonsFile(name, license, artist, extra string) string {
 	return `{"title":"File:` + name + `","imageinfo":[{"width":3000,"height":2000,"mime":"image/jpeg","descriptionurl":"https://commons/` + name + `",
 		"thumburl":"https://thumb/` + name + `/1280px-` + name + `?utm=1",

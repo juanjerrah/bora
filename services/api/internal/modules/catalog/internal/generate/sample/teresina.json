@@ -1,0 +1,700 @@
+{
+ "tagline": {
+  "pt-BR": "Entre dois rios",
+  "en-US": "Between two rivers",
+  "es-ES": "Entre dos ríos"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 34,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 23,
+   "temp_max_c": 36,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 24,
+   "temp_max_c": 38,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 25,
+   "temp_max_c": 38,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 25,
+   "temp_max_c": 36,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 34,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito calor e chuva de vez em quando",
+    "en-US": "Very hot with occasional rain",
+    "es-ES": "Mucho calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Parque Encontro dos Rios",
+   "wikipedia_title": "Q10345225"
+  },
+  {
+   "name": "Polo Cerâmico do Poti Velho",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Ponte Estaiada",
+   "wikipedia_title": "Q10351323"
+  },
+  {
+   "name": "Museu do Piauí",
+   "wikipedia_title": "Q10333916"
+  },
+  {
+   "name": "Central de Artesanato Mestre Dezinho",
+   "wikipedia_title": "Q97177576"
+  }
+ ],
+ "details": [
+  {
+   "slug": "parque-encontro-dos-rios",
+   "name": {
+    "pt-BR": "Parque Encontro dos Rios",
+    "en-US": "Meeting of the Rivers Park",
+    "es-ES": "Parque Encuentro de los Ríos"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Poti Velho",
+   "categories": [
+    "nature",
+    "food",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Onde o Poti deságua no Parnaíba, com a estátua do Cabeça de Cuia.",
+    "en-US": "Where the Poti joins the Parnaíba, with the Cabeça de Cuia statue.",
+    "es-ES": "Donde el Poti desemboca en el Parnaíba, con la estatua de Cabeça de Cuia."
+   },
+   "about": {
+    "pt-BR": "A lenda do pescador amaldiçoado é contada ali mesmo. Há mirante, trilha curta e um restaurante flutuante.",
+    "en-US": "The legend of the cursed fisherman is told on site. There's a viewpoint, a short trail and a floating restaurant.",
+    "es-ES": "La leyenda del pescador maldito se cuenta allí mismo. Hay mirador, sendero corto y un restaurante flotante."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá depois das 16h, com menos calor",
+     "Junte com o polo cerâmico"
+    ],
+    "en-US": [
+     "Go late in the day, when it's cooler",
+     "Pair it with the pottery center"
+    ],
+    "es-ES": [
+     "Ve al final de la tarde, con menos calor",
+     "Combínalo con el polo cerámico"
+    ]
+   },
+   "lat": -5.0366,
+   "lng": -42.83909,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "polo-ceramico-do-poti-velho",
+   "name": {
+    "pt-BR": "Polo Cerâmico do Poti Velho",
+    "en-US": "Poti Velho Pottery Center",
+    "es-ES": "Polo Cerámico de Poti Velho"
+   },
+   "kind": {
+    "pt-BR": "Compras",
+    "en-US": "Shopping",
+    "es-ES": "Compras"
+   },
+   "neighborhood": "Poti Velho",
+   "categories": [
+    "shopping",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Oficinas de barro no bairro mais antigo da cidade.",
+    "en-US": "Clay workshops in the city's oldest neighborhood.",
+    "es-ES": "Talleres de barro en el barrio más antiguo de la ciudad."
+   },
+   "about": {
+    "pt-BR": "Antigos oleiros viraram artesãos, e as mulheres do polo criaram uma linha de bonecas que virou marca do lugar. Dá para ver o torno funcionando.",
+    "en-US": "Former brickmakers became artisans, and the women here created a line of dolls that became its signature. You can watch the wheels turning.",
+    "es-ES": "Antiguos alfareros se volvieron artesanos, y las mujeres del polo crearon una línea de muñecas que es su marca. Se ve el torno en marcha."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compre direto das ceramistas",
+     "Peça embalagem reforçada"
+    ],
+    "en-US": [
+     "Buy straight from the potters",
+     "Ask for sturdy packing"
+    ],
+    "es-ES": [
+     "Compra directamente a las ceramistas",
+     "Pide embalaje reforzado"
+    ]
+   },
+   "lat": -5.03653,
+   "lng": -42.83216,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "central-de-artesanato-mestre-dezinho"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "ponte-estaiada",
+   "name": {
+    "pt-BR": "Ponte Estaiada",
+    "en-US": "Ponte Estaiada",
+    "es-ES": "Puente Estaiada"
+   },
+   "kind": {
+    "pt-BR": "Ponte",
+    "en-US": "Bridge",
+    "es-ES": "Puente"
+   },
+   "neighborhood": "Zona Leste",
+   "categories": [
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Ponte sobre o rio Poti com mirante a quase 100 metros.",
+    "en-US": "A cable-stayed bridge over the Poti with a high viewpoint.",
+    "es-ES": "Puente sobre el río Poti con un mirador en lo alto."
+   },
+   "about": {
+    "pt-BR": "Um elevador leva ao topo do mastro, de onde se veem os dois rios e a cidade plana e verde. À noite a estrutura é iluminada.",
+    "en-US": "A lift goes up the mast, with views of both rivers and the flat, green city. The structure is lit at night.",
+    "es-ES": "Un ascensor sube al mástil, desde donde se ven los dos ríos y la ciudad plana y verde. De noche la estructura se ilumina."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confira se o mirante está aberto",
+     "O fim da tarde é melhor"
+    ],
+    "en-US": [
+     "Check that the viewpoint is open",
+     "Late afternoon is best"
+    ],
+    "es-ES": [
+     "Comprueba que el mirador esté abierto",
+     "El final de la tarde es mejor"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-do-piaui",
+   "name": {
+    "pt-BR": "Museu do Piauí",
+    "en-US": "Piauí Museum",
+    "es-ES": "Museo de Piauí"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A história do estado num casarão da praça da Bandeira.",
+    "en-US": "The state's history in a mansion on Bandeira square.",
+    "es-ES": "La historia del estado en una casona de la plaza da Bandeira."
+   },
+   "about": {
+    "pt-BR": "Tem peças indígenas, móveis, arte sacra e fósseis. Fica ao lado do Mercado Central, no centro planejado da cidade, que nasceu em 1852.",
+    "en-US": "It has Indigenous pieces, furniture, sacred art and fossils. It's next to the Central Market in the planned center of a city founded in 1852.",
+    "es-ES": "Tiene piezas indígenas, muebles, arte sacro y fósiles. Está junto al Mercado Central, en el centro planificado de la ciudad, nacida en 1852."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de manhã, antes do calor",
+     "Emende com o mercado"
+    ],
+    "en-US": [
+     "Go in the morning, before the heat",
+     "Continue to the market"
+    ],
+    "es-ES": [
+     "Ve por la mañana, antes del calor",
+     "Sigue con el mercado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "central-de-artesanato-mestre-dezinho",
+   "name": {
+    "pt-BR": "Central de Artesanato Mestre Dezinho",
+    "en-US": "Mestre Dezinho Craft Center",
+    "es-ES": "Central de Artesanía Mestre Dezinho"
+   },
+   "kind": {
+    "pt-BR": "Compras",
+    "en-US": "Shopping",
+    "es-ES": "Compras"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "shopping",
+    "history",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Santos de madeira, renda e opala num antigo quartel.",
+    "en-US": "Carved saints, lace and opal in a former barracks.",
+    "es-ES": "Santos de madera, encaje y ópalo en un antiguo cuartel."
+   },
+   "about": {
+    "pt-BR": "O nome homenageia o escultor que fez escola em arte santeira no Piauí. As lojas cercam um pátio com árvores e lanchonete, na praça Pedro II.",
+    "en-US": "It's named after the sculptor who founded Piauí's saint-carving school. Shops surround a leafy courtyard with a café, on Pedro II square.",
+    "es-ES": "El nombre rinde homenaje al escultor que creó escuela en la talla de santos en Piauí. Las tiendas rodean un patio con árboles y cafetería, en la plaza Pedro II."
+   },
+   "tips": {
+    "pt-BR": [
+     "Prove a cajuína gelada",
+     "Veja a opala de Pedro II"
+    ],
+    "en-US": [
+     "Try ice-cold cajuína",
+     "See the opal from Pedro II"
+    ],
+    "es-ES": [
+     "Prueba la cajuína fría",
+     "Mira el ópalo de Pedro II"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "polo-ceramico-do-poti-velho"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

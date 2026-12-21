@@ -1,0 +1,703 @@
+{
+ "tagline": {
+  "pt-BR": "Kite e vila rústica",
+  "en-US": "Kite and rustic village",
+  "es-ES": "Kite y pueblo rústico"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 24,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 24,
+   "temp_max_c": 34,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 25,
+   "temp_max_c": 34,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 25,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 25,
+   "temp_max_c": 32,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Praia de Barra Grande",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Trilha do cavalo-marinho",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Vila de Barra Grande",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Peixe-boi em Cajueiro da Praia",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Macapá",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "praia-de-barra-grande",
+   "name": {
+    "pt-BR": "Praia de Barra Grande",
+    "en-US": "Barra Grande Beach",
+    "es-ES": "Playa de Barra Grande"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Mar raso, vento constante e escolas de kitesurf.",
+    "en-US": "Shallow sea, steady wind and kitesurf schools.",
+    "es-ES": "Mar poco profundo, viento constante y escuelas de kitesurf."
+   },
+   "about": {
+    "pt-BR": "No segundo semestre as pipas coloridas enchem o céu. Na maré baixa a água recua muito e deixa piscinas e bancos de areia.",
+    "en-US": "In the second half of the year colorful kites fill the sky. At low tide the water pulls far back and leaves pools and sandbars.",
+    "es-ES": "En el segundo semestre las cometas de colores llenan el cielo. Con marea baja el agua se retira mucho y deja piscinas y bancos de arena."
+   },
+   "tips": {
+    "pt-BR": [
+     "Manhã para banho, tarde para vento",
+     "Reserve aulas antes"
+    ],
+    "en-US": [
+     "Mornings for swimming, afternoons for wind",
+     "Book lessons ahead"
+    ],
+    "es-ES": [
+     "Mañana para bañarse, tarde para el viento",
+     "Reserva clases antes"
+    ]
+   },
+   "lat": -2.91168,
+   "lng": -41.41011,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 300,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-macapa"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "trilha-do-cavalo-marinho",
+   "name": {
+    "pt-BR": "Trilha do cavalo-marinho",
+    "en-US": "Seahorse Trail",
+    "es-ES": "Ruta del caballito de mar"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Caminhada e canoa no mangue para ver cavalos-marinhos.",
+    "en-US": "A walk and canoe ride in the mangrove to see seahorses.",
+    "es-ES": "Caminata y canoa por el manglar para ver caballitos de mar."
+   },
+   "about": {
+    "pt-BR": "Condutores da comunidade levam grupos pequenos pelo rio Camurupim. Eles mostram os cavalos-marinhos e devolvem cada um ao lugar.",
+    "en-US": "Community guides take small groups along the Camurupim river. They show the seahorses and return each to its spot.",
+    "es-ES": "Guías de la comunidad llevan grupos pequeños por el río Camurupim. Muestran los caballitos de mar y devuelven cada uno a su lugar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Depende da maré: marque na véspera",
+     "Leve calçado que molhe"
+    ],
+    "en-US": [
+     "Tide-dependent: book the day before",
+     "Wear shoes that can get wet"
+    ],
+    "es-ES": [
+     "Depende de la marea: reserva el día antes",
+     "Lleva calzado que se pueda mojar"
+    ]
+   },
+   "lat": -2.91168,
+   "lng": -41.41011,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "peixe-boi-em-cajueiro-da-praia"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "vila-de-barra-grande",
+   "name": {
+    "pt-BR": "Vila de Barra Grande",
+    "en-US": "Barra Grande Village",
+    "es-ES": "Pueblo de Barra Grande"
+   },
+   "kind": {
+    "pt-BR": "Vila",
+    "en-US": "Village",
+    "es-ES": "Pueblo"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "food",
+    "nightlife",
+    "shopping"
+   ],
+   "description": {
+    "pt-BR": "Ruas de areia com restaurantes à luz baixa e lojinhas.",
+    "en-US": "Sandy streets with softly lit restaurants and small shops.",
+    "es-ES": "Calles de arena con restaurantes a media luz y tienditas."
+   },
+   "about": {
+    "pt-BR": "A vila de pescadores cresceu com o kite, mas segue pequena. À noite dá para jantar bem a pé de qualquer pousada.",
+    "en-US": "The fishing village grew with kitesurfing but is still small. At night, good dinners are a walk away from any inn.",
+    "es-ES": "El pueblo de pescadores creció con el kite, pero sigue siendo pequeño. De noche se cena bien a pie desde cualquier posada."
+   },
+   "tips": {
+    "pt-BR": [
+     "Alguns lugares fecham fora da temporada",
+     "Leve lanterna"
+    ],
+    "en-US": [
+     "Some places close off season",
+     "Bring a flashlight"
+    ],
+    "es-ES": [
+     "Algunos sitios cierran fuera de temporada",
+     "Lleva linterna"
+    ]
+   },
+   "lat": -2.91168,
+   "lng": -41.41011,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 150,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "peixe-boi-em-cajueiro-da-praia",
+   "name": {
+    "pt-BR": "Peixe-boi em Cajueiro da Praia",
+    "en-US": "Manatees in Cajueiro da Praia",
+    "es-ES": "Manatíes en Cajueiro da Praia"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "Cajueiro da Praia",
+   "categories": [
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Passeio de canoa onde vivem peixes-boi marinhos.",
+    "en-US": "A canoe trip where marine manatees live.",
+    "es-ES": "Paseo en canoa donde viven manatíes marinos."
+   },
+   "about": {
+    "pt-BR": "O estuário entre Piauí e Ceará é um dos refúgios do animal no Brasil. Os condutores locais param o motor e esperam ele subir para respirar.",
+    "en-US": "The estuary between Piauí and Ceará is one of the animal's refuges in Brazil. Local guides cut the engine and wait for it to surface.",
+    "es-ES": "El estuario entre Piauí y Ceará es uno de los refugios del animal en Brasil. Los guías locales apagan el motor y esperan a que suba a respirar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Ver o animal não é garantido",
+     "Não toque nem ofereça comida"
+    ],
+    "en-US": [
+     "Sightings aren't guaranteed",
+     "Don't touch or feed them"
+    ],
+    "es-ES": [
+     "Verlos no está garantizado",
+     "No los toques ni les des comida"
+    ]
+   },
+   "lat": -2.92896,
+   "lng": -41.33816,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "trilha-do-cavalo-marinho"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-macapa",
+   "name": {
+    "pt-BR": "Praia de Macapá",
+    "en-US": "Macapá Beach",
+    "es-ES": "Playa de Macapá"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Luís Correia",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Encontro de rio e mar, com dunas baixas e pouca gente.",
+    "en-US": "Where river meets sea, with low dunes and few people.",
+    "es-ES": "Encuentro de río y mar, con dunas bajas y poca gente."
+   },
+   "about": {
+    "pt-BR": "Fica em Luís Correia, do outro lado do estuário. O mar vem mudando o desenho da praia e já levou casas, o que explica as ruínas.",
+    "en-US": "It's in Luís Correia, across the estuary. The sea has been reshaping the beach and has taken houses, which explains the ruins.",
+    "es-ES": "Está en Luís Correia, al otro lado del estuario. El mar ha ido cambiando la playa y se llevó casas, lo que explica las ruinas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá na maré baixa",
+     "Almoce peixe nas barracas"
+    ],
+    "en-US": [
+     "Go at low tide",
+     "Have fish at a beach bar"
+    ],
+    "es-ES": [
+     "Ve con marea baja",
+     "Almuerza pescado en los chiringuitos"
+    ]
+   },
+   "lat": -2.90753,
+   "lng": -41.44905,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-barra-grande"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

@@ -1,0 +1,687 @@
+{
+ "tagline": {
+  "pt-BR": "Lençóis sem multidão",
+  "en-US": "Lençóis without crowds",
+  "es-ES": "Lençóis sin multitudes"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 25,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 26,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 26,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 26,
+   "temp_max_c": 31,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Lagoa da Gaivota",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Lagoa das Andorinhas",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Betânia",
+   "wikipedia_title": "Q136103551"
+  },
+  {
+   "name": "Travessia a pé dos Lençóis",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Rio Alegre",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "lagoa-da-gaivota",
+   "name": {
+    "pt-BR": "Lagoa da Gaivota",
+    "en-US": "Gaivota Lagoon",
+    "es-ES": "Laguna da Gaivota"
+   },
+   "kind": {
+    "pt-BR": "Lagoa",
+    "en-US": "Lagoon",
+    "es-ES": "Laguna"
+   },
+   "neighborhood": "Parque Nacional dos Lençóis",
+   "categories": [
+    "nature",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Uma das maiores lagoas dos Lençóis, a poucos quilômetros da cidade.",
+    "en-US": "One of the largest lagoons in the Lençóis, a few kilometers from town.",
+    "es-ES": "Una de las lagunas más grandes de los Lençóis, a pocos kilómetros de la ciudad."
+   },
+   "about": {
+    "pt-BR": "As dunas começam quase na porta de Santo Amaro, e por isso o trajeto é curto. A lagoa é funda no meio e boa para nadar.",
+    "en-US": "The dunes begin almost at Santo Amaro's doorstep, so the ride is short. The lagoon is deep in the middle and good for swimming.",
+    "es-ES": "Las dunas empiezan casi a la puerta de Santo Amaro, y por eso el trayecto es corto. La laguna es honda en el centro y buena para nadar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Fique para o pôr do sol",
+     "Ande descalço ou de meia"
+    ],
+    "en-US": [
+     "Stay for sunset",
+     "Walk barefoot or in socks"
+    ],
+    "es-ES": [
+     "Quédate para el atardecer",
+     "Camina descalzo o con calcetines"
+    ]
+   },
+   "lat": -2.4946,
+   "lng": -43.2084,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "lagoa-das-andorinhas",
+    "betania"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "lagoa-das-andorinhas",
+   "name": {
+    "pt-BR": "Lagoa das Andorinhas",
+    "en-US": "Andorinhas Lagoon",
+    "es-ES": "Laguna de las Andorinhas"
+   },
+   "kind": {
+    "pt-BR": "Lagoa",
+    "en-US": "Lagoon",
+    "es-ES": "Laguna"
+   },
+   "neighborhood": "Parque Nacional dos Lençóis",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Água verde entre dunas altas, com pouca gente em volta.",
+    "en-US": "Green water between high dunes, with few people around.",
+    "es-ES": "Agua verde entre dunas altas, con poca gente alrededor."
+   },
+   "about": {
+    "pt-BR": "O 4x4 deixa perto, e uma caminhada curta leva à margem. Costuma entrar no mesmo circuito da Gaivota.",
+    "en-US": "The 4x4 drops you close, and a short walk leads to the shore. It's usually on the same circuit as Gaivota.",
+    "es-ES": "El 4x4 te deja cerca, y una caminata corta lleva a la orilla. Suele estar en el mismo circuito que la Gaivota."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pergunte quais lagoas estão cheias",
+     "Leve água e lanche"
+    ],
+    "en-US": [
+     "Ask which lagoons are full",
+     "Bring water and snacks"
+    ],
+    "es-ES": [
+     "Pregunta qué lagunas están llenas",
+     "Lleva agua y comida"
+    ]
+   },
+   "lat": -2.4979,
+   "lng": -43.1969,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "lagoa-da-gaivota",
+    "betania"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "betania",
+   "name": {
+    "pt-BR": "Betânia",
+    "en-US": "Betânia",
+    "es-ES": "Betânia"
+   },
+   "kind": {
+    "pt-BR": "Vila",
+    "en-US": "Village",
+    "es-ES": "Pueblo"
+   },
+   "neighborhood": "Betânia",
+   "categories": [
+    "nature",
+    "food",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Povoado de rio e lagoas, com almoço caseiro e canoa.",
+    "en-US": "A hamlet of river and lagoons, with home cooking and canoes.",
+    "es-ES": "Poblado de río y lagunas, con almuerzo casero y canoa."
+   },
+   "about": {
+    "pt-BR": "O passeio cruza dunas e o rio Alegre até uma comunidade dentro do parque. Come-se galinha caipira ou peixe e volta-se pelas lagoas.",
+    "en-US": "The trip crosses dunes and the Alegre river to a community inside the park. You eat free-range chicken or fish and return via the lagoons.",
+    "es-ES": "El paseo cruza dunas y el río Alegre hasta una comunidad dentro del parque. Se come gallina de corral o pescado y se vuelve por las lagunas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Encomende o almoço antes",
+     "Leve roupa que possa molhar"
+    ],
+    "en-US": [
+     "Order lunch in advance",
+     "Wear clothes that can get wet"
+    ],
+    "es-ES": [
+     "Encarga el almuerzo antes",
+     "Lleva ropa que se pueda mojar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "lagoa-da-gaivota",
+    "lagoa-das-andorinhas"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "travessia-a-pe-dos-lencois",
+   "name": {
+    "pt-BR": "Travessia a pé dos Lençóis",
+    "en-US": "Lençóis Trek",
+    "es-ES": "Travesía a pie de los Lençóis"
+   },
+   "kind": {
+    "pt-BR": "Trilha",
+    "en-US": "Hike",
+    "es-ES": "Sendero"
+   },
+   "neighborhood": "Parque Nacional dos Lençóis",
+   "categories": [
+    "adventure",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Caminhada de um ou mais dias pelas dunas, com oásis no caminho.",
+    "en-US": "A walk of one or more days across the dunes, via oases.",
+    "es-ES": "Caminata de uno o más días por las dunas, con oasis en el camino."
+   },
+   "about": {
+    "pt-BR": "O roteiro clássico liga Atins a Santo Amaro em três ou quatro dias, dormindo em redário em Baixa Grande e Queimada dos Britos. Há versões de um dia.",
+    "en-US": "The classic route links Atins and Santo Amaro in three or four days, sleeping in hammocks at Baixa Grande and Queimada dos Britos. One-day versions exist.",
+    "es-ES": "La ruta clásica une Atins y Santo Amaro en tres o cuatro días, durmiendo en hamacas en Baixa Grande y Queimada dos Britos. Hay versiones de un día."
+   },
+   "tips": {
+    "pt-BR": [
+     "Só com guia experiente",
+     "Comece de madrugada, por causa do sol"
+    ],
+    "en-US": [
+     "Only with an experienced guide",
+     "Start before dawn because of the sun"
+    ],
+    "es-ES": [
+     "Solo con guía experimentado",
+     "Empieza de madrugada, por el sol"
+    ]
+   },
+   "lat": -2.5035,
+   "lng": -43.0596,
+   "duration_min_minutes": 480,
+   "duration_max_minutes": 720,
+   "best_time": "early_morning",
+   "full_day": true,
+   "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "rio-alegre",
+   "name": {
+    "pt-BR": "Rio Alegre",
+    "en-US": "Alegre River",
+    "es-ES": "Río Alegre"
+   },
+   "kind": {
+    "pt-BR": "Rio",
+    "en-US": "River",
+    "es-ES": "Río"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "nature",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "O banho de rio da cidade, raso e morno.",
+    "en-US": "The town's river swim, shallow and warm.",
+    "es-ES": "El baño de río de la ciudad, poco profundo y templado."
+   },
+   "about": {
+    "pt-BR": "Passa ao lado do centro e é onde os moradores se refrescam. As jardineiras cruzam o leito a caminho das dunas.",
+    "en-US": "It runs beside the center and is where locals cool off. The 4x4 trucks cross its bed on the way to the dunes.",
+    "es-ES": "Pasa junto al centro y es donde se refrescan los vecinos. Los 4x4 cruzan el lecho camino de las dunas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Bom para o fim do dia da chegada",
+     "Cuidado com os carros na travessia"
+    ],
+    "en-US": [
+     "Good for the end of arrival day",
+     "Watch for vehicles crossing"
+    ],
+    "es-ES": [
+     "Bueno para el final del día de llegada",
+     "Cuidado con los coches al cruzar"
+    ]
+   },
+   "lat": -2.50634,
+   "lng": -43.25971,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "lagoa-da-gaivota",
+    "lagoa-das-andorinhas"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

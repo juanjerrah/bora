@@ -1,0 +1,929 @@
+{
+ "tagline": {
+  "pt-BR": "Dunas e sol",
+  "en-US": "Dunes and sun",
+  "es-ES": "Dunas y sol"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 22,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Dunas de Genipabu",
+   "wikipedia_title": "Q3302027"
+  },
+  {
+   "name": "Morro do Careca e Ponta Negra",
+   "wikipedia_title": "Q6914190"
+  },
+  {
+   "name": "Forte dos Reis Magos",
+   "wikipedia_title": "Q3304114"
+  },
+  {
+   "name": "Parque das Dunas",
+   "wikipedia_title": "Q5314092"
+  },
+  {
+   "name": "Cajueiro de Pirangi",
+   "wikipedia_title": "Q911662"
+  },
+  {
+   "name": "Parrachos de Maracajaú",
+   "wikipedia_title": "Q10345560"
+  },
+  {
+   "name": "Centro de Turismo de Natal",
+   "wikipedia_title": "Q18485006"
+  }
+ ],
+ "details": [
+  {
+   "slug": "dunas-de-genipabu",
+   "name": {
+    "pt-BR": "Dunas de Genipabu",
+    "en-US": "Genipabu Dunes",
+    "es-ES": "Dunas de Genipabu"
+   },
+   "kind": {
+    "pt-BR": "Dunas",
+    "en-US": "Dunes",
+    "es-ES": "Dunas"
+   },
+   "neighborhood": "Extremoz",
+   "categories": [
+    "nature",
+    "adventure",
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Buggy pelas dunas, com lagoa e praia no caminho.",
+    "en-US": "A buggy ride over dunes, with a lagoon and beach on the way.",
+    "es-ES": "Buggy por las dunas, con laguna y playa en el camino."
+   },
+   "about": {
+    "pt-BR": "Fica em Extremoz, ao norte da capital. O bugueiro pergunta se você quer com ou sem emoção, e o roteiro costuma seguir até Jacumã, com esquibunda e aerobunda.",
+    "en-US": "It's in Extremoz, north of the city. Drivers ask \"with or without emotion\", and the route often goes on to Jacumã for sand sliding and zip lines into the lagoon.",
+    "es-ES": "Está en Extremoz, al norte de la capital. El conductor pregunta si lo quieres \"con o sin emoción\", y la ruta suele seguir hasta Jacumã, con toboganes de arena y tirolina a la laguna."
+   },
+   "tips": {
+    "pt-BR": [
+     "Só vá com bugueiro credenciado",
+     "Óculos escuros ajudam com a areia"
+    ],
+    "en-US": [
+     "Only go with a licensed driver",
+     "Sunglasses help with the sand"
+    ],
+    "es-ES": [
+     "Ve solo con conductor acreditado",
+     "Las gafas de sol ayudan con la arena"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "parque-das-dunas",
+    "cajueiro-de-pirangi"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "morro-do-careca-e-ponta-negra",
+   "name": {
+    "pt-BR": "Morro do Careca e Ponta Negra",
+    "en-US": "Morro do Careca and Ponta Negra",
+    "es-ES": "Morro do Careca y Ponta Negra"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Ponta Negra",
+   "categories": [
+    "beaches",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "A praia mais movimentada, com a duna de mais de 100 metros no canto.",
+    "en-US": "The busiest beach, with a dune over 100 meters tall at the end.",
+    "es-ES": "La playa más concurrida, con una duna de más de 100 metros en la esquina."
+   },
+   "about": {
+    "pt-BR": "A subida da duna é proibida para protegê-la, mas ela aparece em qualquer foto. O calçadão tem bares, e a noite se concentra no Alto de Ponta Negra.",
+    "en-US": "Climbing the dune is banned to protect it, but it's in every photo. The promenade has bars, and nightlife gathers in Alto de Ponta Negra.",
+    "es-ES": "Subir la duna está prohibido para protegerla, pero sale en todas las fotos. El paseo tiene bares, y la noche se concentra en Alto de Ponta Negra."
+   },
+   "tips": {
+    "pt-BR": [
+     "Fique no canto do morro para mar mais calmo",
+     "Prove ginga com tapioca"
+    ],
+    "en-US": [
+     "Stay by the dune for calmer water",
+     "Try ginga fish with tapioca"
+    ],
+    "es-ES": [
+     "Quédate junto a la duna para un mar más tranquilo",
+     "Prueba ginga con tapioca"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "any",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "forte-dos-reis-magos",
+   "name": {
+    "pt-BR": "Forte dos Reis Magos",
+    "en-US": "Reis Magos Fort",
+    "es-ES": "Fuerte de los Reyes Magos"
+   },
+   "kind": {
+    "pt-BR": "Fortaleza",
+    "en-US": "Fortress",
+    "es-ES": "Fortaleza"
+   },
+   "neighborhood": "Praia do Forte",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Forte em estrela sobre os recifes, marco do nascimento da cidade.",
+    "en-US": "A star-shaped fort on the reefs, where the city began.",
+    "es-ES": "Fuerte en forma de estrella sobre los arrecifes, donde nació la ciudad."
+   },
+   "about": {
+    "pt-BR": "Os portugueses começaram a obra no Dia de Reis de 1598, na foz do rio Potengi. Uma passarela leva até ele por cima da água.",
+    "en-US": "The Portuguese began it on Epiphany 1598, at the mouth of the Potengi river. A walkway leads to it above the water.",
+    "es-ES": "Los portugueses empezaron la obra el Día de Reyes de 1598, en la desembocadura del río Potengi. Una pasarela lleva hasta él sobre el agua."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá cedo: há pouca sombra",
+     "Repare na ponte Newton Navarro ao lado"
+    ],
+    "en-US": [
+     "Go early: little shade",
+     "Look for the Newton Navarro bridge beside it"
+    ],
+    "es-ES": [
+     "Ve temprano: hay poca sombra",
+     "Mira el puente Newton Navarro al lado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "parque-das-dunas",
+   "name": {
+    "pt-BR": "Parque das Dunas",
+    "en-US": "Dunas Park",
+    "es-ES": "Parque de las Dunas"
+   },
+   "kind": {
+    "pt-BR": "Parque natural",
+    "en-US": "Nature park",
+    "es-ES": "Parque natural"
+   },
+   "neighborhood": "Tirol",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Mata atlântica sobre dunas no meio da cidade, com trilhas.",
+    "en-US": "Atlantic Forest on dunes in the middle of the city, with trails.",
+    "es-ES": "Mata atlántica sobre dunas en medio de la ciudad, con senderos."
+   },
+   "about": {
+    "pt-BR": "O Bosque dos Namorados é a entrada, com parque infantil e viveiro. Dali saem trilhas guiadas, e uma delas termina em vista do mar.",
+    "en-US": "Bosque dos Namorados is the entrance, with a playground and plant nursery. Guided trails start here, one ending in a sea view.",
+    "es-ES": "El Bosque dos Namorados es la entrada, con parque infantil y vivero. De allí salen senderos guiados, y uno termina con vista al mar."
+   },
+   "tips": {
+    "pt-BR": [
+     "As trilhas têm hora marcada: reserve",
+     "Leve água e repelente"
+    ],
+    "en-US": [
+     "Trails run at set times: book",
+     "Bring water and repellent"
+    ],
+    "es-ES": [
+     "Los senderos tienen horario: reserva",
+     "Lleva agua y repelente"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "dunas-de-genipabu",
+    "cajueiro-de-pirangi"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "cajueiro-de-pirangi",
+   "name": {
+    "pt-BR": "Cajueiro de Pirangi",
+    "en-US": "Pirangi Cashew Tree",
+    "es-ES": "Anacardo de Pirangi"
+   },
+   "kind": {
+    "pt-BR": "Parque",
+    "en-US": "Park",
+    "es-ES": "Parque"
+   },
+   "neighborhood": "Parnamirim",
+   "categories": [
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Uma árvore só que cobre mais de 8 mil metros quadrados.",
+    "en-US": "A single tree covering more than 8,000 square meters.",
+    "es-ES": "Un solo árbol que cubre más de 8 mil metros cuadrados."
+   },
+   "about": {
+    "pt-BR": "Os galhos tocam o chão, criam raiz e seguem crescendo, num caso raro. Você anda por passarelas debaixo da copa e sobe a um mirante.",
+    "en-US": "Its branches touch the ground, take root and keep growing, a rare case. You walk on boardwalks under the canopy and climb to a viewpoint.",
+    "es-ES": "Las ramas tocan el suelo, echan raíz y siguen creciendo, un caso raro. Caminas por pasarelas bajo la copa y subes a un mirador."
+   },
+   "tips": {
+    "pt-BR": [
+     "Em dezembro e janeiro há caju no pé",
+     "Junte com as praias do litoral sul"
+    ],
+    "en-US": [
+     "There's fruit in December and January",
+     "Combine it with the south coast beaches"
+    ],
+    "es-ES": [
+     "En diciembre y enero hay fruta",
+     "Combínalo con las playas de la costa sur"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "dunas-de-genipabu",
+    "parque-das-dunas"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "parrachos-de-maracajau",
+   "name": {
+    "pt-BR": "Parrachos de Maracajaú",
+    "en-US": "Maracajaú Reefs",
+    "es-ES": "Arrecifes de Maracajaú"
+   },
+   "kind": {
+    "pt-BR": "Piscinas naturais",
+    "en-US": "Natural pools",
+    "es-ES": "Piscinas naturales"
+   },
+   "neighborhood": "Maxaranguape",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Piscinas de coral a 7 km da costa, para snorkel e mergulho.",
+    "en-US": "Coral pools 7 km offshore for snorkeling and diving.",
+    "es-ES": "Piscinas de coral a 7 km de la costa, para snorkel y buceo."
+   },
+   "about": {
+    "pt-BR": "Fica a cerca de 60 km ao norte de Natal. Lanchas levam a uma plataforma no recife, onde a água fica na altura do peito.",
+    "en-US": "It's about 60 km north of Natal. Speedboats take you to a platform by the reef, where the water is chest-deep.",
+    "es-ES": "Está a unos 60 km al norte de Natal. Lanchas llevan a una plataforma en el arrecife, donde el agua llega al pecho."
+   },
+   "tips": {
+    "pt-BR": [
+     "Escolha dia de maré baixa pela manhã",
+     "Leve remédio para enjoo"
+    ],
+    "en-US": [
+     "Pick a morning low tide day",
+     "Bring seasickness medicine"
+    ],
+    "es-ES": [
+     "Elige un día con marea baja por la mañana",
+     "Lleva algo para el mareo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "dunas-de-genipabu",
+    "parque-das-dunas"
+   ],
+   "popularity": 76,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "centro-de-turismo-de-natal",
+   "name": {
+    "pt-BR": "Centro de Turismo de Natal",
+    "en-US": "Natal Tourism Center",
+    "es-ES": "Centro de Turismo de Natal"
+   },
+   "kind": {
+    "pt-BR": "Compras",
+    "en-US": "Shopping",
+    "es-ES": "Compras"
+   },
+   "neighborhood": "Petrópolis",
+   "categories": [
+    "shopping",
+    "history",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Antigo presídio que virou galeria de artesanato potiguar.",
+    "en-US": "A former prison turned into a gallery of local crafts.",
+    "es-ES": "Antigua cárcel convertida en galería de artesanía local."
+   },
+   "about": {
+    "pt-BR": "As celas viraram lojas de renda, bordado e doces. O prédio fica no alto e tem vista da praia do Meio, com restaurante.",
+    "en-US": "The cells are now shops with lace, embroidery and sweets. The hilltop building overlooks Meio beach and has a restaurant.",
+    "es-ES": "Las celdas son hoy tiendas de encaje, bordado y dulces. El edificio está en lo alto, con vista a la playa do Meio y restaurante."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pergunte pelo forró das quintas",
+     "Compare preços entre as celas"
+    ],
+    "en-US": [
+     "Ask about Thursday forró nights",
+     "Compare prices between cells"
+    ],
+    "es-ES": [
+     "Pregunta por el forró de los jueves",
+     "Compara precios entre celdas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 72,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

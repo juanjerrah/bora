@@ -1,0 +1,592 @@
+{
+ "tagline": {
+  "pt-BR": "Cidade histórica",
+  "en-US": "Historic town",
+  "es-ES": "Ciudad histórica"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 31,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 23,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 21,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 21,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 22,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Praça São Francisco",
+   "wikipedia_title": "Q7214285"
+  },
+  {
+   "name": "Convento de São Francisco",
+   "wikipedia_title": "Q28733325"
+  },
+  {
+   "name": "Museu de Arte Sacra de Sergipe",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Museu Histórico de Sergipe",
+   "wikipedia_title": "Q56200323"
+  }
+ ],
+ "details": [
+  {
+   "slug": "praca-sao-francisco",
+   "name": {
+    "pt-BR": "Praça São Francisco",
+    "en-US": "São Francisco Square",
+    "es-ES": "Plaza São Francisco"
+   },
+   "kind": {
+    "pt-BR": "Praça",
+    "en-US": "Square",
+    "es-ES": "Plaza"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Praça colonial reconhecida pela Unesco, cercada de convento e casarões.",
+    "en-US": "A UNESCO-listed colonial square, framed by a convent and old houses.",
+    "es-ES": "Plaza colonial reconocida por la Unesco, rodeada de convento y casonas."
+   },
+   "about": {
+    "pt-BR": "Foi traçada quando as coroas de Portugal e Espanha estavam unidas e mistura os dois modos de fazer cidade. São Cristóvão é uma das cidades mais antigas do Brasil.",
+    "en-US": "It was laid out when the Portuguese and Spanish crowns were united and blends both ways of planning a town. São Cristóvão is among Brazil's oldest towns.",
+    "es-ES": "Se trazó cuando las coronas de Portugal y España estaban unidas y mezcla las dos formas de hacer ciudad. São Cristóvão es una de las ciudades más antiguas de Brasil."
+   },
+   "tips": {
+    "pt-BR": [
+     "Sente no cruzeiro e olhe em volta",
+     "Dá para vir de Aracaju em meio dia"
+    ],
+    "en-US": [
+     "Sit by the cross and look around",
+     "It's an easy half day from Aracaju"
+    ],
+    "es-ES": [
+     "Siéntate junto al crucero y mira alrededor",
+     "Desde Aracaju basta medio día"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [
+    "convento-de-sao-francisco"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "convento-de-sao-francisco",
+   "name": {
+    "pt-BR": "Convento de São Francisco",
+    "en-US": "Convent of São Francisco",
+    "es-ES": "Convento de São Francisco"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Igreja e convento franciscanos que dão nome à praça.",
+    "en-US": "The Franciscan church and convent that give the square its name.",
+    "es-ES": "Iglesia y convento franciscanos que dan nombre a la plaza."
+   },
+   "about": {
+    "pt-BR": "O conjunto começou no século 17 e tem claustro de pedra trabalhada. Uma parte abriga o museu de arte sacra.",
+    "en-US": "Work began in the 17th century, and the cloister has carved stonework. Part of it houses the sacred art museum.",
+    "es-ES": "El conjunto empezó en el siglo XVII y tiene un claustro de piedra labrada. Una parte alberga el museo de arte sacro."
+   },
+   "tips": {
+    "pt-BR": [
+     "Repare nas colunas do claustro",
+     "Confira se não há missa"
+    ],
+    "en-US": [
+     "Look closely at the cloister columns",
+     "Check there's no mass on"
+    ],
+    "es-ES": [
+     "Fíjate en las columnas del claustro",
+     "Comprueba que no haya misa"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praca-sao-francisco"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-de-arte-sacra-de-sergipe",
+   "name": {
+    "pt-BR": "Museu de Arte Sacra de Sergipe",
+    "en-US": "Sergipe Museum of Sacred Art",
+    "es-ES": "Museo de Arte Sacro de Sergipe"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Imagens, pratas e altares que vieram das igrejas de Sergipe.",
+    "en-US": "Statues, silver and altars gathered from Sergipe's churches.",
+    "es-ES": "Imágenes, platería y altares procedentes de las iglesias de Sergipe."
+   },
+   "about": {
+    "pt-BR": "Funciona dentro do convento franciscano e tem peças dos séculos 17 ao 20. O teto pintado da capela é parte da visita.",
+    "en-US": "It's inside the Franciscan convent, with pieces from the 17th to the 20th centuries. The chapel's painted ceiling is part of the visit.",
+    "es-ES": "Funciona dentro del convento franciscano, con piezas de los siglos XVII al XX. El techo pintado de la capilla forma parte de la visita."
+   },
+   "tips": {
+    "pt-BR": [
+     "Olhe para cima na capela",
+     "Visita curta: junte com a praça"
+    ],
+    "en-US": [
+     "Look up in the chapel",
+     "It's a short visit: pair it with the square"
+    ],
+    "es-ES": [
+     "Mira hacia arriba en la capilla",
+     "Visita corta: combínala con la plaza"
+    ]
+   },
+   "lat": -11.015,
+   "lng": -37.20583,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-historico-de-sergipe"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-historico-de-sergipe",
+   "name": {
+    "pt-BR": "Museu Histórico de Sergipe",
+    "en-US": "Sergipe Historical Museum",
+    "es-ES": "Museo Histórico de Sergipe"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A história do estado no antigo palácio do governo provincial.",
+    "en-US": "The state's history in the former provincial government palace.",
+    "es-ES": "La historia del estado en el antiguo palacio del gobierno provincial."
+   },
+   "about": {
+    "pt-BR": "São Cristóvão foi capital até 1855, quando Aracaju tomou o lugar. O museu mostra móveis, pinturas e objetos daquele tempo.",
+    "en-US": "São Cristóvão was the capital until 1855, when Aracaju took over. The museum shows furniture, paintings and objects from that time.",
+    "es-ES": "São Cristóvão fue capital hasta 1855, cuando la sustituyó Aracaju. El museo muestra muebles, pinturas y objetos de aquella época."
+   },
+   "tips": {
+    "pt-BR": [
+     "Procure as telas de Horácio Hora",
+     "Fica na praça São Francisco"
+    ],
+    "en-US": [
+     "Look for Horácio Hora's paintings",
+     "It's on São Francisco square"
+    ],
+    "es-ES": [
+     "Busca los cuadros de Horácio Hora",
+     "Está en la plaza São Francisco"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "museu-de-arte-sacra-de-sergipe"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

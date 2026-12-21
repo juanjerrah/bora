@@ -153,10 +153,60 @@ func TestRefine(t *testing.T) {
 			}
 		})
 	}
-	for _, bad := range []Trip{{0, 2, "morning", nil}, {13, 2, "morning", nil}, {1, 0, "morning", nil}, {1, 15, "morning", nil}, {1, 2, "sunset", nil}} {
+	for _, bad := range []Trip{{Month: 0, Days: 2, FreeTime: "morning"}, {Month: 13, Days: 2, FreeTime: "morning"}, {Month: 1, Days: 0, FreeTime: "morning"}, {Month: 1, Days: 15, FreeTime: "morning"}, {Month: 1, Days: 2, FreeTime: "sunset"}} {
 		it := sample()
 		if err := it.Refine(bad); !errors.Is(err, ErrInvalid) || show(it) != same || it.Month != 0 {
 			t.Errorf("%+v: %v", bad, err)
 		}
+	}
+}
+
+func TestArrange(t *testing.T) {
+	const same = "1:a/morning 1:b/afternoon 1:c/night 2:d/morning 0:e 0:f"
+	tests := []struct {
+		name string
+		plan []Item
+		want string
+	}{
+		{"plano vazio: todos ficam sem dia", []Item{}, "0:a 0:b 0:c 0:d 0:e 0:f"},
+		{"na ordem do plano, dia por dia", []Item{{"e", 2, Afternoon}, {"a", 1, Morning}, {"d", 2, Morning}, {"f", 1, Night}},
+			"1:a/morning 1:f/night 2:e/afternoon 2:d/afternoon 0:b 0:c"},
+		{"período que andaria para trás fica com o anterior", []Item{{"c", 1, Night}, {"a", 1, Morning}, {"b", 1, Sunset}},
+			"1:c/night 1:a/night 1:b/night 0:d 0:e 0:f"},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			it := sample()
+			if err := it.Arrange(tt.plan); err != nil {
+				t.Fatal(err)
+			}
+			if got := show(it); got != tt.want {
+				t.Errorf("\ntenho %s\nquero %s", got, tt.want)
+			}
+		})
+	}
+	for name, bad := range map[string][]Item{
+		"fora do roteiro": {{"x", 1, Morning}},
+		"repetido":        {{"a", 1, Morning}, {"a", 2, Morning}},
+		"dia 0":           {{"a", 0, Morning}},
+		"dia a mais":      {{"a", 3, Morning}},
+		"sem período":     {{"a", 1, ""}},
+	} {
+		it := sample()
+		if err := it.Arrange(bad); !errors.Is(err, ErrInvalid) || show(it) != same {
+			t.Errorf("%s: %v %s", name, err, show(it))
+		}
+	}
+}
+
+func TestRefineComPlano(t *testing.T) {
+	it := sample()
+	trip := Trip{Month: 1, Days: 3, FreeTime: "full_day", Changes: []Change{{Add: "x"}},
+		Plan: []Item{{"x", 3, Morning}, {"d", 1, Afternoon}, {"a", 3, Night}}}
+	if err := it.Refine(trip); err != nil {
+		t.Fatal(err)
+	}
+	if got, want := show(it), "1:d/afternoon 3:x/morning 3:a/night 0:b 0:c 0:e 0:f"; got != want || it.Days != 3 {
+		t.Errorf("\ntenho %s\nquero %s", got, want)
 	}
 }

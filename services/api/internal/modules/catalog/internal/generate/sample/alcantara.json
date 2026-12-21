@@ -1,0 +1,697 @@
+{
+ "tagline": {
+  "pt-BR": "Ruínas e doce de espécie",
+  "en-US": "Ruins and coconut sweets",
+  "es-ES": "Ruinas y dulces de coco"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 25,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 26,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 26,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 26,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 26,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 26,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 26,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Praça da Matriz",
+   "wikipedia_title": "Q134974505"
+  },
+  {
+   "name": "Museu Casa Histórica de Alcântara",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Igreja de Nossa Senhora do Carmo",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Doce de espécie nas casas de Alcântara",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Ilha do Livramento",
+   "wikipedia_title": "Q22031558"
+  }
+ ],
+ "details": [
+  {
+   "slug": "praca-da-matriz",
+   "name": {
+    "pt-BR": "Praça da Matriz",
+    "en-US": "Matriz Square",
+    "es-ES": "Plaza da Matriz"
+   },
+   "kind": {
+    "pt-BR": "Praça",
+    "en-US": "Square",
+    "es-ES": "Plaza"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Ruínas da igreja de São Matias e o pelourinho, num gramado.",
+    "en-US": "The ruins of São Matias church and the pillory, on a green.",
+    "es-ES": "Las ruinas de la iglesia de São Matias y la picota, en un césped."
+   },
+   "about": {
+    "pt-BR": "A cidade enriqueceu com o algodão no século 18 e parou no tempo com o fim da escravidão. O pelourinho é um dos mais bem conservados do país.",
+    "en-US": "The town grew rich on cotton in the 18th century and froze in time after slavery ended. The pillory is among the best preserved in the country.",
+    "es-ES": "La ciudad se enriqueció con el algodón en el siglo XVIII y se detuvo en el tiempo con el fin de la esclavitud. La picota es una de las mejor conservadas del país."
+   },
+   "tips": {
+    "pt-BR": [
+     "Venha de barco de São Luís conforme a maré",
+     "Leve chapéu"
+    ],
+    "en-US": [
+     "Come by boat from São Luís according to the tide",
+     "Bring a hat"
+    ],
+    "es-ES": [
+     "Ven en barco desde São Luís según la marea",
+     "Lleva sombrero"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 90,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [
+    "igreja-de-nossa-senhora-do-carmo"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-casa-historica-de-alcantara",
+   "name": {
+    "pt-BR": "Museu Casa Histórica de Alcântara",
+    "en-US": "Alcântara Historic House Museum",
+    "es-ES": "Museo Casa Histórica de Alcântara"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Sobrado com móveis e objetos das famílias do algodão.",
+    "en-US": "A townhouse with furniture and objects from the cotton families.",
+    "es-ES": "Casona con muebles y objetos de las familias del algodón."
+   },
+   "about": {
+    "pt-BR": "Mostra a vida dos barões e também a de quem foi escravizado para sustentá-la. O casarão tem azulejos e vista da praça.",
+    "en-US": "It shows how the barons lived, and also the enslaved people who sustained it. The house has tiles and a view of the square.",
+    "es-ES": "Muestra la vida de los barones y también la de quienes fueron esclavizados para sostenerla. La casona tiene azulejos y vista a la plaza."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confirme o horário no cais",
+     "Junte com a praça"
+    ],
+    "en-US": [
+     "Confirm hours at the pier",
+     "Pair it with the square"
+    ],
+    "es-ES": [
+     "Confirma el horario en el muelle",
+     "Combínalo con la plaza"
+    ]
+   },
+   "lat": -2.40851,
+   "lng": -44.41797,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "igreja-de-nossa-senhora-do-carmo",
+   "name": {
+    "pt-BR": "Igreja de Nossa Senhora do Carmo",
+    "en-US": "Church of Nossa Senhora do Carmo",
+    "es-ES": "Iglesia de Nossa Senhora do Carmo"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Altar barroco dourado, ao lado das ruínas do convento.",
+    "en-US": "A gilded baroque altar beside convent ruins.",
+    "es-ES": "Altar barroco dorado, junto a las ruinas del convento."
+   },
+   "about": {
+    "pt-BR": "É do século 17 e a mais bem conservada da cidade. Durante a Festa do Divino, em maio ou junho, fica no centro das celebrações.",
+    "en-US": "It dates from the 17th century and is the town's best preserved. During the Divino festival, in May or June, it's at the heart of the celebrations.",
+    "es-ES": "Es del siglo XVII y la mejor conservada de la ciudad. Durante la Fiesta del Divino, en mayo o junio, está en el centro de las celebraciones."
+   },
+   "tips": {
+    "pt-BR": [
+     "Ande pelas ruínas ao lado",
+     "Na Festa do Divino, reserve cedo"
+    ],
+    "en-US": [
+     "Walk through the ruins alongside",
+     "Book early for the Divino festival"
+    ],
+    "es-ES": [
+     "Camina por las ruinas de al lado",
+     "En la Fiesta del Divino, reserva pronto"
+    ]
+   },
+   "lat": -2.40703,
+   "lng": -44.41519,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 45,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praca-da-matriz"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "doce-de-especie-nas-casas-de-alcantara",
+   "name": {
+    "pt-BR": "Doce de espécie nas casas de Alcântara",
+    "en-US": "Alcântara's Doce de Espécie",
+    "es-ES": "Dulce de espécie en las casas de Alcântara"
+   },
+   "kind": {
+    "pt-BR": "Gastronomia",
+    "en-US": "Food",
+    "es-ES": "Gastronomía"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "food",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O doce de coco em forma de tartaruga, feito em casa.",
+    "en-US": "A turtle-shaped coconut sweet, made in people's homes.",
+    "es-ES": "El dulce de coco con forma de tortuga, hecho en casa."
+   },
+   "about": {
+    "pt-BR": "A receita ganhou fama na Festa do Divino, quando era dada aos convidados. Doceiras vendem na janela, na rua das Mercês e no centro.",
+    "en-US": "The recipe became famous at the Divino festival, when it was given to guests. Makers sell it from their windows, on Mercês street and downtown.",
+    "es-ES": "La receta se hizo famosa en la Fiesta del Divino, cuando se daba a los invitados. Las dulceras venden en la ventana, en la calle das Mercês y el centro."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve uma caixa para a viagem",
+     "Peça para ver a massa sendo feita"
+    ],
+    "en-US": [
+     "Take a box with you",
+     "Ask to see the dough being made"
+    ],
+    "es-ES": [
+     "Llévate una caja",
+     "Pide ver cómo hacen la masa"
+    ]
+   },
+   "lat": -2.40767,
+   "lng": -44.41638,
+   "duration_min_minutes": 20,
+   "duration_max_minutes": 45,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "ilha-do-livramento",
+   "name": {
+    "pt-BR": "Ilha do Livramento",
+    "en-US": "Livramento Island",
+    "es-ES": "Isla do Livramento"
+   },
+   "kind": {
+    "pt-BR": "Ilha",
+    "en-US": "Island",
+    "es-ES": "Isla"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Praia quase vazia em frente à cidade, com vista das ruínas.",
+    "en-US": "A near-empty beach facing the town, with views of the ruins.",
+    "es-ES": "Playa casi vacía frente a la ciudad, con vista a las ruinas."
+   },
+   "about": {
+    "pt-BR": "A travessia de canoa é curta. Não há comércio, então é um passeio de poucas horas com água e lanche na mochila.",
+    "en-US": "The canoe crossing is short. There are no shops, so it's a trip of a few hours with water and snacks in your bag.",
+    "es-ES": "El cruce en canoa es corto. No hay comercio, así que es un paseo de pocas horas con agua y comida en la mochila."
+   },
+   "tips": {
+    "pt-BR": [
+     "Combine o horário da volta",
+     "Leve sombra"
+    ],
+    "en-US": [
+     "Agree on a pickup time",
+     "Bring shade"
+    ],
+    "es-ES": [
+     "Acuerda la hora de vuelta",
+     "Lleva sombra"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

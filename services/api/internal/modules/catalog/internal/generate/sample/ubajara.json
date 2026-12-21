@@ -1,0 +1,698 @@
+{
+ "tagline": {
+  "pt-BR": "Gruta e serra",
+  "en-US": "Cave and hills",
+  "es-ES": "Cueva y sierra"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 19,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 19,
+   "temp_max_c": 26,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 19,
+   "temp_max_c": 25,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 19,
+   "temp_max_c": 25,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 20,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 19,
+   "temp_max_c": 25,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 18,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 18,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 18,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 19,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 19,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Parque Nacional de Ubajara",
+   "wikipedia_title": "Q631981"
+  },
+  {
+   "name": "Gruta de Ubajara",
+   "wikipedia_title": "Q5612349"
+  },
+  {
+   "name": "Cachoeira do Frade",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Bica do Ipu",
+   "wikipedia_title": "Q2891099"
+  },
+  {
+   "name": "Viçosa do Ceará",
+   "wikipedia_title": "Q2021075"
+  }
+ ],
+ "details": [
+  {
+   "slug": "parque-nacional-de-ubajara",
+   "name": {
+    "pt-BR": "Parque Nacional de Ubajara",
+    "en-US": "Ubajara National Park",
+    "es-ES": "Parque Nacional de Ubajara"
+   },
+   "kind": {
+    "pt-BR": "Parque natural",
+    "en-US": "Nature park",
+    "es-ES": "Parque natural"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Mirantes, cachoeiras e mata na borda da serra da Ibiapaba.",
+    "en-US": "Viewpoints, waterfalls and forest on the edge of the Ibiapaba range.",
+    "es-ES": "Miradores, cascadas y selva en el borde de la sierra de Ibiapaba."
+   },
+   "about": {
+    "pt-BR": "O parque é pequeno e protege a escarpa onde a mata úmida encontra o sertão. As trilhas são guiadas e ligam o alto à gruta.",
+    "en-US": "The park is small and protects the escarpment where moist forest meets dry backlands. Guided trails link the top to the cave.",
+    "es-ES": "El parque es pequeño y protege el escarpe donde la selva húmeda se une al sertón. Los senderos son guiados y conectan lo alto con la cueva."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue cedo para fazer a trilha longa",
+     "Leve água"
+    ],
+    "en-US": [
+     "Arrive early for the long trail",
+     "Bring water"
+    ],
+    "es-ES": [
+     "Llega temprano para el sendero largo",
+     "Lleva agua"
+    ]
+   },
+   "lat": -3.8388,
+   "lng": -40.8982,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "gruta-de-ubajara",
+    "cachoeira-do-frade"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "gruta-de-ubajara",
+   "name": {
+    "pt-BR": "Gruta de Ubajara",
+    "en-US": "Ubajara Cave",
+    "es-ES": "Cueva de Ubajara"
+   },
+   "kind": {
+    "pt-BR": "Gruta",
+    "en-US": "Cave",
+    "es-ES": "Gruta"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Salões iluminados com estalactites, a meio caminho da escarpa.",
+    "en-US": "Lit chambers with stalactites, halfway down the escarpment.",
+    "es-ES": "Salones iluminados con estalactitas, a mitad del escarpe."
+   },
+   "about": {
+    "pt-BR": "O bondinho desce a serra até a entrada da gruta, e a trilha faz o mesmo caminho a pé. Dentro, um guia mostra as salas abertas à visita.",
+    "en-US": "A cable car runs down to the cave entrance, and a trail does the same on foot. Inside, a guide shows the chambers open to visitors.",
+    "es-ES": "El teleférico baja la sierra hasta la entrada de la cueva, y un sendero hace el mismo camino a pie. Dentro, un guía muestra las salas abiertas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confirme se o bondinho está funcionando",
+     "Use tênis"
+    ],
+    "en-US": [
+     "Check whether the cable car is running",
+     "Wear sneakers"
+    ],
+    "es-ES": [
+     "Confirma si el teleférico funciona",
+     "Usa zapatillas"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "parque-nacional-de-ubajara",
+    "cachoeira-do-frade"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "cachoeira-do-frade",
+   "name": {
+    "pt-BR": "Cachoeira do Frade",
+    "en-US": "Frade Waterfall",
+    "es-ES": "Cascada do Frade"
+   },
+   "kind": {
+    "pt-BR": "Cachoeira",
+    "en-US": "Waterfall",
+    "es-ES": "Cascada"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Queda entre paredões e mata, com poço para banho.",
+    "en-US": "A fall between rock walls and forest, with a pool.",
+    "es-ES": "Salto entre paredes de roca y selva, con poza para bañarse."
+   },
+   "about": {
+    "pt-BR": "Fica nos arredores da cidade, com trilha curta. O volume muda muito: é forte no primeiro semestre e fino depois.",
+    "en-US": "It's just outside town, on a short trail. Flow varies a lot: strong in the first half of the year, thin later.",
+    "es-ES": "Está en las afueras de la ciudad, con sendero corto. El caudal cambia mucho: fuerte en el primer semestre y escaso después."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá na época das chuvas",
+     "Cuidado com pedra molhada"
+    ],
+    "en-US": [
+     "Go in the rainy season",
+     "Watch for wet rocks"
+    ],
+    "es-ES": [
+     "Ve en época de lluvias",
+     "Cuidado con la piedra mojada"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "parque-nacional-de-ubajara",
+    "gruta-de-ubajara"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "bica-do-ipu",
+   "name": {
+    "pt-BR": "Bica do Ipu",
+    "en-US": "Bica do Ipu Waterfall",
+    "es-ES": "Cascada Bica do Ipu"
+   },
+   "kind": {
+    "pt-BR": "Cachoeira",
+    "en-US": "Waterfall",
+    "es-ES": "Cascada"
+   },
+   "neighborhood": "Ipu",
+   "categories": [
+    "nature",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Queda de mais de 100 metros, cenário da lenda de Iracema.",
+    "en-US": "A drop of over 100 meters, set in the legend of Iracema.",
+    "es-ES": "Salto de más de 100 metros, escenario de la leyenda de Iracema."
+   },
+   "about": {
+    "pt-BR": "Fica em Ipu, na mesma serra, a cerca de duas horas. No romance de José de Alencar, a índia Iracema se banhava ali.",
+    "en-US": "It's in Ipu, on the same range, about two hours away. In José de Alencar's novel, Iracema bathed here.",
+    "es-ES": "Está en Ipu, en la misma sierra, a unas dos horas. En la novela de José de Alencar, Iracema se bañaba allí."
+   },
+   "tips": {
+    "pt-BR": [
+     "Só vale com água: vá de janeiro a junho",
+     "Leve roupa de banho"
+    ],
+    "en-US": [
+     "Only worth it with water: January to June",
+     "Bring swimwear"
+    ],
+    "es-ES": [
+     "Solo vale con agua: de enero a junio",
+     "Lleva bañador"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 360,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "parque-nacional-de-ubajara",
+    "gruta-de-ubajara"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "vicosa-do-ceara",
+   "name": {
+    "pt-BR": "Viçosa do Ceará",
+    "en-US": "Viçosa do Ceará",
+    "es-ES": "Viçosa do Ceará"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Viçosa do Ceará",
+   "categories": [
+    "history",
+    "food",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Cidade histórica da serra, com igreja jesuíta e mirante.",
+    "en-US": "A historic hill town with a Jesuit church and viewpoint.",
+    "es-ES": "Ciudad histórica de la sierra, con iglesia jesuita y mirador."
+   },
+   "about": {
+    "pt-BR": "O centro tombado guarda casas dos séculos 18 e 19. Uma escadaria leva à igreja do Céu, no alto, e a cachaça local é parte do passeio.",
+    "en-US": "The listed center keeps 18th and 19th-century houses. A stairway leads to the hilltop Igreja do Céu, and local cachaça is part of the trip.",
+    "es-ES": "El centro protegido guarda casas de los siglos XVIII y XIX. Una escalinata lleva a la iglesia do Céu, en lo alto, y la cachaza local es parte del paseo."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba à igreja do Céu no fim da tarde",
+     "Leve casaco"
+    ],
+    "en-US": [
+     "Climb to Igreja do Céu in late afternoon",
+     "Bring a jacket"
+    ],
+    "es-ES": [
+     "Sube a la iglesia do Céu al final de la tarde",
+     "Lleva chaqueta"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

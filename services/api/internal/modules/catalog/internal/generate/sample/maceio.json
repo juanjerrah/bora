@@ -1,0 +1,816 @@
+{
+ "tagline": {
+  "pt-BR": "Mar verde e piscinas",
+  "en-US": "Green sea and pools",
+  "es-ES": "Mar verde y piscinas"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 26,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 26,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Piscinas naturais da Pajuçara",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Ponta Verde",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia do Gunga",
+   "wikipedia_title": "Q3390855"
+  },
+  {
+   "name": "Pontal da Barra",
+   "wikipedia_title": "Q10351287"
+  },
+  {
+   "name": "Lagoa Mundaú",
+   "wikipedia_title": "Q1808731"
+  },
+  {
+   "name": "Museu Théo Brandão",
+   "wikipedia_title": "Q10333634"
+  }
+ ],
+ "details": [
+  {
+   "slug": "piscinas-naturais-da-pajucara",
+   "name": {
+    "pt-BR": "Piscinas naturais da Pajuçara",
+    "en-US": "Pajuçara Natural Pools",
+    "es-ES": "Piscinas naturales de Pajuçara"
+   },
+   "kind": {
+    "pt-BR": "Piscinas naturais",
+    "en-US": "Natural pools",
+    "es-ES": "Piscinas naturales"
+   },
+   "neighborhood": "Pajuçara",
+   "categories": [
+    "nature",
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Jangada até piscinas claras a uns 2 km da praia.",
+    "en-US": "A sailing raft to clear pools about 2 km offshore.",
+    "es-ES": "Jangada hasta piscinas claras a unos 2 km de la playa."
+   },
+   "about": {
+    "pt-BR": "Os jangadeiros saem da areia da Pajuçara quando a maré baixa. Você fica com água na cintura, entre peixes, e volta quando o mar sobe.",
+    "en-US": "Raftsmen leave Pajuçara beach when the tide drops. You stand in waist-deep water among fish and head back as the sea rises.",
+    "es-ES": "Los jangadeiros salen de la arena de Pajuçara cuando baja la marea. Te quedas con el agua a la cintura, entre peces, y vuelves cuando sube el mar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Só acontece com maré baixa: olhe a tábua",
+     "Não alimente os peixes"
+    ],
+    "en-US": [
+     "It only runs at low tide: check the table",
+     "Don't feed the fish"
+    ],
+    "es-ES": [
+     "Solo hay con marea baja: mira la tabla",
+     "No des de comer a los peces"
+    ]
+   },
+   "lat": -9.66941,
+   "lng": -35.71357,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "lagoa-mundau"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-ponta-verde",
+   "name": {
+    "pt-BR": "Praia de Ponta Verde",
+    "en-US": "Ponta Verde Beach",
+    "es-ES": "Playa de Ponta Verde"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Ponta Verde",
+   "categories": [
+    "beaches",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "A praia urbana do farolzinho, com coqueiros e calçadão.",
+    "en-US": "The city beach with the little lighthouse, palms and a promenade.",
+    "es-ES": "La playa urbana del pequeño faro, con cocoteros y paseo."
+   },
+   "about": {
+    "pt-BR": "O mar é verde e calmo por causa dos recifes. O calçadão liga Ponta Verde à Pajuçara e à Jatiúca, com bares, feirinha e ciclovia.",
+    "en-US": "The sea is green and calm thanks to the reefs. The promenade links Ponta Verde with Pajuçara and Jatiúca, with bars, a craft market and a bike path.",
+    "es-ES": "El mar es verde y tranquilo gracias a los arrecifes. El paseo une Ponta Verde con Pajuçara y Jatiúca, con bares, mercadillo y carril bici."
+   },
+   "tips": {
+    "pt-BR": [
+     "Domingo parte da avenida fecha para carros",
+     "Prove a tapioca na orla"
+    ],
+    "en-US": [
+     "Part of the avenue closes to cars on Sundays",
+     "Try tapioca on the seafront"
+    ],
+    "es-ES": [
+     "El domingo parte de la avenida cierra al tráfico",
+     "Prueba la tapioca en el paseo"
+    ]
+   },
+   "lat": -9.66031,
+   "lng": -35.69711,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "any",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-do-gunga"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-do-gunga",
+   "name": {
+    "pt-BR": "Praia do Gunga",
+    "en-US": "Gunga Beach",
+    "es-ES": "Playa de Gunga"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Roteiro",
+   "categories": [
+    "beaches",
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Coqueiral entre a lagoa e o mar, visto de um mirante na estrada.",
+    "en-US": "A palm grove between lagoon and sea, seen from a roadside viewpoint.",
+    "es-ES": "Un palmeral entre la laguna y el mar, visto desde un mirador en la carretera."
+   },
+   "about": {
+    "pt-BR": "Fica a cerca de 30 km ao sul da capital, na foz da lagoa do Roteiro. De quadriciclo ou buggy você vai pela areia até as falésias coloridas.",
+    "en-US": "It's about 30 km south of the city, at the mouth of Roteiro lagoon. By quad or buggy you can follow the sand to colored cliffs.",
+    "es-ES": "Está a unos 30 km al sur de la capital, en la boca de la laguna de Roteiro. En quad o buggy vas por la arena hasta los acantilados de colores."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pare no mirante antes de descer",
+     "Leve chapéu: o sol é forte"
+    ],
+    "en-US": [
+     "Stop at the viewpoint before heading down",
+     "Bring a hat: strong sun"
+    ],
+    "es-ES": [
+     "Para en el mirador antes de bajar",
+     "Lleva sombrero: el sol es fuerte"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 300,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-ponta-verde"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "pontal-da-barra",
+   "name": {
+    "pt-BR": "Pontal da Barra",
+    "en-US": "Pontal da Barra",
+    "es-ES": "Pontal da Barra"
+   },
+   "kind": {
+    "pt-BR": "Bairro",
+    "en-US": "Neighborhood",
+    "es-ES": "Barrio"
+   },
+   "neighborhood": "Pontal da Barra",
+   "categories": [
+    "shopping",
+    "food",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Bairro de rendeiras, onde o filé é bordado na porta de casa.",
+    "en-US": "A lacemakers' neighborhood, where filé is stitched on doorsteps.",
+    "es-ES": "Barrio de encajeras, donde el filé se borda en la puerta de casa."
+   },
+   "about": {
+    "pt-BR": "Fica entre a lagoa Mundaú e o mar. As lojas vendem direto de quem faz, e dali saem barcos para o passeio das nove ilhas.",
+    "en-US": "It sits between Mundaú lagoon and the sea. Shops sell straight from the makers, and boats leave here for the nine-islands tour.",
+    "es-ES": "Está entre la laguna Mundaú y el mar. Las tiendas venden directamente de quien lo hace, y de allí salen barcos para el paseo de las nueve islas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compare antes de comprar",
+     "Coma sururu num restaurante da lagoa"
+    ],
+    "en-US": [
+     "Compare before buying",
+     "Try sururu mussels by the lagoon"
+    ],
+    "es-ES": [
+     "Compara antes de comprar",
+     "Come sururu en un restaurante de la laguna"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 150,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "lagoa-mundau",
+   "name": {
+    "pt-BR": "Lagoa Mundaú",
+    "en-US": "Mundaú Lagoon",
+    "es-ES": "Laguna Mundaú"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "Pontal da Barra",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Passeio de escuna pelas ilhas da lagoa até o encontro com o mar.",
+    "en-US": "A schooner ride past the lagoon's islands to where it meets the sea.",
+    "es-ES": "Paseo en goleta por las islas de la laguna hasta donde se une al mar."
+   },
+   "about": {
+    "pt-BR": "O roteiro é conhecido como nove ilhas e passa por manguezais e vilas de pescadores. A parada na Prainha, na barra, tem banho e petiscos.",
+    "en-US": "The route is known as the nine islands and passes mangroves and fishing villages. A stop at Prainha, by the inlet, has swimming and snacks.",
+    "es-ES": "La ruta se conoce como nueve islas y pasa por manglares y pueblos de pescadores. La parada en Prainha, en la barra, tiene baño y tapas."
+   },
+   "tips": {
+    "pt-BR": [
+     "A saída da tarde pega o pôr do sol",
+     "Leve repelente"
+    ],
+    "en-US": [
+     "The afternoon trip catches the sunset",
+     "Bring repellent"
+    ],
+    "es-ES": [
+     "La salida de la tarde pilla el atardecer",
+     "Lleva repelente"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "piscinas-naturais-da-pajucara"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-theo-brandao",
+   "name": {
+    "pt-BR": "Museu Théo Brandão",
+    "en-US": "Théo Brandão Museum",
+    "es-ES": "Museo Théo Brandão"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Arte popular e folguedos de Alagoas num casarão na orla do centro.",
+    "en-US": "Folk art and festivities of Alagoas in a downtown seafront mansion.",
+    "es-ES": "Arte popular y fiestas de Alagoas en una casona frente al mar, en el centro."
+   },
+   "about": {
+    "pt-BR": "O acervo da universidade federal reúne ex-votos, chapéus de guerreiro, brinquedos e cerâmica. É a melhor introdução à cultura do estado.",
+    "en-US": "The federal university's collection has votive offerings, guerreiro hats, toys and pottery. It's the best primer on the state's culture.",
+    "es-ES": "La colección de la universidad federal reúne exvotos, sombreros de guerreiro, juguetes y cerámica. Es la mejor introducción a la cultura del estado."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pergunte pelas apresentações de folguedos",
+     "Bom para dia de chuva"
+    ],
+    "en-US": [
+     "Ask about folk performances",
+     "Good for a rainy day"
+    ],
+    "es-ES": [
+     "Pregunta por las presentaciones folclóricas",
+     "Bueno para un día de lluvia"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 76,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

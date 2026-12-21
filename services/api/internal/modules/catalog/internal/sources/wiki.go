@@ -55,11 +55,26 @@ type Article struct {
 
 const maxExtract = 1200
 
-// Articles busca os artigos pelo título em inglês, seguindo redirecionamentos. Títulos que
-// não existem ou são página de desambiguação ficam fora do mapa.
+// wikidataItem reconhece um item do Wikidata no lugar do título: muito lugar tem item, com
+// coordenada e foto, mas não tem artigo em inglês.
+var wikidataItem = regexp.MustCompile(`^Q[1-9][0-9]*$`)
+
+// Articles busca os artigos pelo título em inglês, seguindo redirecionamentos, ou pelo item do
+// Wikidata (Q123). O que não existe ou é página de desambiguação fica fora do mapa.
 func (c *Client) Articles(ctx context.Context, titles []string) (map[string]Article, error) {
 	out := map[string]Article{}
-	for chunk := range slices.Chunk(titles, 20) { // limite da API para trechos
+	var names, items []string
+	for _, t := range titles {
+		if wikidataItem.MatchString(t) {
+			items = append(items, t)
+		} else {
+			names = append(names, t)
+		}
+	}
+	if err := c.items(ctx, items, out); err != nil {
+		return nil, err
+	}
+	for chunk := range slices.Chunk(names, 20) { // limite da API para trechos
 		var res struct {
 			Query struct {
 				Normalized, Redirects []struct{ From, To string }
@@ -111,8 +126,32 @@ func (c *Client) Articles(ctx context.Context, titles []string) (map[string]Arti
 	return out, c.fillGeo(ctx, out)
 }
 
+// items põe em out os itens do Wikidata que existem.
+func (c *Client) items(ctx context.Context, ids []string, out map[string]Article) error {
+	for chunk := range slices.Chunk(ids, 50) { // limite da API
+		found, err := c.entities(ctx, chunk)
+		if err != nil {
+			return err
+		}
+		for _, id := range chunk {
+			e, ok := found[id]
+			if !ok || e.Missing != nil {
+				continue
+			}
+			a := Article{Title: e.SiteLinks["enwiki"].Title, WikidataID: id}
+			if a.Geo = e.geo(); a.Geo != nil {
+				a.GeoSource = "wikidata"
+			}
+			out[id] = a
+		}
+	}
+	return nil
+}
+
 type entity struct {
-	Claims map[string][]struct {
+	Missing   *string // presente, e vazio, quando o item não existe
+	SiteLinks map[string]struct{ Title string }
+	Claims    map[string][]struct {
 		MainSnak struct {
 			DataValue struct{ Value json.RawMessage }
 		}
@@ -129,10 +168,20 @@ func (e entity) claim(property string, v any) bool {
 	return false
 }
 
+// geo é a coordenada do item, se houver.
+func (e entity) geo() *domain.Point {
+	var at struct{ Latitude, Longitude float64 }
+	if !e.claim("P625", &at) {
+		return nil
+	}
+	return &domain.Point{Lat: at.Latitude, Lng: at.Longitude}
+}
+
 func (c *Client) entities(ctx context.Context, ids []string) (map[string]entity, error) {
 	var res struct{ Entities map[string]entity }
 	err := c.get(ctx, c.WikidataURL, url.Values{
-		"action": {"wbgetentities"}, "ids": {strings.Join(ids, "|")}, "props": {"claims"}, "format": {"json"},
+		"action": {"wbgetentities"}, "ids": {strings.Join(ids, "|")}, "format": {"json"},
+		"props": {"claims|sitelinks"}, "sitefilter": {"enwiki"},
 	}, nil, &res)
 	return res.Entities, err
 }
@@ -151,9 +200,11 @@ func (c *Client) fillGeo(ctx context.Context, articles map[string]Article) error
 			return err
 		}
 		for title, a := range articles {
-			var at struct{ Latitude, Longitude float64 }
-			if a.Geo == nil && found[a.WikidataID].claim("P625", &at) {
-				a.Geo, a.GeoSource = &domain.Point{Lat: at.Latitude, Lng: at.Longitude}, "wikidata"
+			if a.Geo != nil {
+				continue
+			}
+			if a.Geo = found[a.WikidataID].geo(); a.Geo != nil {
+				a.GeoSource = "wikidata"
 				articles[title] = a
 			}
 		}
@@ -165,13 +216,21 @@ func (c *Client) fillGeo(ctx context.Context, articles map[string]Article) error
 type PhotoQuery struct {
 	WikidataID string
 	Name, City string // em inglês, para os bancos de fotos
+	Local      string // nome em português do lugar e da cidade entre aspas, para o Wikimedia
 	Limit      int
 }
 
 // Photos junta fotos de licença livre. O Wikimedia vem antes porque liga a foto ao lugar
-// pelo Wikidata; Unsplash e Pexels só buscam por texto e completam o que faltar.
+// pelo Wikidata, e só sem nenhuma ligada procura pelo nome exato do lugar e da cidade.
+// Unsplash e Pexels buscam por texto solto e completam o que faltar.
 func (c *Client) Photos(ctx context.Context, q PhotoQuery) ([]domain.Photo, error) {
 	photos, err := c.commons(ctx, q)
+	if err == nil && len(photos) == 0 && q.Local != "" {
+		photos, err = c.commonsFiles(ctx, url.Values{
+			"generator": {"search"}, "gsrnamespace": {"6"}, "gsrlimit": {"20"},
+			"gsrsearch": {"filetype:bitmap " + q.Local},
+		})
+	}
 	if err != nil {
 		return nil, err
 	}

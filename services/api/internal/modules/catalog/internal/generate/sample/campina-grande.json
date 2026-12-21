@@ -1,0 +1,680 @@
+{
+ "tagline": {
+  "pt-BR": "Capital do forró",
+  "en-US": "Forró capital",
+  "es-ES": "Capital del forró"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 20,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 21,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 21,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 21,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 20,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 19,
+   "temp_max_c": 26,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 18,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 18,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 18,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 19,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 20,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 20,
+   "temp_max_c": 30,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "O Maior São João do Mundo",
+   "wikipedia_title": "Q10339346"
+  },
+  {
+   "name": "Açude Velho",
+   "wikipedia_title": "Q9641719"
+  },
+  {
+   "name": "Museu de Arte Popular da Paraíba",
+   "wikipedia_title": "Q10333773"
+  },
+  {
+   "name": "Vila Sítio São João",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Areia e os engenhos do Brejo",
+   "wikipedia_title": "Q1816283"
+  }
+ ],
+ "details": [
+  {
+   "slug": "o-maior-sao-joao-do-mundo",
+   "name": {
+    "pt-BR": "O Maior São João do Mundo",
+    "en-US": "Campina Grande São João Festival",
+    "es-ES": "El Mayor São João del Mundo"
+   },
+   "kind": {
+    "pt-BR": "Festa",
+    "en-US": "Festival",
+    "es-ES": "Fiesta"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "nightlife",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Um mês de forró no Parque do Povo, com fogueira e milho.",
+    "en-US": "A month of forró at Parque do Povo, with bonfires and corn.",
+    "es-ES": "Un mes de forró en el Parque do Povo, con hogueras y maíz."
+   },
+   "about": {
+    "pt-BR": "A festa junina toma a cidade em junho e costuma entrar em julho. Tem palco grande, ilhas de forró pé de serra e quadrilhas.",
+    "en-US": "The June festival takes over the city and usually runs into July. There's a big stage, small traditional forró spots and square dance troupes.",
+    "es-ES": "La fiesta de junio toma la ciudad y suele llegar a julio. Tiene un gran escenario, rincones de forró tradicional y cuadrillas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve hotel cedo",
+     "Procure as ilhas de forró para dançar"
+    ],
+    "en-US": [
+     "Book hotels early",
+     "Look for the small forró stages to dance"
+    ],
+    "es-ES": [
+     "Reserva hotel pronto",
+     "Busca los rincones de forró para bailar"
+    ]
+   },
+   "lat": -7.22401,
+   "lng": -35.88751,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 360,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    6,
+    7
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Só ganha vida à noite",
+      "en-US": "It only comes alive at night",
+      "es-ES": "Solo cobra vida de noche"
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas fica melhor à noite",
+      "en-US": "It works, but it's better at night",
+      "es-ES": "Funciona, pero es mejor de noche"
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "acude-velho",
+   "name": {
+    "pt-BR": "Açude Velho",
+    "en-US": "Açude Velho",
+    "es-ES": "Açude Velho"
+   },
+   "kind": {
+    "pt-BR": "Lago",
+    "en-US": "Lake",
+    "es-ES": "Lago"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "nature",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Lago no meio da cidade, com monumentos e gente caminhando.",
+    "en-US": "A lake in the middle of the city, with monuments and walkers.",
+    "es-ES": "Lago en medio de la ciudad, con monumentos y gente caminando."
+   },
+   "about": {
+    "pt-BR": "O açude é do século 19 e abasteceu a cidade em época de seca. Na margem ficam as estátuas de Luiz Gonzaga e Jackson do Pandeiro e dois museus.",
+    "en-US": "The reservoir dates from the 19th century and supplied the city in droughts. Statues of Luiz Gonzaga and Jackson do Pandeiro and two museums line its shore.",
+    "es-ES": "El embalse es del siglo XIX y abasteció a la ciudad en épocas de sequía. En la orilla están las estatuas de Luiz Gonzaga y Jackson do Pandeiro y dos museos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Dê a volta no fim da tarde",
+     "Pare no Museu dos Três Pandeiros"
+    ],
+    "en-US": [
+     "Walk the loop in late afternoon",
+     "Stop at the Three Tambourines Museum"
+    ],
+    "es-ES": [
+     "Da la vuelta al final de la tarde",
+     "Para en el Museo de los Tres Panderos"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 90,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "museu-de-arte-popular-da-paraiba",
+   "name": {
+    "pt-BR": "Museu de Arte Popular da Paraíba",
+    "en-US": "Paraíba Museum of Popular Art",
+    "es-ES": "Museo de Arte Popular de Paraíba"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Açude Velho",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Três círculos de vidro sobre a água, projeto de Oscar Niemeyer.",
+    "en-US": "Three glass circles over the water, designed by Oscar Niemeyer.",
+    "es-ES": "Tres círculos de vidrio sobre el agua, proyecto de Oscar Niemeyer."
+   },
+   "about": {
+    "pt-BR": "É conhecido como Museu dos Três Pandeiros, pela forma. As salas falam de música, cordel e artesanato da Paraíba.",
+    "en-US": "It's nicknamed the Three Tambourines Museum for its shape. The rooms cover music, chapbook poetry and crafts from Paraíba.",
+    "es-ES": "Se le conoce como Museo de los Tres Panderos, por su forma. Las salas hablan de música, literatura de cordel y artesanía de Paraíba."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá no fim da tarde pela luz na água",
+     "Junte com o Açude Velho"
+    ],
+    "en-US": [
+     "Go late in the day for light on the water",
+     "Pair it with Açude Velho"
+    ],
+    "es-ES": [
+     "Ve al final de la tarde por la luz en el agua",
+     "Combínalo con el Açude Velho"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "vila-sitio-sao-joao",
+   "name": {
+    "pt-BR": "Vila Sítio São João",
+    "en-US": "Vila Sítio São João",
+    "es-ES": "Vila Sítio São João"
+   },
+   "kind": {
+    "pt-BR": "Parque temático",
+    "en-US": "Theme park",
+    "es-ES": "Parque temático"
+   },
+   "neighborhood": "",
+   "categories": [
+    "history",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Réplica de uma vila do sertão, com casa de farinha e bodega.",
+    "en-US": "A replica backland village, with a flour house and general store.",
+    "es-ES": "Réplica de un pueblo del sertón, con casa de harina y bodega."
+   },
+   "about": {
+    "pt-BR": "Montada para a época junina, mostra como se vivia no interior: capela, engenho, casa de taipa e muito forró. Costuma abrir só perto das festas.",
+    "en-US": "Set up for the June season, it shows how rural people lived: a chapel, a mill, mud houses and lots of forró. It usually opens only around the festivities.",
+    "es-ES": "Montada para la época de junio, muestra cómo se vivía en el interior: capilla, trapiche, casas de barro y mucho forró. Suele abrir solo cerca de las fiestas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confirme o período de abertura",
+     "Vá com fome"
+    ],
+    "en-US": [
+     "Check the opening period",
+     "Go hungry"
+    ],
+    "es-ES": [
+     "Confirma el período de apertura",
+     "Ve con hambre"
+    ]
+   },
+   "lat": -7.23551,
+   "lng": -35.91531,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    5,
+    6,
+    7
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "areia-e-os-engenhos-do-brejo"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "areia-e-os-engenhos-do-brejo",
+   "name": {
+    "pt-BR": "Areia e os engenhos do Brejo",
+    "en-US": "Areia and the Brejo Distilleries",
+    "es-ES": "Areia y los ingenios del Brejo"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Areia",
+   "categories": [
+    "history",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Cidade histórica na serra, cercada de engenhos de cachaça.",
+    "en-US": "A historic hill town surrounded by cachaça distilleries.",
+    "es-ES": "Ciudad histórica en la sierra, rodeada de ingenios de cachaza."
+   },
+   "about": {
+    "pt-BR": "Areia fica no Brejo Paraibano, com casario tombado, clima fresco e um dos teatros mais antigos do estado. Os engenhos em volta fazem visita e degustação.",
+    "en-US": "Areia is in the Brejo region, with a listed old town, cool weather and one of the state's oldest theaters. Nearby distilleries offer tours and tastings.",
+    "es-ES": "Areia está en el Brejo Paraibano, con centro protegido, clima fresco y uno de los teatros más antiguos del estado. Los ingenios de alrededor ofrecen visita y cata."
+   },
+   "tips": {
+    "pt-BR": [
+     "Defina quem dirige antes da degustação",
+     "Leve casaco no inverno"
+    ],
+    "en-US": [
+     "Pick a driver before the tasting",
+     "Bring a jacket in winter"
+    ],
+    "es-ES": [
+     "Decide quién conduce antes de la cata",
+     "Lleva chaqueta en invierno"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "vila-sitio-sao-joao"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

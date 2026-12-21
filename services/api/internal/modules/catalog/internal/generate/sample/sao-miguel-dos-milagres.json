@@ -1,0 +1,701 @@
+{
+ "tagline": {
+  "pt-BR": "Rota Ecológica",
+  "en-US": "Ecological Route",
+  "es-ES": "Ruta Ecológica"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 26,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Praia do Toque",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Piscinas naturais de São Miguel dos Milagres",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Santuário do Peixe-Boi",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia do Patacho",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Capela dos Milagres",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "praia-do-toque",
+   "name": {
+    "pt-BR": "Praia do Toque",
+    "en-US": "Toque Beach",
+    "es-ES": "Playa do Toque"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Praia de pousadas pequenas, mar raso e coqueiral.",
+    "en-US": "A beach of small inns, shallow sea and palm groves.",
+    "es-ES": "Playa de posadas pequeñas, mar poco profundo y palmeral."
+   },
+   "about": {
+    "pt-BR": "É a mais conhecida da Rota Ecológica, sem calçadão nem prédio. Na maré baixa aparecem piscinas a que se chega de jangada.",
+    "en-US": "It's the best known on the Ecological Route, with no promenade or high-rises. At low tide, pools appear that you reach by raft.",
+    "es-ES": "Es la más conocida de la Ruta Ecológica, sin paseo ni edificios. Con marea baja aparecen piscinas a las que se llega en jangada."
+   },
+   "tips": {
+    "pt-BR": [
+     "Entre pelos acessos públicos sinalizados",
+     "Combine a jangada com antecedência"
+    ],
+    "en-US": [
+     "Use the signed public access",
+     "Arrange the raft in advance"
+    ],
+    "es-ES": [
+     "Entra por los accesos públicos señalizados",
+     "Acuerda la jangada con antelación"
+    ]
+   },
+   "lat": -9.28316,
+   "lng": -35.38331,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-do-patacho"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "piscinas-naturais-de-sao-miguel-dos-milagres",
+   "name": {
+    "pt-BR": "Piscinas naturais de São Miguel dos Milagres",
+    "en-US": "Milagres Natural Pools",
+    "es-ES": "Piscinas naturales de Milagres"
+   },
+   "kind": {
+    "pt-BR": "Piscinas naturais",
+    "en-US": "Natural pools",
+    "es-ES": "Piscinas naturales"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Jangada até os recifes, com menos gente que em Maragogi.",
+    "en-US": "A raft out to the reefs, with fewer people than Maragogi.",
+    "es-ES": "Jangada hasta los arrecifes, con menos gente que en Maragogi."
+   },
+   "about": {
+    "pt-BR": "Os jangadeiros locais levam grupos pequenos na maré baixa. A água é clara e rasa, boa para quem nunca usou snorkel.",
+    "en-US": "Local raftsmen take small groups at low tide. The water is clear and shallow, good for first-time snorkelers.",
+    "es-ES": "Los jangadeiros locales llevan grupos pequeños con marea baja. El agua es clara y poco profunda, buena para quien nunca usó snorkel."
+   },
+   "tips": {
+    "pt-BR": [
+     "Não pise nos corais",
+     "Confirme a maré na véspera"
+    ],
+    "en-US": [
+     "Don't step on the coral",
+     "Confirm the tide the day before"
+    ],
+    "es-ES": [
+     "No pises los corales",
+     "Confirma la marea el día antes"
+    ]
+   },
+   "lat": -9.25156,
+   "lng": -35.34111,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "santuario-do-peixe-boi"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "santuario-do-peixe-boi",
+   "name": {
+    "pt-BR": "Santuário do Peixe-Boi",
+    "en-US": "Manatee Sanctuary",
+    "es-ES": "Santuario del Manatí"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "Porto de Pedras",
+   "categories": [
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Jangada silenciosa pelo rio Tatuamunha para ver peixes-boi.",
+    "en-US": "A silent raft ride on the Tatuamunha river to see manatees.",
+    "es-ES": "Paseo silencioso en jangada por el río Tatuamunha para ver manatíes."
+   },
+   "about": {
+    "pt-BR": "Uma associação de moradores conduz o passeio no mangue, em Porto de Pedras. Os animais foram reabilitados e vivem soltos na região.",
+    "en-US": "A residents' association runs the mangrove trip, in Porto de Pedras. The animals were rehabilitated and live free in the area.",
+    "es-ES": "Una asociación de vecinos guía el paseo por el manglar, en Porto de Pedras. Los animales fueron rehabilitados y viven libres en la zona."
+   },
+   "tips": {
+    "pt-BR": [
+     "Reserve: há limite de pessoas por dia",
+     "Não toque nem alimente"
+    ],
+    "en-US": [
+     "Book: daily numbers are limited",
+     "Don't touch or feed them"
+    ],
+    "es-ES": [
+     "Reserva: hay límite de personas por día",
+     "No los toques ni alimentes"
+    ]
+   },
+   "lat": -9.21392,
+   "lng": -35.33701,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "piscinas-naturais-de-sao-miguel-dos-milagres"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-do-patacho",
+   "name": {
+    "pt-BR": "Praia do Patacho",
+    "en-US": "Patacho Beach",
+    "es-ES": "Playa de Patacho"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Porto de Pedras",
+   "categories": [
+    "beaches",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Coqueiros inclinados sobre uma areia comprida e vazia.",
+    "en-US": "Leaning palms over a long, empty stretch of sand.",
+    "es-ES": "Cocoteros inclinados sobre una arena larga y vacía."
+   },
+   "about": {
+    "pt-BR": "Fica em Porto de Pedras, no trecho norte da rota. Na maré baixa o mar vira um tabuleiro de piscinas mornas.",
+    "en-US": "It's in Porto de Pedras, on the route's northern stretch. At low tide the sea becomes a patchwork of warm pools.",
+    "es-ES": "Está en Porto de Pedras, en el tramo norte de la ruta. Con marea baja el mar se vuelve un tablero de piscinas templadas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Leve lanche: há pouca estrutura",
+     "Vá cedo, com a luz de frente"
+    ],
+    "en-US": [
+     "Bring snacks: few facilities",
+     "Go early for the best light"
+    ],
+    "es-ES": [
+     "Lleva comida: hay pocos servicios",
+     "Ve temprano, con mejor luz"
+    ]
+   },
+   "lat": -9.17663,
+   "lng": -35.29795,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-do-toque"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "capela-dos-milagres",
+   "name": {
+    "pt-BR": "Capela dos Milagres",
+    "en-US": "Milagres Chapel",
+    "es-ES": "Capilla de los Milagros"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "",
+   "categories": [
+    "viewpoints",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Capelinha à beira-mar, com fachada branca entre coqueiros.",
+    "en-US": "A tiny white seaside chapel among palm trees.",
+    "es-ES": "Capillita junto al mar, con fachada blanca entre cocoteros."
+   },
+   "about": {
+    "pt-BR": "Foi construída em estilo antigo para casamentos e virou ponto de foto da rota. A praia em frente é de areia firme, boa para caminhar.",
+    "en-US": "Built in an old style for weddings, it became a photo stop on the route. The beach in front has firm sand, good for walking.",
+    "es-ES": "Se construyó con estilo antiguo para bodas y se volvió parada de fotos de la ruta. La playa de enfrente tiene arena firme, buena para caminar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Se houver casamento, veja de fora",
+     "Fim de tarde tem a melhor luz"
+    ],
+    "en-US": [
+     "If there's a wedding, look from outside",
+     "Late afternoon has the best light"
+    ],
+    "es-ES": [
+     "Si hay boda, mírala desde fuera",
+     "El final de la tarde tiene la mejor luz"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 20,
+   "duration_max_minutes": 45,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

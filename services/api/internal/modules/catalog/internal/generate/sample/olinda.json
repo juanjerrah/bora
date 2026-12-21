@@ -1,0 +1,700 @@
+{
+ "tagline": {
+  "pt-BR": "Ladeiras e ateliês",
+  "en-US": "Hills and studios",
+  "es-ES": "Cuestas y talleres"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Temperatura agradável e pouca chuva, boa para caminhar",
+    "en-US": "Pleasant temperatures and little rain, good for walking",
+    "es-ES": "Temperatura agradable y poca lluvia, buena para caminar"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Alto da Sé",
+   "wikipedia_title": "Q10340091"
+  },
+  {
+   "name": "Mosteiro de São Bento",
+   "wikipedia_title": "Q10300967"
+  },
+  {
+   "name": "Convento de São Francisco",
+   "wikipedia_title": "Q18482696"
+  },
+  {
+   "name": "Casa dos Bonecos Gigantes",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Mercado da Ribeira",
+   "wikipedia_title": "Q104790854"
+  }
+ ],
+ "details": [
+  {
+   "slug": "alto-da-se",
+   "name": {
+    "pt-BR": "Alto da Sé",
+    "en-US": "Alto da Sé",
+    "es-ES": "Alto da Sé"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "Carmo",
+   "categories": [
+    "viewpoints",
+    "food",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "O alto da cidade: catedral, tapioca e o Recife no horizonte.",
+    "en-US": "The top of town: cathedral, tapioca and Recife on the skyline.",
+    "es-ES": "Lo alto de la ciudad: catedral, tapioca y Recife en el horizonte."
+   },
+   "about": {
+    "pt-BR": "Do largo se veem telhados, coqueiros, o mar e os prédios da capital. As tapioqueiras trabalham ali mesmo, e o elevador da caixa-d'água abre outra vista.",
+    "en-US": "From the square you see rooftops, palms, the sea and the capital's towers. Tapioca makers work right there, and the water tower lift gives another view.",
+    "es-ES": "Desde la plaza se ven tejados, cocoteros, el mar y los edificios de la capital. Las tapioqueras trabajan allí mismo, y el ascensor del depósito de agua abre otra vista."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue antes do pôr do sol",
+     "Prove a tapioca de coco com queijo"
+    ],
+    "en-US": [
+     "Get there before sunset",
+     "Try coconut and cheese tapioca"
+    ],
+    "es-ES": [
+     "Llega antes del atardecer",
+     "Prueba la tapioca de coco con queso"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "mosteiro-de-sao-bento",
+   "name": {
+    "pt-BR": "Mosteiro de São Bento",
+    "en-US": "Monastery of São Bento",
+    "es-ES": "Monasterio de São Bento"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Carmo",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Altar barroco dourado, restaurado e já exposto em Nova York.",
+    "en-US": "A gilded baroque altar, restored and once shown in New York.",
+    "es-ES": "Altar barroco dorado, restaurado y expuesto en Nueva York."
+   },
+   "about": {
+    "pt-BR": "Os beneditinos chegaram no fim do século 16; o prédio atual é do 18. O altar-mor de cedro foi desmontado para uma mostra no Guggenheim, em 2001.",
+    "en-US": "The Benedictines arrived in the late 16th century; today's building is from the 18th. The cedar high altar was taken apart for a Guggenheim show in 2001.",
+    "es-ES": "Los benedictinos llegaron a finales del siglo XVI; el edificio actual es del XVIII. El altar mayor de cedro se desmontó para una muestra en el Guggenheim en 2001."
+   },
+   "tips": {
+    "pt-BR": [
+     "Há missa com canto gregoriano: pergunte",
+     "Não use flash"
+    ],
+    "en-US": [
+     "Ask about mass with Gregorian chant",
+     "No flash"
+    ],
+    "es-ES": [
+     "Pregunta por la misa con canto gregoriano",
+     "No uses flash"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "convento-de-sao-francisco"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "convento-de-sao-francisco",
+   "name": {
+    "pt-BR": "Convento de São Francisco",
+    "en-US": "Convent of São Francisco",
+    "es-ES": "Convento de São Francisco"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Carmo",
+   "categories": [
+    "history",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "O convento franciscano mais antigo do Brasil, forrado de azulejos.",
+    "en-US": "Brazil's oldest Franciscan convent, lined with tiles.",
+    "es-ES": "El convento franciscano más antiguo de Brasil, revestido de azulejos."
+   },
+   "about": {
+    "pt-BR": "Fundado em 1585, tem claustro, sacristia de jacarandá e painéis de azulejo com a vida de São Francisco. Da área de trás se vê o mar.",
+    "en-US": "Founded in 1585, it has a cloister, a rosewood sacristy and tile panels of Saint Francis's life. The back looks out to sea.",
+    "es-ES": "Fundado en 1585, tiene claustro, sacristía de jacarandá y paneles de azulejos con la vida de San Francisco. Desde atrás se ve el mar."
+   },
+   "tips": {
+    "pt-BR": [
+     "Veja o claustro com calma",
+     "Desça depois a pé para o Carmo"
+    ],
+    "en-US": [
+     "Take your time in the cloister",
+     "Walk down to Carmo afterwards"
+    ],
+    "es-ES": [
+     "Mira el claustro con calma",
+     "Baja después a pie hacia el Carmo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "mosteiro-de-sao-bento"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "casa-dos-bonecos-gigantes",
+   "name": {
+    "pt-BR": "Casa dos Bonecos Gigantes",
+    "en-US": "House of the Giant Puppets",
+    "es-ES": "Casa de los Muñecos Gigantes"
+   },
+   "kind": {
+    "pt-BR": "Museu",
+    "en-US": "Museum",
+    "es-ES": "Museo"
+   },
+   "neighborhood": "Carmo",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Os bonecos do carnaval de Olinda, de perto.",
+    "en-US": "Olinda's carnival puppets, up close.",
+    "es-ES": "Los muñecos del carnaval de Olinda, de cerca."
+   },
+   "about": {
+    "pt-BR": "Bonecos de mais de três metros saem às ruas desde o século 20, com o Homem da Meia-Noite à frente. Fora do carnaval, ateliês e casas do centro mostram as peças.",
+    "en-US": "Puppets over three meters tall have paraded since the 20th century, led by the Midnight Man. Outside carnival, studios and houses in the old town display them.",
+    "es-ES": "Muñecos de más de tres metros salen a las calles desde el siglo XX, con el Hombre de la Medianoche al frente. Fuera del carnaval, talleres y casas del centro los muestran."
+   },
+   "tips": {
+    "pt-BR": [
+     "No carnaval, vá cedo e leve pouca coisa",
+     "Fora dele, confirme se está aberto"
+    ],
+    "en-US": [
+     "At carnival, go early and carry little",
+     "Otherwise, check it's open"
+    ],
+    "es-ES": [
+     "En carnaval, ve temprano y lleva poco",
+     "Fuera de él, confirma que esté abierto"
+    ]
+   },
+   "lat": -8.01281,
+   "lng": -34.8509,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "mercado-da-ribeira",
+   "name": {
+    "pt-BR": "Mercado da Ribeira",
+    "en-US": "Ribeira Market",
+    "es-ES": "Mercado da Ribeira"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Carmo",
+   "categories": [
+    "shopping",
+    "history",
+    "street_art"
+   ],
+   "description": {
+    "pt-BR": "Artesanato pernambucano num mercado do século 18.",
+    "en-US": "Pernambuco crafts in an 18th-century market.",
+    "es-ES": "Artesanía de Pernambuco en un mercado del siglo XVIII."
+   },
+   "about": {
+    "pt-BR": "As lojas vendem xilogravura, máscaras e renda. Em volta, a rua Bernardo Vieira de Melo tem ateliês de portas abertas.",
+    "en-US": "Shops sell woodcuts, masks and lace. Around it, Bernardo Vieira de Melo street has open studios.",
+    "es-ES": "Las tiendas venden xilografías, máscaras y encaje. Alrededor, la calle Bernardo Vieira de Melo tiene talleres abiertos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Converse com os artistas nos ateliês",
+     "Siga até os Quatro Cantos"
+    ],
+    "en-US": [
+     "Chat with artists in their studios",
+     "Continue to Quatro Cantos"
+    ],
+    "es-ES": [
+     "Habla con los artistas en los talleres",
+     "Sigue hasta Quatro Cantos"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 40,
+   "duration_max_minutes": 75,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

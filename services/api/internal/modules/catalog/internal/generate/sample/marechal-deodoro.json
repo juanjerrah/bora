@@ -1,0 +1,699 @@
+{
+ "tagline": {
+  "pt-BR": "Francês e barroco",
+  "en-US": "Francês beach and baroque",
+  "es-ES": "Francés y barroco"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 25,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 22,
+   "temp_max_c": 26,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Praia do Francês",
+   "wikipedia_title": "Q3390883"
+  },
+  {
+   "name": "Centro histórico de Marechal Deodoro",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Convento de São Francisco e Museu de Arte Sacra",
+   "wikipedia_title": "Q10333789"
+  },
+  {
+   "name": "Casa de Marechal Deodoro",
+   "wikipedia_title": "Q86732235"
+  },
+  {
+   "name": "Lagoa Manguaba",
+   "wikipedia_title": "Q1861320"
+  }
+ ],
+ "details": [
+  {
+   "slug": "praia-do-frances",
+   "name": {
+    "pt-BR": "Praia do Francês",
+    "en-US": "Francês Beach",
+    "es-ES": "Playa del Francés"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Praia do Francês",
+   "categories": [
+    "beaches",
+    "adventure",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "De um lado, mar parado pelos recifes; do outro, ondas para surfe.",
+    "en-US": "Reef-stilled water on one side, surfing waves on the other.",
+    "es-ES": "De un lado, mar quieto por los arrecifes; del otro, olas para surf."
+   },
+   "about": {
+    "pt-BR": "É a praia mais movimentada perto de Maceió, com barracas na metade protegida. Andando para a direita, some a estrutura e entra o vento.",
+    "en-US": "It's the busiest beach near Maceió, with bars on the sheltered half. Walk to the right and the facilities give way to wind and surf.",
+    "es-ES": "Es la playa más concurrida cerca de Maceió, con chiringuitos en la mitad protegida. Hacia la derecha desaparecen los servicios y entra el viento."
+   },
+   "tips": {
+    "pt-BR": [
+     "Com criança, fique no lado dos recifes",
+     "Chegue cedo para estacionar"
+    ],
+    "en-US": [
+     "With kids, stay on the reef side",
+     "Arrive early to park"
+    ],
+    "es-ES": [
+     "Con niños, quédate del lado de los arrecifes",
+     "Llega temprano para aparcar"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 360,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "centro-historico-de-marechal-deodoro",
+   "name": {
+    "pt-BR": "Centro histórico de Marechal Deodoro",
+    "en-US": "Marechal Deodoro Old Town",
+    "es-ES": "Centro histórico de Marechal Deodoro"
+   },
+   "kind": {
+    "pt-BR": "Centro histórico",
+    "en-US": "Historic center",
+    "es-ES": "Centro histórico"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A primeira capital de Alagoas, com igrejas barrocas à beira da lagoa.",
+    "en-US": "Alagoas' first capital, with baroque churches by the lagoon.",
+    "es-ES": "La primera capital de Alagoas, con iglesias barrocas junto a la laguna."
+   },
+   "about": {
+    "pt-BR": "As ruas de casas coloridas descem até a lagoa Manguaba. A cidade leva o nome do proclamador da República, que nasceu ali.",
+    "en-US": "Streets of colorful houses run down to Manguaba lagoon. The town is named after the man who proclaimed the Republic, born here.",
+    "es-ES": "Las calles de casas de colores bajan hasta la laguna Manguaba. La ciudad lleva el nombre de quien proclamó la República, nacido allí."
+   },
+   "tips": {
+    "pt-BR": [
+     "Junte com a Praia do Francês no mesmo dia",
+     "Prove o doce de coco e a broa de milho"
+    ],
+    "en-US": [
+     "Pair it with Francês beach the same day",
+     "Try the local coconut sweets"
+    ],
+    "es-ES": [
+     "Combínalo con la Playa del Francés el mismo día",
+     "Prueba los dulces de coco"
+    ]
+   },
+   "lat": -9.72097,
+   "lng": -35.89521,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Dá para passear, mas boa parte fecha",
+      "en-US": "You can wander, but much of it is closed",
+      "es-ES": "Se puede pasear, pero gran parte cierra"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "convento-de-sao-francisco-e-museu-de-arte-sacra",
+   "name": {
+    "pt-BR": "Convento de São Francisco e Museu de Arte Sacra",
+    "en-US": "Convent of São Francisco and Sacred Art Museum",
+    "es-ES": "Convento de São Francisco y Museo de Arte Sacro"
+   },
+   "kind": {
+    "pt-BR": "Museu de arte",
+    "en-US": "Art museum",
+    "es-ES": "Museo de arte"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Convento franciscano com teto pintado e imagens barrocas.",
+    "en-US": "A Franciscan convent with a painted ceiling and baroque statues.",
+    "es-ES": "Convento franciscano con techo pintado e imágenes barrocas."
+   },
+   "about": {
+    "pt-BR": "O conjunto de Santa Maria Madalena é dos séculos 17 e 18 e guarda o museu de arte sacra do estado. O claustro é um respiro do calor.",
+    "en-US": "The Santa Maria Madalena complex dates from the 17th and 18th centuries and houses the state sacred art museum. The cloister is a break from the heat.",
+    "es-ES": "El conjunto de Santa Maria Madalena es de los siglos XVII y XVIII y guarda el museo de arte sacro del estado. El claustro es un alivio del calor."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confirme se está aberto",
+     "Olhe o teto da nave"
+    ],
+    "en-US": [
+     "Check that it's open",
+     "Look up at the nave ceiling"
+    ],
+    "es-ES": [
+     "Confirma que esté abierto",
+     "Mira el techo de la nave"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 45,
+   "duration_max_minutes": 75,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "casa-de-marechal-deodoro"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "casa-de-marechal-deodoro",
+   "name": {
+    "pt-BR": "Casa de Marechal Deodoro",
+    "en-US": "Marechal Deodoro's House",
+    "es-ES": "Casa de Marechal Deodoro"
+   },
+   "kind": {
+    "pt-BR": "Museu de história",
+    "en-US": "History museum",
+    "es-ES": "Museo de historia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "museums",
+    "history"
+   ],
+   "description": {
+    "pt-BR": "A casa onde nasceu o primeiro presidente do Brasil.",
+    "en-US": "The birthplace of Brazil's first president.",
+    "es-ES": "La casa donde nació el primer presidente de Brasil."
+   },
+   "about": {
+    "pt-BR": "É uma casa simples de porta e janela, com objetos, documentos e móveis ligados à família de Deodoro da Fonseca.",
+    "en-US": "A modest row house with belongings, documents and furniture linked to Deodoro da Fonseca's family.",
+    "es-ES": "Es una casa sencilla, con objetos, documentos y muebles vinculados a la familia de Deodoro da Fonseca."
+   },
+   "tips": {
+    "pt-BR": [
+     "Visita rápida: encaixe no passeio do centro",
+     "Peça a história ao guia"
+    ],
+    "en-US": [
+     "A quick visit: fit it into the old town walk",
+     "Ask the guide for stories"
+    ],
+    "es-ES": [
+     "Visita rápida: encájala en el paseo del centro",
+     "Pide la historia al guía"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "convento-de-sao-francisco-e-museu-de-arte-sacra"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "lagoa-manguaba",
+   "name": {
+    "pt-BR": "Lagoa Manguaba",
+    "en-US": "Manguaba Lagoon",
+    "es-ES": "Laguna Manguaba"
+   },
+   "kind": {
+    "pt-BR": "Lagoa",
+    "en-US": "Lagoon",
+    "es-ES": "Laguna"
+   },
+   "neighborhood": "Massagueira",
+   "categories": [
+    "nature",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Lagoa de pescadores, com os restaurantes de Massagueira na margem.",
+    "en-US": "A fishermen's lagoon with the Massagueira restaurants on its shore.",
+    "es-ES": "Laguna de pescadores, con los restaurantes de Massagueira en la orilla."
+   },
+   "about": {
+    "pt-BR": "Massagueira é o polo gastronômico entre Maceió e o Francês, com sururu, siri e peixe na mesa. Dali se vê o sol cair na água.",
+    "en-US": "Massagueira is the food hub between Maceió and Francês, serving mussels, crab and fish. You can watch the sun drop into the water.",
+    "es-ES": "Massagueira es el polo gastronómico entre Maceió y el Francés, con sururu, cangrejo y pescado. Desde allí ves caer el sol en el agua."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá para um almoço tardio",
+     "Peça mesa na beira da água"
+    ],
+    "en-US": [
+     "Go for a late lunch",
+     "Ask for a waterside table"
+    ],
+    "es-ES": [
+     "Ve a un almuerzo tardío",
+     "Pide mesa junto al agua"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

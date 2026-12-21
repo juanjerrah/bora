@@ -1,0 +1,703 @@
+{
+ "tagline": {
+  "pt-BR": "Carneiros e coqueiros",
+  "en-US": "Carneiros and palms",
+  "es-ES": "Carneiros y cocoteros"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 30,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Praia dos Carneiros",
+   "wikipedia_title": "Q10353139"
+  },
+  {
+   "name": "Capela de São Benedito",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Catamarã no rio Formoso",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Forte de Santo Inácio de Loyola",
+   "wikipedia_title": "Q10283947"
+  },
+  {
+   "name": "Praia de Tamandaré",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "praia-dos-carneiros",
+   "name": {
+    "pt-BR": "Praia dos Carneiros",
+    "en-US": "Carneiros Beach",
+    "es-ES": "Playa de Carneiros"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Carneiros",
+   "categories": [
+    "beaches",
+    "nature",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Coqueirais na beira da água e bancos de areia na maré baixa.",
+    "en-US": "Palm groves at the water's edge and sandbars at low tide.",
+    "es-ES": "Palmerales al borde del agua y bancos de arena con marea baja."
+   },
+   "about": {
+    "pt-BR": "É uma praia comprida entre o mar e o rio Formoso, com acesso por restaurantes e pousadas. Na maré baixa surgem piscinas e bancos onde se anda.",
+    "en-US": "It's a long beach between the sea and the Formoso river, reached through restaurants and inns. At low tide, pools and walkable sandbars appear.",
+    "es-ES": "Es una playa larga entre el mar y el río Formoso, con acceso por restaurantes y posadas. Con marea baja surgen piscinas y bancos donde se camina."
+   },
+   "tips": {
+    "pt-BR": [
+     "Muita gente vem de Porto de Galinhas: chegue antes das vans",
+     "Olhe a maré"
+    ],
+    "en-US": [
+     "Many come from Porto de Galinhas: beat the vans",
+     "Check the tide"
+    ],
+    "es-ES": [
+     "Mucha gente viene de Porto de Galinhas: llega antes que las furgonetas",
+     "Mira la marea"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-tamandare"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "capela-de-sao-benedito",
+   "name": {
+    "pt-BR": "Capela de São Benedito",
+    "en-US": "São Benedito Chapel",
+    "es-ES": "Capilla de São Benedito"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Carneiros",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "A capelinha branca de Carneiros, com a água quase na porta.",
+    "en-US": "Carneiros' little white chapel, with water almost at the door.",
+    "es-ES": "La capillita blanca de Carneiros, con el agua casi en la puerta."
+   },
+   "about": {
+    "pt-BR": "Fica na areia, entre coqueiros, e é a foto mais repetida do litoral sul. Na maré alta o mar chega perto dos degraus.",
+    "en-US": "It stands on the sand among palms and is the most repeated photo on the south coast. At high tide the sea comes near the steps.",
+    "es-ES": "Está en la arena, entre cocoteros, y es la foto más repetida de la costa sur. Con marea alta el mar llega cerca de los escalones."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue andando pela praia",
+     "Há casamentos nos fins de semana"
+    ],
+    "en-US": [
+     "Walk there along the beach",
+     "Weddings happen on weekends"
+    ],
+    "es-ES": [
+     "Llega caminando por la playa",
+     "Hay bodas los fines de semana"
+    ]
+   },
+   "lat": -8.69545,
+   "lng": -35.09032,
+   "duration_min_minutes": 20,
+   "duration_max_minutes": 45,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "forte-de-santo-inacio-de-loyola"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "catamara-no-rio-formoso",
+   "name": {
+    "pt-BR": "Catamarã no rio Formoso",
+    "en-US": "Formoso River Catamaran",
+    "es-ES": "Catamarán en el río Formoso"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "Carneiros",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Barco com paradas nos corais, no banco de areia e na argila.",
+    "en-US": "A boat with stops at the reef, the sandbar and the clay bank.",
+    "es-ES": "Barco con paradas en los corales, el banco de arena y la arcilla."
+   },
+   "about": {
+    "pt-BR": "O passeio sai da praia de Carneiros e entra pela foz do rio, no manguezal. Em uma das paradas, as pessoas passam argila no corpo.",
+    "en-US": "Trips leave from Carneiros beach and enter the river mouth and mangroves. At one stop, people cover themselves in clay.",
+    "es-ES": "El paseo sale de la playa de Carneiros y entra por la desembocadura, en el manglar. En una de las paradas, la gente se cubre de arcilla."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pergunte quantas paradas inclui",
+     "Leve saco à prova d'água"
+    ],
+    "en-US": [
+     "Ask how many stops are included",
+     "Bring a dry bag"
+    ],
+    "es-ES": [
+     "Pregunta cuántas paradas incluye",
+     "Lleva una bolsa estanca"
+    ]
+   },
+   "lat": -8.69545,
+   "lng": -35.09032,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 180,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "forte-de-santo-inacio-de-loyola",
+   "name": {
+    "pt-BR": "Forte de Santo Inácio de Loyola",
+    "en-US": "Fort of Santo Inácio de Loyola",
+    "es-ES": "Fuerte de Santo Inácio de Loyola"
+   },
+   "kind": {
+    "pt-BR": "Fortaleza",
+    "en-US": "Fortress",
+    "es-ES": "Fortaleza"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Fortaleza colonial na praia de Tamandaré.",
+    "en-US": "A colonial fort on Tamandaré beach.",
+    "es-ES": "Fortaleza colonial en la playa de Tamandaré."
+   },
+   "about": {
+    "pt-BR": "Protegia a baía usada por portugueses e holandeses no século 17. As muralhas estão à beira-mar, com o farol dentro do conjunto.",
+    "en-US": "It guarded a bay used by the Portuguese and Dutch in the 17th century. The walls stand by the sea, with a lighthouse inside.",
+    "es-ES": "Protegía la bahía usada por portugueses y holandeses en el siglo XVII. Las murallas están junto al mar, con el faro dentro del conjunto."
+   },
+   "tips": {
+    "pt-BR": [
+     "Junte com a praia do centro",
+     "Visita curta"
+    ],
+    "en-US": [
+     "Pair it with the town beach",
+     "It's a short visit"
+    ],
+    "es-ES": [
+     "Combínalo con la playa del centro",
+     "Visita corta"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 30,
+   "duration_max_minutes": 60,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "capela-de-sao-benedito"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-tamandare",
+   "name": {
+    "pt-BR": "Praia de Tamandaré",
+    "en-US": "Tamandaré Beach",
+    "es-ES": "Playa de Tamandaré"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "beaches",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "A baía da cidade, de mar calmo e bares na orla.",
+    "en-US": "The town bay, with calm water and seafront bars.",
+    "es-ES": "La bahía de la ciudad, de mar tranquilo y bares en el paseo."
+   },
+   "about": {
+    "pt-BR": "Mais simples e popular que Carneiros, tem areia larga e água rasa. É onde os moradores vão no fim de semana.",
+    "en-US": "Simpler and more local than Carneiros, it has wide sand and shallow water. It's where residents go on weekends.",
+    "es-ES": "Más sencilla y popular que Carneiros, tiene arena ancha y agua poco profunda. Es donde van los vecinos el fin de semana."
+   },
+   "tips": {
+    "pt-BR": [
+     "Boa opção para gastar menos",
+     "Caminhe até a praia das Campas"
+    ],
+    "en-US": [
+     "A good way to spend less",
+     "Walk to Campas beach"
+    ],
+    "es-ES": [
+     "Buena opción para gastar menos",
+     "Camina hasta la playa das Campas"
+    ]
+   },
+   "lat": -8.69665,
+   "lng": -35.08875,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-dos-carneiros"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

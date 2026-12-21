@@ -1,0 +1,704 @@
+{
+ "tagline": {
+  "pt-BR": "Ilha sossegada",
+  "en-US": "Quiet island",
+  "es-ES": "Isla tranquila"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 21,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 21,
+   "temp_max_c": 25,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 21,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 22,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 23,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Piscinas naturais de Moreré",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia de Boca da Barra",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Praia da Cueira",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Velha Boipeba",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Ponta dos Castelhanos",
+   "wikipedia_title": "Q138877121"
+  }
+ ],
+ "details": [
+  {
+   "slug": "piscinas-naturais-de-morere",
+   "name": {
+    "pt-BR": "Piscinas naturais de Moreré",
+    "en-US": "Moreré Natural Pools",
+    "es-ES": "Piscinas naturales de Moreré"
+   },
+   "kind": {
+    "pt-BR": "Piscinas naturais",
+    "en-US": "Natural pools",
+    "es-ES": "Piscinas naturales"
+   },
+   "neighborhood": "Moreré",
+   "categories": [
+    "nature",
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Piscinas de água clara no meio do mar, cheias de peixes.",
+    "en-US": "Clear pools out at sea, full of fish.",
+    "es-ES": "Piscinas de agua clara en medio del mar, llenas de peces."
+   },
+   "about": {
+    "pt-BR": "Na maré baixa os recifes em frente à vila de Moreré prendem a água e você nada com snorkel. O barco sai da praia, e a maré decide a hora.",
+    "en-US": "At low tide, reefs off Moreré village trap the water and you can snorkel. Boats leave from the beach, and the tide sets the time.",
+    "es-ES": "Con marea baja, los arrecifes frente a Moreré retienen el agua y puedes nadar con snorkel. El barco sale de la playa y la marea decide la hora."
+   },
+   "tips": {
+    "pt-BR": [
+     "Lua cheia e nova têm as marés mais baixas",
+     "Chegue antes das lanchas de Morro"
+    ],
+    "en-US": [
+     "Full and new moons bring the lowest tides",
+     "Arrive before the boats from Morro"
+    ],
+    "es-ES": [
+     "Con luna llena y nueva la marea baja más",
+     "Llega antes que las lanchas de Morro"
+    ]
+   },
+   "lat": -13.59531,
+   "lng": -38.8988,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-de-boca-da-barra",
+   "name": {
+    "pt-BR": "Praia de Boca da Barra",
+    "en-US": "Boca da Barra Beach",
+    "es-ES": "Playa de Boca da Barra"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Velha Boipeba",
+   "categories": [
+    "beaches",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Onde o rio do Inferno encontra o mar, com barracas e pôr do sol.",
+    "en-US": "Where the Inferno river meets the sea, with beach bars and sunsets.",
+    "es-ES": "Donde el río do Inferno se encuentra con el mar, con chiringuitos y atardeceres."
+   },
+   "about": {
+    "pt-BR": "É a praia da chegada, perto da Velha Boipeba. A água é rasa e calma, e as mesas ficam na areia.",
+    "en-US": "This is the arrival beach, next to Velha Boipeba village. The water is shallow and calm, and tables sit on the sand.",
+    "es-ES": "Es la playa de la llegada, junto a Velha Boipeba. El agua es poco profunda y tranquila, y las mesas están en la arena."
+   },
+   "tips": {
+    "pt-BR": [
+     "Fique para o pôr do sol",
+     "Peça o peixe do dia"
+    ],
+    "en-US": [
+     "Stay for sunset",
+     "Ask for the catch of the day"
+    ],
+    "es-ES": [
+     "Quédate para el atardecer",
+     "Pide el pescado del día"
+    ]
+   },
+   "lat": -13.58129,
+   "lng": -38.92823,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "sunset",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-da-cueira",
+    "ponta-dos-castelhanos"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-da-cueira",
+   "name": {
+    "pt-BR": "Praia da Cueira",
+    "en-US": "Cueira Beach",
+    "es-ES": "Playa de Cueira"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Coqueiral, areia larga e a lagosta famosa de uma barraca simples.",
+    "en-US": "Palm groves, wide sand and a simple shack known for its lobster.",
+    "es-ES": "Palmeral, arena ancha y un chiringuito sencillo famoso por su langosta."
+   },
+   "about": {
+    "pt-BR": "Você chega por trilha a partir da vila ou andando pela praia. O mar tem um pouco de onda, e a sombra dos coqueiros ajuda no meio do dia.",
+    "en-US": "You get there by trail from the village or along the beach. The sea has some surf, and palm shade helps at midday.",
+    "es-ES": "Llegas por un sendero desde el pueblo o caminando por la playa. El mar tiene algo de oleaje y la sombra de los cocoteros ayuda al mediodía."
+   },
+   "tips": {
+    "pt-BR": [
+     "Para seguir a Moreré, cruze o rio na maré baixa",
+     "Leve água"
+    ],
+    "en-US": [
+     "To go on to Moreré, cross the river at low tide",
+     "Bring water"
+    ],
+    "es-ES": [
+     "Para seguir a Moreré, cruza el río con marea baja",
+     "Lleva agua"
+    ]
+   },
+   "lat": -13.59219,
+   "lng": -38.91315,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-boca-da-barra",
+    "ponta-dos-castelhanos"
+   ],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "velha-boipeba",
+   "name": {
+    "pt-BR": "Velha Boipeba",
+    "en-US": "Velha Boipeba",
+    "es-ES": "Velha Boipeba"
+   },
+   "kind": {
+    "pt-BR": "Vila",
+    "en-US": "Village",
+    "es-ES": "Pueblo"
+   },
+   "neighborhood": "Velha Boipeba",
+   "categories": [
+    "history",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "A vila principal, com a igreja do Divino Espírito Santo no alto.",
+    "en-US": "The main village, with the church of Divino Espírito Santo on the hill.",
+    "es-ES": "El pueblo principal, con la iglesia del Divino Espírito Santo en lo alto."
+   },
+   "about": {
+    "pt-BR": "É um dos povoados mais antigos da região, fundado por jesuítas. As ruas levam da praça à igreja, de onde se vê o rio.",
+    "en-US": "One of the oldest settlements in the area, founded by Jesuits. Lanes lead from the square to the church, which overlooks the river.",
+    "es-ES": "Es uno de los poblados más antiguos de la zona, fundado por jesuitas. Las calles llevan de la plaza a la iglesia, desde donde se ve el río."
+   },
+   "tips": {
+    "pt-BR": [
+     "Suba à igreja no fim da tarde",
+     "Jante na praça"
+    ],
+    "en-US": [
+     "Walk up to the church late in the day",
+     "Have dinner on the square"
+    ],
+    "es-ES": [
+     "Sube a la iglesia al final de la tarde",
+     "Cena en la plaza"
+    ]
+   },
+   "lat": -13.62341,
+   "lng": -38.93509,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "ponta-dos-castelhanos",
+   "name": {
+    "pt-BR": "Ponta dos Castelhanos",
+    "en-US": "Ponta dos Castelhanos",
+    "es-ES": "Ponta dos Castelhanos"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches",
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Praia quase deserta, com mangue, piscinas e história de naufrágio.",
+    "en-US": "A near-deserted beach with mangroves, pools and a shipwreck story.",
+    "es-ES": "Playa casi desierta, con manglar, piscinas e historia de naufragio."
+   },
+   "about": {
+    "pt-BR": "Fica no sul da ilha e se alcança de barco ou por trilha longa com guia. O nome lembra um navio espanhol que naufragou ali no século 16.",
+    "en-US": "It's at the south of the island, reached by boat or a long guided trail. The name recalls a Spanish ship wrecked there in the 16th century.",
+    "es-ES": "Está al sur de la isla y se llega en barco o por un sendero largo con guía. El nombre recuerda un barco español que naufragó allí en el siglo XVI."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de barco e combine a volta",
+     "Não há estrutura: leve lanche"
+    ],
+    "en-US": [
+     "Go by boat and arrange the return",
+     "No facilities: bring snacks"
+    ],
+    "es-ES": [
+     "Ve en barco y acuerda la vuelta",
+     "No hay servicios: lleva comida"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-boca-da-barra",
+    "praia-da-cueira"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

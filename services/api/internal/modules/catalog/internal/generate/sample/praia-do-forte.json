@@ -1,0 +1,695 @@
+{
+ "tagline": {
+  "pt-BR": "Vila e tartarugas",
+  "en-US": "Village and turtles",
+  "es-ES": "Pueblo y tortugas"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Temperatura agradável e chuva frequente; tenha um plano coberto",
+    "en-US": "Pleasant temperatures and frequent rain; have an indoor plan",
+    "es-ES": "Temperatura agradable y lluvia frecuente; ten un plan bajo techo"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 22,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 26,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 23,
+   "temp_max_c": 27,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Temperatura agradável e alguma chuva; leve um guarda-chuva",
+    "en-US": "Pleasant temperatures with some rain; pack an umbrella",
+    "es-ES": "Temperatura agradable y algo de lluvia; lleva paraguas"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 24,
+   "temp_max_c": 28,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 24,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 25,
+   "temp_max_c": 29,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Projeto Tamar",
+   "wikipedia_title": "Q3037878"
+  },
+  {
+   "name": "Praia do Forte",
+   "wikipedia_title": "Q1015958"
+  },
+  {
+   "name": "Castelo Garcia d'Ávila",
+   "wikipedia_title": "Q9698225"
+  },
+  {
+   "name": "Reserva da Sapiranga",
+   "wikipedia_title": "Q22066765"
+  },
+  {
+   "name": "Observação de baleias-jubarte",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "projeto-tamar",
+   "name": {
+    "pt-BR": "Projeto Tamar",
+    "en-US": "Tamar Project",
+    "es-ES": "Proyecto Tamar"
+   },
+   "kind": {
+    "pt-BR": "Aquário",
+    "en-US": "Aquarium",
+    "es-ES": "Acuario"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "museums"
+   ],
+   "description": {
+    "pt-BR": "Tanques com tartarugas marinhas e a história de quem as protege.",
+    "en-US": "Sea turtle tanks and the story of the people who protect them.",
+    "es-ES": "Tanques con tortugas marinas y la historia de quienes las protegen."
+   },
+   "about": {
+    "pt-BR": "É o centro de visitantes do projeto que cuida das desovas no litoral brasileiro. Você vê tartarugas, arraias e outros animais, ao lado do farol e da praia.",
+    "en-US": "This is the visitor center of the project that looks after nesting along Brazil's coast. You see turtles, rays and other animals, next to the lighthouse and beach.",
+    "es-ES": "Es el centro de visitantes del proyecto que cuida los desoves en la costa brasileña. Ves tortugas, rayas y otros animales, junto al faro y la playa."
+   },
+   "tips": {
+    "pt-BR": [
+     "Pergunte o horário da alimentação",
+     "No verão pode haver soltura de filhotes"
+    ],
+    "en-US": [
+     "Ask about feeding times",
+     "Hatchling releases may happen in summer"
+    ],
+    "es-ES": [
+     "Pregunta la hora de la alimentación",
+     "En verano puede haber suelta de crías"
+    ]
+   },
+   "lat": -12.57753,
+   "lng": -38.00188,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "reserva-da-sapiranga",
+    "observacao-de-baleias-jubarte"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-do-forte",
+   "name": {
+    "pt-BR": "Praia do Forte",
+    "en-US": "Praia do Forte Beach",
+    "es-ES": "Playa del Forte"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "",
+   "categories": [
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Coqueiros, areia clara e piscinas na maré baixa, a pé da vila.",
+    "en-US": "Palms, pale sand and low-tide pools, walkable from the village.",
+    "es-ES": "Cocoteros, arena clara y piscinas con marea baja, a pie del pueblo."
+   },
+   "about": {
+    "pt-BR": "A enseada da igrejinha é a mais movimentada, com barcos de pesca. Para o norte, a praia abre e esvazia.",
+    "en-US": "The cove by the little church is the busiest, with fishing boats. Heading north, the beach opens up and empties.",
+    "es-ES": "La ensenada de la iglesita es la más concurrida, con barcas de pesca. Hacia el norte, la playa se abre y se vacía."
+   },
+   "tips": {
+    "pt-BR": [
+     "Consulte a maré para as piscinas",
+     "Leve máscara de mergulho"
+    ],
+    "en-US": [
+     "Check the tide for the pools",
+     "Bring a snorkel mask"
+    ],
+    "es-ES": [
+     "Mira la marea para las piscinas",
+     "Lleva máscara de buceo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 92,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "castelo-garcia-d-avila",
+   "name": {
+    "pt-BR": "Castelo Garcia d'Ávila",
+    "en-US": "Garcia d'Ávila Castle",
+    "es-ES": "Castillo Garcia d'Ávila"
+   },
+   "kind": {
+    "pt-BR": "Castelo",
+    "en-US": "Castle",
+    "es-ES": "Castillo"
+   },
+   "neighborhood": "",
+   "categories": [
+    "history",
+    "viewpoints"
+   ],
+   "description": {
+    "pt-BR": "Ruínas de uma casa-forte começada no século 16, com vista do mar.",
+    "en-US": "Ruins of a fortified house begun in the 16th century, with sea views.",
+    "es-ES": "Ruinas de una casa fuerte empezada en el siglo XVI, con vista al mar."
+   },
+   "about": {
+    "pt-BR": "Foi a sede da Casa da Torre, dona de uma das maiores extensões de terra da colônia. A capela está restaurada, e o resto segue em pedra aberta.",
+    "en-US": "It was the seat of the Casa da Torre, which held one of the colony's largest estates. The chapel is restored; the rest is open stone.",
+    "es-ES": "Fue la sede de la Casa da Torre, dueña de una de las mayores extensiones de tierra de la colonia. La capilla está restaurada; el resto sigue en piedra abierta."
+   },
+   "tips": {
+    "pt-BR": [
+     "Fica fora da vila: vá de carro ou bicicleta",
+     "Leve água e chapéu"
+    ],
+    "en-US": [
+     "It's outside the village: go by car or bike",
+     "Bring water and a hat"
+    ],
+    "es-ES": [
+     "Está fuera del pueblo: ve en coche o bici",
+     "Lleva agua y sombrero"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "afternoon",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "reserva-da-sapiranga",
+   "name": {
+    "pt-BR": "Reserva da Sapiranga",
+    "en-US": "Sapiranga Reserve",
+    "es-ES": "Reserva de Sapiranga"
+   },
+   "kind": {
+    "pt-BR": "Parque natural",
+    "en-US": "Nature park",
+    "es-ES": "Parque natural"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Mata atlântica com trilhas, rio para banho e tirolesa.",
+    "en-US": "Atlantic Forest with trails, a river for swimming and a zip line.",
+    "es-ES": "Mata atlántica con senderos, río para bañarse y tirolina."
+   },
+   "about": {
+    "pt-BR": "Dá para ir a pé, de bicicleta ou de quadriciclo por caminhos sinalizados. O rio Pojuca passa na reserva e refresca no fim.",
+    "en-US": "You can walk, cycle or take a quad along marked routes. The Pojuca river runs through the reserve and cools you off at the end.",
+    "es-ES": "Se puede ir a pie, en bici o en quad por caminos señalizados. El río Pojuca pasa por la reserva y refresca al final."
+   },
+   "tips": {
+    "pt-BR": [
+     "Repelente é obrigatório",
+     "Contrate guia na entrada"
+    ],
+    "en-US": [
+     "Repellent is a must",
+     "Hire a guide at the entrance"
+    ],
+    "es-ES": [
+     "El repelente es obligatorio",
+     "Contrata guía en la entrada"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "projeto-tamar",
+    "observacao-de-baleias-jubarte"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "observacao-de-baleias-jubarte",
+   "name": {
+    "pt-BR": "Observação de baleias-jubarte",
+    "en-US": "Humpback Whale Watching",
+    "es-ES": "Avistamiento de ballenas jorobadas"
+   },
+   "kind": {
+    "pt-BR": "Passeio de barco",
+    "en-US": "Boat ride",
+    "es-ES": "Paseo en barco"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Saída de barco para ver jubartes, que vêm ter filhotes na Bahia.",
+    "en-US": "A boat trip to see humpbacks, which come to Bahia to calve.",
+    "es-ES": "Salida en barco para ver ballenas jorobadas, que vienen a Bahía a tener crías."
+   },
+   "about": {
+    "pt-BR": "As baleias sobem da Antártida para o litoral baiano no inverno. O passeio sai com pesquisadores ou guias e mantém distância dos animais.",
+    "en-US": "Whales travel from Antarctica to the Bahian coast in winter. Trips go with researchers or guides and keep their distance.",
+    "es-ES": "Las ballenas suben desde la Antártida hasta la costa bahiana en invierno. El paseo sale con investigadores o guías y mantiene distancia."
+   },
+   "tips": {
+    "pt-BR": [
+     "Tome remédio para enjoo antes",
+     "Pergunte o que acontece se não aparecer baleia"
+    ],
+    "en-US": [
+     "Take seasickness medicine beforehand",
+     "Ask what happens if no whales show up"
+    ],
+    "es-ES": [
+     "Toma algo para el mareo antes",
+     "Pregunta qué pasa si no aparecen ballenas"
+    ]
+   },
+   "lat": -12.57493,
+   "lng": -38.00745,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Funciona, mas cedo é mais tranquilo",
+      "en-US": "It works, but early is calmer",
+      "es-ES": "Funciona, pero temprano es más tranquilo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "projeto-tamar",
+    "reserva-da-sapiranga"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

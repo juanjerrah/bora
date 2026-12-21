@@ -55,7 +55,7 @@ func toRefinePlaces(list []catalog.Place) []refine.Place {
 		}
 		out[i] = refine.Place{
 			ID: p.ID, Slug: p.Slug, FullDay: p.FullDay, SeasonMonths: p.SeasonMonths, PeriodFit: fits,
-			Alternatives: p.Alternatives, Popularity: p.Popularity, View: p.View,
+			Alternatives: p.Alternatives, Popularity: p.Popularity, BestTime: p.BestTime, Lat: p.Lat, Lng: p.Lng, View: p.View,
 		}
 	}
 	return out

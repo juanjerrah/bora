@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import * as Location from 'expo-location';
-import { getLocales } from 'expo-localization';
+import { getCalendars, getLocales } from 'expo-localization';
 import { Linking } from 'react-native';
 
 import { usePreferences } from './preferences';
@@ -14,6 +14,18 @@ export type Position = { lat: number; lng: number };
 type State = { permission: 'ask' | 'blocked' | 'granted'; position?: Position; country?: string };
 
 const key = ['location'];
+
+const brazilZones =
+  /^America\/(Noronha|Belem|Fortaleza|Recife|Araguaina|Maceio|Bahia|Sao_Paulo|Campo_Grande|Cuiaba|Santarem|Porto_Velho|Boa_Vista|Manaus|Eirunepe|Rio_Branco)$/;
+
+/**
+ * Palpite do país enquanto a localização não responde. Muita gente no Brasil usa o celular com a
+ * região "Estados Unidos"; o fuso horário mostra que a pessoa está aqui.
+ */
+function deviceCountry(): string | undefined {
+  if (brazilZones.test(getCalendars()[0]?.timeZone ?? '')) return 'BR';
+  return getLocales()[0]?.regionCode?.toUpperCase() ?? undefined;
+}
 
 /** A última posição conhecida, se ainda serve, ou uma nova. Vazio com GPS desligado ou sem sinal. */
 async function findPosition(lastKnown: Location.LocationLastKnownOptions): Promise<Position | undefined> {
@@ -78,8 +90,8 @@ export function useLocation() {
     enabled,
     checking: query.isPending,
     state,
-    /** País de onde a pessoa está ou, sem localização, o da região do aparelho. */
-    country: state?.country ?? getLocales()[0]?.regionCode?.toUpperCase() ?? undefined,
+    /** País de onde a pessoa está ou, sem localização, o palpite pelo aparelho. */
+    country: state?.country ?? deviceCountry(),
     allow: () => allow.mutate(),
     allowing: allow.isPending,
     locate,

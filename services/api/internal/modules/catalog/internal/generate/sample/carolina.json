@@ -1,0 +1,708 @@
+{
+ "tagline": {
+  "pt-BR": "Chapada das Mesas",
+  "en-US": "Chapada das Mesas",
+  "es-ES": "Chapada das Mesas"
+ },
+ "climate": [
+  {
+   "month": 1,
+   "temp_min_c": 22,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 2,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 3,
+   "temp_min_c": 23,
+   "temp_max_c": 30,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 4,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 5,
+   "temp_min_c": 22,
+   "temp_max_c": 32,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Calor e chuva de vez em quando",
+    "en-US": "Hot with occasional rain",
+    "es-ES": "Calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 6,
+   "temp_min_c": 21,
+   "temp_max_c": 33,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Calor e pouca chuva, bom para ficar ao ar livre",
+    "en-US": "Hot with little rain, good for being outdoors",
+    "es-ES": "Calor y poca lluvia, bueno para estar al aire libre"
+   }
+  },
+  {
+   "month": 7,
+   "temp_min_c": 20,
+   "temp_max_c": 34,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 8,
+   "temp_min_c": 22,
+   "temp_max_c": 36,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 9,
+   "temp_min_c": 23,
+   "temp_max_c": 37,
+   "rain": "low",
+   "text": {
+    "pt-BR": "Muito calor e sol; programe pausas na sombra",
+    "en-US": "Very hot and sunny; plan breaks in the shade",
+    "es-ES": "Mucho calor y sol; planea pausas a la sombra"
+   }
+  },
+  {
+   "month": 10,
+   "temp_min_c": 24,
+   "temp_max_c": 35,
+   "rain": "medium",
+   "text": {
+    "pt-BR": "Muito calor e chuva de vez em quando",
+    "en-US": "Very hot with occasional rain",
+    "es-ES": "Mucho calor y lluvia de vez en cuando"
+   }
+  },
+  {
+   "month": 11,
+   "temp_min_c": 23,
+   "temp_max_c": 32,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  },
+  {
+   "month": 12,
+   "temp_min_c": 23,
+   "temp_max_c": 31,
+   "rain": "high",
+   "text": {
+    "pt-BR": "Calor e chuva frequente; deixe a tarde flexível",
+    "en-US": "Hot and frequent rain; keep afternoons flexible",
+    "es-ES": "Calor y lluvia frecuente; deja la tarde flexible"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Cachoeira da Pedra Caída",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Poço Azul e Encanto Azul",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Portal da Chapada",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Cachoeiras do Itapecuru",
+   "wikipedia_title": ""
+  },
+  {
+   "name": "Cachoeira de São Romão",
+   "wikipedia_title": ""
+  }
+ ],
+ "details": [
+  {
+   "slug": "cachoeira-da-pedra-caida",
+   "name": {
+    "pt-BR": "Cachoeira da Pedra Caída",
+    "en-US": "Pedra Caída Falls",
+    "es-ES": "Cascada da Pedra Caída"
+   },
+   "kind": {
+    "pt-BR": "Cachoeira",
+    "en-US": "Waterfall",
+    "es-ES": "Cascada"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Queda de quase 50 metros dentro de um salão de pedra.",
+    "en-US": "A drop of nearly 50 meters inside a stone chamber.",
+    "es-ES": "Salto de casi 50 metros dentro de un salón de piedra."
+   },
+   "about": {
+    "pt-BR": "Uma passarela entra pelo cânion estreito até a água cair do teto aberto. O complexo tem outras quedas, tirolesa e restaurante.",
+    "en-US": "A walkway enters the narrow canyon to where water falls through the open roof. The complex has other falls, a zip line and a restaurant.",
+    "es-ES": "Una pasarela entra por el cañón estrecho hasta donde el agua cae por el techo abierto. El complejo tiene otras cascadas, tirolina y restaurante."
+   },
+   "tips": {
+    "pt-BR": [
+     "Chegue cedo: as visitas saem em grupos",
+     "Leve capa para a câmera"
+    ],
+    "en-US": [
+     "Come early: visits run in groups",
+     "Bring a cover for your camera"
+    ],
+    "es-ES": [
+     "Llega temprano: las visitas salen en grupos",
+     "Lleva funda para la cámara"
+    ]
+   },
+   "lat": -7.0441,
+   "lng": -47.44258,
+   "duration_min_minutes": 240,
+   "duration_max_minutes": 420,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "poco-azul-e-encanto-azul",
+    "cachoeiras-do-itapecuru"
+   ],
+   "popularity": 96,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "poco-azul-e-encanto-azul",
+   "name": {
+    "pt-BR": "Poço Azul e Encanto Azul",
+    "en-US": "Poço Azul and Encanto Azul",
+    "es-ES": "Poço Azul y Encanto Azul"
+   },
+   "kind": {
+    "pt-BR": "Cachoeira",
+    "en-US": "Waterfall",
+    "es-ES": "Cascada"
+   },
+   "neighborhood": "Riachão",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Poços de azul transparente, em Riachão.",
+    "en-US": "Transparent blue pools, in Riachão.",
+    "es-ES": "Pozas de azul transparente, en Riachão."
+   },
+   "about": {
+    "pt-BR": "O complexo reúne trilhas suspensas, quedas e nascentes a mais de 100 km de Carolina. O Encanto Azul fica no fundo de um paredão, com descida por escada.",
+    "en-US": "The complex has raised trails, falls and springs, over 100 km from Carolina. Encanto Azul sits at the foot of a cliff, reached by stairs.",
+    "es-ES": "El complejo reúne senderos elevados, cascadas y manantiales, a más de 100 km de Carolina. El Encanto Azul está al pie de una pared, con bajada por escalera."
+   },
+   "tips": {
+    "pt-BR": [
+     "Saia cedo: a estrada é longa",
+     "Evite protetor solar antes de entrar"
+    ],
+    "en-US": [
+     "Leave early: it's a long drive",
+     "Skip sunscreen before swimming"
+    ],
+    "es-ES": [
+     "Sal temprano: el camino es largo",
+     "Evita el protector antes de entrar"
+    ]
+   },
+   "lat": -7.2246,
+   "lng": -46.4537,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 540,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "cachoeira-da-pedra-caida",
+    "cachoeiras-do-itapecuru"
+   ],
+   "popularity": 92,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "portal-da-chapada",
+   "name": {
+    "pt-BR": "Portal da Chapada",
+    "en-US": "Portal da Chapada",
+    "es-ES": "Portal da Chapada"
+   },
+   "kind": {
+    "pt-BR": "Mirante",
+    "en-US": "Viewpoint",
+    "es-ES": "Mirador"
+   },
+   "neighborhood": "",
+   "categories": [
+    "viewpoints",
+    "adventure",
+    "nature"
+   ],
+   "description": {
+    "pt-BR": "Janela de pedra que enquadra os morros da chapada.",
+    "en-US": "A stone window that frames the plateau's hills.",
+    "es-ES": "Ventana de piedra que enmarca los cerros de la meseta."
+   },
+   "about": {
+    "pt-BR": "A trilha curta e íngreme sai da estrada entre Carolina e Estreito. No nascer do sol, a luz passa pelo vão e pinta o arenito.",
+    "en-US": "A short, steep trail leaves the road between Carolina and Estreito. At sunrise, light comes through the opening and colors the sandstone.",
+    "es-ES": "El sendero corto y empinado sale de la carretera entre Carolina y Estreito. Al amanecer, la luz pasa por el hueco y pinta la arenisca."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá com guia para o nascer do sol",
+     "Leve lanterna"
+    ],
+    "en-US": [
+     "Go with a guide for sunrise",
+     "Bring a flashlight"
+    ],
+    "es-ES": [
+     "Ve con guía para el amanecer",
+     "Lleva linterna"
+    ]
+   },
+   "lat": -7.1893,
+   "lng": -47.42619,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 150,
+   "best_time": "early_morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 88,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "cachoeiras-do-itapecuru",
+   "name": {
+    "pt-BR": "Cachoeiras do Itapecuru",
+    "en-US": "Itapecuru Twin Falls",
+    "es-ES": "Cascadas de Itapecuru"
+   },
+   "kind": {
+    "pt-BR": "Cachoeira",
+    "en-US": "Waterfall",
+    "es-ES": "Cascada"
+   },
+   "neighborhood": "",
+   "categories": [
+    "nature",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Quedas gêmeas num poço enorme, com estrutura de balneário.",
+    "en-US": "Twin falls into a huge pool, set up for bathers.",
+    "es-ES": "Cascadas gemelas en una poza enorme, con servicios."
+   },
+   "about": {
+    "pt-BR": "Ficam perto da estrada e têm acesso fácil, com restaurante na margem. Ao lado estão as ruínas de uma antiga usina.",
+    "en-US": "They're near the road with easy access and a restaurant on the bank. The ruins of an old power station stand nearby.",
+    "es-ES": "Están cerca de la carretera, con acceso fácil y restaurante en la orilla. Al lado quedan las ruinas de una antigua central."
+   },
+   "tips": {
+    "pt-BR": [
+     "Boa com criança",
+     "Fuja do domingo se quer sossego"
+    ],
+    "en-US": [
+     "Good with kids",
+     "Avoid Sundays if you want quiet"
+    ],
+    "es-ES": [
+     "Buena con niños",
+     "Evita el domingo si buscas calma"
+    ]
+   },
+   "lat": -7.41797,
+   "lng": -47.21551,
+   "duration_min_minutes": 120,
+   "duration_max_minutes": 240,
+   "best_time": "midday",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "cachoeira-da-pedra-caida",
+    "poco-azul-e-encanto-azul"
+   ],
+   "popularity": 84,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "cachoeira-de-sao-romao",
+   "name": {
+    "pt-BR": "Cachoeira de São Romão",
+    "en-US": "São Romão Falls",
+    "es-ES": "Cascada de São Romão"
+   },
+   "kind": {
+    "pt-BR": "Cachoeira",
+    "en-US": "Waterfall",
+    "es-ES": "Cascada"
+   },
+   "neighborhood": "Parque Nacional da Chapada das Mesas",
+   "categories": [
+    "nature",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "A maior queda em volume do parque, com andorinhas atrás da água.",
+    "en-US": "The park's most powerful fall, with swifts behind the water.",
+    "es-ES": "La cascada más caudalosa del parque, con vencejos tras el agua."
+   },
+   "about": {
+    "pt-BR": "O rio Farinha despenca de cerca de 25 metros numa cortina larga. O acesso é por areia fofa e só se faz de 4x4.",
+    "en-US": "The Farinha river drops about 25 meters in a wide curtain. Access is over soft sand and only by 4x4.",
+    "es-ES": "El río Farinha cae unos 25 metros en una cortina ancha. El acceso es por arena blanda y solo en 4x4."
+   },
+   "tips": {
+    "pt-BR": [
+     "Contrate 4x4 com motorista",
+     "Junte com a cachoeira da Prata"
+    ],
+    "en-US": [
+     "Hire a 4x4 with a driver",
+     "Combine it with Prata falls"
+    ],
+    "es-ES": [
+     "Contrata un 4x4 con conductor",
+     "Combínala con la cascada da Prata"
+    ]
+   },
+   "lat": -7.01976,
+   "lng": -47.04043,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [
+    "cachoeira-da-pedra-caida",
+    "poco-azul-e-encanto-azul"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  }
+ ]
+}

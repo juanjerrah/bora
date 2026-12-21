@@ -158,6 +158,30 @@
   {
    "name": "Canoa Quebrada",
    "wikipedia_title": "Canoa Quebrada"
+  },
+  {
+   "name": "Beach Park",
+   "wikipedia_title": "Q4875740"
+  },
+  {
+   "name": "Praia do Futuro",
+   "wikipedia_title": "Q10353012"
+  },
+  {
+   "name": "Avenida Beira-Mar",
+   "wikipedia_title": "Q19607736"
+  },
+  {
+   "name": "Mercado Central de Fortaleza",
+   "wikipedia_title": "Q10328757"
+  },
+  {
+   "name": "Catedral Metropolitana de Fortaleza",
+   "wikipedia_title": "Q9297635"
+  },
+  {
+   "name": "Morro Branco e Praia das Fontes",
+   "wikipedia_title": "Q10352831"
   }
  ],
  "details": [
@@ -699,6 +723,653 @@
     "season": "high",
     "period_fit": "medium",
     "texts": "high"
+   }
+  },
+  {
+   "slug": "beach-park",
+   "name": {
+    "pt-BR": "Beach Park",
+    "en-US": "Beach Park",
+    "es-ES": "Beach Park"
+   },
+   "kind": {
+    "pt-BR": "Parque temático",
+    "en-US": "Theme park",
+    "es-ES": "Parque temático"
+   },
+   "neighborhood": "Aquiraz",
+   "categories": [
+    "adventure",
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Parque aquático à beira-mar, em Aquiraz.",
+    "en-US": "A seaside water park in Aquiraz.",
+    "es-ES": "Parque acuático junto al mar, en Aquiraz."
+   },
+   "about": {
+    "pt-BR": "Fica na praia do Porto das Dunas, a cerca de 30 km da capital. Tem toboáguas para todos os níveis de coragem e uma praia com estrutura aberta a todos.",
+    "en-US": "It's on Porto das Dunas beach, about 30 km from the city. There are slides for every level of nerve and a serviced beach open to all.",
+    "es-ES": "Está en la playa de Porto das Dunas, a unos 30 km de la capital. Tiene toboganes para todos los niveles de valor y una playa con servicios abierta a todos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Confira os dias em que o parque abre",
+     "Chegue na abertura"
+    ],
+    "en-US": [
+     "Check which days the park opens",
+     "Get there at opening"
+    ],
+    "es-ES": [
+     "Mira qué días abre el parque",
+     "Llega a la apertura"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 84,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "praia-do-futuro",
+   "name": {
+    "pt-BR": "Praia do Futuro",
+    "en-US": "Futuro Beach",
+    "es-ES": "Playa del Futuro"
+   },
+   "kind": {
+    "pt-BR": "Praia",
+    "en-US": "Beach",
+    "es-ES": "Playa"
+   },
+   "neighborhood": "Praia do Futuro",
+   "categories": [
+    "beaches",
+    "food",
+    "nightlife"
+   ],
+   "description": {
+    "pt-BR": "A praia das grandes barracas, com piscina, música e caranguejo.",
+    "en-US": "The beach of big beach clubs, with pools, music and crab.",
+    "es-ES": "La playa de los grandes chiringuitos, con piscina, música y cangrejo."
+   },
+   "about": {
+    "pt-BR": "O mar é aberto e tem ondas, e a vida acontece nas barracas. Quinta à noite é dia de caranguejada na cidade.",
+    "en-US": "The sea is open with waves, and life happens at the beach clubs. Thursday night is crab night in the city.",
+    "es-ES": "El mar es abierto y tiene olas, y la vida ocurre en los chiringuitos. El jueves por la noche es de cangrejo en la ciudad."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de carro e fique perto das barracas",
+     "Cuidado com a correnteza"
+    ],
+    "en-US": [
+     "Go by car and stay near the clubs",
+     "Watch the current"
+    ],
+    "es-ES": [
+     "Ve en coche y quédate cerca de los chiringuitos",
+     "Cuidado con la corriente"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 180,
+   "duration_max_minutes": 300,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Serve para caminhar na orla, não para o mar",
+      "en-US": "Fine for a stroll, not for swimming",
+      "es-ES": "Sirve para pasear, no para bañarse"
+     }
+    }
+   },
+   "alternatives": [
+    "praia-de-iracema",
+    "cumbuco"
+   ],
+   "popularity": 80,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "avenida-beira-mar",
+   "name": {
+    "pt-BR": "Avenida Beira-Mar",
+    "en-US": "Beira-Mar Avenue",
+    "es-ES": "Avenida Beira-Mar"
+   },
+   "kind": {
+    "pt-BR": "Orla",
+    "en-US": "Waterfront",
+    "es-ES": "Paseo marítimo"
+   },
+   "neighborhood": "Meireles",
+   "categories": [
+    "shopping",
+    "food",
+    "beaches"
+   ],
+   "description": {
+    "pt-BR": "Calçadão da cidade, com feirinha de artesanato e peixe fresco.",
+    "en-US": "The city promenade, with a craft market and fresh fish.",
+    "es-ES": "El paseo de la ciudad, con mercadillo de artesanía y pescado fresco."
+   },
+   "about": {
+    "pt-BR": "Liga Iracema, Meireles e Mucuripe, com ciclovia e coqueiros. À noite a feirinha abre, e no Mercado dos Peixes você escolhe o que vai comer.",
+    "en-US": "It links Iracema, Meireles and Mucuripe, with a bike path and palms. The craft market opens at night, and at the fish market you pick your dinner.",
+    "es-ES": "Une Iracema, Meireles y Mucuripe, con carril bici y cocoteros. De noche abre el mercadillo, y en el Mercado de los Peces eliges lo que vas a comer."
+   },
+   "tips": {
+    "pt-BR": [
+     "Veja as jangadas no Mucuripe no fim da tarde",
+     "Pechinche na feirinha"
+    ],
+    "en-US": [
+     "See the rafts at Mucuripe in late afternoon",
+     "Haggle at the market"
+    ],
+    "es-ES": [
+     "Mira las jangadas en Mucuripe al final de la tarde",
+     "Regatea en el mercadillo"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 90,
+   "duration_max_minutes": 180,
+   "best_time": "night",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    }
+   },
+   "alternatives": [
+    "mercado-central-de-fortaleza"
+   ],
+   "popularity": 76,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "mercado-central-de-fortaleza",
+   "name": {
+    "pt-BR": "Mercado Central de Fortaleza",
+    "en-US": "Fortaleza Central Market",
+    "es-ES": "Mercado Central de Fortaleza"
+   },
+   "kind": {
+    "pt-BR": "Mercado",
+    "en-US": "Market",
+    "es-ES": "Mercado"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "shopping",
+    "food"
+   ],
+   "description": {
+    "pt-BR": "Andares de renda, rede, castanha e couro.",
+    "en-US": "Floors of lace, hammocks, cashews and leather.",
+    "es-ES": "Plantas de encaje, hamacas, anacardos y cuero."
+   },
+   "about": {
+    "pt-BR": "São centenas de lojas num prédio em espiral, ao lado da catedral. É onde a cidade manda comprar lembrança.",
+    "en-US": "Hundreds of shops fill a spiral building next to the cathedral. It's where locals send you for souvenirs.",
+    "es-ES": "Son cientos de tiendas en un edificio en espiral, junto a la catedral. Es adonde la ciudad te manda a comprar recuerdos."
+   },
+   "tips": {
+    "pt-BR": [
+     "Compare em mais de uma loja",
+     "Entre na catedral ao lado"
+    ],
+    "en-US": [
+     "Compare across shops",
+     "Step into the cathedral next door"
+    ],
+    "es-ES": [
+     "Compara en más de una tienda",
+     "Entra en la catedral de al lado"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 60,
+   "duration_max_minutes": 120,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "À noite está fechado ou perde a graça",
+      "en-US": "It's closed or loses its appeal at night",
+      "es-ES": "De noche está cerrado o pierde la gracia"
+     }
+    }
+   },
+   "alternatives": [
+    "avenida-beira-mar"
+   ],
+   "popularity": 72,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "catedral-metropolitana-de-fortaleza",
+   "name": {
+    "pt-BR": "Catedral Metropolitana de Fortaleza",
+    "en-US": "Fortaleza Metropolitan Cathedral",
+    "es-ES": "Catedral Metropolitana de Fortaleza"
+   },
+   "kind": {
+    "pt-BR": "Igreja",
+    "en-US": "Church",
+    "es-ES": "Iglesia"
+   },
+   "neighborhood": "Centro",
+   "categories": [
+    "history"
+   ],
+   "description": {
+    "pt-BR": "Igreja neogótica com torres de 75 metros e vitrais coloridos.",
+    "en-US": "A neo-Gothic church with 75-meter towers and colorful glass.",
+    "es-ES": "Iglesia neogótica con torres de 75 metros y vitrales de colores."
+   },
+   "about": {
+    "pt-BR": "Levou cerca de quarenta anos para ficar pronta e foi inaugurada em 1978. Cabem milhares de pessoas sentadas.",
+    "en-US": "It took about forty years to build and opened in 1978. It seats thousands.",
+    "es-ES": "Tardó unos cuarenta años en terminarse y se inauguró en 1978. Caben miles de personas sentadas."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá de manhã, com luz nos vitrais",
+     "Junte com o Mercado Central"
+    ],
+    "en-US": [
+     "Go in the morning for light through the glass",
+     "Pair it with the Central Market"
+    ],
+    "es-ES": [
+     "Ve por la mañana, con luz en los vitrales",
+     "Combínala con el Mercado Central"
+    ]
+   },
+   "lat": 0,
+   "lng": 0,
+   "duration_min_minutes": 20,
+   "duration_max_minutes": 45,
+   "best_time": "morning",
+   "full_day": false,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Ocupa só parte do dia; combine com outro passeio",
+      "en-US": "Fills only part of the day; pair it with another stop",
+      "es-ES": "Ocupa solo parte del día; combínalo con otro plan"
+     }
+    },
+    "morning": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "afternoon": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "night": {
+     "status": "adjust",
+     "reason": {
+      "pt-BR": "Fica bonito iluminado, mas o interior costuma estar fechado",
+      "en-US": "Pretty when lit up, but the inside is usually closed",
+      "es-ES": "Iluminado es bonito, pero el interior suele estar cerrado"
+     }
+    }
+   },
+   "alternatives": [
+    "theatro-jose-de-alencar"
+   ],
+   "popularity": 68,
+   "confidence": {
+    "geo": "low",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
+   }
+  },
+  {
+   "slug": "morro-branco-e-praia-das-fontes",
+   "name": {
+    "pt-BR": "Morro Branco e Praia das Fontes",
+    "en-US": "Morro Branco and Praia das Fontes",
+    "es-ES": "Morro Branco y Praia das Fontes"
+   },
+   "kind": {
+    "pt-BR": "Bate-volta",
+    "en-US": "Day trip",
+    "es-ES": "Excursión de un día"
+   },
+   "neighborhood": "Beberibe",
+   "categories": [
+    "nature",
+    "beaches",
+    "adventure"
+   ],
+   "description": {
+    "pt-BR": "Labirinto de falésias coloridas, a cerca de 85 km da capital.",
+    "en-US": "A maze of colored cliffs about 85 km from the city.",
+    "es-ES": "Laberinto de acantilados de colores, a unos 85 km de la capital."
+   },
+   "about": {
+    "pt-BR": "Guias locais levam pelas passagens entre as paredes de areia. É dali que sai a areia das garrafinhas, e dá para seguir de buggy até as fontes.",
+    "en-US": "Local guides lead you through passages between sand walls. The sand in the little bottles comes from here, and a buggy can take you on to the springs.",
+    "es-ES": "Guías locales llevan por los pasajes entre las paredes de arena. De allí sale la arena de las botellitas, y se puede seguir en buggy hasta las fuentes."
+   },
+   "tips": {
+    "pt-BR": [
+     "Vá cedo e de tênis",
+     "Contrate guia da associação"
+    ],
+    "en-US": [
+     "Go early in sneakers",
+     "Hire a guide from the association"
+    ],
+    "es-ES": [
+     "Ve temprano y con zapatillas",
+     "Contrata guía de la asociación"
+    ]
+   },
+   "lat": -4.13995,
+   "lng": -38.12257,
+   "duration_min_minutes": 360,
+   "duration_max_minutes": 480,
+   "best_time": "morning",
+   "full_day": true,
+   "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "period_fit": {
+    "full_day": {
+     "status": "fits",
+     "reason": {
+      "pt-BR": "",
+      "en-US": "",
+      "es-ES": ""
+     }
+    },
+    "morning": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "afternoon": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    },
+    "night": {
+     "status": "no",
+     "reason": {
+      "pt-BR": "Precisa do dia inteiro",
+      "en-US": "It takes a full day",
+      "es-ES": "Necesita el día completo"
+     }
+    }
+   },
+   "alternatives": [],
+   "popularity": 64,
+   "confidence": {
+    "geo": "medium",
+    "duration": "medium",
+    "best_time": "medium",
+    "season": "medium",
+    "period_fit": "medium",
+    "texts": "medium"
    }
   }
  ]
